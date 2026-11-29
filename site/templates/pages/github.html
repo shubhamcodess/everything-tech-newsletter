@@ -171,11 +171,6 @@
   </section>
   {% endif %}
 
-  <section class="m-sec">
-    <div class="sec-head"><h2>Sources</h2><span class="line"></span><span class="note">fetched {{ issue.published_on | shortdate }}</span></div>
-    <ul class="m-sources">
-      {% for s in issue.sources %}<li class="{{ 'ok' if s.ok else 'down' }}"><i></i>{% call ui.ext(s.url) %}{{ s.name | replace("_", " ") }}{% endcall %}{% if not s.ok %}<small>unavailable this run</small>{% endif %}</li>{% endfor %}
-    </ul>
-  </section>
+  <p class="src-link">Where every number comes from, and whether each source answered today: <a href="{{ url('about/stats') }}">Stats for nerds →</a></p>
 </div>
 {% endblock %}

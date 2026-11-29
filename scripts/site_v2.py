@@ -388,6 +388,7 @@ def github_issue(module):
             cats.append(r["category"])
     cur = raw.get("curator")
     if cur:
+        cur["repos"] = cur["repos"][:5]   # one row
         for r in cur["repos"]:
             r["spark"] = sparkline(r.get("weeks") or [])
             r["commits"] = sum(r.get("weeks") or [])
