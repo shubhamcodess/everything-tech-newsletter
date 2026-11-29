@@ -21,6 +21,16 @@ export function initLists() {
       document.querySelectorAll("[data-arc]").forEach((el) => { el.hidden = !!value && el.dataset.arc !== value; });
       return;
     }
+    const tab = ev.target.closest("[data-tabs] [data-tab]");
+    if (tab) {
+      tab.parentElement.querySelectorAll("[data-tab]").forEach((t) => {
+        const on = t === tab;
+        t.setAttribute("aria-pressed", String(on));
+        t.setAttribute("aria-selected", String(on));
+      });
+      document.querySelectorAll("[data-panel]").forEach((p) => { p.hidden = p.dataset.panel !== tab.dataset.tab; });
+      return;
+    }
     const th = ev.target.closest("[data-sortable] th[data-sort]");
     if (th) sortBy(th);
   });

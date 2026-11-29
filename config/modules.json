@@ -23,20 +23,19 @@
       "id": "models",
       "title": "Models",
       "path": "/models",
-      "enabled": false,
+      "enabled": true,
       "color": "violet",
       "cadence": {
-        "kind": "weekly",
-        "weekday": "MON",
-        "time": "10:30"
+        "kind": "daily",
+        "time": "06:00"
       },
-      "cadence_label": "Weekly, Mondays",
-      "key": "isoweek",
+      "cadence_label": "Updated daily",
+      "key": "none",
       "item_noun": [
         "model",
         "models"
       ],
-      "description": "Every notable model release of the week, frontier and open-weights."
+      "description": "New model releases, frontier and open weights, with independent benchmarks and prices. Refreshed every day."
     },
     {
       "id": "repos",
