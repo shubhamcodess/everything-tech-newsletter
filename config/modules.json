@@ -1,0 +1,62 @@
+{
+  "notes": "The sections of the site. Nav, footer, archive and feeds are all generated from this list. 'enabled: false' leaves a section out of the build. Models and Repos are switched on in their own PR.",
+  "modules": [
+    {
+      "id": "news",
+      "title": "News",
+      "path": "/news",
+      "enabled": true,
+      "color": "pink",
+      "cadence": {
+        "kind": "daily",
+        "time": "08:30"
+      },
+      "cadence_label": "Daily",
+      "key": "date",
+      "item_noun": [
+        "story",
+        "stories"
+      ],
+      "description": "The daily paper: the stories that matter, read in full and rewritten in plain words."
+    },
+    {
+      "id": "models",
+      "title": "Models",
+      "path": "/models",
+      "enabled": false,
+      "color": "violet",
+      "cadence": {
+        "kind": "weekly",
+        "weekday": "MON",
+        "time": "10:30"
+      },
+      "cadence_label": "Weekly, Mondays",
+      "key": "isoweek",
+      "item_noun": [
+        "model",
+        "models"
+      ],
+      "description": "Every notable model release of the week, frontier and open-weights."
+    },
+    {
+      "id": "repos",
+      "title": "Repos",
+      "path": "/repos",
+      "enabled": false,
+      "color": "lime",
+      "cadence": {
+        "kind": "every_n_days",
+        "n": 2,
+        "time": "09:30",
+        "anchor": "2026-10-20"
+      },
+      "cadence_label": "Every 2 days",
+      "key": "date",
+      "item_noun": [
+        "repo",
+        "repos"
+      ],
+      "description": "Open-source repositories gaining real traction, and why."
+    }
+  ]
+}

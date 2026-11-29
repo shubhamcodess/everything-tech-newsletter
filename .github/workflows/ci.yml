@@ -72,6 +72,14 @@ jobs:
         continue-on-error: true
         run: python scripts/export_schema.py --check
 
+      # v2: every page rendered to static HTML in dist/ (scripts/site_v2.py), then a
+      # crawl for broken links, leftover template code and bad feeds. v1 (docs/) is
+      # untouched by this and keeps deploying as before.
+      - name: Build and check the v2 site
+        run: |
+          python scripts/site_v2.py --url https://example.invalid/
+          python scripts/check_site.py --url https://example.invalid/
+
       - name: Check the site template is present
         run: |
           for f in docs/index.html docs/assets/app.js docs/assets/app.css docs/data/site.json docs/data/index.json; do

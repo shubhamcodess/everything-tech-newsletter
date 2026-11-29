@@ -1,0 +1,82 @@
+{% extends "base.html" %}
+{% import "macros/ui.html" as ui %}
+{% set mod = modules | selectattr("id", "equalto", "models") | first %}
+{% block title %}Models · Week {{ issue.key[-2:] }} · {{ site.name }}{% endblock %}
+
+{% macro model_card(m) %}
+<article class="model-card story box" style="--c:var(--{{ 'mint' if m.kind == 'open-weights' else 'violet' }})">
+  <div class="kicker"><span class="topic">{{ m.lab }}</span><span class="sig">{{ m.released_on | shortdate }}</span>{% if m.reasoning %}<span class="sig">reasoning</span>{% endif %}</div>
+  <h3>{% call ui.ext(m.url) %}{{ m.name }}{% endcall %}</h3>
+  <p class="dek">{{ m.what }}</p>
+  <dl class="specs">
+    <div><dt>Context</dt><dd>{{ m.context | tokens }}</dd></div>
+    <div><dt>In / 1M</dt><dd>{{ m.price_in | price }}</dd></div>
+    <div><dt>Out / 1M</dt><dd>{{ m.price_out | price }}</dd></div>
+    <div><dt>Input</dt><dd>{{ m.modalities | join(", ") or "text" }}</dd></div>
+  </dl>
+  <div class="actions">
+    {% call ui.ext(m.url, "act primary") %}Model page ↗{% endcall %}
+    {% if m.hf %}{% call ui.ext("https://huggingface.co/" ~ m.hf, "act") %}Weights ↗{% endcall %}{% endif %}
+  </div>
+</article>
+{% endmacro %}
+
+{% block main %}
+<section class="page-head wrap" style="--c:var(--{{ mod.color }})">
+  <p class="page-kicker">Models{% if issue.preview %}<span class="badge-sample">preview · real data, raw descriptions</span>{% endif %}</p>
+  <h1 class="np-name page-title">Week {{ issue.key[-2:] }}: {{ issue.week_start.day }} – {{ issue.week_end.day }} {{ issue.week_end.strftime("%B") }}</h1>
+  <div class="np-line page-line">
+    <span>{{ issue["items"] | length }} releases</span>
+    <span>{{ issue.frontier | length }} proprietary</span>
+    <span>{{ issue.open | length }} open weights</span>
+    <span>{{ mod.cadence_label }} · next {{ issue.next_on | shortdate }}</span>
+  </div>
+</section>
+<div class="wrap"><div class="rule"></div></div>
+
+<div class="wrap">
+  <div class="model-cols">
+    <section>
+      <div class="sec-head"><h2>Frontier &amp; proprietary</h2><span class="line"></span><span class="note">{{ issue.frontier | length }}</span></div>
+      <div class="model-list">{% for m in issue.frontier %}{{ model_card(m) }}{% endfor %}</div>
+    </section>
+    <section>
+      <div class="sec-head"><h2>Open weights</h2><span class="line"></span><span class="note">{{ issue.open | length }}</span></div>
+      <div class="model-list">{% for m in issue.open %}{{ model_card(m) }}{% endfor %}</div>
+    </section>
+  </div>
+
+  <section class="tracker">
+    <div class="sec-head"><h2>Model tracker</h2><span class="line"></span><span class="note">last 90 days · {{ issue.tracker | length }} models · click a column to sort</span></div>
+    <div class="filters list-filters" role="toolbar" aria-label="Filter models">
+      <div class="group"><span class="label">Type</span>
+        <button class="pill" type="button" data-list-filter="kind" data-value="" aria-pressed="true">All <small>{{ issue.tracker | length }}</small></button>
+        <button class="pill" type="button" data-list-filter="kind" data-value="proprietary" aria-pressed="false" style="--c:var(--violet)"><i></i>Proprietary <small>{{ issue.tracker | rejectattr("kind", "equalto", "open-weights") | list | length }}</small></button>
+        <button class="pill" type="button" data-list-filter="kind" data-value="open-weights" aria-pressed="false" style="--c:var(--mint)"><i></i>Open weights <small>{{ issue.tracker | selectattr("kind", "equalto", "open-weights") | list | length }}</small></button>
+      </div>
+    </div>
+    <div class="table-wrap box">
+      <table class="model-table" data-sortable>
+        <thead><tr>
+          <th data-sort="date" aria-sort="descending">Released</th><th data-sort="text">Model</th><th data-sort="text">Lab</th><th data-sort="text">Type</th>
+          <th data-sort="num" class="num">Context</th><th data-sort="num" class="num">In $/1M</th><th data-sort="num" class="num">Out $/1M</th>
+        </tr></thead>
+        <tbody data-list>
+        {% for m in issue.tracker %}
+          <tr data-kind="{{ 'open-weights' if m.kind == 'open-weights' else 'proprietary' }}">
+            <td data-v="{{ m.released }}">{{ m.released_on | shortdate }}</td>
+            <td data-v="{{ m.name }}">{% call ui.ext(m.url) %}{{ m.name }}{% endcall %}</td>
+            <td data-v="{{ m.lab }}">{{ m.lab }}</td>
+            <td data-v="{{ m.kind }}"><span class="kind kind-{{ m.kind }}">{{ "Open" if m.kind == "open-weights" else "Prop." }}</span></td>
+            <td class="num" data-v="{{ m.context }}">{{ m.context | tokens }}</td>
+            <td class="num" data-v="{{ m.price_in }}">{{ m.price_in | price }}</td>
+            <td class="num" data-v="{{ m.price_out }}">{{ m.price_out | price }}</td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <p class="source-note">Source: {{ issue.source }}. In production the routine also reads lab announcements and Hugging Face, groups model families, and writes up each release in plain words.</p>
+</div>
+{% endblock %}

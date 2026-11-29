@@ -1,0 +1,119 @@
+{% extends "base.html" %}
+{% import "macros/ui.html" as ui %}
+{% block title %}Stats for nerds · {{ site.name }}{% endblock %}
+{% block description %}The pipeline behind {{ site.name }}: sources, what each run fetched and printed, topics, and every edition.{% endblock %}
+
+{% block main %}
+{% set e0 = editions[0] %}
+<section class="page-head wrap">
+  <p class="page-kicker">About</p>
+  <h1 class="np-name page-title">Stats for nerds</h1>
+  <p class="page-lede">What the presses did: every source, every run, every edition. Rebuilt with each edition, from the editions themselves.</p>
+</section>
+<div class="wrap"><div class="rule"></div></div>
+
+<div class="wrap stats">
+  <div class="kpis">
+    {% for label, value, note in stats.kpis %}
+    <div class="kpi box"><span class="kpi-label">{{ label }}</span><b class="kpi-value">{{ value }}</b><span class="kpi-note">{{ note }}</span></div>
+    {% endfor %}
+  </div>
+
+  <div class="stats-2">
+    {% if e0.funnel %}
+    <section class="panel box">
+      <h2>Latest run <small>No. {{ "%03d" % e0.number }} · {{ e0.key | shortdate }}</small></h2>
+      <div class="machine"><div class="funnel">
+        {% for label, v, c in e0.funnel %}
+        <div class="funnel-row"><span>{{ label }}</span><span class="funnel-bar"><i style="--c:var(--{{ c }}); width: {{ '%.1f' % (100 * v / e0.funnel_max) }}%"></i></span><b>{{ v }}</b></div>
+        {% endfor %}
+      </div></div>
+      <p class="stat-note">{% if e0.stats.sources_total %}<em>●</em> {{ e0.stats.sources_ok }} of {{ e0.stats.sources_total }} sources answered. {% endif %}{% if e0.original_minutes %}About {{ e0.original_minutes }} of original reading, distilled to {{ e0.counts.minutes }} minutes. Nothing is copied: every word is rewritten from the source.{% endif %}</p>
+    </section>
+    {% endif %}
+
+    <section class="panel box">
+      <h2>Topics <small>all {{ editions | length }} editions</small></h2>
+      <div class="hbars">
+        {% for t, n, c in stats.topics %}
+        <div class="hbar" style="--c:var(--{{ c }})"><span>{{ t }}</span><span class="track"><i style="width: {{ '%.1f' % (100 * n / stats.max_topic) }}%"></i></span><b>{{ n }}</b></div>
+        {% endfor %}
+      </div>
+      <p class="stat-note">Signals: {{ stats.signals["must-read"] }} must-read · {{ stats.signals["recommended"] }} recommended · {{ stats.signals["notable"] }} notable.</p>
+    </section>
+  </div>
+
+  {% set r = stats.records %}
+  <div class="records">
+    <a class="record box" href="{{ url(r.covered[0].url) }}#s-{{ r.covered[1].n }}" style="--c:var(--violet)"><small>Most covered story</small><b>{{ r.covered[1].headline }}</b><span>{{ r.covered[1].sources | length }} outlets · {{ r.covered[0].key | shortdate }}</span></a>
+    <a class="record box" href="{{ url(r.discussed[0].url) }}#s-{{ r.discussed[1].n }}" style="--c:var(--amber)"><small>Most discussed story</small><b>{{ r.discussed[1].headline }}</b><span>{{ r.discussed[1].points }} points · {{ r.discussed[1].comments }} comments on {{ r.discussed[1].discuss_via or "Hacker News" }} · {{ r.discussed[0].key | shortdate }}</span></a>
+  </div>
+
+  <section class="panel box chart-panel">
+    <h2>Every run <small>last {{ stats.series | length }} editions · stories printed, with sources up underneath</small></h2>
+    <div class="vbars" role="img" aria-label="Stories printed per edition">
+      {% for e in stats.series %}
+      {% set st = e.stats %}
+      <a class="vbar" href="{{ url(e.url) }}" title="{{ e.key | shortdate }}: {{ e.counts.stories }} stories, {{ e.counts.must_read }} must-read{% if st.sources_total %}, {{ st.sources_ok }}/{{ st.sources_total }} sources up{% endif %}">
+        <span class="stack" style="height: {{ '%.1f' % (100 * e.counts.stories / stats.max_stories) }}%">
+          <i class="must" style="flex: {{ e.counts.must_read }}"></i><i class="rest" style="flex: {{ e.counts.stories - e.counts.must_read }}"></i>
+        </span>
+        <span class="up" style="--u: {{ '%.2f' % ((st.sources_ok / st.sources_total) if st.sources_total else 0) }}"></span>
+      </a>
+      {% endfor %}
+    </div>
+    <div class="vbars-axis"><span>{{ stats.series[0].key | shortdate }}</span><span class="legend"><i class="must"></i>must-read <i class="rest"></i>other stories <i class="upk"></i>sources up</span><span>{{ stats.series[-1].key | shortdate }}</span></div>
+  </section>
+
+  <section class="stat-sec">
+    <div class="sec-head"><h2>Sources</h2><span class="line"></span><span class="note">{{ stats.sources | length }} sources · {{ stats.active }} printed this week · click a column to sort</span></div>
+    <div class="table-wrap box">
+      <table class="stat-table" data-sortable>
+        <thead><tr>
+          <th data-sort="text">Source</th><th data-sort="text">Kind</th><th data-sort="text">Beat</th><th data-sort="text">Trust</th>
+          <th data-sort="num" class="num" aria-sort="descending">Stories</th><th data-sort="num" class="num">Last 30 days</th><th data-sort="text">Last printed</th><th data-sort="text">Activity</th>
+        </tr></thead>
+        <tbody>
+        {% for s in stats.sources %}
+          <tr>
+            <td data-v="{{ s.name }}"><b>{{ s.name }}</b></td>
+            <td data-v="{{ s.type }}">{{ s.type | replace("_", " ") }}</td>
+            <td data-v="{{ s.category }}">{{ s.category | replace("_", " ") }}</td>
+            <td data-v="{{ s.trust }}">{{ s.trust }}</td>
+            <td class="num" data-v="{{ s.all }}">{{ s.all }}</td>
+            <td class="num" data-v="{{ s.d30 }}">{{ s.d30 }}</td>
+            <td data-v="{{ s['last'].isoformat() if s['last'] else '' }}">{{ s['last'] | shortdate if s['last'] else "–" }}</td>
+            <td data-v="{{ s.activity }}"><span class="act-badge act-{{ s.activity }}">{{ s.activity }}</span></td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    <p class="stat-note">Stories counts every printed story a source covered, as the main source or one of the others. Active: printed in the last 7 days. Quiet: in the last 30. Idle: not in 30 days (some sources, like Reddit, often block automated reading).</p>
+  </section>
+
+  <section class="stat-sec">
+    <div class="sec-head"><h2>Every edition</h2><span class="line"></span><span class="note">{{ editions | length }} editions</span></div>
+    <div class="table-wrap box tall">
+      <table class="stat-table" data-sortable>
+        <thead><tr><th data-sort="text" aria-sort="descending">Edition</th><th data-sort="text">Date</th><th data-sort="num" class="num">Sources up</th><th data-sort="num" class="num">Fetched</th><th data-sort="num" class="num">Shortlisted</th><th data-sort="num" class="num">Read in full</th><th data-sort="num" class="num">Printed</th><th data-sort="num" class="num">Must-read</th><th data-sort="num" class="num">Minutes</th></tr></thead>
+        <tbody>
+        {% for e in editions %}{% set st = e.stats %}
+          <tr>
+            <td data-v="{{ '%04d' % e.number }}"><a href="{{ url(e.url) }}">No. {{ "%03d" % e.number }}</a></td>
+            <td data-v="{{ e.key }}">{{ e.key | shortdate }}</td>
+            <td class="num" data-v="{{ st.sources_ok if st.sources_total else 0 }}">{% if st.sources_total %}{{ st.sources_ok }}/{{ st.sources_total }}{% else %}–{% endif %}</td>
+            <td class="num" data-v="{{ st.fetched if st.fetched is defined else 0 }}">{{ st.fetched if st.fetched is defined else "–" }}</td>
+            <td class="num" data-v="{{ st.candidates if st.candidates is defined else 0 }}">{{ st.candidates if st.candidates is defined else "–" }}</td>
+            <td class="num" data-v="{{ st.full_text if st.full_text is defined else 0 }}">{{ st.full_text if st.full_text is defined else "–" }}</td>
+            <td class="num" data-v="{{ e.counts.stories }}">{{ e.counts.stories }}</td>
+            <td class="num" data-v="{{ e.counts.must_read }}">{{ e.counts.must_read }}</td>
+            <td class="num" data-v="{{ e.counts.minutes }}">{{ e.counts.minutes }}</td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+</div>
+{% endblock %}

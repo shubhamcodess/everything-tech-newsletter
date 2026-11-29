@@ -1,0 +1,83 @@
+/* EverythingTech -- one template for every edition.
+   Night shift (dark) and day shift (light) share every rule; only the
+   tokens below change. config/site.json theme.dark / theme.light can
+   override any of these variables without touching this file. */
+
+:root {
+  --font-display: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+
+  --radius: 3px;
+  --gap: 28px;
+  --page: 1480px;
+
+  /* night shift: soft graphite, warm paper-white ink, neon a notch below full blast */
+  --bg: #16181f;
+  --bg-2: #1a1d25;
+  --surface: #1e222b;
+  --surface-2: #252a35;
+  --line: #323847;
+  --line-strong: #454d61;
+  --ink: #ebe7de;
+  --ink-2: #c6c2b8;
+  --muted: #9097a6;
+  --faint: #656c7c;
+  --shadow: #0a0b0f;
+  --grain: 0.035;
+
+  --cyan: #5eead4;
+  --pink: #ff6ec7;
+  --lime: #bef264;
+  --amber: #fbbf24;
+  --violet: #a78bfa;
+  --blue: #7aa2ff;
+  --coral: #ff8a65;
+  --mint: #6ee7b7;
+
+  --accent: var(--cyan);
+  --hot: var(--pink);
+  --on-accent: #0d0f14;
+  color-scheme: dark;
+}
+
+:root[data-theme="light"] {
+  /* day shift: warm newsprint, ink-black rules, inks deep enough for AA on paper */
+  --bg: #f2eee4;
+  --bg-2: #ebe5d8;
+  --surface: #faf7f0;
+  --surface-2: #f4efe4;
+  --line: #d8cfbd;
+  --line-strong: #1c1e26;
+  --ink: #1a1c23;
+  --ink-2: #3a3d47;
+  --muted: #62656f;
+  --faint: #8f8f97;
+  --shadow: #1c1e26;
+  --grain: 0.05;
+
+  --cyan: #0e8f83;
+  --pink: #c8237f;
+  --lime: #4f7d00;
+  --amber: #a55f00;
+  --violet: #6645cf;
+  --blue: #2856c4;
+  --coral: #c24620;
+  --mint: #12815f;
+  --on-accent: #faf7f0;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --bg: #f2eee4; --bg-2: #ebe5d8; --surface: #faf7f0; --surface-2: #f4efe4;
+    --line: #d8cfbd; --line-strong: #1c1e26; --ink: #1a1c23; --ink-2: #3a3d47;
+    --muted: #62656f; --faint: #8f8f97; --shadow: #1c1e26; --grain: 0.05;
+    --cyan: #0e8f83; --pink: #c8237f; --lime: #4f7d00; --amber: #a55f00;
+    --violet: #6645cf; --blue: #2856c4; --coral: #c24620; --mint: #12815f;
+    --on-accent: #faf7f0; color-scheme: light;
+  }
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }

@@ -1,0 +1,46 @@
+/* The PDF: a light, clean paper built by print.js. On screen #print-root is hidden;
+   while printing, it is the only thing on the page. */
+#print-root { display: none; }
+
+@media print {
+  @page { size: A4; margin: 16mm 15mm 18mm; }
+  html.printing, html.printing body { background: #fff !important; color: #16171c !important; }
+  html.printing body > *:not(#print-root), html.printing dialog, html.printing [popover] { display: none !important; }
+  html.printing body::before { display: none !important; }
+  html.printing #print-root { display: block; font-family: var(--font-body); font-size: 10.8pt; line-height: 1.5; color: #16171c; }
+  #print-root * { box-shadow: none !important; text-shadow: none !important; }
+  #print-root a { color: inherit; text-decoration: none; }
+
+  .pr-head { text-align: center; padding-bottom: 8pt; margin-bottom: 14pt; border-bottom: 1.2pt solid #16171c; }
+  .pr-name { margin: 0; font-family: var(--font-display); font-weight: 800; font-size: 34pt; letter-spacing: -0.04em; line-height: 1; }
+  .pr-tag { margin: 4pt 0 0; font-style: italic; font-size: 10.5pt; color: #4a4c55; }
+  .pr-folio { display: flex; justify-content: space-between; gap: 12pt; margin: 10pt 0 0; padding-top: 5pt; border-top: .6pt solid #9a9aa2;
+    font-family: var(--font-mono); font-size: 7.5pt; letter-spacing: .12em; text-transform: uppercase; color: #4a4c55; }
+  .pr-folio span:nth-child(2) { color: #16171c; font-weight: 700; }
+
+  .pr-brief { margin: 0 0 16pt; padding: 10pt 12pt; border: .8pt solid #16171c; break-inside: avoid; }
+  .pr-brief h2 { margin: 0 0 6pt; font-family: var(--font-display); font-size: 14pt; }
+  .pr-brief ol { margin: 0; padding-left: 16pt; }
+  .pr-brief li { margin: 0 0 4pt; }
+
+  .pr-story { padding: 12pt 0 14pt; border-top: .6pt solid #c9c9cf; }
+  .pr-story:first-of-type { border-top: 0; }
+  .pr-brief + .pr-story { border-top: 1.2pt solid #16171c; }
+  .pr-story .kicker { margin: 0 0 5pt; font-family: var(--font-mono); font-size: 7.5pt; letter-spacing: .1em; text-transform: uppercase; color: #4a4c55; display: flex; gap: 8pt; }
+  .pr-story .kicker .topic { color: #16171c; font-weight: 700; }
+  .pr-story .kicker .topic::before { display: none; }
+  .pr-story .stamp { border: .8pt solid #16171c; padding: 0 3pt; transform: none; color: #16171c; }
+  .pr-story .r-title { margin: 0; font-family: var(--font-display); font-weight: 800; font-size: 17pt; line-height: 1.12; letter-spacing: -0.02em; break-after: avoid; }
+  .pr-story .dek { margin: 5pt 0 0; font-style: italic; color: #3a3c45; break-after: avoid; }
+  .pr-story .byline { margin: 6pt 0 0; padding: 0; border: 0; font-family: var(--font-mono); font-size: 7.5pt; color: #6a6c75; display: flex; flex-wrap: wrap; gap: 0 10pt; }
+  .pr-story .r-img { margin: 8pt 0 0; max-height: 62mm; overflow: hidden; border: .6pt solid #c9c9cf; aspect-ratio: auto; break-inside: avoid; }
+  .pr-story .r-img img { width: 100%; height: 62mm; object-fit: cover; display: block; }
+  .pr-story .body { margin-top: 8pt; column-count: 2; column-gap: 16pt; column-rule: .5pt solid #d6d6db; font-size: 10.5pt; line-height: 1.5; }
+  .pr-story .body p { margin: 0 0 6pt; display: block !important; -webkit-line-clamp: none !important; overflow: visible !important; orphans: 3; widows: 3; }
+  .pr-story .dropcap > p:first-child::first-letter { color: #16171c; font-size: 3em; padding: 3pt 5pt 0 0; }
+  .pr-story .takeaways { margin-top: 8pt; padding: 7pt 9pt; background: #f2f2f4 !important; border-left: 2pt solid #16171c; break-inside: avoid; }
+  .pr-story .takeaways h4 { margin: 0 0 4pt; font-family: var(--font-mono); font-size: 7.5pt; letter-spacing: .12em; color: #16171c; }
+  .pr-story .takeaways li { margin: 0 0 3pt; font-size: 9.8pt; }
+  .pr-story .also, .pr-src { margin: 6pt 0 0; font-family: var(--font-mono); font-size: 7.5pt; color: #6a6c75; word-break: break-all; }
+  .pr-story .also a { margin-right: 6pt; }
+}

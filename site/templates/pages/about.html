@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% import "macros/ui.html" as ui %}
+{% block title %}How it works · {{ site.name }}{% endblock %}
+{% block description %}How {{ site.name }} is made: {{ sources | length }} sources read every night, the stories that matter picked, read in full and rewritten in plain words.{% endblock %}
+
+{% block main %}
+<section class="page-head wrap">
+  <p class="page-kicker">About</p>
+  <h1 class="np-name page-title">How it works</h1>
+  <p class="page-lede">{{ site.name }} is a daily tech paper. Every morning the night's news from {{ sources | length }} sources is gathered, the stories that matter are picked and read in full, and each one is written up from scratch in plain words, with what to do about it.</p>
+</section>
+<div class="wrap"><div class="rule"></div></div>
+
+<div class="wrap prose-page">
+  <ol class="steps">
+    <li><b>Gather.</b> Overnight, {{ sources | length }} sources are pulled: engineering blogs, AI labs, Hacker News, Reddit, arXiv, newsletters and GitHub.</li>
+    <li><b>Group and filter.</b> Outlets covering the same story are grouped together; stories already run, old items and junk are dropped.</li>
+    <li><b>Pick.</b> An editor model ranks what's left by importance and substance and picks the day's stories, keeping the mix varied.</li>
+    <li><b>Read and write.</b> Each pick is read in full and written up from scratch: what happened, the specifics, why it matters, and the takeaways.</li>
+    <li><b>Check and print.</b> A validator rejects copied sentences, filler and broken text before anything is published. The paper is out by {{ site.edition_time }}.</li>
+  </ol>
+
+  <h2>Principles</h2>
+  <ul class="principles">
+    <li><b>Nothing copied.</b> Every word is rewritten from the source; each story links back to it and to the other outlets that covered it.</li>
+    <li><b>Specific over vague.</b> Names, numbers and versions, not adjectives. If a story could only be read from its headline, it says so.</li>
+    <li><b>No ads, no trackers.</b> The paper sets no cookies and loads no analytics.</li>
+  </ul>
+
+  <h2>Sources</h2>
+  <div class="source-groups">
+    {% for label, names in source_groups %}
+    <section class="src-group box"><h3><span>{{ label }}</span><small>{{ names | length }}</small></h3>
+      <ul class="src-chips">{% for n in names %}<li>{{ n }}</li>{% endfor %}</ul>
+    </section>
+    {% endfor %}
+  </div>
+
+  <h2>Who</h2>
+  <p>Curated by {% call ui.ext(site.curator.site, "curator-name") %}{{ site.curator.name }}{% endcall %}. Find more on {% call ui.ext(site.curator.github) %}GitHub{% endcall %} and {% call ui.ext(site.curator.linkedin) %}LinkedIn{% endcall %}.</p>
+  <p class="page-links"><a class="act primary" href="{{ url('about/stats') }}">Stats for nerds →</a> <a class="act" href="{{ url('feed.xml') }}">RSS feed</a></p>
+</div>
+{% endblock %}

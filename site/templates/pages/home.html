@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% import "macros/news.html" as news %}
+{% block title %}{{ site.name }} · {{ ed.key | longdate }}{% endblock %}
+
+{% block main %}
+{{ news.nameplate(ed, older, newer, latest) }}
+{{ news.body(ed) }}
+{{ news.edition_nav(older, newer) }}
+{% endblock %}

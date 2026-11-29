@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+{% import "macros/ui.html" as ui %}
+{% block title %}Archive · {{ site.name }}{% endblock %}
+
+{% block main %}
+<section class="page-head wrap">
+  <p class="page-kicker">Archive</p>
+  <h1 class="np-name page-title">Every issue, every section</h1>
+  <div class="np-line page-line">
+    <span>{{ editions | length }} news editions</span>
+    <span>since {{ editions[-1].key | longdate }}</span>
+  </div>
+</section>
+<div class="wrap"><div class="rule"></div></div>
+
+<div class="wrap archive">
+  <div class="arc-bar" role="toolbar" aria-label="Filter the archive">
+    <div class="group">
+      <span class="label">Section</span>
+      <button class="pill" type="button" data-arc-filter="" aria-pressed="true">All</button>
+      {% for m in modules %}<button class="pill" type="button" data-arc-filter="{{ m.id }}" aria-pressed="false" style="--c:var(--{{ m.color }})"><i></i>{{ m.title }}</button>{% endfor %}
+    </div>
+  </div>
+
+  {# the latest issue of the sections that don't run daily #}
+  {% set others = modules | rejectattr("id", "equalto", "news") | list %}
+  {% if others %}
+  <div class="arc-others">
+    {% for m in others %}{% set i = issues[m.id] %}
+    <a class="arc-card box" data-arc="{{ m.id }}" href="{{ url(i.url) }}" style="--c:var(--{{ m.color }})">
+      <span class="arc-card-top"><b>{{ m.title }}</b>{% if i.preview %}<span class="badge-sample">preview</span>{% endif %}<span>{{ m.cadence_label }}</span></span>
+      <span class="arc-card-title">{% if m.id == "models" %}Week {{ i.key[-2:] }} · {{ i["items"] | length }} releases{% else %}{{ i["items"] | length }} trending repos{% endif %}</span>
+      <span class="arc-card-lead">{{ i.title }}</span>
+      <span class="arc-card-foot"><span>Published {{ i.published_on | shortdate }}</span><span>Next {{ i.next_on | shortdate }}</span></span>
+    </a>
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  <div class="arc-layout">
+    <aside class="arc-cal box" data-cal aria-label="Calendar">
+      <div class="cal-head">
+        <button class="icon-btn" type="button" data-cal-step="1" aria-label="Previous month">{{ ui.icon("left") }}</button>
+        <a class="cal-title" href="#" data-cal-title></a>
+        <button class="icon-btn" type="button" data-cal-step="-1" aria-label="Next month">{{ ui.icon("right") }}</button>
+      </div>
+      {% for m in calendar %}
+      <div class="cal-month" data-ym="{{ m.ym }}" data-label="{{ m.label }}"{% if not loop.first %} hidden{% endif %}>
+        <table class="cal" aria-label="{{ m.label }}">
+          <thead><tr>{% for d in ["M", "T", "W", "T", "F", "S", "S"] %}<th>{{ d }}</th>{% endfor %}</tr></thead>
+          <tbody>
+          {% for week in m.weeks %}<tr>{% for cell in week %}
+            {% if cell is none %}<td></td>
+            {% elif cell[1] %}<td><a class="has{% if cell[0].isoformat() == editions[0].key %} latest{% endif %}" href="{{ url('news/' ~ cell[0].isoformat()) }}" title="{{ cell[0].isoformat() | longdate }}">{{ cell[0].day }}</a></td>
+            {% else %}<td><span>{{ cell[0].day }}</span></td>{% endif %}
+          {% endfor %}</tr>{% endfor %}
+          </tbody>
+        </table>
+        <p class="cal-foot">{{ m.editions | length }} edition{{ "" if m.editions | length == 1 else "s" }} · {{ m.stories }} stories</p>
+      </div>
+      {% endfor %}
+      <p class="cal-key"><i></i> an edition · tap a day to read it</p>
+    </aside>
+    <div class="arc-months-list" data-arc-list>
+      {% for m in archive %}
+      <details class="arc-month" id="m-{{ m.ym }}" data-arc="news" data-ym="{{ m.ym }}"{% if loop.first %} open{% endif %}>
+        <summary>
+          <h2>{{ m.label }}</h2>
+          <span class="line"></span>
+          <span class="note">{{ m.editions | length }} editions · {{ m.stories }} stories</span>
+          <span class="chev">{{ ui.icon("chev") }}</span>
+        </summary>
+        <div class="arc-list">
+          {% for e in m.editions %}
+          <a class="arc-ed" href="{{ url(e.url) }}" style="--c:var(--{{ e.lead.color }})">
+            <span class="arc-ed-top"><b>{{ e.key | shortdate }}</b><span>No. {{ "%03d" % e.number }}</span>{% if loop.first and m == archive[0] %}<span class="today">latest</span>{% endif %}</span>
+            <span class="arc-ed-lead">{{ e.title }}</span>
+            <span class="arc-ed-foot"><span class="topic">{{ e.lead.topic }}</span><span>{{ e.counts.stories }} stories · {{ e.counts.must_read }} must-read</span></span>
+          </a>
+          {% endfor %}
+        </div>
+      </details>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+{% endblock %}

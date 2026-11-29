@@ -1,0 +1,48 @@
+{# The reading panel: a story's full write-up opens here instead of expanding in
+   place, so the masonry never reflows. Each story's full text ships in the page as a
+   <template>, so the panel needs no network. Desktop: a drawer from the right.
+   Phone: a full-screen sheet. #}
+{% import "macros/ui.html" as ui %}
+{% import "macros/story.html" as story %}
+
+{# The full write-up, shown in the reader panel. #}
+{% macro full(s) %}
+<template id="full-s-{{ s.n }}">
+  <article class="r-story" style="--c:var(--{{ s.color }})">
+    {{ story.kicker(s) }}
+    <h2 class="r-title">{{ s.headline }}</h2>
+    {% if s.dek and s.dek.strip() != s.body[0].strip() %}<p class="dek">{{ s.dek }}</p>{% endif %}
+    {{ story.byline(s) }}
+    {% if s.image %}<figure class="r-img"><img src="{{ s.image }}" alt="" decoding="async" referrerpolicy="no-referrer"></figure>{% endif %}
+    <div class="body dropcap">{% for p in s.body %}<p>{{ p | inline }}</p>{% endfor %}</div>
+    {{ story.takeaways(s) }}
+    {{ story.also(s) }}
+  </article>
+</template>
+{% endmacro %}
+
+{% macro panel() %}
+<dialog class="reader" id="reader" aria-label="Story">
+  <div class="r-top">
+    <a class="r-brand" href="{{ url() }}">{{ ui.chip("chip-mini") }}<span>{{ site.name }}<span class="cursor">_</span></span></a>
+    <button class="icon-btn r-close" type="button" data-r-close aria-label="Close" title="Close (Esc)"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <div class="r-bar">
+    <button class="icon-btn" type="button" data-r-prev aria-label="Previous story" title="Previous (k)">{{ ui.icon("left") }}</button>
+    <span class="r-pos" data-r-pos></span>
+    <button class="icon-btn" type="button" data-r-next aria-label="Next story" title="Next (j)">{{ ui.icon("right") }}</button>
+    <span class="r-spacer"></span>
+    <button class="act ghost" type="button" data-r-pdf title="Download this story as a PDF">PDF</button>
+    <button class="act ghost" type="button" data-r-copy title="Copy a link to this story (c)">Link #</button>
+    <a class="act primary" data-r-source target="_blank" rel="noopener"><span class="r-wide">Read at </span>source ↗</a>
+  </div>
+  <div class="r-scroll" data-r-scroll>
+    <div data-r-content></div>
+    <footer class="r-foot">
+      <p class="r-foot-word" aria-hidden="true">{{ site.name }}</p>
+      <nav class="r-foot-links"><a href="{{ url() }}">Today's paper</a><a href="{{ url('archive') }}">Archive</a><a href="{{ url('about') }}">How it works</a><a href="{{ url('feed.xml') }}">RSS</a></nav>
+      <p class="r-foot-line">© {{ year }} {{ site.name }} · curated by {% call ui.ext(site.curator.site) %}{{ site.curator.name }}{% endcall %} · No ads · No trackers</p>
+    </footer>
+  </div>
+</dialog>
+{% endmacro %}
