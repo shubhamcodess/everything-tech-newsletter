@@ -1,7 +1,7 @@
 {
   "notes": "What the GitHub page watches. 'watch' repos have their latest releases tracked (from each repo's public releases feed). 'topics' list new repos rising in that topic. 'curator' is shown as the curator's card. Edit freely; scripts/fetch_github.py reads this file. 'curator_exclude' lists repos never shown on the curator card (profile READMEs, the portfolio site, experiments); the rest are ranked by how finished they look: a live site or release, a description, topics, recent pushes.",
   "curator": "shubhamcodess",
-  "curator_repos": 6,
+  "curator_repos": 5,
   "topics": [
     "llm",
     "ai-agents",
