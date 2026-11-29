@@ -1,0 +1,92 @@
+{# The news edition: nameplate, edition details, live wire, and the paper body.
+   The body is the 1.x layout, section for section. #}
+{% import "macros/ui.html" as ui %}
+{% import "macros/story.html" as story %}
+{% import "macros/reader.html" as reader %}
+
+{# The masthead: the same on the front page and on every News page. Brand and tagline
+   centred, then a newspaper folio: edition number, date, reading time and a Details
+   link for everything else about the edition. #}
+{% macro nameplate(ed, older=none, newer=none, latest=none) %}
+<header class="masthead wrap" data-nameplate>
+  <h1 class="mh-name"><a href="{{ url() }}">{{ ui.chip() }}<span>{{ site.name }}<span class="cursor">_</span></span></a></h1>
+  <p class="tagline"><span class="tag-neon">all at once.</span> <span class="tag-body">{{ site.tagline }}</span></p>
+  <div class="folio">
+    <span class="folio-ed"><span class="fl">Edition</span><span class="fs">No.</span> <b>{{ "%03d" % ed.number }}</b><span class="f-min"> <span class="folio-dot">·</span> {{ ed.counts.minutes }} min<span class="fl"> read</span></span></span>
+    <span class="folio-center">
+      {% if older %}<a class="folio-step" href="{{ url(older.url) }}" title="Previous edition: {{ older.key | longdate }}" aria-label="Previous edition">{{ ui.icon("left") }}</a>{% else %}<span class="folio-step off" aria-hidden="true">{{ ui.icon("left") }}</span>{% endif %}
+      <time class="folio-date" datetime="{{ ed.key }}"><span class="fl">{{ ed.key | longdate }}</span><span class="fs">{{ ed.key | shortdate }}</span></time>
+      {% if newer %}<a class="folio-step" href="{{ url(newer.url) }}" title="Next edition: {{ newer.key | longdate }}" aria-label="Next edition">{{ ui.icon("right") }}</a>{% else %}<span class="folio-step off" aria-hidden="true">{{ ui.icon("right") }}</span>{% endif %}
+    </span>
+    <span class="folio-meta"><button class="folio-link" type="button" popovertarget="details" data-details-btn>Details</button> <span class="folio-dot">·</span> <button class="folio-link" type="button" data-print-edition title="Download this edition as a PDF (p)">PDF</button></span>
+  </div>
+  {% if latest and ed.key != latest.key %}<p class="mh-archived">You're reading an archived edition. <a href="{{ url() }}">Today's paper →</a></p>{% endif %}
+</header>
+{{ details(ed) }}
+{% endmacro %}
+
+{% macro details(ed) %}
+{% set st = ed.stats %}
+<div class="details box" id="details" popover>
+  <h3>Edition No. {{ "%03d" % ed.number }}</h3>
+  <dl>
+    <dt>Stories</dt><dd>{{ ed.counts.stories }} · {{ ed.counts.must_read }} must-read</dd>
+    <dt>Printed</dt><dd>{{ ed.published_on | shortdate }}, {{ clock.time(ed.published_at) }}</dd>
+    <dt>Next</dt><dd>{{ ed.next_on | shortdate }}, {{ site.edition_time }}</dd>
+    {% if st.sources_total %}<dt>Sources</dt><dd><em>●</em> {{ st.sources_ok }}/{{ st.sources_total }} up</dd>{% endif %}
+  </dl>
+  <div class="details-foot"><a href="{{ url('about/stats') }}">Pipeline, sources and every edition: stats for nerds {{ ui.icon("arrow") }}</a></div>
+</div>
+{% endmacro %}
+
+{% macro brief(ed) %}
+{% if site.features.brief and ed.brief %}
+<section class="brief box" aria-label="The Brief"><div class="brief-head"><h2>The Brief</h2><span>60-second version</span></div>
+  <ol>{% for b in ed.brief %}<li><span>{{ b | inline }}</span></li>{% endfor %}</ol></section>
+{% endif %}
+{% endmacro %}
+
+{% macro filters(ed) %}
+{% macro pill(kind, value, label, n, color=none) %}<button class="pill" type="button" data-filter="{{ kind }}" data-value="{{ value }}" aria-pressed="false"{% if color %} style="--c:var(--{{ color }})"{% endif %}>{% if color %}<i></i>{% endif %}{{ label }} <small>{{ n }}</small></button>{% endmacro %}
+<div class="filters" role="toolbar" aria-label="Filter stories">
+  <div class="group"><span class="label">Topic</span>{{ pill("t", "", "All", ed.stories | length) }}{% for t in ed.topic_counts %}{{ pill("t", t.topic, t.topic, t.n, t.color) }}{% endfor %}</div>
+  <div class="group"><span class="label">Signal</span>{% for g in ed.signal_counts %}{{ pill("s", g.signal, site.signals[g.signal], g.n) }}{% endfor %}</div>
+  <span class="spacer"></span><span class="filter-status" id="filter-status"></span>
+</div>
+{% endmacro %}
+
+{% macro body(ed) %}
+{% set features = ed.must_reads %}
+<div class="wrap">
+  <div class="front">{{ story.story_card(ed.lead, "lead") }}<aside class="side">{{ brief(ed) }}</aside></div>
+  {{ filters(ed) }}
+  {% if features %}
+  <section data-section><div class="sec-head"><h2>Must-reads</h2><span class="line"></span><span class="note">{{ features | length }} picks</span></div>
+    <div class="feature-rest masonry" data-cols="{{ ed.feature_cols }}">{% for s in features %}{{ story.story_card(s, "feature-rest") }}{% endfor %}</div>
+  </section>
+  {% endif %}
+  {% if ed.wire %}
+  <section data-section><div class="sec-head"><h2>The Wire</h2><span class="line"></span><span class="note">everything else worth your time</span></div>
+    <div class="grid-wire masonry" data-cols="3">{% for s in ed.wire %}{{ story.story_card(s, "w-card", deferred=loop.index0 >= 9) }}{% endfor %}</div>
+    {% if ed.wire | length > 9 %}<div class="more-wrap"><button class="act more-btn" type="button" data-act="more-wire">More from the wire <b>+{{ ed.wire | length - 9 }}</b></button></div>{% endif %}
+  </section>
+  {% endif %}
+  {% if ed.briefs %}
+  <section data-section><div class="sec-head"><h2>In Brief</h2><span class="line"></span><span class="note">quick hits, one tap to expand</span></div>
+    <div class="briefs masonry" data-cols="3">{% for s in ed.briefs %}{{ story.story_card(s, "brief-item") }}{% endfor %}</div></section>
+  {% endif %}
+  <p class="empty-filter" id="empty-filter">Nothing matches that filter today. <button class="act" type="button" data-act="clear">Clear filters</button></p>
+</div>
+{% for s in ed.stories %}{{ reader.full(s) }}{% endfor %}
+{{ reader.panel() }}
+{% endmacro %}
+
+{# Previous / next edition, at the foot of the paper. #}
+{% macro edition_nav(older, newer) %}
+{% if older or newer %}
+<nav class="wrap ed-pager" aria-label="Other editions">
+  {% if older %}<a class="ed-page box" href="{{ url(older.url) }}"><small>← Previous edition</small><b>{{ older.key | longdate }}</b><span>{{ older.title }}</span></a>{% else %}<span></span>{% endif %}
+  {% if newer %}<a class="ed-page box next" href="{{ url(newer.url) }}"><small>Next edition →</small><b>{{ newer.key | longdate }}</b><span>{{ newer.title }}</span></a>{% endif %}
+</nav>
+{% endif %}
+{% endmacro %}

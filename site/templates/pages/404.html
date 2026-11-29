@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Page not found · {{ site.name }}{% endblock %}
+
+{% block main %}
+<section class="page-head wrap not-found">
+  <p class="page-kicker">404</p>
+  <h1 class="np-name page-title">This page didn't make the paper.</h1>
+  <p class="page-lede">The link may be old or mistyped. Today's edition and every past one are a click away.</p>
+  <p class="page-links"><a class="act primary" href="{{ url() }}">Today's paper</a> <a class="act" href="{{ url('archive') }}">Archive</a></p>
+</section>
+{% endblock %}

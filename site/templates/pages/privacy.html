@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Privacy · {{ site.name }}{% endblock %}
+{% block description %}{{ site.name }} sets no cookies and runs no analytics.{% endblock %}
+
+{% block main %}
+<section class="page-head wrap">
+  <p class="page-kicker">About</p>
+  <h1 class="np-name page-title">Privacy</h1>
+  <p class="page-lede">Short version: nothing about you is collected.</p>
+</section>
+<div class="wrap"><div class="rule"></div></div>
+<div class="wrap prose-page">
+  <ul class="principles">
+    <li><b>No cookies, no analytics, no ads.</b> The paper is plain static pages. Nothing on it tracks what you read.</li>
+    <li><b>Your browser remembers two things, only on your device:</b> whether you picked day or night, and which stories you've opened (so they show as read). Clearing your site data removes both.</li>
+    <li><b>Fonts</b> load from Google Fonts, and story pictures load from the publishers' own sites, which see an ordinary request for an image. Pictures are requested without telling them which page you were on.</li>
+    <li><b>Links</b> to stories go straight to the source, with no redirect in between.</li>
+    <li><b>The curator's website</b> loads in a small preview only when you hover or focus his name in the footer.</li>
+  </ul>
+  <p>Questions: {% import "macros/ui.html" as ui %}{% call ui.ext(site.curator.site, "curator-name") %}{{ site.curator.name }}{% endcall %}.</p>
+</div>
+{% endblock %}

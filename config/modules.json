@@ -1,0 +1,59 @@
+{
+  "notes": "The sections of the site. Nav, footer, archive and feeds are all generated from this list. 'enabled: false' leaves a section out of the build. Models and Repos are switched on in their own PR.",
+  "modules": [
+    {
+      "id": "news",
+      "title": "News",
+      "path": "/news",
+      "enabled": true,
+      "color": "pink",
+      "cadence": {
+        "kind": "daily",
+        "time": "08:30"
+      },
+      "cadence_label": "Daily",
+      "key": "date",
+      "item_noun": [
+        "story",
+        "stories"
+      ],
+      "description": "The daily paper: the stories that matter, read in full and rewritten in plain words."
+    },
+    {
+      "id": "models",
+      "title": "Models",
+      "path": "/models",
+      "enabled": true,
+      "color": "violet",
+      "cadence": {
+        "kind": "daily",
+        "time": "06:00"
+      },
+      "cadence_label": "Updated daily",
+      "key": "none",
+      "item_noun": [
+        "model",
+        "models"
+      ],
+      "description": "New model releases, frontier and open weights, with independent benchmarks and prices. Refreshed every day."
+    },
+    {
+      "id": "github",
+      "title": "GitHub",
+      "path": "/github",
+      "enabled": true,
+      "color": "lime",
+      "cadence": {
+        "kind": "daily",
+        "time": "06:00"
+      },
+      "cadence_label": "Updated daily",
+      "key": "none",
+      "item_noun": [
+        "repo",
+        "repos"
+      ],
+      "description": "What's trending on GitHub: rising repos, breakouts, releases from the projects that matter, security advisories."
+    }
+  ]
+}

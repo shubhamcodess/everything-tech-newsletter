@@ -1,0 +1,75 @@
+{# One story card, every variant. Same markup and classes as the 1.x template, so the
+   layout is unchanged, except that "Full story" opens the reading panel instead of
+   expanding the card in place. Change it here and it changes on every page.
+   kind: lead | feature-rest | w-card | brief-item #}
+{% import "macros/ui.html" as ui %}
+
+{% macro kicker(s) %}
+<div class="kicker"><span class="rank">No.{{ "%02d" % s.n }}</span><span class="topic">{{ s.topic }}</span>
+{%- if s.signal == "must-read" %}<span class="stamp">{{ site.signals["must-read"] }}</span>
+{%- else %}<span class="sig">{{ site.signals[s.signal] }}</span>{% endif %}</div>
+{% endmacro %}
+
+{% macro byline(s) %}
+<div class="byline mono">
+  {%- set primary = s.sources[0] %}
+  {% call ui.ext(primary.url or s.url) %}{{ primary.name }}{% endcall %}
+  {% if s.author %}<span>by {{ s.author }}</span>{% endif %}
+  {% if s.read_minutes %}<span>{{ s.read_minutes }} min original</span>{% endif %}
+  {% if s.discuss_url %}{% call ui.ext(s.discuss_url, "hn") %}{{ [(s.points ~ " pts") if s.points, (s.comments ~ " comments") if s.comments] | select | join(" · ") or "discuss" }} on {{ s.discuss_via or "discussion" }}{% endcall %}{% endif %}
+  {% if s.full_text == false %}<span class="warn" title="The source blocked automated reading; this write-up is based on the headline and standfirst only.">⚠ from the feed snippet</span>{% endif %}
+</div>
+{% endmacro %}
+
+{% macro figure(s) %}
+{% if s.image %}<figure class="shot" data-src="{{ s.sources[0].name }}"><img src="{{ s.image }}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></figure>{% endif %}
+{% endmacro %}
+
+{% macro takeaways(s) %}
+{% if s.takeaways %}<div class="takeaways"><h4>Takeaways</h4><ul>{% for t in s.takeaways %}<li>{{ t }}</li>{% endfor %}</ul></div>{% endif %}
+{% endmacro %}
+
+{% macro also(s) %}
+{% if s.sources | length > 1 %}<div class="also">also covered by {% for x in s.sources[1:] %}{% call ui.ext(x.url) %}{{ x.name }}{% endcall %}{% endfor %}</div>{% endif %}
+{% endmacro %}
+
+{% macro paras(list) %}{% for p in list %}<p>{{ p | inline }}</p>{% endfor %}{% endmacro %}
+
+{% macro story_card(s, kind, deferred=false) %}
+{%- set body = s.body -%}
+{%- set keep = 0 if kind == "brief-item" else 2 if kind == "lead" else 1 -%}
+{%- set collapsible = kind in ["lead", "w-card", "feature-rest", "brief-item"] and (body | length > keep or s.takeaways) -%}
+{#- every card carries every paragraph: CSS shows a teaser (In Brief: none), and the
+    masonry balancer reveals more of them to even out column bottoms -#}
+{%- set shown = body -%}
+{%- set kind_cls = {"feature-hero": "feature feature-hero", "feature-rest": "feature", "w-card": "wire w-card"}.get(kind, kind) -%}
+{%- set classes = ["deferred" if deferred, "story", "box" if kind != "brief-item", kind_cls, "notable" if s.signal == "notable", "collapsible" if collapsible, "signal-" ~ s.signal, "has-image" if kind == "lead" and s.image] | select | join(" ") -%}
+<article class="{{ classes }}" id="s-{{ s.n }}" data-n="{{ s.n - 1 }}" data-topic="{{ s.topic }}" data-signal="{{ s.signal }}" style="--c:var(--{{ s.color }})">
+  {%- set head %}{{ kicker(s) }}<h3>{% call ui.ext(s.url) %}{{ s.headline }}{% endcall %}</h3>{% if s.dek and s.dek.strip() != (body[0] if body else "").strip() %}<p class="dek">{{ s.dek }}</p>{% endif %}{{ byline(s) }}{% endset -%}
+  {%- set rest -%}
+    {%- if collapsible -%}
+      {% if kind == "lead" %}<div class="body dropcap">{{ paras(body[:2]) }}</div>
+      {% else %}{% if shown %}<div class="body">{{ paras(shown) }}</div>{% endif %}{% if kind != "brief-item" %}{{ takeaways(s) }}{% endif %}{% endif %}
+    {%- else -%}
+      <div class="body{% if kind == 'lead' %} dropcap{% if body | join(' ') | length > 900 %} cols{% endif %}{% endif %}">{{ paras(shown) }}</div>{{ takeaways(s) }}
+    {%- endif -%}
+  {%- endset -%}
+  {%- set actions -%}
+    <div class="actions">
+      {% call ui.ext(s.url, "act primary") %}Read at source ↗{% endcall %}
+      {% if collapsible %}<button class="act" type="button" data-open aria-haspopup="dialog" title="Read the full story (e)">Full story +</button>{% endif %}
+      <span class="spacer"></span>
+      <button class="act ghost" type="button" data-act="copy" title="Copy a link to this story">Link #</button>
+    </div>
+  {%- endset -%}
+  {% if kind == "lead" and s.image %}
+    <div class="lead-grid"><div>{{ head }}</div>{{ figure(s) }}</div>{{ rest }}{{ also(s) }}{{ actions }}
+  {% elif kind == "feature-hero" %}
+    {{ head }}{{ figure(s) }}{{ rest }}{{ also(s) }}{{ actions }}
+  {% elif kind in ["feature-rest", "w-card"] %}
+    {{ figure(s) }}{{ head }}{{ rest }}{{ also(s) }}{{ actions }}
+  {% else %}
+    {{ head }}{{ rest }}{{ also(s) }}{{ actions }}
+  {% endif %}
+</article>
+{% endmacro %}

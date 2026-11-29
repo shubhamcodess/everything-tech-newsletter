@@ -10,3 +10,7 @@ data/candidates.md
 data/articles.json
 data/articles.md
 data/draft.md
+dist/
+dist.tmp/
+.dist-*/
+dist.old-*/

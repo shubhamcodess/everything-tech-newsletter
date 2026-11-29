@@ -1,0 +1,44 @@
+{% import "macros/shell.html" as shell %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{% block title %}{{ site.name }} · all at once.{% endblock %}</title>
+<meta name="description" content="{% block description %}{{ site.description }}{% endblock %}">
+<link rel="canonical" href="{{ abs_url(canonical ~ ('/' if canonical else '')) }}">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#16181f" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f2eee4" media="(prefers-color-scheme: light)">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:title" content="{{ self.title() }}">
+<meta property="og:description" content="{{ self.description() }}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{ abs_url(canonical ~ ('/' if canonical else '')) }}">
+<meta property="og:image" content="{{ abs_asset('social-card.png') }}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{{ asset('favicon.svg') }}" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="{{ site.name }}" href="{{ url('feed.xml') }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=JetBrains+Mono:wght@400;500;700&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap" rel="stylesheet">
+{% for css in ["tokens", "base", "shell", "edition", "home", "pages", "reader", "footer", "print"] %}
+<link rel="stylesheet" href="{{ asset('css/' ~ css ~ '.css') }}">
+{% endfor %}
+<script>
+  try { var t = localStorage.getItem("et-theme"); if (t === "dark" || t === "light") document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+<script type="module" src="{{ asset('js/main.js') }}"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+{{ shell.app_bar(active, nameplate | default(false), wire, wire_href) }}
+<main id="main">
+{% block main %}{% endblock %}
+</main>
+{{ shell.footer() }}
+{{ shell.fab() }}
+<div id="toast" popover="manual" role="status" aria-live="polite"></div>
+<div id="print-root"></div>
+</body>
+</html>

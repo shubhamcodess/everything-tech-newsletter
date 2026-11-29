@@ -1,0 +1,108 @@
+{# The frame around every page: app bar, footer, floating actions. #}
+{% import "macros/ui.html" as ui %}
+
+{% macro app_bar(active, has_nameplate=false, wire=[], wire_href="") %}
+<header class="appbar" data-appbar{% if has_nameplate %} data-has-nameplate{% endif %}>
+  <div class="wrap appbar-row">
+    <a class="logo-chip" href="{{ url() }}" aria-label="{{ site.name }}, home" data-logo>{{ ui.chip("chip-mini") }}</a>
+    <nav class="nav" aria-label="Sections">
+      {% for m in modules %}
+      <a href="{{ url(m.path) }}" style="--c:var(--{{ m.color }})"{% if active == m.id %} aria-current="page"{% endif %}>{{ m.title }}</a>
+      {% endfor %}
+      <a href="{{ url('archive') }}"{% if active == "archive" %} aria-current="page"{% endif %}>Archive</a>
+    </nav>
+    <a class="logo-word" href="{{ url() }}" tabindex="-1" aria-hidden="true">{{ site.name }}<span class="cursor">_</span></a>
+    <div class="appbar-tools">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch theme" title="Day / night (t)">
+        <span class="when-dark">{{ ui.icon("sun") }}</span><span class="when-light">{{ ui.icon("moon") }}</span>
+      </button>
+      <button class="icon-btn" type="button" popovertarget="menu" aria-label="More" title="More">{{ ui.icon("more") }}</button>
+    </div>
+  </div>
+  {{ live_wire(wire, wire_href) }}
+  <div class="progress" data-progress aria-hidden="true"></div>
+  <div class="menu box" id="menu" popover>
+    <a href="{{ url('about') }}">{{ ui.icon("info") }}How it works</a>
+    <a href="{{ url('about/stats') }}">{{ ui.icon("chart") }}Stats for nerds</a>
+    <a href="{{ url('archive') }}">{{ ui.icon("archive") }}Archive</a>
+    <button type="button" popovertarget="keys">{{ ui.icon("keys") }}Keyboard shortcuts <kbd>?</kbd></button>
+    <hr>
+    <a href="{{ url('feed.xml') }}">{{ ui.icon("rss") }}RSS feed</a>
+  </div>
+  {{ shortcuts() }}
+</header>
+{% endmacro %}
+
+{% macro shortcuts() %}
+<div class="keys-dialog box" id="keys" popover>
+  <h2>Keyboard shortcuts</h2>
+  <dl class="keys">
+    {% for k, d in [("j / k", "next / previous story"), ("e", "open the full story"), ("o", "open at the source"), ("c", "copy a link to the story"), ("t", "day / night"), ("esc", "close, or clear filters"), ("?", "this list")] %}
+    <dt>{% for x in k.split(" / ") %}<kbd>{{ x }}</kbd>{% if not loop.last %} / {% endif %}{% endfor %}</dt><dd>{{ d }}</dd>
+    {% endfor %}
+  </dl>
+</div>
+{% endmacro %}
+
+{# the Live Wire: today's headlines scrolling along the bottom of the app bar #}
+{% macro live_wire(stories, href="") %}
+{% if site.features.ticker and stories %}
+{% set items %}{% for s in stories %}<a class="ticker-item" href="{{ href }}#s-{{ s.n }}" style="--c:var(--{{ s.color }})"><i></i>{{ s.headline }}</a>{% endfor %}{% endset %}
+<div class="ticker" data-ticker aria-label="Headlines"><span class="ticker-label">LIVE WIRE</span>
+  <div class="ticker-track" style="--tick-duration:{{ [60, stories | length * 7] | max }}s">{{ items }}<span aria-hidden="true" style="display:contents">{{ items }}</span></div></div>
+{% endif %}
+{% endmacro %}
+
+{% macro fab() %}
+<button class="fab box" type="button" data-to-top aria-label="Back to top" title="Back to top">{{ ui.icon("up") }}</button>
+{% endmacro %}
+
+{% macro footer() %}
+{% set c = site.curator %}
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="foot-logo" href="{{ url() }}">{{ ui.chip("chip-mini") }}<span>{{ site.name }}</span></a>
+        <p class="foot-tag"><span class="tag-neon">all at once.</span> A daily tech paper. Every story read in full and rewritten in plain words, every morning.</p>
+        <div class="foot-curator">
+          <span>Curated by</span>
+          <span class="curator-wrap" data-preview="{{ c.site }}">
+            {% call ui.ext(c.site, "curator-name") %}{{ c.name }}{% endcall %}
+            <a class="link-preview box" href="{{ c.site }}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <span class="lp-frame" data-lp-frame></span>
+              <span class="lp-foot"><span>{{ c.site | replace("https://", "") | replace("/", "") }}</span><span>open ↗</span></span>
+            </a>
+          </span>
+          <div class="socials">
+            {% call ui.ext(c.site, "social") %}{{ ui.icon("globe") }}<span class="sr-only">Website</span>{% endcall %}
+            {% call ui.ext(c.github, "social") %}{{ ui.icon("github") }}<span class="sr-only">GitHub</span>{% endcall %}
+            {% call ui.ext(c.linkedin, "social") %}{{ ui.icon("linkedin") }}<span class="sr-only">LinkedIn</span>{% endcall %}
+          </div>
+        </div>
+      </div>
+      <nav class="foot-col" aria-label="Sections">
+        <h4>Read</h4>
+        {% for m in modules %}<a href="{{ url(m.path) }}"><span>{{ m.title }}</span><small>{{ m.cadence_label }}</small></a>{% endfor %}
+        <a href="{{ url('archive') }}"><span>Archive</span><small>every edition</small></a>
+      </nav>
+      <nav class="foot-col" aria-label="About">
+        <h4>About</h4>
+        <a href="{{ url('about') }}"><span>How it works</span></a>
+        <a href="{{ url('about/stats') }}"><span>Stats for nerds</span></a>
+        <a href="{{ url('privacy') }}"><span>Privacy</span></a>
+      </nav>
+      <nav class="foot-col" aria-label="Follow">
+        <h4>Follow</h4>
+        <a href="{{ url('feed.xml') }}"><span>RSS feed</span>{{ ui.icon("rss") }}</a>
+        <a href="{{ url('latest.json') }}"><span>JSON</span><small>latest edition</small></a>
+      </nav>
+    </div>
+    <p class="foot-word" aria-hidden="true">{{ site.name }}</p>
+    <div class="colophon">
+      <span>© {{ year }} {{ site.name }}</span>
+      <span>No ads · No trackers</span>
+    </div>
+  </div>
+</footer>
+{% endmacro %}
