@@ -92,6 +92,51 @@
     <p class="stat-note">Stories counts every printed story a source covered, as the main source or one of the others. Active: printed in the last 7 days. Quiet: in the last 30. Idle: not in 30 days (some sources, like Reddit, often block automated reading).</p>
   </section>
 
+  {% set what = {
+      "models.dev": "First-party model cards: release date, open weights, context, list price",
+      "Hugging Face Hub": "New open-weight checkpoints from the big labs",
+      "LMArena": "Blind human-vote ratings in 7 arenas",
+      "Epoch AI Benchmarking Hub": "Independent runs: GPQA, FrontierMath, SWE-bench, SimpleBench, Terminal-Bench, METR",
+      "SWE-bench": "The official SWE-bench Verified leaderboard",
+      "OpenRouter": "Live market prices",
+      "trending_daily": "Trending repositories, today", "trending_weekly": "Trending repositories, this week",
+      "trending_monthly": "Trending repositories, this month", "developers": "Trending developers, today",
+      "breakouts": "New repos with the most stars (search API)", "topics": "New repos rising in 12 topics (search API)",
+      "releases": "Latest release of each watched project (releases feeds)", "advisories": "Critical and high security advisories",
+      "curator": "The curator's public projects"} %}
+  {% for desk, mid in [("Models desk", "models"), ("GitHub desk", "github")] %}
+  {% if issues[mid] is defined %}{% set d = issues[mid] %}
+  <section class="stat-sec">
+    <div class="sec-head"><h2>{{ desk }}</h2><span class="line"></span><span class="note">fetched {{ d.published_on | shortdate }}, {{ clock.time(d.published_at) }} · next {{ d.next_on | shortdate }}</span></div>
+    <div class="kpis kpis-4">
+      {% if mid == "models" %}
+      <div class="kpi box"><span class="kpi-label">Sources up</span><b class="kpi-value">{{ d.sources | selectattr("ok") | list | length }}/{{ d.sources | length }}</b><span class="kpi-note">this run</span></div>
+      <div class="kpi box"><span class="kpi-label">Models tracked</span><b class="kpi-value">{{ d.tracker | length }}</b><span class="kpi-note">released in 120 days</span></div>
+      <div class="kpi box"><span class="kpi-label">Leaderboards</span><b class="kpi-value">{{ d.boards_count }}</b><span class="kpi-note">from 3 benchmark sources</span></div>
+      <div class="kpi box"><span class="kpi-label">New this fortnight</span><b class="kpi-value">{{ d.fresh | length }}</b><span class="kpi-note">{{ d.open_count }} open weights</span></div>
+      {% else %}
+      <div class="kpi box"><span class="kpi-label">Parts up</span><b class="kpi-value">{{ d.sources | selectattr("ok") | list | length }}/{{ d.sources | length }}</b><span class="kpi-note">this run</span></div>
+      <div class="kpi box"><span class="kpi-label">Trending repos</span><b class="kpi-value">{{ d.trend.daily | length + d.trend.weekly | length + d.trend.monthly | length }}</b><span class="kpi-note">today, week, month</span></div>
+      <div class="kpi box"><span class="kpi-label">Projects watched</span><b class="kpi-value">{{ d.releases | length }}</b><span class="kpi-note">in {{ d.release_cats | length }} areas</span></div>
+      <div class="kpi box"><span class="kpi-label">Advisories</span><b class="kpi-value">{{ d.advisories | length }}</b><span class="kpi-note">critical and high</span></div>
+      {% endif %}
+    </div>
+    <div class="table-wrap box" style="margin-top: var(--gap)">
+      <table class="stat-table">
+        <thead><tr><th>Source</th><th>What it gives</th><th>Status</th></tr></thead>
+        <tbody>
+        {% for src in d.sources %}
+          <tr><td><a href="{{ src.url }}" target="_blank" rel="noopener">{{ src.name | replace("_", " ") }}</a></td>
+            <td class="wrap-cell">{{ what.get(src.name, "") }}</td>
+            <td><span class="act-badge {{ 'act-active' if src.ok else 'act-idle' }}">{{ "up" if src.ok else "down" }}</span>{% if not src.ok and src.error %} <small class="err">{{ src.error[:80] }}</small>{% endif %}</td></tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+  {% endif %}
+  {% endfor %}
+
   <section class="stat-sec">
     <div class="sec-head"><h2>Every edition</h2><span class="line"></span><span class="note">{{ editions | length }} editions</span></div>
     <div class="table-wrap box tall">

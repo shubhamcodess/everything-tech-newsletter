@@ -406,7 +406,16 @@
 .rel-tag { margin: 0; font-family: var(--font-mono); font-size: 13px; display: flex; gap: 8px; align-items: center; }
 .rel-tag b { color: var(--lime); }
 .rel-tag em { font-style: normal; font-size: 9.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--amber); border: 1px solid currentColor; padding: 0 5px; border-radius: var(--radius); }
-.rel-notes { margin: 4px 0 0; font-size: 13.5px; line-height: 1.45; color: var(--ink-2); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+.rel-list { list-style: none; margin: 6px 0 0; padding: 0; }
+.rel-list li { position: relative; padding: 3px 0 3px 16px; font-size: 13.5px; line-height: 1.4; color: var(--ink-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rel-list li::before { content: "▸"; position: absolute; left: 1px; color: var(--accent); }
+.rel-more { margin: auto 0 0; padding-top: 8px; font-family: var(--font-mono); font-size: 11px; }
+.rel-more a { color: var(--muted); text-decoration: none; }
+.rel-more a:hover { color: var(--accent); }
+.cc-topics { list-style: none; margin: 10px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 5px; }
+.cc-topics li { font-family: var(--font-mono); font-size: 10.5px; padding: 2px 7px; border: 1px solid var(--line); border-radius: var(--radius); color: var(--muted); background: var(--surface-2); }
+.cc-home { margin: 10px 0 0 !important; font-family: var(--font-mono); font-size: 12px !important; }
+.cc-home a { color: var(--accent); text-decoration: none; font-weight: 700; }
 
 .topic-grid { columns: 3 280px; column-gap: var(--gap); }
 .topic-list { list-style: none; margin: 0; padding: 0; }
@@ -456,3 +465,8 @@
 .spark path { fill: none; stroke: var(--lime); stroke-width: 1.6; vector-effect: non-scaling-stroke; }
 .spark-note { margin: 2px 0 0 !important; font-family: var(--font-mono); font-size: 10.5px !important; color: var(--faint) !important; }
 @media (max-width: 560px) { .cc-repo .specs { grid-template-columns: repeat(2, auto); } .cc-head { align-items: flex-start; } }
+
+.kpis-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 900px) { .kpis-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.stat-table td.wrap-cell { white-space: normal; min-width: 280px; }
+.stat-table small.err { color: var(--coral); }
