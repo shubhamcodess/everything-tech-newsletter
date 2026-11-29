@@ -345,25 +345,60 @@ def models_issue(module):
     }
 
 
-def repos_issue(module):
-    path = os.path.join(SITE, "preview", "repos.json")
+LANG_COLORS = ["cyan", "violet", "amber", "lime", "coral", "blue", "pink", "mint"]
+
+
+def sparkline(values, w=160, h=34):
+    """SVG path for a small weekly-activity line."""
+    if not values:
+        return ""
+    top = max(values) or 1
+    step = w / max(1, len(values) - 1)
+    return " ".join(f"{'M' if i == 0 else 'L'}{round(i * step, 1)},{round(h - 2 - (v / top) * (h - 4), 1)}" for i, v in enumerate(values))
+
+
+def github_issue(module):
+    """The GitHub page, from data/github.json (scripts/fetch_github.py)."""
+    path = os.path.join(ROOT, "data", "github.json")
     if not os.path.exists(path):
         return None
     raw = json.load(open(path))
-    items = raw["items"]
-    top = max((r["stars_gained"] for r in items), default=1) or 1
-    for n, r in enumerate(items):
-        r["n"] = n + 1
-        r["owner"], r["name"] = r["repo"].split("/", 1)
-        r["gain_pct"] = round(100 * r["stars_gained"] / top, 1)
+    trend = {k: raw.get(f"trending_{k}") or [] for k in ("daily", "weekly", "monthly")}
+    for rows in trend.values():
+        top = max((r["gained"] for r in rows), default=1) or 1
+        for n, r in enumerate(rows, 1):
+            r["n"], r["pct"] = n, round(100 * r["gained"] / top, 1)
     langs = {}
-    for r in items:
+    for r in trend["daily"] + trend["weekly"]:
         if r["language"]:
-            langs.setdefault(r["language"], {"language": r["language"], "hex": r["lang_hex"], "n": 0})["n"] += 1
+            langs[r["language"]] = langs.get(r["language"], 0) + 1
+    lang_mix = sorted(langs.items(), key=lambda x: -x[1])[:10]
+    breakouts = raw.get("breakouts") or []
+    top_pd = max((r["per_day"] for r in breakouts), default=1) or 1
+    for r in breakouts:
+        r["pct"] = round(100 * r["per_day"] / top_pd, 1)
+    releases = raw.get("releases") or []
+    for r in releases:
+        r.setdefault("pre", False)
+        r.setdefault("highlights", [])
+        r.setdefault("changes", 0)
+    cats = []
+    for r in releases:
+        if r["category"] not in cats:
+            cats.append(r["category"])
+    cur = raw.get("curator")
+    if cur:
+        for r in cur["repos"]:
+            r["spark"] = sparkline(r.get("weeks") or [])
+            r["commits"] = sum(r.get("weeks") or [])
     return {
-        "module": "repos", "key": raw["fetched_at"][:10], "number": 1, "preview": True,
-        "published_at": raw["fetched_at"], "title": ", ".join(r["repo"] for r in items[:2]),
-        "items": items, "languages": sorted(langs.values(), key=lambda l: -l["n"]), "source": raw["source"],
+        "module": "github", "key": "", "number": 1, "preview": False, "published_at": raw["fetched_at"],
+        "title": ", ".join(r["repo"] for r in trend["daily"][:2]),
+        "trend": trend, "lang_mix": [(l, n, LANG_COLORS[i % len(LANG_COLORS)]) for i, (l, n) in enumerate(lang_mix)],
+        "lang_max": max((n for _, n in lang_mix), default=1),
+        "developers": raw.get("developers") or [], "breakouts": breakouts, "topics": [t for t in (raw.get("topics") or []) if t["repos"]],
+        "releases": releases, "release_cats": cats, "advisories": raw.get("advisories") or [], "curator": cur,
+        "sources": raw["sources"], "items": trend["daily"],
     }
 
 
@@ -482,8 +517,8 @@ def build(site_url="http://localhost:8000/"):
     issues = {"news": editions[0]}
     if "models" in by_id and (mi := models_issue(by_id["models"])):
         issues["models"] = mi
-    if "repos" in by_id and (ri := repos_issue(by_id["repos"])):
-        issues["repos"] = ri
+    if "github" in by_id and (gi := github_issue(by_id["github"])):
+        issues["github"] = gi
     modules = [m for m in modules if m["id"] in issues]
     for mid, issue in [("news", e) for e in editions] + [(k, v) for k, v in issues.items() if k != "news"]:
         published = clock.local(issue["published_at"]).date()
@@ -566,9 +601,8 @@ def build(site_url="http://localhost:8000/"):
     page("archive", "pages/archive.html", active="archive", archive=archive, calendar=calendar, editions=editions)
     if "models" in issues:
         page("models", "pages/models.html", active="models", issue=issues["models"])
-    if "repos" in issues:
-        page("repos", "pages/repos.html", active="repos", issue=issues["repos"], canonical=issues["repos"]["url"].strip("/"))
-        page(issues["repos"]["url"], "pages/repos.html", active="repos", issue=issues["repos"])
+    if "github" in issues:
+        page("github", "pages/github.html", active="github", issue=issues["github"])
     page("about", "pages/about.html", active="about")
     page("about/stats", "pages/stats.html", active="about", editions=editions,
          stats=pipeline_stats(editions, sources, topic_order, editions[0]["published_on"]))

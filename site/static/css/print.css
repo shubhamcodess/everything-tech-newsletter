@@ -1,46 +1,169 @@
-/* The PDF: a light, clean paper built by print.js. On screen #print-root is hidden;
-   while printing, it is the only thing on the page. */
+/* The PDF: a paper built by print.js in the theme the page is showing (day or night).
+   On screen #print-root is hidden, except off-screen while print.js measures it to
+   plan page breaks; while printing, it is the only thing on the page. Page size,
+   margins, paper colour and running heads are written by print.js (@page can't read
+   CSS variables). */
 #print-root { display: none; }
+#print-root.is-measuring { display: block; position: absolute; top: 0; left: -10000px; visibility: hidden; pointer-events: none; }
 
 @media print {
-  @page { size: A4; margin: 16mm 15mm 18mm; }
-  html.printing, html.printing body { background: #fff !important; color: #16171c !important; }
+  html.printing, html.printing body {
+    background: var(--pr-paper, var(--bg)) !important; color: var(--ink) !important;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
   html.printing body > *:not(#print-root), html.printing dialog, html.printing [popover] { display: none !important; }
-  html.printing body::before { display: none !important; }
-  html.printing #print-root { display: block; font-family: var(--font-body); font-size: 10.8pt; line-height: 1.5; color: #16171c; }
-  #print-root * { box-shadow: none !important; text-shadow: none !important; }
+  html.printing body::before, html.printing body::after { display: none !important; }
+  html.printing #print-root { display: block; position: static; width: auto !important; visibility: visible; }
+}
+
+  #print-root, #print-root * {
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+    box-shadow: none !important; text-shadow: none !important; animation: none !important; transition: none !important;
+  }
   #print-root a { color: inherit; text-decoration: none; }
 
-  .pr-head { text-align: center; padding-bottom: 8pt; margin-bottom: 14pt; border-bottom: 1.2pt solid #16171c; }
-  .pr-name { margin: 0; font-family: var(--font-display); font-weight: 800; font-size: 34pt; letter-spacing: -0.04em; line-height: 1; }
-  .pr-tag { margin: 4pt 0 0; font-style: italic; font-size: 10.5pt; color: #4a4c55; }
-  .pr-folio { display: flex; justify-content: space-between; gap: 12pt; margin: 10pt 0 0; padding-top: 5pt; border-top: .6pt solid #9a9aa2;
-    font-family: var(--font-mono); font-size: 7.5pt; letter-spacing: .12em; text-transform: uppercase; color: #4a4c55; }
-  .pr-folio span:nth-child(2) { color: #16171c; font-weight: 700; }
+  .pr-doc {
+    font-family: var(--font-body); font-size: 10.2pt; line-height: 1.5; color: var(--ink);
+    font-kerning: normal; font-variant-ligatures: common-ligatures; text-rendering: optimizeLegibility;
+  }
+  .pr-doc h2, .pr-doc h4, .pr-doc p, .pr-doc ol, .pr-doc ul { margin: 0; }
 
-  .pr-brief { margin: 0 0 16pt; padding: 10pt 12pt; border: .8pt solid #16171c; break-inside: avoid; }
-  .pr-brief h2 { margin: 0 0 6pt; font-family: var(--font-display); font-size: 14pt; }
-  .pr-brief ol { margin: 0; padding-left: 16pt; }
-  .pr-brief li { margin: 0 0 4pt; }
+  /* ---------- brand ---------- */
+  .pr-brand { display: inline-flex; align-items: center; gap: 9pt; }
+  .pr-chip { width: 28pt; height: 28pt; flex: none; }
+  .pr-chip .pin { fill: var(--pink); }
+  .pr-chip .body { fill: var(--cyan); }
+  .pr-chip .core { fill: var(--lime); }
+  .pr-name { font-family: var(--font-display); font-weight: 800; font-size: 36pt; line-height: 1; letter-spacing: -0.045em; font-variation-settings: "opsz" 96; color: var(--ink); }
+  .pr-cursor { color: var(--hot); font-weight: 400; }
+  .pr-date { color: var(--ink); font-weight: 700; }
 
-  .pr-story { padding: 12pt 0 14pt; border-top: .6pt solid #c9c9cf; }
-  .pr-story:first-of-type { border-top: 0; }
-  .pr-brief + .pr-story { border-top: 1.2pt solid #16171c; }
-  .pr-story .kicker { margin: 0 0 5pt; font-family: var(--font-mono); font-size: 7.5pt; letter-spacing: .1em; text-transform: uppercase; color: #4a4c55; display: flex; gap: 8pt; }
-  .pr-story .kicker .topic { color: #16171c; font-weight: 700; }
-  .pr-story .kicker .topic::before { display: none; }
-  .pr-story .stamp { border: .8pt solid #16171c; padding: 0 3pt; transform: none; color: #16171c; }
-  .pr-story .r-title { margin: 0; font-family: var(--font-display); font-weight: 800; font-size: 17pt; line-height: 1.12; letter-spacing: -0.02em; break-after: avoid; }
-  .pr-story .dek { margin: 5pt 0 0; font-style: italic; color: #3a3c45; break-after: avoid; }
-  .pr-story .byline { margin: 6pt 0 0; padding: 0; border: 0; font-family: var(--font-mono); font-size: 7.5pt; color: #6a6c75; display: flex; flex-wrap: wrap; gap: 0 10pt; }
-  .pr-story .r-img { margin: 8pt 0 0; max-height: 62mm; overflow: hidden; border: .6pt solid #c9c9cf; aspect-ratio: auto; break-inside: avoid; }
-  .pr-story .r-img img { width: 100%; height: 62mm; object-fit: cover; display: block; }
-  .pr-story .body { margin-top: 8pt; column-count: 2; column-gap: 16pt; column-rule: .5pt solid #d6d6db; font-size: 10.5pt; line-height: 1.5; }
-  .pr-story .body p { margin: 0 0 6pt; display: block !important; -webkit-line-clamp: none !important; overflow: visible !important; orphans: 3; widows: 3; }
-  .pr-story .dropcap > p:first-child::first-letter { color: #16171c; font-size: 3em; padding: 3pt 5pt 0 0; }
-  .pr-story .takeaways { margin-top: 8pt; padding: 7pt 9pt; background: #f2f2f4 !important; border-left: 2pt solid #16171c; break-inside: avoid; }
-  .pr-story .takeaways h4 { margin: 0 0 4pt; font-family: var(--font-mono); font-size: 7.5pt; letter-spacing: .12em; color: #16171c; }
-  .pr-story .takeaways li { margin: 0 0 3pt; font-size: 9.8pt; }
-  .pr-story .also, .pr-src { margin: 6pt 0 0; font-family: var(--font-mono); font-size: 7.5pt; color: #6a6c75; word-break: break-all; }
-  .pr-story .also a { margin-right: 6pt; }
-}
+  /* ---------- edition cover ---------- */
+  .pr-mast { text-align: center; }
+  .pr-tag { margin-top: 6pt; font-style: italic; font-size: 10.5pt; color: var(--ink-2); }
+  .pr-neon { color: var(--accent); font-weight: 600; }
+  .pr-folio {
+    display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 12pt;
+    margin-top: 12pt; padding: 5pt 0 4pt; border-top: 3pt double var(--ink); border-bottom: .75pt solid var(--ink);
+    font: 500 6.8pt/1.3 var(--font-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--muted);
+  }
+  .pr-folio > :first-child { text-align: left; }
+  .pr-folio > :last-child { text-align: right; }
+
+  .pr-box-head {
+    display: flex; align-items: baseline; justify-content: space-between; gap: 10pt;
+    margin-bottom: 7pt; padding-bottom: 4pt; border-bottom: .5pt solid var(--line);
+  }
+  .pr-box-head h2 { font-family: var(--font-display); font-weight: 800; font-size: 12.5pt; letter-spacing: -0.02em; color: var(--ink); }
+  .pr-box-head span, .pr-section-head span { font: 500 6.4pt var(--font-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+
+  .pr-brief { margin-top: 14pt; padding: 10pt 13pt 9pt; background: var(--surface-2); border-left: 2.5pt solid var(--accent); border-radius: 0 2pt 2pt 0; break-inside: avoid; }
+  .pr-brief ol { padding: 0; list-style: none; counter-reset: brief; }
+  .pr-brief li { position: relative; counter-increment: brief; padding-left: 18pt; margin-bottom: 4.5pt; font-size: 9.6pt; line-height: 1.45; color: var(--ink); }
+  .pr-brief li:last-child { margin-bottom: 0; }
+  .pr-brief li::before { content: counter(brief, decimal-leading-zero); position: absolute; left: 0; top: 1.6pt; font: 700 6.8pt var(--font-mono); color: var(--accent); }
+
+  .pr-toc { margin-top: 14pt; }
+  .pr-toc ol { padding: 0; list-style: none; column-count: 2; column-gap: 8mm; column-rule: .5pt solid var(--line); }
+  .pr-toc li { break-inside: avoid; padding: 2.6pt 0 3pt; border-bottom: .4pt dotted var(--line); }
+  .pr-toc a { display: grid; grid-template-columns: 14pt minmax(0, 1fr); column-gap: 3pt; font-family: var(--font-display); font-size: 8.2pt; line-height: 1.26; font-weight: 500; color: var(--ink); }
+  .pr-toc li.is-must a { font-weight: 700; }
+  .pr-toc-n { padding-top: 1pt; font: 700 6.4pt var(--font-mono); color: var(--c); }
+
+  /* ---------- sections ---------- */
+  .pr-section-must-read { break-before: page; }
+  .pr-section + .pr-section { margin-top: 14pt; }
+  .pr-section-head {
+    display: flex; align-items: baseline; gap: 10pt; padding-bottom: 5pt; border-bottom: 3pt double var(--ink);
+    break-after: avoid; break-inside: avoid;
+  }
+  .pr-section-head h2 { font-family: var(--font-display); font-weight: 800; font-size: 15pt; letter-spacing: -0.02em; color: var(--ink); }
+  .pr-section-head span { margin-left: auto; }
+
+  /* ---------- a story ---------- */
+  .pr-story { padding: 13pt 0 15pt; border-top: .6pt solid var(--line); }
+  .pr-section-head + .pr-story, .pr-single .pr-story { border-top: 0; }
+  .pr-single .pr-story { padding-top: 6pt; }
+  .pr-lede, .pr-head { break-inside: avoid; }
+  .pr-lede { break-after: avoid; }
+
+  .pr-story .kicker { display: flex; align-items: center; gap: 8pt; margin: 0 0 6pt; font: 500 6.8pt/1.2 var(--font-mono); letter-spacing: .12em; text-transform: uppercase; }
+  .pr-story .rank { color: var(--muted); font-weight: 700; }
+  .pr-story .topic { gap: 4pt; color: var(--c); font-weight: 700; }
+  .pr-story .topic::before { width: 5pt; height: 5pt; background: var(--c); }
+  .pr-story .stamp { transform: none; border: 0; border-radius: 1pt; padding: 1.6pt 4.5pt 1.2pt; background: var(--hot); color: var(--on-accent); font-size: 6.2pt; letter-spacing: .14em; }
+  .pr-story .sig { color: var(--muted); }
+
+  .pr-title { margin: 0; font-family: var(--font-display); font-weight: 800; font-size: 16.5pt; line-height: 1.1; letter-spacing: -0.025em; font-variation-settings: "opsz" 72; text-wrap: balance; color: var(--ink); }
+  .pr-must-read .pr-title { font-size: 20.5pt; line-height: 1.07; }
+  .pr-notable .pr-title { font-size: 12.5pt; font-weight: 700; line-height: 1.16; }
+  .pr-single .pr-title { font-size: 25pt; line-height: 1.05; letter-spacing: -0.03em; font-variation-settings: "opsz" 96; text-wrap: pretty; }
+  .pr-single .is-side .pr-title { font-size: 20pt; line-height: 1.08; }
+
+  .pr-story .dek { margin: 6pt 0 0; font-size: 10.8pt; line-height: 1.42; font-style: italic; color: var(--ink-2); text-wrap: pretty; }
+  .pr-notable .dek { font-size: 9.8pt; }
+  .pr-single .dek { margin-top: 8pt; font-size: 12.5pt; }
+
+  .pr-story .byline {
+    display: flex; flex-wrap: wrap; align-items: baseline; gap: 2pt 0; margin: 8pt 0 0; padding: 5pt 0 0;
+    border-top: .5pt solid var(--line); font: 500 6.6pt var(--font-mono); letter-spacing: .06em; color: var(--muted);
+  }
+  .pr-story .byline > * + *::before { content: "·"; margin: 0 6pt; color: var(--faint); }
+  #print-root .pr-story .byline a { color: var(--ink-2); font-weight: 700; }
+  #print-root .pr-story .byline .hn, .pr-story .byline .warn { color: var(--amber); }
+
+  /* pictures sit in a fixed frame: cropped to fill it, or shown whole over a blur
+     when they are small, logos, or a very different shape */
+  .pr-fig { margin: 10pt 0 0; }
+  .pr-frame { position: relative; width: 100%; overflow: hidden; background: var(--surface-2); border: .6pt solid var(--line); border-radius: 1.5pt; }
+  .pr-frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%; display: block; }
+  .pr-frame.is-fit img:not(.pr-blur) { object-fit: contain; object-position: center; padding: 4mm; }
+  .pr-frame .pr-blur { filter: blur(14px) saturate(.9); opacity: .4; transform: scale(1.2); }
+  .pr-fig figcaption { margin-top: 3pt; text-align: right; font: 500 5.8pt var(--font-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--faint); }
+  /* picture beside the headline: recommended stories, or a must-read print.js moved
+     to fit the space left on a page */
+  .pr-lede.is-side:has(.pr-fig) { display: grid; grid-template-columns: minmax(0, 1fr) 74mm; gap: 6mm; align-items: start; }
+  .pr-lede.is-side .pr-fig { margin: 0; }
+
+  /* a story's text: one justified column (~75 characters) and a rail for takeaways
+     and sources, the same width on every story so the paper lines up page to page.
+     The rail floats rather than using grid, which Chrome won't split cleanly. */
+  .pr-cols { display: flow-root; margin-top: 11pt; }
+  .pr-rail { float: right; width: 50mm; margin-left: 7mm; }
+  .pr-story .pr-body {
+    margin: 0 57mm 0 0; font-size: 10.2pt; line-height: 1.52; text-align: justify; hyphens: auto; color: var(--ink);
+  }
+  .pr-single .pr-cols { margin-top: 13pt; }
+  .pr-single .pr-body { font-size: 10.8pt; line-height: 1.56; }
+  .pr-story .pr-body p { margin: 0 0 6pt; orphans: 3; widows: 3; text-wrap: pretty; display: block !important; -webkit-line-clamp: none !important; line-clamp: none !important; overflow: visible !important; }
+  .pr-story .pr-body p:last-child { margin-bottom: 0; }
+  .pr-story .pr-body.dropcap > p:first-child::first-letter { font-size: 3.25em; line-height: .8; padding: 2.5pt 5pt 0 0; color: var(--c); }
+  .pr-story .pr-body > p:last-of-type::after { content: "\25A0"; margin-left: 4pt; font-size: .62em; vertical-align: .15em; color: var(--c); }
+  #print-root .pr-body a { color: var(--c); text-decoration: underline; text-decoration-thickness: .5pt; text-underline-offset: 1.5pt; }
+  .pr-body code { font: .86em var(--font-mono); padding: 0 2pt; background: var(--surface-2); border-radius: 1pt; }
+
+  .pr-story .takeaways { margin: 0; padding: 8pt 10pt 7pt; background: var(--surface-2); border-left: 2.5pt solid var(--c); border-radius: 0 2pt 2pt 0; text-align: left; hyphens: manual; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+  .pr-story .takeaways h4 { margin: 0 0 5pt; font: 700 6.6pt var(--font-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--c); break-after: avoid; }
+  .pr-story .takeaways ul { padding: 0; list-style: none; }
+  .pr-story .takeaways li { position: relative; padding-left: 10pt; margin: 0 0 4pt; font-size: 8.8pt; line-height: 1.4; color: var(--ink); break-inside: avoid; }
+  .pr-story .takeaways li:last-child { margin-bottom: 0; }
+  .pr-story .takeaways li::before { content: "▸"; position: absolute; left: 0; color: var(--c); }
+
+  .pr-src { margin-top: 9pt; font: 500 6.4pt/1.5 var(--font-mono); letter-spacing: .04em; color: var(--muted); break-inside: avoid; }
+  .pr-rail > :first-child { margin-top: 0; }
+  .pr-src-label { margin: 0 0 1pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--faint); }
+  #print-root .pr-src a { color: var(--ink-2); text-decoration: underline; text-decoration-color: var(--faint); text-decoration-thickness: .4pt; text-underline-offset: 1.5pt; overflow-wrap: anywhere; }
+  .pr-src .also { margin: 5pt 0 0; font: inherit; color: var(--muted); }
+  #print-root .pr-src .also a { margin: 0 5pt 0 0; }
+
+  /* ---------- single-story header strip and the closing colophon ---------- */
+  .pr-strip { display: flex; align-items: flex-end; justify-content: space-between; gap: 12pt; padding-bottom: 6pt; border-bottom: 3pt double var(--ink); }
+  .pr-strip .pr-brand { gap: 6pt; }
+  .pr-strip .pr-chip { width: 17pt; height: 17pt; }
+  .pr-strip .pr-name { font-size: 18pt; }
+  .pr-strip-meta { display: flex; flex-direction: column; align-items: flex-end; gap: 2.5pt; font: 500 6.6pt var(--font-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+  .pr-single .pr-strip + .pr-story { padding-top: 14pt; }
+
+  .pr-colophon { margin-top: 10pt; padding-top: 8pt; border-top: 3pt double var(--ink); text-align: center; break-inside: avoid; }
+  .pr-end { display: block; font-size: 8pt; line-height: 1; color: var(--accent); }
+  .pr-colophon p { margin-top: 5pt; font: 500 6.4pt var(--font-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
