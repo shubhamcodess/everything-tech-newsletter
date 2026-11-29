@@ -14,7 +14,7 @@ What it collects (config/github.json says which projects and topics to watch):
                 contributors, merged PRs, closed issues and a year of weekly commits
 
 A part that fails is logged in `sources` and left out; the page shows the rest.
-Run daily, right before the site is built (see .github/workflows/site-v2.yml).
+Run daily, right before the site is built (see .github/workflows/site.yml).
 """
 import html
 import json
@@ -124,10 +124,14 @@ def releases(watch):
                 title = entry.findtext("a:title", "", ns).strip()
                 updated = entry.findtext("a:updated", "", ns)
                 link = entry.find("a:link", ns).get("href") if entry.find("a:link", ns) is not None else f"https://github.com/{repo}/releases"
-                notes = text(entry.findtext("a:content", "", ns))
+                body = entry.findtext("a:content", "", ns) or ""
+                items = [text(li) for li in re.findall(r"<li[^>]*>(.*?)</li>", body, re.S)]
+                items = [re.sub(r"\s*\(\s*#?\d+\s*\)|\s*\(\s*[0-9a-f]{7,}\s*\)|\s*\[\s*[0-9a-f]{7,}\s*\]", "", i).strip(" -:") for i in items]
+                highlights = [i[:110] + ("…" if len(i) > 110 else "") for i in items if len(i) > 8][:3]
+                notes = text(body)
                 pre = bool(re.search(r"\b(rc|alpha|beta|dev|preview)\b|-(rc|alpha|beta|dev)", title + link, re.I))
                 out.append({"repo": repo, "category": category, "title": title, "date": updated[:10], "url": link, "pre": pre,
-                            "notes": notes[:260] + ("…" if len(notes) > 260 else ""),
+                            "highlights": highlights, "changes": len(items),
                             "tag": unquote(link.rsplit("/", 1)[-1]) if "/tag/" in link else title})
     out.sort(key=lambda r: r["date"], reverse=True)
     return out
@@ -187,11 +191,22 @@ def search_count(q):
     return api("/search/issues", q=q, per_page=1).json().get("total_count", 0)
 
 
-def curator(login, n):
+def finished(r, today):
+    """How production-ready a repo looks: a live site or release, a description,
+    real topics, recent work, and stars. Used to pick the curator's showcase."""
+    home = r.get("homepage") or ""
+    days = (today - datetime.fromisoformat(r["pushed_at"][:10]).date()).days
+    return ((3 if home and "github.com" not in home else 2 if "/releases" in home or "/tags/" in home else 0)
+            + (1 if r.get("description") else 0) + (2 if len(r.get("topics") or []) >= 5 else 0)
+            + (2 if days <= 45 else 1 if days <= 120 else 0) + r["stargazers_count"] + r["forks_count"])
+
+
+def curator(login, n, exclude, today):
     user = api(f"/users/{login}").json()
+    skip = {x.lower() for x in exclude} | {login.lower(), f"{login.lower()}.github.io"}
     repos = [r for r in api(f"/users/{login}/repos", per_page=100, sort="pushed").json()
-             if not r["fork"] and not r["archived"] and r["name"].lower() != login.lower()]
-    repos.sort(key=lambda r: (r["stargazers_count"] + r["forks_count"], r["pushed_at"]), reverse=True)
+             if not r["fork"] and not r["archived"] and r["name"].lower() not in skip]
+    repos.sort(key=lambda r: (finished(r, today), r["pushed_at"]), reverse=True)
     cards = []
     for r in repos[:n]:
         full = r["full_name"]
@@ -202,7 +217,7 @@ def curator(login, n):
             pass
         cards.append({
             "repo": full, "name": r["name"], "url": r["html_url"], "what": r.get("description") or "", "language": r.get("language") or "",
-            "stars": r["stargazers_count"], "forks": r["forks_count"], "topics": r.get("topics", [])[:4],
+            "stars": r["stargazers_count"], "forks": r["forks_count"], "topics": r.get("topics", [])[:5],
             "homepage": r.get("homepage") or "", "pushed": r["pushed_at"][:10], "created": r["created_at"][:10],
             "contributors": count(f"/repos/{full}/contributors", anon=1),
             "prs_merged": search_count(f"repo:{full} is:pr is:merged"),
@@ -237,7 +252,8 @@ def main():
     run("topics", "https://github.com/topics", topics, cfg["topics"], today)
     run("releases", "https://github.com", releases, cfg["watch"])
     run("advisories", "https://github.com/advisories", advisories)
-    run("curator", f"https://github.com/{cfg['curator']}", curator, cfg["curator"], cfg.get("curator_repos", 4))
+    run("curator", f"https://github.com/{cfg['curator']}", curator, cfg["curator"], cfg.get("curator_repos", 6),
+        cfg.get("curator_exclude", []), today)
 
     data["fetched_at"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
     data["sources"] = sources
