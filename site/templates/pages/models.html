@@ -1,82 +1,200 @@
 {% extends "base.html" %}
 {% import "macros/ui.html" as ui %}
 {% set mod = modules | selectattr("id", "equalto", "models") | first %}
-{% block title %}Models · Week {{ issue.key[-2:] }} · {{ site.name }}{% endblock %}
+{% block title %}Models · {{ site.name }}{% endblock %}
+{% block description %}New AI model releases, frontier and open weights, with independent benchmark results and prices.{% endblock %}
 
-{% macro model_card(m) %}
-<article class="model-card story box" style="--c:var(--{{ 'mint' if m.kind == 'open-weights' else 'violet' }})">
-  <div class="kicker"><span class="topic">{{ m.lab }}</span><span class="sig">{{ m.released_on | shortdate }}</span>{% if m.reasoning %}<span class="sig">reasoning</span>{% endif %}</div>
-  <h3>{% call ui.ext(m.url) %}{{ m.name }}{% endcall %}</h3>
-  <p class="dek">{{ m.what }}</p>
-  <dl class="specs">
-    <div><dt>Context</dt><dd>{{ m.context | tokens }}</dd></div>
-    <div><dt>In / 1M</dt><dd>{{ m.price_in | price }}</dd></div>
-    <div><dt>Out / 1M</dt><dd>{{ m.price_out | price }}</dd></div>
-    <div><dt>Input</dt><dd>{{ m.modalities | join(", ") or "text" }}</dd></div>
-  </dl>
-  <div class="actions">
-    {% call ui.ext(m.url, "act primary") %}Model page ↗{% endcall %}
-    {% if m.hf %}{% call ui.ext("https://huggingface.co/" ~ m.hf, "act") %}Weights ↗{% endcall %}{% endif %}
-  </div>
-</article>
-{% endmacro %}
+{% macro score(v, unit) %}{{ v }}{% if unit == "%" %}<small>%</small>{% elif unit == "min" %}<small> min</small>{% endif %}{% endmacro %}
+{% macro tokens_label(n) %}{% if n %}{{ n | tokens }}{% else %}–{% endif %}{% endmacro %}
+{% macro money(v) %}{% if v is none %}–{% else %}{{ v | price }}{% endif %}{% endmacro %}
 
 {% block main %}
-<section class="page-head wrap" style="--c:var(--{{ mod.color }})">
-  <p class="page-kicker">Models{% if issue.preview %}<span class="badge-sample">preview · real data, raw descriptions</span>{% endif %}</p>
-  <h1 class="np-name page-title">Week {{ issue.key[-2:] }}: {{ issue.week_start.day }} – {{ issue.week_end.day }} {{ issue.week_end.strftime("%B") }}</h1>
-  <div class="np-line page-line">
-    <span>{{ issue["items"] | length }} releases</span>
-    <span>{{ issue.frontier | length }} proprietary</span>
-    <span>{{ issue.open | length }} open weights</span>
-    <span>{{ mod.cadence_label }} · next {{ issue.next_on | shortdate }}</span>
-  </div>
+<section class="page-head wrap">
+  <p class="page-kicker" style="--c:var(--{{ mod.color }})">Models</p>
+  <h1 class="np-name page-title">The model desk</h1>
+  <p class="page-lede">Every notable model release, frontier and open weights, with the independent benchmarks that say how good it is and what it costs. Refreshed from the sources every day.</p>
 </section>
-<div class="wrap"><div class="rule"></div></div>
+<div class="wrap"><div class="folio models-folio">
+  <span class="folio-ed"><span class="fl">Updated </span><b>{{ issue.published_on | shortdate }}<span class="fl">, {{ clock.time(issue.published_at) }}</span></b></span>
+  <span class="folio-center"><span class="folio-date">{{ issue.fresh | length }} new<span class="fl"> · {{ issue.boards_count }} boards</span></span></span>
+  <span class="folio-meta"><span class="fl">Next update </span><span class="fs">Next </span>{{ issue.next_on.day }} {{ issue.next_on.strftime("%b") }}</span>
+</div></div>
 
-<div class="wrap">
-  <div class="model-cols">
-    <section>
-      <div class="sec-head"><h2>Frontier &amp; proprietary</h2><span class="line"></span><span class="note">{{ issue.frontier | length }}</span></div>
-      <div class="model-list">{% for m in issue.frontier %}{{ model_card(m) }}{% endfor %}</div>
-    </section>
-    <section>
-      <div class="sec-head"><h2>Open weights</h2><span class="line"></span><span class="note">{{ issue.open | length }}</span></div>
-      <div class="model-list">{% for m in issue.open %}{{ model_card(m) }}{% endfor %}</div>
-    </section>
-  </div>
+<div class="wrap models">
 
-  <section class="tracker">
-    <div class="sec-head"><h2>Model tracker</h2><span class="line"></span><span class="note">last 90 days · {{ issue.tracker | length }} models · click a column to sort</span></div>
+  {% if issue.movers %}
+  <section class="m-sec">
+    <div class="sec-head"><h2>Who beat whom</h2><span class="line"></span><span class="note">new models in a top 10</span></div>
+    <ol class="movers">
+      {% for m in issue.movers %}
+      <li class="mover box">
+        <span class="mv-rank">#{{ m.rank }}</span>
+        <span class="mv-body"><b>{{ m.model }}</b> <span class="mv-on">on {{ m.board }}</span><span class="mv-beat">ahead of {{ m.beats }}</span></span>
+        <span class="mv-score">{{ score(m.score, m.unit) }}</span>
+      </li>
+      {% endfor %}
+    </ol>
+  </section>
+  {% endif %}
+
+  <section class="m-sec">
+    <div class="sec-head"><h2>New this fortnight</h2><span class="line"></span><span class="note">{{ issue.fresh | length }} releases · {{ issue.open_count }} open weights</span></div>
+    <div class="release-grid">
+      {% for r in issue.fresh[:12] %}
+      <article class="release box" style="--c:var(--{{ 'mint' if r.open_weights else 'violet' }})">
+        <div class="kicker"><span class="topic">{{ r.lab }}</span><span class="kind kind-{{ 'open-weights' if r.open_weights else 'proprietary' }}">{{ "Open weights" if r.open_weights else "Proprietary" }}</span><span class="sig">{{ r.released | shortdate }}</span></div>
+        <h3>{% call ui.ext(r.source) %}{{ r.name }}{% endcall %}</h3>
+        {% if r.description %}<p class="dek">{{ r.description }}</p>{% endif %}
+        {% if r.placements %}
+        <ul class="placements">{% for p in r.placements[:4] %}<li><b>#{{ p.rank }}</b> {{ p.board }} <span>{{ score(p.score, p.unit) }}</span></li>{% endfor %}</ul>
+        {% endif %}
+        <dl class="specs">
+          <div><dt>Context</dt><dd>{{ tokens_label(r.context) }}</dd></div>
+          <div><dt>In / 1M</dt><dd>{{ money(r.price_in if r.price_in is not none else (r.market["in"] if r.market else none)) }}</dd></div>
+          <div><dt>Out / 1M</dt><dd>{{ money(r.price_out if r.price_out is not none else (r.market["out"] if r.market else none)) }}</dd></div>
+          {% if r.input %}<div><dt>Input</dt><dd>{{ r.input | join(", ") }}</dd></div>{% elif r.downloads %}<div><dt>Downloads</dt><dd>{{ r.downloads | compact }}</dd></div>{% endif %}
+        </dl>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="m-sec">
+    <div class="sec-head"><h2>Leaderboards</h2><span class="line"></span><span class="note">independent results · each board shows its own date</span></div>
+    {% set first = issue.groups[0].boards[0].id %}
+    <div class="board-tabs" role="tablist" data-tabs>
+      {% for g in issue.groups %}{% for b in g.boards %}
+      <button class="pill" type="button" role="tab" data-tab="{{ b.id }}" aria-selected="{{ 'true' if b.id == first else 'false' }}" aria-pressed="{{ 'true' if b.id == first else 'false' }}">{{ b.title }}</button>
+      {% endfor %}{% if not loop.last %}<span class="tab-sep" aria-hidden="true"></span>{% endif %}{% endfor %}
+    </div>
+    {% for g in issue.groups %}{% for b in g.boards %}
+    <section class="board box" id="board-{{ b.id }}" data-panel="{{ b.id }}" role="tabpanel"{% if b.id != first %} hidden{% endif %}>
+      <header class="board-head">
+        <div><p class="board-group">{{ g.title }} · {{ b.group }}</p><h3>{{ b.title }}</h3><p class="board-what">{{ b.what }}{% if b.unit == "Elo" %} · rating from blind human votes{% endif %}</p></div>
+        <p class="board-src">{% call ui.ext(b.source) %}{{ b.group }} ↗{% endcall %}<br><span>updated {{ b.updated | shortdate if b.updated else "–" }}</span></p>
+      </header>
+      <ol class="board-rows">
+        {% for r in b.rows[:12] %}
+        <li class="brow{% if r.new %} is-new{% endif %}">
+          <span class="br-rank">{{ r.rank }}</span>
+          <span class="br-name"><b>{{ r.model }}</b><small>{{ r.org }}{% if r.agent is defined and r.agent %} · {{ r.agent }}{% endif %}</small></span>
+          <span class="br-bar"><i style="width: {{ r.pct }}%"></i></span>
+          <span class="br-score">{{ score(r.score, b.unit) }}</span>
+          <span class="br-tags">{% if r.new %}<em class="tag-new">new</em>{% endif %}{% if r.open %}<em class="tag-open">open</em>{% endif %}</span>
+        </li>
+        {% endfor %}
+      </ol>
+    </section>
+    {% endfor %}{% endfor %}
+  </section>
+
+  {% if issue.plot %}{% set P = issue.plot %}
+  <section class="m-sec">
+    <div class="sec-head"><h2>Quality for the price</h2><span class="line"></span><span class="note">text arena rating against price</span></div>
+    <div class="box value-box" data-chart>
+      <button class="icon-btn chart-zoom" type="button" data-chart-open aria-label="Enlarge the chart" title="Enlarge">{{ ui.icon("expand") }}</button>
+      {% set Wd = P.wide %}
+      <figure class="value-wide">
+        <svg class="plot" viewBox="0 0 {{ Wd.w }} {{ Wd.h }}" role="img" aria-label="Text arena rating against blended price per million tokens">
+          <defs><pattern id="dots-wide" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" class="dot"/></pattern></defs>
+          <rect x="{{ P.l }}" y="{{ P.t }}" width="{{ Wd.w - P.l - P.r }}" height="{{ Wd.h - P.t - P.b }}" class="plot-bg"/>
+          <rect x="{{ P.l }}" y="{{ P.t }}" width="{{ Wd.w - P.l - P.r }}" height="{{ Wd.h - P.t - P.b }}" fill="url(#dots-wide)"/>
+          {% for x, t in Wd.ticks_x %}<line x1="{{ x }}" y1="{{ P.t }}" x2="{{ x }}" y2="{{ Wd.h - P.b }}" class="grid"/><text x="{{ x }}" y="{{ Wd.h - P.b + 18 }}" class="ax-label" text-anchor="middle">{{ t | price }}</text>{% endfor %}
+          {% for y, t in Wd.ticks_y %}<line x1="{{ P.l }}" y1="{{ y }}" x2="{{ Wd.w - P.r }}" y2="{{ y }}" class="grid"/><text x="{{ P.l - 8 }}" y="{{ y + 4 }}" class="ax-label" text-anchor="end">{{ t }}</text>{% endfor %}
+          <line x1="{{ P.l }}" y1="{{ Wd.h - P.b }}" x2="{{ Wd.w - P.r }}" y2="{{ Wd.h - P.b }}" class="axis"/>
+          <line x1="{{ P.l }}" y1="{{ P.t }}" x2="{{ P.l }}" y2="{{ Wd.h - P.b }}" class="axis"/>
+          <text x="{{ Wd.w - P.r }}" y="{{ Wd.h - 8 }}" class="ax-title" text-anchor="end">price per 1M tokens (log) →</text>
+          <text x="{{ P.l + 8 }}" y="{{ P.t + 16 }}" class="ax-title">↑ arena rating</text>
+          {% if Wd.frontier %}<polyline points="{{ Wd.frontier }}" class="frontier"/>{% endif %}
+          {% for p in Wd.points %}
+          <g class="pt{% if p.open %} open{% endif %}{% if p.front %} is-front{% endif %}">
+            {% if p.leader %}<line x1="{{ p.x }}" y1="{{ p.y }}" x2="{{ p.lx }}" y2="{{ p.ly - 4 }}" class="leader"/>{% endif %}
+            <rect x="{{ p.x - 4 }}" y="{{ p.y - 4 }}" width="11" height="11" class="pt-shadow"/>
+            <rect x="{{ p.x - 6 }}" y="{{ p.y - 6 }}" width="11" height="11" class="pt-dot"/>
+            <text class="lbl" x="{{ p.lx }}" y="{{ p.ly }}"{% if p.end %} text-anchor="end"{% endif %}>{{ p.model }} <tspan class="lbl-sub">{{ p.elo }} · {{ p.price | price }}</tspan></text>
+            <title>{{ p.model }}: {{ p.elo }} rating, {{ p.price | price }} per 1M tokens</title>
+          </g>
+          {% endfor %}
+        </svg>
+      </figure>
+      <div class="value-grid">
+        <figure class="value-plot">
+          <svg class="plot" viewBox="0 0 {{ P.w }} {{ P.h }}" role="img" aria-label="Text arena rating against blended price per million tokens">
+            <defs><pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" class="dot"/></pattern></defs>
+            <rect x="{{ P.l }}" y="{{ P.t }}" width="{{ P.w - P.l - P.r }}" height="{{ P.h - P.t - P.b }}" class="plot-bg"/>
+            <rect x="{{ P.l }}" y="{{ P.t }}" width="{{ P.w - P.l - P.r }}" height="{{ P.h - P.t - P.b }}" fill="url(#dots)"/>
+            {% for x, t in P.ticks_x %}<line x1="{{ x }}" y1="{{ P.t }}" x2="{{ x }}" y2="{{ P.h - P.b }}" class="grid"/><text x="{{ x }}" y="{{ P.h - P.b + 18 }}" class="ax-label" text-anchor="middle">{{ t | price }}</text>{% endfor %}
+            {% for y, t in P.ticks_y %}<line x1="{{ P.l }}" y1="{{ y }}" x2="{{ P.w - P.r }}" y2="{{ y }}" class="grid"/><text x="{{ P.l - 8 }}" y="{{ y + 4 }}" class="ax-label" text-anchor="end">{{ t }}</text>{% endfor %}
+            <line x1="{{ P.l }}" y1="{{ P.h - P.b }}" x2="{{ P.w - P.r }}" y2="{{ P.h - P.b }}" class="axis"/>
+            <line x1="{{ P.l }}" y1="{{ P.t }}" x2="{{ P.l }}" y2="{{ P.h - P.b }}" class="axis"/>
+            <text x="{{ P.w - P.r }}" y="{{ P.h - 8 }}" class="ax-title" text-anchor="end">price per 1M tokens (log) →</text>
+            <text x="{{ P.l + 8 }}" y="{{ P.t + 16 }}" class="ax-title">↑ arena rating</text>
+            {% if P.frontier %}<polyline points="{{ P.frontier }}" class="frontier"/>{% endif %}
+            {% for p in P.points | reverse %}
+            <g class="pt{% if p.open %} open{% endif %}{% if p.front %} is-front{% endif %}">
+              <rect x="{{ p.x - 8 }}" y="{{ p.y - 8 }}" width="18" height="18" class="pt-shadow"/>
+              <rect x="{{ p.x - 10 }}" y="{{ p.y - 10 }}" width="18" height="18" class="pt-dot"/>
+              <text x="{{ p.x - 1 }}" y="{{ p.y + 3.5 }}" text-anchor="middle">{{ p.n }}</text>
+              <title>{{ p.n }}. {{ p.model }}: {{ p.elo }} rating, {{ p.price | price }} per 1M tokens</title>
+            </g>
+            {% endfor %}
+          </svg>
+        </figure>
+        <ol class="value-list">
+          {% for p in P.points %}
+          <li class="{{ 'is-front' if p.front }}{{ ' open' if p.open }}"><span class="vl-n">{{ p.n }}</span><span class="vl-name">{{ p.model }}</span><span class="vl-elo">{{ p.elo }}</span><span class="vl-price">{{ p.price | price }}</span></li>
+          {% endfor %}
+        </ol>
+      </div>
+      <p class="plot-legend"><span><i class="lg-front"></i>value frontier: nothing cheaper rates higher</span><span><i class="lg-prop"></i>proprietary</span><span><i class="lg-open"></i>open weights</span></p>
+      <p class="stat-note">Price blends three input tokens to one output token. List prices from models.dev; market prices from OpenRouter where a lab lists none.</p>
+    </div>
+    <dialog class="chart-dialog box" data-chart-dialog aria-label="Quality for the price, enlarged">
+      <div class="cd-top"><b>Quality for the price</b><button class="icon-btn" type="button" data-chart-close aria-label="Close"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+      <div class="cd-body" data-chart-slot></div>
+    </dialog>
+  </section>
+  {% endif %}
+
+  <section class="m-sec">
+    <div class="sec-head"><h2>Model tracker</h2><span class="line"></span><span class="note">{{ issue.tracker | length }} models · last 120 days · click a column to sort</span></div>
     <div class="filters list-filters" role="toolbar" aria-label="Filter models">
       <div class="group"><span class="label">Type</span>
-        <button class="pill" type="button" data-list-filter="kind" data-value="" aria-pressed="true">All <small>{{ issue.tracker | length }}</small></button>
-        <button class="pill" type="button" data-list-filter="kind" data-value="proprietary" aria-pressed="false" style="--c:var(--violet)"><i></i>Proprietary <small>{{ issue.tracker | rejectattr("kind", "equalto", "open-weights") | list | length }}</small></button>
-        <button class="pill" type="button" data-list-filter="kind" data-value="open-weights" aria-pressed="false" style="--c:var(--mint)"><i></i>Open weights <small>{{ issue.tracker | selectattr("kind", "equalto", "open-weights") | list | length }}</small></button>
+        <button class="pill" type="button" data-list-filter="kind" data-value="" aria-pressed="true">All</button>
+        <button class="pill" type="button" data-list-filter="kind" data-value="proprietary" aria-pressed="false" style="--c:var(--violet)"><i></i>Proprietary</button>
+        <button class="pill" type="button" data-list-filter="kind" data-value="open-weights" aria-pressed="false" style="--c:var(--mint)"><i></i>Open weights</button>
       </div>
     </div>
-    <div class="table-wrap box">
+    <div class="table-wrap box tall">
       <table class="model-table" data-sortable>
         <thead><tr>
-          <th data-sort="date" aria-sort="descending">Released</th><th data-sort="text">Model</th><th data-sort="text">Lab</th><th data-sort="text">Type</th>
+          <th data-sort="text" aria-sort="descending">Released</th><th data-sort="text">Model</th><th data-sort="text">Lab</th><th data-sort="text">Type</th>
           <th data-sort="num" class="num">Context</th><th data-sort="num" class="num">In $/1M</th><th data-sort="num" class="num">Out $/1M</th>
         </tr></thead>
         <tbody data-list>
         {% for m in issue.tracker %}
-          <tr data-kind="{{ 'open-weights' if m.kind == 'open-weights' else 'proprietary' }}">
-            <td data-v="{{ m.released }}">{{ m.released_on | shortdate }}</td>
-            <td data-v="{{ m.name }}">{% call ui.ext(m.url) %}{{ m.name }}{% endcall %}</td>
+          {% set pin = m.price_in if m.price_in is not none else (m.market["in"] if m.market else none) %}
+          {% set pout = m.price_out if m.price_out is not none else (m.market["out"] if m.market else none) %}
+          <tr data-kind="{{ 'open-weights' if m.open_weights else 'proprietary' }}">
+            <td data-v="{{ m.released }}">{{ m.released | shortdate }}</td>
+            <td data-v="{{ m.name }}">{% call ui.ext(m.source) %}{{ m.name }}{% endcall %}</td>
             <td data-v="{{ m.lab }}">{{ m.lab }}</td>
-            <td data-v="{{ m.kind }}"><span class="kind kind-{{ m.kind }}">{{ "Open" if m.kind == "open-weights" else "Prop." }}</span></td>
-            <td class="num" data-v="{{ m.context }}">{{ m.context | tokens }}</td>
-            <td class="num" data-v="{{ m.price_in }}">{{ m.price_in | price }}</td>
-            <td class="num" data-v="{{ m.price_out }}">{{ m.price_out | price }}</td>
+            <td data-v="{{ m.open_weights }}"><span class="kind kind-{{ 'open-weights' if m.open_weights else 'proprietary' }}">{{ "Open" if m.open_weights else "Prop." }}</span></td>
+            <td class="num" data-v="{{ m.context or 0 }}">{{ tokens_label(m.context) }}</td>
+            <td class="num" data-v="{{ pin if pin is not none else -1 }}">{{ money(pin) }}</td>
+            <td class="num" data-v="{{ pout if pout is not none else -1 }}">{{ money(pout) }}</td>
           </tr>
         {% endfor %}
         </tbody>
       </table>
     </div>
   </section>
-  <p class="source-note">Source: {{ issue.source }}. In production the routine also reads lab announcements and Hugging Face, groups model families, and writes up each release in plain words.</p>
+
+  <section class="m-sec">
+    <div class="sec-head"><h2>Sources</h2><span class="line"></span><span class="note">fetched {{ issue.published_on | shortdate }}</span></div>
+    <ul class="m-sources">
+      {% for s in issue.sources %}<li class="{{ 'ok' if s.ok else 'down' }}"><i></i>{% call ui.ext(s.url) %}{{ s.name }}{% endcall %}{% if not s.ok %}<small>unavailable this run</small>{% endif %}</li>{% endfor %}
+    </ul>
+  </section>
 </div>
 {% endblock %}

@@ -23,40 +23,37 @@
       "id": "models",
       "title": "Models",
       "path": "/models",
-      "enabled": false,
+      "enabled": true,
       "color": "violet",
       "cadence": {
-        "kind": "weekly",
-        "weekday": "MON",
-        "time": "10:30"
+        "kind": "daily",
+        "time": "06:00"
       },
-      "cadence_label": "Weekly, Mondays",
-      "key": "isoweek",
+      "cadence_label": "Updated daily",
+      "key": "none",
       "item_noun": [
         "model",
         "models"
       ],
-      "description": "Every notable model release of the week, frontier and open-weights."
+      "description": "New model releases, frontier and open weights, with independent benchmarks and prices. Refreshed every day."
     },
     {
-      "id": "repos",
-      "title": "Repos",
-      "path": "/repos",
-      "enabled": false,
+      "id": "github",
+      "title": "GitHub",
+      "path": "/github",
+      "enabled": true,
       "color": "lime",
       "cadence": {
-        "kind": "every_n_days",
-        "n": 2,
-        "time": "09:30",
-        "anchor": "2026-10-20"
+        "kind": "daily",
+        "time": "06:00"
       },
-      "cadence_label": "Every 2 days",
-      "key": "date",
+      "cadence_label": "Updated daily",
+      "key": "none",
       "item_noun": [
         "repo",
         "repos"
       ],
-      "description": "Open-source repositories gaining real traction, and why."
+      "description": "What's trending on GitHub: rising repos, breakouts, releases from the projects that matter, security advisories."
     }
   ]
 }

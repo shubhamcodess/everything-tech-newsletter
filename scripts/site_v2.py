@@ -182,52 +182,223 @@ def iso_week(d):
     return f"{y}-w{w:02d}"
 
 
+BOARD_GROUPS = [  # tab groups on the Models page, in order
+    ("Chat & coding", ["arena-text", "arena-webdev", "arena-vision", "arena-search"]),
+    ("Reasoning", ["epoch-gpqa_diamond", "epoch-frontiermath", "epoch-simplebench"]),
+    ("Software & agents", ["epoch-swe_bench_verified", "swebench-verified", "epoch-terminalbench", "epoch-metr_time_horizons"]),
+    ("Images & video", ["arena-text_to_image", "arena-image_edit", "arena-text_to_video"]),
+]
+
+
+CAPS = {"gpt": "GPT", "glm": "GLM", "ai": "AI", "llm": "LLM", "vl": "VL", "deepseek": "DeepSeek", "minimax": "MiniMax",
+        "mimo": "MiMo", "ernie": "ERNIE", "xai": "xAI", "oss": "OSS"}
+
+
+def pretty(name):
+    """'claude-fable-5-2_unknown' -> 'Claude Fable 5.2'; names that are already names stay."""
+    if not re.fullmatch(r"[a-z0-9._-]+", name or ""):
+        return name
+    base = re.sub(r"_[a-z0-9]+$", "", name)
+    base = re.sub(r"-20\d\d-\d\d-\d\d$", "", base)
+    base = re.sub(r"(?<=\d)-(?=\d\b)", ".", base)           # 5-2 -> 5.2
+    words = [CAPS.get(w, w if re.match(r"\d", w) else w.capitalize()) for w in base.split("-")]
+    out = " ".join(words)
+    return re.sub(r"^GPT (\d)", r"GPT-\1", out)
+
+
 def models_issue(module):
-    """The weekly Models issue: models released in the Mon-Sun week before the latest
-    issue day, plus a 90-day tracker. Preview data from OpenRouter."""
-    path = os.path.join(SITE, "preview", "models.json")
+    """The Models page: recent releases joined to their benchmark placements, the
+    leaderboards themselves, who overtook whom, and price against performance.
+    Built from site/preview/models.json (scripts/fetch_models.py)."""
+    path = os.path.join(ROOT, "data", "models.json")
     if not os.path.exists(path):
         return None
     raw = json.load(open(path))
     fetched = datetime.fromisoformat(raw["fetched_at"]).date()
-    weekday = WEEKDAYS.index(module["cadence"]["weekday"])
-    issue_day = fetched - timedelta(days=(fetched.weekday() - weekday) % 7)
-    start, end = issue_day - timedelta(days=7), issue_day - timedelta(days=1)
-    items = raw["items"]
-    for m in items:
-        m["released_on"] = date.fromisoformat(m["released"])
-    week = [m for m in items if start <= m["released_on"] <= end]
-    tracker = [m for m in items if m["released_on"] > end - timedelta(days=90)]
+    boards, releases, prices = raw["boards"], raw["releases"], raw.get("market_prices", {})
+    for r in releases:   # models.dev and Hugging Face rows carry different fields
+        for f, v in (("description", ""), ("context", None), ("price_in", None), ("price_out", None),
+                     ("input", []), ("downloads", None), ("lab", ""), ("source", "")):
+            r.setdefault(f, v)
+        r["released"] = str(r.get("released") or "")[:10]
+    by_key = {r["key"]: r for r in releases}
+    recent = (fetched - timedelta(days=45)).isoformat()
+
+    # every board row learns its model's name, release date and whether it's new
+    for b in boards.values():
+        for r in b["rows"]:
+            r["model"] = by_key.get(r["key"], {}).get("name") or pretty(r["model"])
+    for bid, b in boards.items():
+        top = b["rows"][0]["score"] if b["rows"] else 1
+        for i, r in enumerate(b["rows"]):
+            rel = str(by_key.get(r["key"], {}).get("released") or r.get("released") or "")[:10]
+            r["released"] = rel
+            r["new"] = bool(rel) and rel >= recent
+            r["pct"] = round(100 * r["score"] / top, 1) if top else 0
+            r["open"] = r.get("open") or by_key.get(r["key"], {}).get("open_weights", False)
+            # the best-placed model from another lab below it: who it beat
+            below = next((x for x in b["rows"][i + 1:] if x.get("org", "").lower() != r.get("org", "").lower()), None)
+            r["beats"] = below["model"] if below else ""
+
+    # releases of the last 14 days, each with where it placed
+    seen_names, fresh = set(), []
+    for r in releases:
+        nk = re.sub(r"[^a-z0-9]", "", r["name"].lower())
+        if (r["released"] >= (fetched - timedelta(days=14)).isoformat() and nk not in seen_names
+                and not re.search(r"healthcare|abliterated|uncensored", r["name"], re.I)):
+            seen_names.add(nk)
+            fresh.append(r)
+    for r in fresh:
+        r["placements"] = sorted(({"board": b["title"], "bid": bid, "rank": x["rank"], "score": x["score"], "unit": b["unit"]}
+                                  for bid, b in boards.items() for x in b["rows"] if x["key"] == r["key"]), key=lambda p: p["rank"])
+        mp = prices.get(r["key"])
+        r["market"] = mp
+    fresh.sort(key=lambda r: (len(r["placements"]) > 0, r["released"]), reverse=True)
+
+    # who beat whom: new models in a top 10, and what they landed above
+    movers, seen_moves = [], set()
+    for bid, b in boards.items():
+        for x in b["rows"][:10]:
+            if x["new"] and x["beats"] and (x["model"], bid) not in seen_moves:
+                seen_moves.add((x["model"], bid))
+                movers.append({"model": x["model"], "org": x["org"], "board": b["title"], "bid": bid, "rank": x["rank"],
+                               "score": x["score"], "unit": b["unit"], "beats": x["beats"], "released": x["released"]})
+    movers.sort(key=lambda m: (m["rank"], m["released"]), reverse=False)
+
+    # price against quality: the text arena top 15, priced from list price or market price
+    scatter = []
+    for x in boards.get("arena-text", {}).get("rows", []):
+        info = by_key.get(x["key"], {})
+        pin, pout = info.get("price_in"), info.get("price_out")
+        if pin is None and x["key"] in prices:
+            pin, pout = prices[x["key"]]["in"], prices[x["key"]]["out"]
+        if pin:
+            scatter.append({"model": x["model"], "elo": x["score"], "price": round((3 * pin + (pout or pin)) / 4, 2), "open": x["open"]})
+    plot = None
+    if len(scatter) >= 3:
+        import math
+        scatter.sort(key=lambda p: -p["elo"])
+        for n, p in enumerate(scatter, 1):
+            p["n"] = n            # markers are numbered by rating; the list beside the chart names them
+        prices_ = [p["price"] for p in scatter]
+        lo, hi = math.log10(min(prices_) / 1.3), math.log10(max(prices_) * 1.3)
+        elo_lo, elo_hi = min(p["elo"] for p in scatter) - 3, max(p["elo"] for p in scatter) + 3
+        W, H, L, R, T, B = 720, 440, 52, 20, 20, 48
+        px = lambda v: round(L + (math.log10(v) - lo) / ((hi - lo) or 1) * (W - L - R), 1)
+        py = lambda e: round(H - B - (e - elo_lo) / ((elo_hi - elo_lo) or 1) * (H - T - B), 1)
+        placed = []
+        for p in scatter:
+            p["x"], p["y"] = px(p["price"]), py(p["elo"])
+            # keep markers from sitting on top of each other: step sideways until clear
+            for _ in range(8):
+                if not any(abs(p["x"] - qx) < 20 and abs(p["y"] - qy) < 20 for qx, qy in placed):
+                    break
+                p["x"] += 21
+            placed.append((p["x"], p["y"]))
+        best, frontier = -1, []
+        for p in sorted(scatter, key=lambda p: p["price"]):
+            p["front"] = p["elo"] > best
+            if p["front"]:
+                best = p["elo"]
+                frontier.append(p)
+        ticks_x = [t for t in (0.1, 0.2, 0.5, 1, 2, 5, 10, 20, 50, 100) if 10 ** lo <= t <= 10 ** hi]
+        step = 10 if elo_hi - elo_lo > 30 else 5
+        ticks_y = list(range(int(math.ceil(elo_lo / step) * step), int(elo_hi) + 1, step))
+        plot = {"w": W, "h": H, "l": L, "r": R, "t": T, "b": B, "points": scatter,
+                "frontier": " ".join(f"{p['x']},{p['y']}" for p in frontier),
+                "ticks_x": [(px(t), t) for t in ticks_x], "ticks_y": [(py(t), t) for t in ticks_y]}
+
+        # the wide version for big screens: same data, names written next to the points
+        WW, WH = 1240, 480
+        wx = lambda v: round(L + (math.log10(v) - lo) / ((hi - lo) or 1) * (WW - L - R), 1)
+        wy = lambda e: round(WH - B - (e - elo_lo) / ((elo_hi - elo_lo) or 1) * (WH - T - B), 1)
+        wide, boxes = [], []
+        for p in sorted(scatter, key=lambda p: p["elo"], reverse=True):
+            q = dict(p, x=wx(p["price"]), y=wy(p["elo"]))
+            q["end"] = q["x"] > WW * 0.7
+            w = 7.4 * len(q["model"]) + 6.4 * len(f"{q['elo']} · {price(q['price'])}") + 12   # name + score line
+            for dy in (0, -14, 14, -28, 28, -42, 42, 56):
+                ly = q["y"] + 4 + dy
+                x0 = q["x"] - 14 - w if q["end"] else q["x"] + 14
+                clash = any(abs(ly - by) < 14 and x0 < bx1 and bx0 < x0 + w for bx0, bx1, by in boxes) or \
+                        any(abs(ly - 4 - o["y"]) < 12 and x0 - 6 < o["x"] < x0 + w + 6 for o in wide)
+                if not clash:
+                    break
+            boxes.append((x0, x0 + w, ly))
+            q["ly"], q["lx"] = ly, (q["x"] - 14 if q["end"] else q["x"] + 14)
+            q["leader"] = abs(ly - 4 - q["y"]) > 6   # draw a short line when the label had to move
+            wide.append(q)
+        plot["wide"] = {"w": WW, "h": WH, "points": wide,
+                        "frontier": " ".join(f"{q['x']},{q['y']}" for q in sorted(wide, key=lambda q: q["price"]) if q["front"]),
+                        "ticks_x": [(wx(t), t) for t in ticks_x], "ticks_y": [(wy(t), t) for t in ticks_y]}
+
+    groups = [{"title": t, "boards": [dict(boards[b], id=b) for b in ids if b in boards]} for t, ids in BOARD_GROUPS]
+    groups = [g for g in groups if g["boards"]]
     return {
-        "module": "models", "key": iso_week(start), "number": 1, "preview": True,
-        "published_at": datetime.combine(issue_day, datetime.min.time()).replace(hour=5).isoformat() + "+00:00",
-        "title": ", ".join(m["name"] for m in week[:3]),
-        "week_start": start, "week_end": end,
-        "frontier": [m for m in week if m["kind"] != "open-weights"],
-        "open": [m for m in week if m["kind"] == "open-weights"],
-        "items": week, "tracker": tracker, "source": raw["source"],
+        "module": "models", "key": "", "number": 1, "preview": False,
+        "published_at": raw["fetched_at"], "title": ", ".join(r["name"] for r in fresh[:3]),
+        "fresh": fresh, "movers": movers[:12], "groups": groups, "plot": plot,
+        "tracker": [dict(r, market=prices.get(r["key"])) for r in releases
+                    if not re.search(r"healthcare|abliterated|uncensored", r["name"], re.I)],
+        "sources": raw["sources"], "items": fresh,
+        "boards_count": len(boards), "open_count": sum(r["open_weights"] for r in fresh),
     }
 
 
-def repos_issue(module):
-    path = os.path.join(SITE, "preview", "repos.json")
+LANG_COLORS = ["cyan", "violet", "amber", "lime", "coral", "blue", "pink", "mint"]
+
+
+def sparkline(values, w=160, h=34):
+    """SVG path for a small weekly-activity line."""
+    if not values:
+        return ""
+    top = max(values) or 1
+    step = w / max(1, len(values) - 1)
+    return " ".join(f"{'M' if i == 0 else 'L'}{round(i * step, 1)},{round(h - 2 - (v / top) * (h - 4), 1)}" for i, v in enumerate(values))
+
+
+def github_issue(module):
+    """The GitHub page, from data/github.json (scripts/fetch_github.py)."""
+    path = os.path.join(ROOT, "data", "github.json")
     if not os.path.exists(path):
         return None
     raw = json.load(open(path))
-    items = raw["items"]
-    top = max((r["stars_gained"] for r in items), default=1) or 1
-    for n, r in enumerate(items):
-        r["n"] = n + 1
-        r["owner"], r["name"] = r["repo"].split("/", 1)
-        r["gain_pct"] = round(100 * r["stars_gained"] / top, 1)
+    trend = {k: raw.get(f"trending_{k}") or [] for k in ("daily", "weekly", "monthly")}
+    for rows in trend.values():
+        top = max((r["gained"] for r in rows), default=1) or 1
+        for n, r in enumerate(rows, 1):
+            r["n"], r["pct"] = n, round(100 * r["gained"] / top, 1)
     langs = {}
-    for r in items:
+    for r in trend["daily"] + trend["weekly"]:
         if r["language"]:
-            langs.setdefault(r["language"], {"language": r["language"], "hex": r["lang_hex"], "n": 0})["n"] += 1
+            langs[r["language"]] = langs.get(r["language"], 0) + 1
+    lang_mix = sorted(langs.items(), key=lambda x: -x[1])[:10]
+    breakouts = raw.get("breakouts") or []
+    top_pd = max((r["per_day"] for r in breakouts), default=1) or 1
+    for r in breakouts:
+        r["pct"] = round(100 * r["per_day"] / top_pd, 1)
+    releases = raw.get("releases") or []
+    for r in releases:
+        r.setdefault("pre", False)
+        r.setdefault("highlights", [])
+        r.setdefault("changes", 0)
+    cats = []
+    for r in releases:
+        if r["category"] not in cats:
+            cats.append(r["category"])
+    cur = raw.get("curator")
+    if cur:
+        for r in cur["repos"]:
+            r["spark"] = sparkline(r.get("weeks") or [])
+            r["commits"] = sum(r.get("weeks") or [])
     return {
-        "module": "repos", "key": raw["fetched_at"][:10], "number": 1, "preview": True,
-        "published_at": raw["fetched_at"], "title": ", ".join(r["repo"] for r in items[:2]),
-        "items": items, "languages": sorted(langs.values(), key=lambda l: -l["n"]), "source": raw["source"],
+        "module": "github", "key": "", "number": 1, "preview": False, "published_at": raw["fetched_at"],
+        "title": ", ".join(r["repo"] for r in trend["daily"][:2]),
+        "trend": trend, "lang_mix": [(l, n, LANG_COLORS[i % len(LANG_COLORS)]) for i, (l, n) in enumerate(lang_mix)],
+        "lang_max": max((n for _, n in lang_mix), default=1),
+        "developers": raw.get("developers") or [], "breakouts": breakouts, "topics": [t for t in (raw.get("topics") or []) if t["repos"]],
+        "releases": releases, "release_cats": cats, "advisories": raw.get("advisories") or [], "curator": cur,
+        "sources": raw["sources"], "items": trend["daily"],
     }
 
 
@@ -346,14 +517,14 @@ def build(site_url="http://localhost:8000/"):
     issues = {"news": editions[0]}
     if "models" in by_id and (mi := models_issue(by_id["models"])):
         issues["models"] = mi
-    if "repos" in by_id and (ri := repos_issue(by_id["repos"])):
-        issues["repos"] = ri
+    if "github" in by_id and (gi := github_issue(by_id["github"])):
+        issues["github"] = gi
     modules = [m for m in modules if m["id"] in issues]
     for mid, issue in [("news", e) for e in editions] + [(k, v) for k, v in issues.items() if k != "news"]:
         published = clock.local(issue["published_at"]).date()
         issue["published_on"] = published
         issue["next_on"] = next_issue(by_id[mid], published)
-        issue["url"] = f"{by_id[mid]['path']}/{issue['key']}"
+        issue["url"] = f"{by_id[mid]['path']}/{issue['key']}" if issue["key"] else by_id[mid]["path"]
         issue.setdefault("preview", False)
 
     # archive: months newest first, each with its calendar and its issues
@@ -429,11 +600,9 @@ def build(site_url="http://localhost:8000/"):
                 page(alias, "pages/news.html", active="news", nameplate=True, ed=e, canonical=e["url"].strip("/"), **nav)
     page("archive", "pages/archive.html", active="archive", archive=archive, calendar=calendar, editions=editions)
     if "models" in issues:
-        page("models", "pages/models.html", active="models", issue=issues["models"], canonical=issues["models"]["url"].strip("/"))
-        page(issues["models"]["url"], "pages/models.html", active="models", issue=issues["models"])
-    if "repos" in issues:
-        page("repos", "pages/repos.html", active="repos", issue=issues["repos"], canonical=issues["repos"]["url"].strip("/"))
-        page(issues["repos"]["url"], "pages/repos.html", active="repos", issue=issues["repos"])
+        page("models", "pages/models.html", active="models", issue=issues["models"])
+    if "github" in issues:
+        page("github", "pages/github.html", active="github", issue=issues["github"])
     page("about", "pages/about.html", active="about")
     page("about/stats", "pages/stats.html", active="about", editions=editions,
          stats=pipeline_stats(editions, sources, topic_order, editions[0]["published_on"]))

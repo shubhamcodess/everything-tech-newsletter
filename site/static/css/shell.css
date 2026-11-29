@@ -121,3 +121,18 @@ body:has(.appbar .ticker) > main { padding-top: 30px; }
   .menu { inset: 56px 12px auto auto; }
   .fab { right: 16px; }
 }
+
+/* phones and tablets: the active section gets a short bar right under its label,
+   clear of the Live Wire below the bar */
+@media (max-width: 900px) {
+  .nav a::after { bottom: 12px; height: 2px; left: 50%; right: auto; width: 16px; margin-left: -8px; border-radius: 2px; }
+  .nav a[aria-current="page"] { color: var(--ink); font-weight: 700; }
+}
+
+/* the active section is a small pressed button in the paper's style, instead of an underline */
+.nav { align-items: center; gap: 2px; }
+.nav a { height: 30px; padding: 0 11px; border: 1px solid transparent; border-radius: var(--radius); }
+.nav a::after { display: none; }
+.nav a:hover { border-color: var(--line); background: var(--surface); }
+.nav a[aria-current="page"] { color: var(--bg); background: var(--ink); border-color: var(--ink); box-shadow: 2px 2px 0 var(--c, var(--accent)); font-weight: 500; }
+@media (max-width: 560px) { .nav a { height: 28px; padding: 0 8px; } }

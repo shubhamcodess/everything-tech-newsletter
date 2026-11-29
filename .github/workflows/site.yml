@@ -1,0 +1,106 @@
+name: Site (build v2, deploy v1 or v2)
+
+# Every morning and on every change to main: fetch the no-LLM data (Models, GitHub),
+# build and check v2, then deploy whichever version is switched on.
+#
+# The switch (Settings → Secrets and variables → Actions → Variables):
+#   SITE_VERSION       v1 (default) or v2: which site goes live
+#   PAGES_VIA_ACTIONS  true once Settings → Pages → Source is "GitHub Actions".
+#                      Until then nothing is deployed from here and GitHub Pages
+#                      keeps serving main:/docs (v1) exactly as before.
+#   ET_SITE_URL        the public address (default: the GitHub Pages URL)
+#
+# Fallback: if SITE_VERSION is v2 but v2 fails to build or check, v1 (docs/) is
+# deployed instead, so the site never goes down because of v2.
+
+on:
+  schedule:
+    - cron: "35 0 * * *"      # 06:05 IST, after the routine's edition has landed
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: site
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    outputs:
+      v2_ok: ${{ steps.check.outcome == 'success' }}
+    env:
+      ET_SITE_URL: ${{ vars.ET_SITE_URL || 'https://shubhamcodess.github.io/everything-tech-newsletter/' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r scripts/requirements.txt
+
+      # A failed fetch keeps the committed data/*.json, so the page still builds and
+      # says when its data was fetched.
+      - name: Fetch models, benchmarks and prices
+        continue-on-error: true
+        run: python scripts/fetch_models.py
+
+      - name: Fetch GitHub trending, releases and advisories
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/fetch_github.py
+
+      - name: Build v2
+        id: build
+        continue-on-error: true
+        run: python scripts/site_v2.py --url "$ET_SITE_URL"
+
+      - name: Check v2
+        id: check
+        if: steps.build.outcome == 'success'
+        continue-on-error: true
+        run: python scripts/check_site.py --url "$ET_SITE_URL"
+
+      - name: Pick the site to deploy
+        id: pick
+        run: |
+          want="${{ vars.SITE_VERSION || 'v1' }}"
+          if [ "$want" = "v2" ] && [ "${{ steps.check.outcome }}" = "success" ]; then
+            echo "dir=dist" >> "$GITHUB_OUTPUT"; echo "Deploying v2"
+          else
+            [ "$want" = "v2" ] && echo "::warning::v2 failed to build or check; deploying v1 instead"
+            echo "dir=docs" >> "$GITHUB_OUTPUT"; echo "Deploying v1"
+          fi
+
+      - name: Package for Pages
+        if: vars.PAGES_VIA_ACTIONS == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ steps.pick.outputs.dir }}
+
+      - name: Keep the v2 build
+        if: steps.build.outcome == 'success'
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-v2
+          path: dist/
+          retention-days: 7
+
+  deploy:
+    needs: build
+    if: vars.PAGES_VIA_ACTIONS == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

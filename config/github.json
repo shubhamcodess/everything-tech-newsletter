@@ -1,0 +1,77 @@
+{
+  "notes": "What the GitHub page watches. 'watch' repos have their latest releases tracked (from each repo's public releases feed). 'topics' list new repos rising in that topic. 'curator' is shown as the curator's card. Edit freely; scripts/fetch_github.py reads this file. 'curator_exclude' lists repos never shown on the curator card (profile READMEs, the portfolio site, experiments); the rest are ranked by how finished they look: a live site or release, a description, topics, recent pushes.",
+  "curator": "shubhamcodess",
+  "curator_repos": 6,
+  "topics": [
+    "llm",
+    "ai-agents",
+    "mcp",
+    "claude-code",
+    "nextjs",
+    "react",
+    "rust",
+    "spring-boot",
+    "kubernetes",
+    "security",
+    "devops",
+    "python"
+  ],
+  "watch": {
+    "AI tooling": [
+      "anthropics/claude-code",
+      "openai/codex",
+      "openai/openai-agents-python",
+      "ollama/ollama",
+      "vllm-project/vllm",
+      "huggingface/transformers",
+      "langchain-ai/langchain",
+      "modelcontextprotocol/python-sdk",
+      "BerriAI/litellm"
+    ],
+    "Web": [
+      "vercel/next.js",
+      "facebook/react",
+      "sveltejs/svelte",
+      "vitejs/vite",
+      "withastro/astro",
+      "tailwindlabs/tailwindcss"
+    ],
+    "Backend & languages": [
+      "spring-projects/spring-boot",
+      "nodejs/node",
+      "denoland/deno",
+      "oven-sh/bun",
+      "rust-lang/rust",
+      "astral-sh/uv",
+      "fastapi/fastapi"
+    ],
+    "Infra & DevOps": [
+      "kubernetes/kubernetes",
+      "hashicorp/terraform",
+      "opentofu/opentofu",
+      "docker/compose",
+      "grafana/grafana",
+      "argoproj/argo-cd"
+    ],
+    "Security": [
+      "aquasecurity/trivy",
+      "projectdiscovery/nuclei",
+      "sigstore/cosign",
+      "gitleaks/gitleaks",
+      "falcosecurity/falco",
+      "zaproxy/zaproxy"
+    ],
+    "Developer tools": [
+      "microsoft/vscode",
+      "zed-industries/zed",
+      "neovim/neovim",
+      "cli/cli"
+    ]
+  },
+  "curator_exclude": [
+    "shubhamcodess",
+    "shubhamcodess.github.io",
+    "ShubhamDarkEvil",
+    "bhakti-status"
+  ]
+}

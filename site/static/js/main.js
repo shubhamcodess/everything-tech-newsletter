@@ -10,6 +10,7 @@ import { initReader } from "./reader.js";
 import { initPrint } from "./print.js";
 import { initArchive } from "./archive.js";
 import { initPreview } from "./preview.js";
+import { initCharts } from "./chart.js";
 
 initTheme();
 initAppBar();
@@ -21,3 +22,4 @@ initEdition();
 initLists();
 initArchive();
 initPreview();
+initCharts();

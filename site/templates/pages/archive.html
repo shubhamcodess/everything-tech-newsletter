@@ -29,9 +29,9 @@
     {% for m in others %}{% set i = issues[m.id] %}
     <a class="arc-card box" data-arc="{{ m.id }}" href="{{ url(i.url) }}" style="--c:var(--{{ m.color }})">
       <span class="arc-card-top"><b>{{ m.title }}</b>{% if i.preview %}<span class="badge-sample">preview</span>{% endif %}<span>{{ m.cadence_label }}</span></span>
-      <span class="arc-card-title">{% if m.id == "models" %}Week {{ i.key[-2:] }} · {{ i["items"] | length }} releases{% else %}{{ i["items"] | length }} trending repos{% endif %}</span>
+      <span class="arc-card-title">{% if m.id == "models" %}{{ i.fresh | length }} new models · {{ i.boards_count }} leaderboards{% else %}{{ i["items"] | length }} trending repos{% endif %}</span>
       <span class="arc-card-lead">{{ i.title }}</span>
-      <span class="arc-card-foot"><span>Published {{ i.published_on | shortdate }}</span><span>Next {{ i.next_on | shortdate }}</span></span>
+      <span class="arc-card-foot"><span>Updated {{ i.published_on | shortdate }}, {{ clock.time(i.published_at) }}</span><span>Next {{ i.next_on | shortdate }}</span></span>
     </a>
     {% endfor %}
   </div>
