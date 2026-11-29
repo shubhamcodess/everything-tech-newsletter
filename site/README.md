@@ -43,6 +43,8 @@ a change to `scripts/site_v2.py` itself needs a restart.
 Assets are served from `assets/<content hash>/`, so a changed file always gets a
 new address and long browser caching is safe.
 
-Models and Repos currently build from preview data in `site/preview/`
-(`python scripts/preview_fetch.py`). Set `enabled: false` for them in
-`config/modules.json` to leave them out of a build.
+Models and GitHub build from `data/models.json` and `data/github.json`, written by
+`scripts/fetch_models.py` and `scripts/fetch_github.py` (no LLM; the daily workflow
+`.github/workflows/site-v2.yml` runs both right before the build). What the GitHub
+page watches is in `config/github.json`. Set `enabled: false` for a section in
+`config/modules.json` to leave it out of a build.

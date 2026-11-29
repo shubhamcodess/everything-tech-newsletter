@@ -1,7 +1,7 @@
 name: Site v2 (daily build)
 
-# Builds the v2 site every morning and on every change to main. The Models data
-# needs no LLM, so it is fetched fresh here, right before the build; the News
+# Builds the v2 site every morning and on every change to main. Models and GitHub
+# data need no LLM, so they are fetched fresh here, right before the build; the News
 # editions keep coming from the daily Claude routine as before.
 #
 # Deploying: once hosting is chosen, set the repository variable ET_SITE_URL to the
@@ -35,11 +35,17 @@ jobs:
       - name: Install dependencies
         run: pip install -r scripts/requirements.txt
 
-      # A failed fetch keeps yesterday's committed data/models.json, so the page
+      # A failed fetch keeps yesterday's committed data/*.json, so the page
       # still builds; the page shows when its data was fetched.
       - name: Fetch models, benchmarks and prices
         continue-on-error: true
         run: python scripts/fetch_models.py
+
+      - name: Fetch GitHub trending, releases and advisories
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/fetch_github.py
 
       - name: Build
         run: python scripts/site_v2.py --url "$ET_SITE_URL"

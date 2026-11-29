@@ -1,0 +1,178 @@
+{% extends "base.html" %}
+{% import "macros/ui.html" as ui %}
+{% set mod = modules | selectattr("id", "equalto", "github") | first %}
+{% block title %}GitHub · {{ site.name }}{% endblock %}
+{% block description %}What's trending on GitHub: rising repos, new breakouts, releases from the projects that matter, and security advisories. Refreshed daily.{% endblock %}
+
+{% macro repo_name(r) %}<span class="owner">{{ r.owner }}/</span>{{ r.name }}{% endmacro %}
+
+{% block main %}
+<section class="page-head wrap">
+  <p class="page-kicker" style="--c:var(--{{ mod.color }})">GitHub</p>
+  <h1 class="np-name page-title">The GitHub desk</h1>
+  <p class="page-lede">What developers are starring today, the new repos breaking out, fresh releases from the projects everyone depends on, and the security advisories worth knowing about. Straight from GitHub, refreshed every day.</p>
+</section>
+<div class="wrap"><div class="folio models-folio">
+  <span class="folio-ed"><span class="fl">Updated </span><b>{{ issue.published_on | shortdate }}<span class="fl">, {{ clock.time(issue.published_at) }}</span></b></span>
+  <span class="folio-center"><span class="folio-date">{{ issue.trend.daily | length }} trending<span class="fl"> · {{ issue.releases | length }} releases</span></span></span>
+  <span class="folio-meta"><span class="fl">Next update </span><span class="fs">Next </span>{{ issue.next_on.day }} {{ issue.next_on.strftime("%b") }}</span>
+</div></div>
+
+<div class="wrap models gh">
+
+  {# ---------- trending ---------- #}
+  <section class="m-sec">
+    <div class="sec-head"><h2>Trending</h2><span class="line"></span><span class="note">stars gained on GitHub</span></div>
+    <div class="board-tabs" role="tablist" data-tabs>
+      {% for k, label in [("daily", "Today"), ("weekly", "This week"), ("monthly", "This month")] %}
+      <button class="pill" type="button" role="tab" data-tab="trend-{{ k }}" aria-pressed="{{ 'true' if loop.first else 'false' }}" aria-selected="{{ 'true' if loop.first else 'false' }}">{{ label }} <small>{{ issue.trend[k] | length }}</small></button>
+      {% endfor %}
+    </div>
+    {% for k in ["daily", "weekly", "monthly"] %}
+    <ol class="repo-grid" data-panel="trend-{{ k }}"{% if not loop.first %} hidden{% endif %}>
+      {% for r in issue.trend[k] %}
+      <li class="repo-card story box" style="--c:{{ r.color or 'var(--accent)' }}">
+        <div class="kicker"><span class="rank">No.{{ "%02d" % r.n }}</span>{% if r.language %}<span class="topic">{{ r.language }}</span>{% endif %}{% if r.n <= 3 %}<span class="stamp">Hot</span>{% endif %}</div>
+        <h3>{% call ui.ext(r.url) %}{{ repo_name(r) }}{% endcall %}</h3>
+        <p class="dek">{{ r.what or "No description." }}</p>
+        <div class="repo-gain"><span class="bar"><i style="width: {{ r.pct }}%"></i></span><b>+{{ r.gained | compact }}</b><span>{{ {"daily": "today", "weekly": "this week", "monthly": "this month"}[k] }}</span></div>
+        <div class="byline mono"><span>{{ ui.icon("star") }} {{ r.stars | compact }}</span><span>{{ r.forks | compact }} forks</span></div>
+      </li>
+      {% endfor %}
+    </ol>
+    {% endfor %}
+  </section>
+
+  {# ---------- breakouts + languages ---------- #}
+  <div class="gh-2">
+    {% if issue.breakouts %}
+    <section class="m-sec">
+      <div class="sec-head"><h2>Breakouts</h2><span class="line"></span><span class="note">new in the last 30 days · stars per day</span></div>
+      <ol class="breakouts box">
+        {% for r in issue.breakouts[:10] %}
+        <li>
+          <span class="bo-n">{{ loop.index }}</span>
+          <span class="bo-name">{% call ui.ext(r.url) %}{{ repo_name(r) }}{% endcall %}<small>{{ r.what }}</small></span>
+          <span class="bo-bar"><i style="width: {{ r.pct }}%"></i></span>
+          <span class="bo-num"><b>{{ r.per_day | compact }}</b>/day<small>{{ r.stars | compact }} ★ in {{ r.age }}d</small></span>
+        </li>
+        {% endfor %}
+      </ol>
+    </section>
+    {% endif %}
+    {% if issue.lang_mix %}
+    <section class="m-sec">
+      <div class="sec-head"><h2>Languages</h2><span class="line"></span><span class="note">of today's and this week's trending</span></div>
+      <div class="panel box"><div class="hbars">
+        {% for l, n, c in issue.lang_mix %}<div class="hbar" style="--c:var(--{{ c }})"><span>{{ l }}</span><span class="track"><i style="width: {{ '%.1f' % (100 * n / issue.lang_max) }}%"></i></span><b>{{ n }}</b></div>{% endfor %}
+      </div></div>
+    </section>
+    {% endif %}
+  </div>
+
+  {# ---------- releases ---------- #}
+  {% if issue.releases %}
+  <section class="m-sec">
+    <div class="sec-head"><h2>Release radar</h2><span class="line"></span><span class="note">latest release of {{ issue.releases | length }} watched projects</span></div>
+    <div class="filters list-filters" role="toolbar" aria-label="Filter releases">
+      <div class="group"><span class="label">Area</span>
+        <button class="pill" type="button" data-list-filter="cat" data-value="" aria-pressed="true">All</button>
+        {% for c in issue.release_cats %}<button class="pill" type="button" data-list-filter="cat" data-value="{{ c }}" aria-pressed="false">{{ c }}</button>{% endfor %}
+      </div>
+    </div>
+    <ol class="releases" data-list>
+      {% for r in issue.releases %}
+      <li class="rel box" data-cat="{{ r.category }}">
+        <div class="rel-top"><span class="rel-cat">{{ r.category }}</span><span class="rel-date">{{ r.date | shortdate }}</span></div>
+        <h3>{% call ui.ext(r.url) %}<span class="owner">{{ r.repo.split("/")[0] }}/</span>{{ r.repo.split("/")[1] }}{% endcall %}</h3>
+        <p class="rel-tag"><b>{{ r.tag }}</b>{% if r.pre %}<em>pre-release</em>{% endif %}</p>
+        {% if r.notes %}<p class="rel-notes">{{ r.notes }}</p>{% endif %}
+      </li>
+      {% endfor %}
+    </ol>
+  </section>
+  {% endif %}
+
+  {# ---------- topics ---------- #}
+  {% if issue.topics %}
+  <section class="m-sec">
+    <div class="sec-head"><h2>Rising by topic</h2><span class="line"></span><span class="note">new repos (60 days) with the most stars</span></div>
+    <div class="topic-grid">
+      {% for t in issue.topics %}
+      <section class="src-group box"><h3><span>#{{ t.topic }}</span><small>{{ t.repos | length }}</small></h3>
+        <ul class="topic-list">{% for r in t.repos %}<li>{% call ui.ext(r.url) %}{{ repo_name(r) }}{% endcall %}<span>{{ ui.icon("star") }} {{ r.stars | compact }}</span></li>{% endfor %}</ul>
+      </section>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  {# ---------- developers + advisories ---------- #}
+  <div class="gh-2">
+    {% if issue.developers %}
+    <section class="m-sec">
+      <div class="sec-head"><h2>Trending developers</h2><span class="line"></span><span class="note">today</span></div>
+      <ol class="devs">
+        {% for d in issue.developers %}
+        <li class="dev box">
+          {% if d.avatar %}<img src="{{ d.avatar }}" alt="" width="44" height="44" loading="lazy" referrerpolicy="no-referrer">{% endif %}
+          <span class="dev-body">{% call ui.ext(d.url) %}<b>{{ d.name }}</b>{% endcall %}<small>@{{ d.login }}</small>{% if d.repo %}<span class="dev-repo">{{ d.repo.split("/")[1] }}</span>{% endif %}</span>
+        </li>
+        {% endfor %}
+      </ol>
+    </section>
+    {% endif %}
+    {% if issue.advisories %}
+    <section class="m-sec">
+      <div class="sec-head"><h2>Security advisories</h2><span class="line"></span><span class="note">newest critical and high</span></div>
+      <ol class="advisories box">
+        {% for a in issue.advisories[:10] %}
+        <li class="adv-{{ a.severity }}">
+          <span class="adv-sev">{{ a.severity }}{% if a.score %}<b>{{ a.score }}</b>{% endif %}</span>
+          <span class="adv-body">{% call ui.ext(a.url) %}{{ a.summary }}{% endcall %}<small>{{ a.packages | join(" · ") }}{% if a.cve %} · {{ a.cve }}{% endif %} · {{ a.published | shortdate }}</small></span>
+        </li>
+        {% endfor %}
+      </ol>
+    </section>
+    {% endif %}
+  </div>
+
+  {# ---------- the curator ---------- #}
+  {% set c = issue.curator %}
+  {% if c and c.repos %}
+  <section class="m-sec">
+    <div class="sec-head"><h2>From the curator</h2><span class="line"></span><span class="note">public projects by {{ c.name }}</span></div>
+    <div class="curator-card box">
+      <div class="cc-head">
+        {% if c.avatar %}<img src="{{ c.avatar }}" alt="" width="64" height="64" loading="lazy" referrerpolicy="no-referrer">{% endif %}
+        <div><h3>{% call ui.ext(c.url) %}{{ c.name }}{% endcall %}</h3><p>@{{ c.login }}{% if c.bio %} · {{ c.bio }}{% endif %}</p>
+          <p class="cc-stats"><span><b>{{ c.public_repos }}</b> public repos</span><span><b>{{ c.followers }}</b> followers</span><span>on GitHub since <b>{{ c.since }}</b></span></p></div>
+      </div>
+      <div class="cc-repos">
+        {% for r in c.repos %}
+        <article class="cc-repo">
+          <div class="kicker">{% if r.language %}<span class="topic">{{ r.language }}</span>{% endif %}<span class="sig">pushed {{ r.pushed | shortdate }}</span></div>
+          <h4>{% call ui.ext(r.url) %}{{ r.name }}{% endcall %}</h4>
+          {% if r.what %}<p>{{ r.what }}</p>{% endif %}
+          <dl class="specs">
+            <div><dt>Stars</dt><dd>{{ r.stars }}</dd></div>
+            <div><dt>Contributors</dt><dd>{{ r.contributors }}</dd></div>
+            <div><dt>PRs merged</dt><dd>{{ r.prs_merged }}</dd></div>
+            <div><dt>Issues closed</dt><dd>{{ r.issues_closed }}<small> / {{ r.issues_closed + r.issues_open }}</small></dd></div>
+          </dl>
+          {% if r.spark %}<svg class="spark" viewBox="0 0 160 34" preserveAspectRatio="none" role="img" aria-label="{{ r.commits }} commits in the last 26 weeks"><path d="{{ r.spark }}"/></svg><p class="spark-note">{{ r.commits }} commits · last 26 weeks</p>{% endif %}
+        </article>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+  {% endif %}
+
+  <section class="m-sec">
+    <div class="sec-head"><h2>Sources</h2><span class="line"></span><span class="note">fetched {{ issue.published_on | shortdate }}</span></div>
+    <ul class="m-sources">
+      {% for s in issue.sources %}<li class="{{ 'ok' if s.ok else 'down' }}"><i></i>{% call ui.ext(s.url) %}{{ s.name | replace("_", " ") }}{% endcall %}{% if not s.ok %}<small>unavailable this run</small>{% endif %}</li>{% endfor %}
+    </ul>
+  </section>
+</div>
+{% endblock %}
