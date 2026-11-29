@@ -86,7 +86,8 @@
         <div class="rel-top"><span class="rel-cat">{{ r.category }}</span><span class="rel-date">{{ r.date | shortdate }}</span></div>
         <h3>{% call ui.ext(r.url) %}<span class="owner">{{ r.repo.split("/")[0] }}/</span>{{ r.repo.split("/")[1] }}{% endcall %}</h3>
         <p class="rel-tag"><b>{{ r.tag }}</b>{% if r.pre %}<em>pre-release</em>{% endif %}</p>
-        {% if r.notes %}<p class="rel-notes">{{ r.notes }}</p>{% endif %}
+        {% if r.highlights %}<ul class="rel-list">{% for h in r.highlights %}<li>{{ h }}</li>{% endfor %}</ul>{% endif %}
+        <p class="rel-more">{% call ui.ext(r.url) %}{% if r.changes > r.highlights | length %}{{ r.changes }} changes · {% endif %}release notes ↗{% endcall %}</p>
       </li>
       {% endfor %}
     </ol>
@@ -154,6 +155,8 @@
           <div class="kicker">{% if r.language %}<span class="topic">{{ r.language }}</span>{% endif %}<span class="sig">pushed {{ r.pushed | shortdate }}</span></div>
           <h4>{% call ui.ext(r.url) %}{{ r.name }}{% endcall %}</h4>
           {% if r.what %}<p>{{ r.what }}</p>{% endif %}
+          {% if r.topics %}<ul class="cc-topics">{% for t in r.topics %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
+          {% if r.homepage %}<p class="cc-home">{% call ui.ext(r.homepage) %}{{ "Releases" if "/releases" in r.homepage or "/tags/" in r.homepage else "Live site" }} ↗{% endcall %}</p>{% endif %}
           <dl class="specs">
             <div><dt>Stars</dt><dd>{{ r.stars }}</dd></div>
             <div><dt>Contributors</dt><dd>{{ r.contributors }}</dd></div>

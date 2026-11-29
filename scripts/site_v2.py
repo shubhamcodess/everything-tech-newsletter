@@ -380,6 +380,8 @@ def github_issue(module):
     releases = raw.get("releases") or []
     for r in releases:
         r.setdefault("pre", False)
+        r.setdefault("highlights", [])
+        r.setdefault("changes", 0)
     cats = []
     for r in releases:
         if r["category"] not in cats:
