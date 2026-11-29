@@ -1,8 +1,15 @@
 {
- "count": 67,
- "latest": "2026-11-28",
+ "count": 68,
+ "latest": "2026-11-29",
  "archive_days": 120,
  "editions": [
+  {
+   "date": "2026-11-29",
+   "edition": 68,
+   "stories": 23,
+   "must_read": 4,
+   "lead": "Five malicious GGUF models on Hugging Face drew 2,428 downloads, and one campaign hid a Windows trojan in two of them"
+  },
   {
    "date": "2026-11-28",
    "edition": 67,
