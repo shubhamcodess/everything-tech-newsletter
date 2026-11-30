@@ -41,7 +41,8 @@
     <footer class="r-foot">
       <p class="r-foot-word" aria-hidden="true">{{ site.name }}</p>
       <nav class="r-foot-links"><a href="{{ url() }}">Today's paper</a><a href="{{ url('archive') }}">Archive</a><a href="{{ url('about') }}">How it works</a><a href="{{ url('feed.xml') }}">RSS</a></nav>
-      <p class="r-foot-line">© {{ year }} {{ site.name }} · curated by {% call ui.ext(site.curator.site) %}{{ site.curator.name }}{% endcall %} · No ads · No trackers</p>
+      <p class="r-foot-line"><span>Curated by {% call ui.ext(site.curator.site) %}{{ site.curator.name }}{% endcall %}</span></p>
+      <p class="r-foot-line r-foot-small"><span>© {{ year }} {{ site.name }}</span><span>No ads · No trackers</span></p>
     </footer>
   </div>
 </dialog>
