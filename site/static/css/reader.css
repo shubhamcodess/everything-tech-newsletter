@@ -54,7 +54,8 @@ html.reading { overflow: hidden; }
 .r-foot-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 6px 18px; margin-top: 18px; font-family: var(--font-display); font-weight: 600; font-size: 15px; }
 .r-foot-links a { color: var(--ink); text-decoration: none; }
 .r-foot-links a:hover { color: var(--accent); }
-.r-foot-line { margin: 14px 0 0; font-family: var(--font-mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--faint); line-height: 1.7; }
+.r-foot-line { display: flex; justify-content: center; flex-wrap: wrap; gap: 4px 18px; margin: 16px 0 0; font-family: var(--font-mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.r-foot-small { margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--line); color: var(--faint); font-size: 10.5px; }
 .r-foot-line a { color: var(--ink-2); text-decoration: none; border-bottom: 1px dashed var(--line-strong); }
 @media (max-width: 720px) { .r-foot { margin: 48px -18px calc(-60px - env(safe-area-inset-bottom)); } }
 @media (max-width: 440px) { .r-bar .act { padding: 6px 8px; font-size: 11px; letter-spacing: .03em; } .r-pos { min-width: 52px; } }

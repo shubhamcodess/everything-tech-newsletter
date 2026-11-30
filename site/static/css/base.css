@@ -61,3 +61,7 @@ html::-webkit-scrollbar { display: none; }
 ::-webkit-scrollbar-track { background: transparent; }
 ::-webkit-scrollbar-thumb { background: color-mix(in srgb, var(--accent) 55%, var(--line)); border-radius: 4px; }
 ::-webkit-scrollbar-thumb:hover { background: var(--accent); }
+
+/* buttons keep their label and icon on one line, even on narrow phones */
+.act { white-space: nowrap; }
+.actions { flex-wrap: wrap; row-gap: 8px; }
