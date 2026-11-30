@@ -14,8 +14,12 @@ name: Site (build v2, deploy v1 or v2)
 # deployed instead, so the site never goes down because of v2.
 
 on:
+  # The routine's edition PR is merged by the auto-merge workflow's GITHUB_TOKEN, and
+  # events made with that token start no workflows, so the merge itself can't
+  # trigger this. These runs come after the routine's usual merge (~07:10 IST):
   schedule:
-    - cron: "35 0 * * *"      # 06:05 IST, after the routine's edition has landed
+    - cron: "40 2 * * *"      # 08:10 IST: today's edition, fresh Models and GitHub data
+    - cron: "40 5 * * *"      # 11:10 IST: catches a late routine run
   push:
     branches: [main]
   workflow_dispatch:
