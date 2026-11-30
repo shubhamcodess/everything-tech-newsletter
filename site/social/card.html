@@ -1,0 +1,66 @@
+<!doctype html>
+<!-- The social preview card (GitHub repo preview, og:image), 1280x640: the paper's
+     front page, centred masthead and a hint of the paper below. Render steps in
+     site/social/README.md. -->
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=JetBrains+Mono:wght@400;500;700&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=block" rel="stylesheet">
+<style>
+:root { --bg:#f2eee4; --surface:#faf7f0; --s2:#ece6da; --line:#d8cfbd; --strong:#1c1e26; --ink:#1a1c23; --ink2:#3a3d47; --muted:#62656f;
+  --cyan:#0e8f83; --pink:#c8237f; --lime:#4f7d00; --violet:#6645cf;
+  --display:"Bricolage Grotesque", sans-serif; --body:"Newsreader", serif; --mono:"JetBrains Mono", monospace; }
+* { box-sizing: border-box; margin: 0; }
+html, body { width: 1280px; height: 640px; overflow: hidden; background: var(--bg); color: var(--ink); font-family: var(--body); }
+body::before { content:""; position:absolute; inset:0; opacity:.05; z-index: 3; pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+
+.top { padding: 44px 0 0; text-align: center; }
+.does { font-family: var(--mono); font-size: 15px; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
+.does i { color: var(--pink); font-style: normal; margin: 0 14px; }
+.brand { display: inline-flex; align-items: center; gap: 22px; margin-top: 28px; }
+.chip { width: 82px; height: 82px; }
+.name { font-family: var(--display); font-weight: 800; font-size: 112px; line-height: .9; letter-spacing: -.045em; font-variation-settings: "opsz" 96; }
+.name span { color: var(--pink); font-weight: 400; }
+.tag { margin-top: 16px; font-size: 30px; font-style: italic; color: var(--ink2); }
+.tag b { color: var(--cyan); font-weight: 500; }
+.desks { display: flex; justify-content: center; gap: 16px; margin-top: 28px; }
+.desk { font-family: var(--mono); font-size: 17px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: 10px 16px; background: var(--surface); border: 1.5px solid var(--strong); border-radius: 3px; box-shadow: 4px 4px 0 var(--c); }
+.desk em { font-style: normal; font-weight: 400; color: var(--muted); margin-left: 8px; }
+
+/* a hint of the paper underneath, fading out */
+.paper { position: absolute; left: 72px; right: 72px; top: 386px; }
+.folio { height: 34px; border-top: 1.5px solid var(--strong); border-bottom: 1.5px solid var(--strong); display: flex; justify-content: space-between; align-items: center; padding: 0 4px; }
+.folio i { display: block; height: 8px; width: 120px; background: var(--s2); }
+.folio i:nth-child(2) { width: 220px; background: color-mix(in srgb, var(--ink) 70%, var(--bg)); }
+.cards { display: grid; grid-template-columns: 2.1fr 1fr; gap: 26px; margin-top: 22px; }
+.card { height: 160px; background: var(--surface); border: 1.5px solid var(--strong); border-radius: 3px; box-shadow: 6px 6px 0 var(--strong); padding: 18px 20px; }
+.k { display: flex; gap: 10px; align-items: center; }
+.k i { width: 10px; height: 10px; background: var(--pink); }
+.k b { width: 70px; height: 8px; background: color-mix(in srgb, var(--pink) 55%, var(--surface)); }
+.k s { width: 74px; height: 16px; border: 2px solid var(--pink); transform: rotate(-3deg); }
+.h { height: 16px; margin-top: 14px; background: color-mix(in srgb, var(--ink) 78%, var(--surface)); width: 78%; }
+.l { height: 8px; margin-top: 10px; background: var(--s2); }
+.fade { position: absolute; left: 0; right: 0; bottom: 0; height: 150px; background: linear-gradient(transparent, var(--bg) 92%); z-index: 2; }
+</style></head>
+<body>
+  <div class="top">
+    <p class="does">Read in full<i>✦</i>Rewritten in plain words<i>✦</i>Every morning</p>
+    <div class="brand">
+      <svg class="chip" viewBox="0 0 8 8" shape-rendering="crispEdges"><g fill="#c8237f"><rect x="2" y="0" width="1" height="2"/><rect x="5" y="0" width="1" height="2"/><rect x="2" y="6" width="1" height="2"/><rect x="5" y="6" width="1" height="2"/><rect x="0" y="2" width="2" height="1"/><rect x="0" y="5" width="2" height="1"/><rect x="6" y="2" width="2" height="1"/><rect x="6" y="5" width="2" height="1"/></g><rect x="2" y="2" width="4" height="4" fill="#0e8f83"/><rect x="3" y="3" width="2" height="2" fill="#4f7d00"/></svg>
+      <h1 class="name">EverythingTech<span>_</span></h1>
+    </div>
+    <p class="tag"><b>all at once.</b> the tech worth reading, over your morning coffee</p>
+    <div class="desks">
+      <span class="desk" style="--c:var(--pink)">News<em>daily</em></span>
+      <span class="desk" style="--c:var(--violet)">Models<em>daily</em></span>
+      <span class="desk" style="--c:var(--lime)">GitHub<em>daily</em></span>
+    </div>
+  </div>
+  <div class="paper">
+    <div class="folio"><i></i><i></i><i></i></div>
+    <div class="cards">
+      <div class="card"><div class="k"><i></i><b></b><s></s></div><div class="h"></div><div class="h" style="width:54%"></div><div class="l"></div></div>
+      <div class="card"><div class="h" style="width:48%;margin-top:4px"></div><div class="l"></div><div class="l"></div><div class="l" style="width:70%"></div></div>
+    </div>
+  </div>
+  <div class="fade"></div>
+</body></html>
