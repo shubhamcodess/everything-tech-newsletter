@@ -1,0 +1,66 @@
+name: Data refresh (Models + GitHub)
+
+# Every morning, like the news routine: fetch the Models and GitHub data (plain
+# scripts, no LLM), commit it on its own branch and open a PR. "Auto-merge routine
+# PRs" merges it once CI passes, and the merge to main triggers "Site", which
+# builds and deploys.
+#
+# Needs the BOT_TOKEN secret (a fine-grained personal access token for this repo
+# with Contents and Pull requests read/write). GitHub's built-in token can't do
+# this: PRs it opens start no CI, so they could never be checked or merged.
+
+on:
+  schedule:
+    - cron: "10 2 * * *"      # 07:40 IST, after the news routine
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Require BOT_TOKEN
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+        run: |
+          [ -n "$BOT_TOKEN" ] || { echo "::error::Add the BOT_TOKEN secret (see the comment at the top of this file)"; exit 1; }
+
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.BOT_TOKEN }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r scripts/requirements.txt
+
+      - name: Fetch models, benchmarks and prices
+        run: python scripts/fetch_models.py
+
+      - name: Fetch GitHub trending, releases and advisories
+        env:
+          GITHUB_TOKEN: ${{ secrets.BOT_TOKEN }}
+        run: python scripts/fetch_github.py
+
+      - name: Open a PR with the new data
+        env:
+          GH_TOKEN: ${{ secrets.BOT_TOKEN }}
+        run: |
+          if git diff --quiet -- data/models.json data/github.json; then
+            echo "No change in the data"; exit 0
+          fi
+          branch="claude/data-$(date -u +%Y-%m-%d)"
+          git config user.name "everythingtech-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add data/models.json data/github.json
+          git commit -m "data: $(date -u +%Y-%m-%d) models and github"
+          git push -f origin "$branch"
+          gh pr create --base main --head "$branch" \
+            --title "data: $(date -u +%Y-%m-%d) models and github" \
+            --body "Automated daily refresh of data/models.json and data/github.json." \
+          || echo "PR already open for $branch"

@@ -1,5 +1,8 @@
 name: Auto-merge routine PRs
 
+# Merges the daily PRs (the news routine's edition, and the Models + GitHub data
+# refresh, both on claude/ branches) once CI passes.
+#
 # The Claude Code routine opens its own PR when it can't push straight to
 # main (see CLAUDE.md step 10) -- it authenticates as the real GitHub
 # account through the routine's GitHub proxy, so it can create PRs even
@@ -28,7 +31,9 @@ jobs:
     steps:
       - name: Enable auto-merge
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # BOT_TOKEN, not the built-in token: a merge made with the built-in token
+          # starts no workflows, so "Site" would never build the new edition.
+          GH_TOKEN: ${{ secrets.BOT_TOKEN || secrets.GITHUB_TOKEN }}
         run: |
           gh pr merge "${{ github.event.pull_request.number }}" \
             --squash --auto --delete-branch \

@@ -14,7 +14,7 @@ What it collects (config/github.json says which projects and topics to watch):
                 contributors, merged PRs, closed issues and a year of weekly commits
 
 A part that fails is logged in `sources` and left out; the page shows the rest.
-Run daily, right before the site is built (see .github/workflows/site.yml).
+Run every morning by .github/workflows/data-refresh.yml, which opens a PR with the result.
 """
 import html
 import json

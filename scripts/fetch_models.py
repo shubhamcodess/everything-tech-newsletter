@@ -2,7 +2,7 @@
 
     python scripts/fetch_models.py            writes data/models.json
 
-Run daily (no LLM involved) right before the site is built; the Models page says
+Run every morning by .github/workflows/data-refresh.yml (no LLM); the Models page says
 when it was fetched and when the next run is due.
 
 No API keys, no LLM. Every number on the Models page comes from one of these, and the
