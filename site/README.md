@@ -18,22 +18,21 @@ python scripts/check_site.py --url https://your-domain/   # links, pages, feeds
 Upload `dist/` to any static host. `dist/_headers` carries cache and security
 headers for Cloudflare Pages or Netlify; `dist/404.html` is the not-found page.
 
-## Going live: switching between v1 and v2
+## How it runs every day
 
-`.github/workflows/site.yml` builds v2 every morning and on every push to main, and
-deploys whichever version is switched on. Repository variables (Settings → Secrets
-and variables → Actions → Variables):
+1. **~07:00 IST** the Claude routine opens a PR with the day's edition (`claude/…`).
+2. **07:40 IST** `data-refresh.yml` fetches Models and GitHub data and opens a PR (`claude/data-<date>`).
+3. `CI` checks each PR; `Auto-merge routine PRs` merges it once green.
+4. Each merge to main runs `site.yml`: build and deploy.
 
-| Variable | Value |
-|---|---|
-| `SITE_VERSION` | `v1` (default) or `v2` |
-| `PAGES_VIA_ACTIONS` | `true` once Settings → Pages → Source is set to "GitHub Actions" |
-| `ET_SITE_URL` | the public address (defaults to the GitHub Pages URL) |
+Which site goes live is the repository variable **`SITE_VERSION`**: `v2` (build v2;
+if it fails, v1 is deployed instead) or `v1` (`docs/` as it is). GitHub Pages must
+use "GitHub Actions" as its source.
 
-Until `PAGES_VIA_ACTIONS` is `true`, nothing changes: Pages keeps serving `main:/docs`
-(v1). If `SITE_VERSION` is `v2` but v2 fails to build or check, v1 is deployed
-instead. To go back to v1 at any time, set `SITE_VERSION` to `v1` and re-run the
-workflow.
+The chain needs the **`BOT_TOKEN`** secret: a fine-grained personal access token for
+this repository with Contents and Pull requests read/write. Merges and PRs made with
+GitHub's built-in token start no workflows, so without it nothing after step 2 runs
+on its own.
 
 ## Work on it
 
@@ -61,7 +60,6 @@ Assets are served from `assets/<content hash>/`, so a changed file always gets a
 new address and long browser caching is safe.
 
 Models and GitHub build from `data/models.json` and `data/github.json`, written by
-`scripts/fetch_models.py` and `scripts/fetch_github.py` (no LLM; the daily workflow
-`.github/workflows/site.yml` runs both right before the build). What the GitHub
+`scripts/fetch_models.py` and `scripts/fetch_github.py` (no LLM; `.github/workflows/data-refresh.yml` runs both each morning and opens a PR). What the GitHub
 page watches is in `config/github.json`. Set `enabled: false` for a section in
 `config/modules.json` to leave it out of a build.
