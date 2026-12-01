@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T13:17:03+00:00",
+ "fetched_at": "2026-12-01T19:09:46+00:00",
  "sources": [
   {
    "name": "models.dev",
@@ -34,81 +34,26 @@
  ],
  "releases": [
   {
+   "key": "unlimitedsvg",
+   "name": "Unlimited-SVG",
+   "lab": "baidu",
+   "released": "2026-11-25",
+   "open_weights": true,
+   "likes": 660,
+   "downloads": 206,
+   "source": "https://huggingface.co/baidu/Unlimited-SVG",
+   "pipeline": "image-text-to-text"
+  },
+  {
    "key": "mingimage0p2design",
    "name": "Ming-Image-0.2-Design",
    "lab": "inclusionAI",
    "released": "2026-11-25",
    "open_weights": true,
-   "likes": 244,
-   "downloads": 923,
+   "likes": 364,
+   "downloads": 1623,
    "source": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
    "pipeline": "text-to-image"
-  },
-  {
-   "key": "gpt6p2astrahealthcare",
-   "name": "GPT-6.2 Astra Healthcare",
-   "lab": "OpenAI",
-   "released": "2026-11-24",
-   "open_weights": false,
-   "context": 1050000,
-   "max_output": 128000,
-   "price_in": 8,
-   "price_out": 40,
-   "input": [
-    "text",
-    "image",
-    "pdf"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "GPT-6.2 Astra paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
-   "source": "https://models.dev/?search=gpt-6.2-astra-healthcare"
-  },
-  {
-   "key": "gpt6p2solhealthcare",
-   "name": "GPT-6.2 Sol Healthcare",
-   "lab": "OpenAI",
-   "released": "2026-11-24",
-   "open_weights": false,
-   "context": 1050000,
-   "max_output": 128000,
-   "price_in": 2,
-   "price_out": 10,
-   "input": [
-    "text",
-    "image",
-    "pdf"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "GPT-6.2 Sol paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
-   "source": "https://models.dev/?search=gpt-6.2-sol-healthcare"
-  },
-  {
-   "key": "gpt6astrahealthcare",
-   "name": "GPT-6 Astra Healthcare",
-   "lab": "OpenAI",
-   "released": "2026-11-24",
-   "open_weights": false,
-   "context": 1050000,
-   "max_output": 128000,
-   "price_in": 10,
-   "price_out": 50,
-   "input": [
-    "text",
-    "image",
-    "pdf"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "GPT-6 Astra paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
-   "source": "https://models.dev/?search=gpt-6-astra-healthcare"
   },
   {
    "key": "gpt6p1solhealthcare",
@@ -133,15 +78,92 @@
    "source": "https://models.dev/?search=gpt-6.1-sol-healthcare"
   },
   {
+   "key": "gpt6p2astrahealthcare",
+   "name": "GPT-6.2 Astra Healthcare",
+   "lab": "OpenAI",
+   "released": "2026-11-24",
+   "open_weights": false,
+   "context": 1050000,
+   "max_output": 128000,
+   "price_in": 8,
+   "price_out": 40,
+   "input": [
+    "text",
+    "image",
+    "pdf"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "GPT-6.2 Astra paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
+   "source": "https://models.dev/?search=gpt-6.2-astra-healthcare"
+  },
+  {
+   "key": "gpt6astrahealthcare",
+   "name": "GPT-6 Astra Healthcare",
+   "lab": "OpenAI",
+   "released": "2026-11-24",
+   "open_weights": false,
+   "context": 1050000,
+   "max_output": 128000,
+   "price_in": 10,
+   "price_out": 50,
+   "input": [
+    "text",
+    "image",
+    "pdf"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "GPT-6 Astra paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
+   "source": "https://models.dev/?search=gpt-6-astra-healthcare"
+  },
+  {
+   "key": "gpt6p2solhealthcare",
+   "name": "GPT-6.2 Sol Healthcare",
+   "lab": "OpenAI",
+   "released": "2026-11-24",
+   "open_weights": false,
+   "context": 1050000,
+   "max_output": 128000,
+   "price_in": 2,
+   "price_out": 10,
+   "input": [
+    "text",
+    "image",
+    "pdf"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "GPT-6.2 Sol paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
+   "source": "https://models.dev/?search=gpt-6.2-sol-healthcare"
+  },
+  {
    "key": "omnievie4b",
    "name": "OmniEVIE-4B",
    "lab": "tencent",
    "released": "2026-11-24",
    "open_weights": true,
-   "likes": 39,
-   "downloads": 975,
+   "likes": 113,
+   "downloads": 1609,
    "source": "https://huggingface.co/tencent/OmniEVIE-4B",
    "pipeline": "feature-extraction"
+  },
+  {
+   "key": "granitedoclingv22b",
+   "name": "granite-docling-v2-2b",
+   "lab": "ibm-granite",
+   "released": "2026-11-23",
+   "open_weights": true,
+   "likes": 225,
+   "downloads": 602,
+   "source": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+   "pipeline": "image-text-to-text"
   },
   {
    "key": "ernie5p5flash",
@@ -149,8 +171,8 @@
    "lab": "baidu",
    "released": "2026-11-23",
    "open_weights": true,
-   "likes": 434,
-   "downloads": 4711,
+   "likes": 513,
+   "downloads": 7295,
    "source": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
    "pipeline": "text-generation"
   },
@@ -160,8 +182,8 @@
    "lab": "inclusionAI",
    "released": "2026-11-23",
    "open_weights": true,
-   "likes": 335,
-   "downloads": 3077,
+   "likes": 396,
+   "downloads": 3864,
    "source": "https://huggingface.co/inclusionAI/Ling-3.2-air",
    "pipeline": null
   },
@@ -213,8 +235,8 @@
    "lab": "inclusionAI",
    "released": "2026-11-19",
    "open_weights": true,
-   "likes": 222,
-   "downloads": 5966,
+   "likes": 249,
+   "downloads": 6378,
    "source": "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL",
    "pipeline": "image-text-to-text"
   },
@@ -224,8 +246,8 @@
    "lab": "inclusionAI",
    "released": "2026-11-19",
    "open_weights": true,
-   "likes": 286,
-   "downloads": 2813,
+   "likes": 345,
+   "downloads": 3385,
    "source": "https://huggingface.co/inclusionAI/LingSante-3.1-flash",
    "pipeline": "text-generation"
   },
@@ -254,13 +276,24 @@
    "source": "https://models.dev/?search=gemini-4-neon"
   },
   {
+   "key": "mistralmultimodalembed1b",
+   "name": "Mistral-Multimodal-Embed-1B",
+   "lab": "mistralai",
+   "released": "2026-11-18",
+   "open_weights": true,
+   "likes": 191,
+   "downloads": 932,
+   "source": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+   "pipeline": "feature-extraction"
+  },
+  {
    "key": "aion1p0instruct2p3b",
    "name": "Aion-1.0-Instruct-2.3B",
    "lab": "microsoft",
    "released": "2026-11-18",
    "open_weights": true,
-   "likes": 409,
-   "downloads": 7944,
+   "likes": 412,
+   "downloads": 9333,
    "source": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B",
    "pipeline": "text-generation"
   },
@@ -270,8 +303,8 @@
    "lab": "tencent",
    "released": "2026-11-18",
    "open_weights": true,
-   "likes": 25,
-   "downloads": 2484,
+   "likes": 28,
+   "downloads": 3168,
    "source": "https://huggingface.co/tencent/WeMM-Ecom-35B-A3B",
    "pipeline": "image-text-to-text"
   },
@@ -281,8 +314,8 @@
    "lab": "thinkingmachines",
    "released": "2026-11-18",
    "open_weights": true,
-   "likes": 218,
-   "downloads": 6090,
+   "likes": 244,
+   "downloads": 7155,
    "source": "https://huggingface.co/thinkingmachines/TML-d24-varloop-research",
    "pipeline": "image-text-to-text"
   },
@@ -360,7 +393,7 @@
    "released": "2026-11-16",
    "open_weights": true,
    "likes": 26,
-   "downloads": 68647,
+   "downloads": 69132,
    "source": "https://huggingface.co/inclusionAI/invoker-render-1.0",
    "pipeline": "video-to-video"
   },
@@ -389,13 +422,24 @@
    "source": "https://models.dev/?search=gemini-4-hydrogen"
   },
   {
+   "key": "duo1p0distill",
+   "name": "Duo-1.0-distill",
+   "lab": "inclusionAI",
+   "released": "2026-11-12",
+   "open_weights": true,
+   "likes": 25,
+   "downloads": 9551,
+   "source": "https://huggingface.co/inclusionAI/Duo-1.0-distill",
+   "pipeline": "any-to-any"
+  },
+  {
    "key": "qwen3p54bqwen3p827bdraft",
    "name": "Qwen3.5-4B-Qwen3.8-27B-Draft",
    "lab": "nvidia",
    "released": "2026-11-11",
    "open_weights": true,
    "likes": 286,
-   "downloads": 2822,
+   "downloads": 3105,
    "source": "https://huggingface.co/nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft",
    "pipeline": "text-generation"
   },
@@ -406,7 +450,7 @@
    "released": "2026-11-11",
    "open_weights": true,
    "likes": 33,
-   "downloads": 3199,
+   "downloads": 3417,
    "source": "https://huggingface.co/nvidia/Kimi-K3.1-Pro-NVFP4",
    "pipeline": "image-text-to-text"
   },
@@ -418,8 +462,8 @@
    "open_weights": false,
    "context": 1048576,
    "max_output": 32768,
-   "price_in": 2,
-   "price_out": 10,
+   "price_in": 4,
+   "price_out": 20,
    "input": [
     "text",
     "image",
@@ -486,8 +530,8 @@
    "lab": "MiniMaxAI",
    "released": "2026-11-08",
    "open_weights": true,
-   "likes": 120,
-   "downloads": 6162,
+   "likes": 123,
+   "downloads": 6475,
    "source": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image-PE",
    "pipeline": "text-generation"
   },
@@ -498,7 +542,7 @@
    "released": "2026-11-05",
    "open_weights": true,
    "context": 1048576,
-   "max_output": 131072,
+   "max_output": 262144,
    "price_in": 0.3,
    "price_out": 1,
    "input": [
@@ -519,7 +563,7 @@
    "released": "2026-11-05",
    "open_weights": true,
    "context": 1048576,
-   "max_output": 131072,
+   "max_output": 262144,
    "price_in": 0.3,
    "price_out": 1,
    "input": [
@@ -534,24 +578,13 @@
    "source": "https://models.dev/?search=thinkingmachines/Inkling-2-Small:peft:262144"
   },
   {
-   "key": "metrictrail",
-   "name": "MetricTrail",
-   "lab": "nvidia",
-   "released": "2026-11-05",
-   "open_weights": true,
-   "likes": 27,
-   "downloads": 857,
-   "source": "https://huggingface.co/nvidia/MetricTrail",
-   "pipeline": null
-  },
-  {
    "key": "minimaxh3image",
    "name": "MiniMax-H3-Image",
    "lab": "MiniMaxAI",
    "released": "2026-11-03",
    "open_weights": true,
-   "likes": 2662,
-   "downloads": 1114256,
+   "likes": 2711,
+   "downloads": 1168714,
    "source": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image",
    "pipeline": "text-to-image"
   },
@@ -579,28 +612,6 @@
    "source": "https://models.dev/?search=glm-5.3-flashx-legal"
   },
   {
-   "key": "magevlcowork",
-   "name": "Mage-VL-Cowork",
-   "lab": "microsoft",
-   "released": "2026-10-30",
-   "open_weights": true,
-   "likes": 236,
-   "downloads": 6973,
-   "source": "https://huggingface.co/microsoft/Mage-VL-Cowork",
-   "pipeline": "image-text-to-text"
-  },
-  {
-   "key": "deepseekv4p1flash1017nvfp4",
-   "name": "DeepSeek-V4.1-Flash-1017-NVFP4",
-   "lab": "nvidia",
-   "released": "2026-10-30",
-   "open_weights": true,
-   "likes": 197,
-   "downloads": 83915,
-   "source": "https://huggingface.co/nvidia/DeepSeek-V4.1-Flash-1017-NVFP4",
-   "pipeline": "image-text-to-text"
-  },
-  {
    "key": "gpt6p1terra",
    "name": "GPT-6.1 Terra",
    "lab": "OpenAI",
@@ -623,27 +634,6 @@
    "source": "https://models.dev/?search=gpt-6.1-terra"
   },
   {
-   "key": "kimik3p1proprime",
-   "name": "Kimi K3.1 Pro Prime",
-   "lab": "Alibaba (Qwen)",
-   "released": "2026-10-23",
-   "open_weights": true,
-   "context": 1048576,
-   "max_output": 1048576,
-   "price_in": 4,
-   "price_out": 20,
-   "input": [
-    "text",
-    "image"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "Multimodal Kimi model with a 1M-token context window and always-on reasoning, for coding, 3D creation and financial research",
-   "source": "https://models.dev/?search=kimi-k3.1-pro-prime"
-  },
-  {
    "key": "kimik3p1pro",
    "name": "Kimi K3.1 Pro",
    "lab": "Alibaba (Qwen)",
@@ -663,6 +653,27 @@
    "reasoning": true,
    "description": "Multimodal Kimi model with a 1M-token context window and always-on reasoning, for coding, 3D creation and financial research",
    "source": "https://models.dev/?search=kimi-k3.1-pro"
+  },
+  {
+   "key": "kimik3p1proprime",
+   "name": "Kimi K3.1 Pro Prime",
+   "lab": "Alibaba (Qwen)",
+   "released": "2026-10-23",
+   "open_weights": true,
+   "context": 1048576,
+   "max_output": 1048576,
+   "price_in": 4,
+   "price_out": 20,
+   "input": [
+    "text",
+    "image"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "Multimodal Kimi model with a 1M-token context window and always-on reasoning, for coding, 3D creation and financial research",
+   "source": "https://models.dev/?search=kimi-k3.1-pro-prime"
   },
   {
    "key": "kimik3p1prohighspeed",
@@ -771,27 +782,6 @@
    "source": "https://models.dev/?search=deepseek-flash"
   },
   {
-   "key": "deepseekv4flashvision",
-   "name": "DeepSeek V4 Flash Vision Exp",
-   "lab": "DeepSeek",
-   "released": "2026-10-17",
-   "open_weights": true,
-   "context": 1048576,
-   "max_output": 393216,
-   "price_in": 0.15,
-   "price_out": 0.6,
-   "input": [
-    "text",
-    "image"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
-   "source": "https://models.dev/?search=deepseek-v4-flash-vision-exp"
-  },
-  {
    "key": "deepseekv4flash",
    "name": "DeepSeek V4 Flash",
    "lab": "DeepSeek",
@@ -811,6 +801,27 @@
    "reasoning": true,
    "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
    "source": "https://models.dev/?search=deepseek-v4-flash"
+  },
+  {
+   "key": "deepseekv4flashvision",
+   "name": "DeepSeek V4 Flash Vision Exp",
+   "lab": "DeepSeek",
+   "released": "2026-10-17",
+   "open_weights": true,
+   "context": 1048576,
+   "max_output": 393216,
+   "price_in": 0.15,
+   "price_out": 0.6,
+   "input": [
+    "text",
+    "image"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
+   "source": "https://models.dev/?search=deepseek-v4-flash-vision-exp"
   },
   {
    "key": "deepseekv4p1flash1017peft262144",
@@ -875,26 +886,6 @@
    "source": "https://models.dev/?search=nvidia/nemotron-3.5-super-vl-120b-a12b"
   },
   {
-   "key": "nvidianemotron3p5supervl120ba12bbf16",
-   "name": "Nemotron 3.5 Super VL 120B A12B",
-   "lab": "Thinking Machines",
-   "released": "2026-10-15",
-   "open_weights": true,
-   "context": 65536,
-   "max_output": 65536,
-   "price_in": 0.57,
-   "price_out": 1.44,
-   "input": [
-    "text"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "NVIDIA vision-language reasoning model for text, image, and video understanding and agentic tool use",
-   "source": "https://models.dev/?search=nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16"
-  },
-  {
    "key": "nvidianemotron3p5supervl120ba12bbf16peft262144",
    "name": "Nemotron 3.5 Super VL 120B A12B",
    "lab": "Thinking Machines",
@@ -915,6 +906,26 @@
    "source": "https://models.dev/?search=nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16:peft:262144"
   },
   {
+   "key": "nvidianemotron3p5supervl120ba12bbf16",
+   "name": "Nemotron 3.5 Super VL 120B A12B",
+   "lab": "Thinking Machines",
+   "released": "2026-10-15",
+   "open_weights": true,
+   "context": 65536,
+   "max_output": 65536,
+   "price_in": 0.57,
+   "price_out": 1.44,
+   "input": [
+    "text"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "NVIDIA vision-language reasoning model for text, image, and video understanding and agentic tool use",
+   "source": "https://models.dev/?search=nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16"
+  },
+  {
    "key": "gemini4argon",
    "name": "Gemini 4 Argon",
    "lab": "Google",
@@ -922,8 +933,8 @@
    "open_weights": false,
    "context": 1048576,
    "max_output": 32768,
-   "price_in": 2,
-   "price_out": 10,
+   "price_in": 4,
+   "price_out": 20,
    "input": [
     "text",
     "image",
@@ -1115,28 +1126,6 @@
    "source": "https://models.dev/?search=claude-sonnet-5-5"
   },
   {
-   "key": "gpt6sol",
-   "name": "GPT-6 Sol",
-   "lab": "OpenAI",
-   "released": "2026-09-22",
-   "open_weights": false,
-   "context": 1050000,
-   "max_output": 128000,
-   "price_in": 2,
-   "price_out": 10,
-   "input": [
-    "text",
-    "image",
-    "pdf"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "OpenAI model for complex coding and agentic workflows",
-   "source": "https://models.dev/?search=gpt-6-sol"
-  },
-  {
    "key": "gpt6luna",
    "name": "GPT-6 Luna",
    "lab": "OpenAI",
@@ -1159,6 +1148,28 @@
    "source": "https://models.dev/?search=gpt-6-luna"
   },
   {
+   "key": "gpt6sol",
+   "name": "GPT-6 Sol",
+   "lab": "OpenAI",
+   "released": "2026-09-22",
+   "open_weights": false,
+   "context": 1050000,
+   "max_output": 128000,
+   "price_in": 2,
+   "price_out": 10,
+   "input": [
+    "text",
+    "image",
+    "pdf"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "OpenAI model for complex coding and agentic workflows",
+   "source": "https://models.dev/?search=gpt-6-sol"
+  },
+  {
    "key": "claudeopus55",
    "name": "Claude Opus 5.5",
    "lab": "Anthropic",
@@ -1179,27 +1190,6 @@
    "reasoning": true,
    "description": "Claude model for long-running agentic coding and knowledge work",
    "source": "https://models.dev/?search=claude-opus-5-5"
-  },
-  {
-   "key": "macaronv1p1ventipro",
-   "name": "Macaron V1.1 Venti Pro",
-   "lab": "Alibaba (Qwen)",
-   "released": "2026-09-22",
-   "open_weights": true,
-   "context": 1048576,
-   "max_output": 131072,
-   "price_in": 2,
-   "price_out": 10,
-   "input": [
-    "text",
-    "image"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "GLM-5.3-based Mixture-of-LoRA model with specialists for chat, personal agents, coding, and generative UI",
-   "source": "https://models.dev/?search=mindlab/macaron-v1.1-venti-pro"
   },
   {
    "key": "macaronv1p1venti",
@@ -1243,6 +1233,27 @@
    "source": "https://models.dev/?search=mindlab/macaron-v1.1-coding-venti"
   },
   {
+   "key": "macaronv1p1ventipro",
+   "name": "Macaron V1.1 Venti Pro",
+   "lab": "Alibaba (Qwen)",
+   "released": "2026-09-22",
+   "open_weights": true,
+   "context": 1048576,
+   "max_output": 131072,
+   "price_in": 2,
+   "price_out": 10,
+   "input": [
+    "text",
+    "image"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "GLM-5.3-based Mixture-of-LoRA model with specialists for chat, personal agents, coding, and generative UI",
+   "source": "https://models.dev/?search=mindlab/macaron-v1.1-venti-pro"
+  },
+  {
    "key": "solarmini4",
    "name": "Solar Mini 4",
    "lab": "Upstage",
@@ -1261,29 +1272,6 @@
    "reasoning": true,
    "description": "Upstage's compact, cost-efficient model for agentic use",
    "source": "https://models.dev/?search=solar-mini4"
-  },
-  {
-   "key": "mimov2p6flash",
-   "name": "MiMo-V2.6-Flash",
-   "lab": "Xiaomi",
-   "released": "2026-09-22",
-   "open_weights": true,
-   "context": 1048576,
-   "max_output": 131072,
-   "price_in": 0.14,
-   "price_out": 0.28,
-   "input": [
-    "text",
-    "image",
-    "audio",
-    "video"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "MiMo Flash model for multimodal coding agents and long-context automation",
-   "source": "https://models.dev/?search=mimo-v2.6-flash"
   },
   {
    "key": "mimov2p6proultraspeed",
@@ -1307,6 +1295,29 @@
    "reasoning": true,
    "description": "MiMo pro model for strong multimodal reasoning and agent execution",
    "source": "https://models.dev/?search=mimo-v2.6-pro-ultraspeed"
+  },
+  {
+   "key": "mimov2p6flash",
+   "name": "MiMo-V2.6-Flash",
+   "lab": "Xiaomi",
+   "released": "2026-09-22",
+   "open_weights": true,
+   "context": 1048576,
+   "max_output": 131072,
+   "price_in": 0.14,
+   "price_out": 0.28,
+   "input": [
+    "text",
+    "image",
+    "audio",
+    "video"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "MiMo Flash model for multimodal coding agents and long-context automation",
+   "source": "https://models.dev/?search=mimo-v2.6-flash"
   },
   {
    "key": "mimov2p6pro",
@@ -1419,27 +1430,6 @@
    "reasoning": true,
    "description": "StepFun's next-generation flagship base model for coding and professional knowledge work, with native text, image, and video input and a 1M-token context window",
    "source": "https://models.dev/?search=stepfun-ai/step-5-preview"
-  },
-  {
-   "key": "deepseekv4p1flash",
-   "name": "DeepSeek V4.1 Flash",
-   "lab": "NVIDIA",
-   "released": "2026-09-10",
-   "open_weights": true,
-   "context": 1000000,
-   "max_output": 384000,
-   "price_in": 0,
-   "price_out": 0,
-   "input": [
-    "text",
-    "image"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "DeepSeek V4.1 Flash model for reasoning and agentic coding",
-   "source": "https://models.dev/?search=deepseek-ai/deepseek-v4.1-flash"
   },
   {
    "key": "deepseekv4p1flashpeft262144",
@@ -1791,7 +1781,7 @@
   {
    "key": "glm5p3",
    "name": "GLM-5.3",
-   "lab": "Z.ai",
+   "lab": "Alibaba (Qwen)",
    "released": "2026-08-14",
    "open_weights": true,
    "context": 1000000,
@@ -1806,7 +1796,27 @@
    ],
    "reasoning": true,
    "description": "Flagship GLM model for long-horizon coding, agents, and complex project delivery",
-   "source": "https://models.dev/?search=glm-5.3"
+   "source": "https://models.dev/?search=ZHIPU/GLM-5.3"
+  },
+  {
+   "key": "glm5p3peft262144",
+   "name": "GLM-5.3",
+   "lab": "Thinking Machines",
+   "released": "2026-08-14",
+   "open_weights": true,
+   "context": 262144,
+   "max_output": 262144,
+   "price_in": 3.78,
+   "price_out": 12.15,
+   "input": [
+    "text"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "Flagship GLM model for long-horizon coding, agents, and complex project delivery",
+   "source": "https://models.dev/?search=zai-org/GLM-5.3:peft:262144"
   },
   {
    "key": "qwen3p827b",
@@ -1847,26 +1857,6 @@
    "reasoning": true,
    "description": "Dense 27B vision-language model for coding, agent tasks, and image and video understanding",
    "source": "https://models.dev/?search=Qwen/Qwen3.8-27B:peft:262144"
-  },
-  {
-   "key": "glm5p3peft262144",
-   "name": "GLM-5.3",
-   "lab": "Thinking Machines",
-   "released": "2026-08-14",
-   "open_weights": true,
-   "context": 262144,
-   "max_output": 262144,
-   "price_in": 3.78,
-   "price_out": 12.15,
-   "input": [
-    "text"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "Flagship GLM model for long-horizon coding, agents, and complex project delivery",
-   "source": "https://models.dev/?search=zai-org/GLM-5.3:peft:262144"
   },
   {
    "key": "gemini3p7flash",
@@ -1995,25 +1985,26 @@
    "source": "https://models.dev/?search=nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16"
   },
   {
-   "key": "museglimmer30b",
-   "name": "Muse Glimmer 30B",
-   "lab": "NVIDIA",
-   "released": "2026-08-10",
-   "open_weights": true,
-   "context": 131072,
-   "max_output": 131072,
-   "price_in": 0,
-   "price_out": 0,
+   "key": "gptdaybreakblue",
+   "name": "Daybreak Blue",
+   "lab": "OpenAI",
+   "released": "2026-08-07",
+   "open_weights": false,
+   "context": 1050000,
+   "max_output": 128000,
+   "price_in": 5,
+   "price_out": 30,
    "input": [
     "text",
-    "image"
+    "image",
+    "pdf"
    ],
    "output": [
     "text"
    ],
    "reasoning": true,
-   "description": "Muse Glimmer is a 30-billion-parameter open-weight multimodal model from Meta Superintelligence Labs, distilled from Muse Spark for always-on local agents, tool use, coding, and image understanding.",
-   "source": "https://models.dev/?search=meta/muse-glimmer-30b"
+   "description": "Alias for flagship general-purpose models with safeguards for defensive cybersecurity work",
+   "source": "https://models.dev/?search=gpt-daybreak-blue-latest"
   },
   {
    "key": "gptdaybreakred",
@@ -2037,28 +2028,6 @@
    "source": "https://models.dev/?search=gpt-daybreak-red-latest"
   },
   {
-   "key": "gptdaybreakblue",
-   "name": "Daybreak Blue",
-   "lab": "OpenAI",
-   "released": "2026-08-07",
-   "open_weights": false,
-   "context": 1050000,
-   "max_output": 128000,
-   "price_in": 4,
-   "price_out": 20,
-   "input": [
-    "text",
-    "image",
-    "pdf"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "Alias for flagship general-purpose models with safeguards for defensive cybersecurity work",
-   "source": "https://models.dev/?search=gpt-daybreak-blue-latest"
-  },
-  {
    "key": "solarpro4",
    "name": "Solar Pro 4",
    "lab": "Upstage",
@@ -2077,30 +2046,6 @@
    "reasoning": true,
    "description": "Upstage's flagship model, specialized for agentic use",
    "source": "https://models.dev/?search=solar-pro4"
-  },
-  {
-   "key": "musespark1p2contributor",
-   "name": "Muse Spark 1.2 Contributor",
-   "lab": "Meta",
-   "released": "2026-08-05",
-   "open_weights": false,
-   "context": 1048576,
-   "max_output": 131072,
-   "price_in": 0.1,
-   "price_out": 0.2,
-   "input": [
-    "text",
-    "image",
-    "video",
-    "pdf",
-    "audio"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "Muse Spark 1.2 is a coding-focused update to Muse Spark 1.1 with improvements in code generation, complex debugging, codebase understanding, and end-to-end developer workflows.",
-   "source": "https://models.dev/?search=muse-spark-1.2-contributor"
   },
   {
    "key": "musespark1p2",
@@ -2125,6 +2070,30 @@
    "reasoning": true,
    "description": "Muse Spark 1.2 is a coding-focused update to Muse Spark 1.1 with improvements in code generation, complex debugging, codebase understanding, and end-to-end developer workflows.",
    "source": "https://models.dev/?search=muse-spark-1.2"
+  },
+  {
+   "key": "musespark1p2contributor",
+   "name": "Muse Spark 1.2 Contributor",
+   "lab": "Meta",
+   "released": "2026-08-05",
+   "open_weights": false,
+   "context": 1048576,
+   "max_output": 131072,
+   "price_in": 0.1,
+   "price_out": 0.2,
+   "input": [
+    "text",
+    "image",
+    "video",
+    "pdf",
+    "audio"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "Muse Spark 1.2 is a coding-focused update to Muse Spark 1.1 with improvements in code generation, complex debugging, codebase understanding, and end-to-end developer workflows.",
+   "source": "https://models.dev/?search=muse-spark-1.2-contributor"
   },
   {
    "key": "qwen3p8",
@@ -2801,16 +2770,16 @@
    "what": "Text to image",
    "unit": "Elo",
    "higher": true,
-   "updated": "2026-11-20",
+   "updated": "2026-11-29",
    "source": "https://lmarena.ai/leaderboard",
    "rows": [
     {
      "key": "gptimage2p5sunburst",
      "model": "GPT-Image-2.5 Sunburst",
      "org": "openai",
-     "score": 1429,
+     "score": 1430,
      "ci": 5,
-     "votes": 73040,
+     "votes": 83564,
      "open": false,
      "rank": 1
     },
@@ -2818,9 +2787,9 @@
      "key": "gptimage2p6sunburst",
      "model": "GPT-Image-2.6 Sunburst (Medium)",
      "org": "openai",
-     "score": 1412,
-     "ci": 9,
-     "votes": 7168,
+     "score": 1414,
+     "ci": 7,
+     "votes": 17768,
      "open": false,
      "rank": 2
     },
@@ -2828,21 +2797,11 @@
      "key": "gptimage2p5flare",
      "model": "GPT-Image-2.5 Flare",
      "org": "openai",
-     "score": 1400,
-     "ci": 5,
-     "votes": 72202,
+     "score": 1397,
+     "ci": 4,
+     "votes": 82475,
      "open": false,
      "rank": 3
-    },
-    {
-     "key": "maiimage2p7",
-     "model": "MAI-Image-2.7",
-     "org": "microsoft-ai",
-     "score": 1385,
-     "ci": 10,
-     "votes": 4485,
-     "open": false,
-     "rank": 4
     },
     {
      "key": "gptimage2",
@@ -2850,7 +2809,17 @@
      "org": "openai",
      "score": 1382,
      "ci": 4,
-     "votes": 112925,
+     "votes": 117586,
+     "open": false,
+     "rank": 4
+    },
+    {
+     "key": "maiimage2p7",
+     "model": "MAI-Image-2.7",
+     "org": "microsoft-ai",
+     "score": 1378,
+     "ci": 8,
+     "votes": 8358,
      "open": false,
      "rank": 5
     },
@@ -2858,9 +2827,9 @@
      "key": "gptimage2p6flare",
      "model": "GPT-Image-2.6 Flare (Medium)",
      "org": "openai",
-     "score": 1376,
-     "ci": 9,
-     "votes": 7042,
+     "score": 1377,
+     "ci": 7,
+     "votes": 17485,
      "open": false,
      "rank": 6
     },
@@ -2870,7 +2839,7 @@
      "org": "microsoft-ai",
      "score": 1329,
      "ci": 5,
-     "votes": 43475,
+     "votes": 43560,
      "open": false,
      "rank": 7
     },
@@ -2880,7 +2849,7 @@
      "org": "xai",
      "score": 1318,
      "ci": 7,
-     "votes": 9877,
+     "votes": 9912,
      "open": false,
      "rank": 8
     },
@@ -2890,7 +2859,7 @@
      "org": "google",
      "score": 1305,
      "ci": 5,
-     "votes": 45471,
+     "votes": 56387,
      "open": false,
      "rank": 9
     },
@@ -2900,19 +2869,29 @@
      "org": "reve",
      "score": 1302,
      "ci": 8,
-     "votes": 7896,
+     "votes": 7906,
      "open": false,
      "rank": 10
+    },
+    {
+     "key": "seedream5p5",
+     "model": "Seedream 5.5",
+     "org": "bytedance",
+     "score": 1296,
+     "ci": 8,
+     "votes": 9209,
+     "open": false,
+     "rank": 11
     },
     {
      "key": "grokimagineimage2p0",
      "model": "Grok Imagine Image 2.0 (20260801)",
      "org": "xai",
-     "score": 1288,
+     "score": 1289,
      "ci": 5,
-     "votes": 41806,
+     "votes": 48148,
      "open": false,
-     "rank": 11
+     "rank": 12
     },
     {
      "key": "reve2p0",
@@ -2920,9 +2899,9 @@
      "org": "reve",
      "score": 1268,
      "ci": 6,
-     "votes": 15283,
+     "votes": 15268,
      "open": false,
-     "rank": 12
+     "rank": 13
     },
     {
      "key": "museimage",
@@ -2930,27 +2909,17 @@
      "org": "meta",
      "score": 1265,
      "ci": 4,
-     "votes": 64207,
+     "votes": 68888,
      "open": false,
-     "rank": 13
+     "rank": 14
     },
     {
      "key": "gemini3p1flashimage",
      "model": "Gemini 3.1 Flash Image (nano-banana-2, Web Search)",
      "org": "google",
-     "score": 1256,
+     "score": 1257,
      "ci": 4,
-     "votes": 87077,
-     "open": false,
-     "rank": 14
-    },
-    {
-     "key": "qwenimage3p0pro",
-     "model": "Qwen-Image-3.0-Pro",
-     "org": "alibaba",
-     "score": 1254,
-     "ci": 7,
-     "votes": 10900,
+     "votes": 93411,
      "open": false,
      "rank": 15
     }
@@ -2962,7 +2931,7 @@
    "what": "Editing an image from instructions",
    "unit": "Elo",
    "higher": true,
-   "updated": "2026-11-17",
+   "updated": "2026-11-29",
    "source": "https://lmarena.ai/leaderboard",
    "rows": [
     {
@@ -2971,7 +2940,7 @@
      "org": "openai",
      "score": 1519,
      "ci": 4,
-     "votes": 140743,
+     "votes": 172922,
      "open": false,
      "rank": 1
     },
@@ -2981,7 +2950,7 @@
      "org": "openai",
      "score": 1484,
      "ci": 4,
-     "votes": 137820,
+     "votes": 170007,
      "open": false,
      "rank": 2
     },
@@ -2989,9 +2958,9 @@
      "key": "gptimage2p6sunburst",
      "model": "GPT-Image-2.6 Sunburst (Medium)",
      "org": "openai",
-     "score": 1481,
-     "ci": 7,
-     "votes": 16881,
+     "score": 1480,
+     "ci": 6,
+     "votes": 51545,
      "open": false,
      "rank": 3
     },
@@ -2999,9 +2968,9 @@
      "key": "maiimage2p7",
      "model": "MAI-Image-2.7",
      "org": "microsoft-ai",
-     "score": 1475,
-     "ci": 11,
-     "votes": 3007,
+     "score": 1472,
+     "ci": 7,
+     "votes": 18196,
      "open": false,
      "rank": 4
     },
@@ -3009,9 +2978,9 @@
      "key": "gptimage2",
      "model": "GPT-Image-2 (Medium)",
      "org": "openai",
-     "score": 1462,
+     "score": 1461,
      "ci": 3,
-     "votes": 371930,
+     "votes": 398324,
      "open": false,
      "rank": 5
     },
@@ -3019,9 +2988,9 @@
      "key": "gptimage2p6flare",
      "model": "GPT-Image-2.6 Flare (Medium)",
      "org": "openai",
-     "score": 1461,
-     "ci": 7,
-     "votes": 16830,
+     "score": 1458,
+     "ci": 5,
+     "votes": 51000,
      "open": false,
      "rank": 6
     },
@@ -3029,9 +2998,9 @@
      "key": "grokimagineimage2p0",
      "model": "Grok Imagine Image 2.0",
      "org": "xai",
-     "score": 1437,
+     "score": 1438,
      "ci": 6,
-     "votes": 33908,
+     "votes": 33806,
      "open": false,
      "rank": 7
     },
@@ -3041,19 +3010,9 @@
      "org": "microsoft-ai",
      "score": 1427,
      "ci": 5,
-     "votes": 82671,
+     "votes": 82523,
      "open": false,
      "rank": 8
-    },
-    {
-     "key": "gemininanobanana2p1",
-     "model": "Gemini Nano Banana 2.1",
-     "org": "google",
-     "score": 1427,
-     "ci": 6,
-     "votes": 12041,
-     "open": false,
-     "rank": 9
     },
     {
      "key": "grokimagineimage2p0",
@@ -3061,27 +3020,37 @@
      "org": "xai",
      "score": 1419,
      "ci": 4,
-     "votes": 144482,
+     "votes": 178851,
+     "open": false,
+     "rank": 9
+    },
+    {
+     "key": "gemininanobanana2p1",
+     "model": "Gemini Nano Banana 2.1",
+     "org": "google",
+     "score": 1417,
+     "ci": 4,
+     "votes": 215621,
      "open": false,
      "rank": 10
+    },
+    {
+     "key": "seedream5p5",
+     "model": "Seedream 5.5",
+     "org": "bytedance",
+     "score": 1415,
+     "ci": 6,
+     "votes": 25390,
+     "open": false,
+     "rank": 11
     },
     {
      "key": "krea3ultra",
      "model": "Krea 3 Ultra",
      "org": "krea",
-     "score": 1412,
+     "score": 1411,
      "ci": 12,
-     "votes": 2625,
-     "open": false,
-     "rank": 11
-    },
-    {
-     "key": "maiimage2p5",
-     "model": "MAI-Image-2.5",
-     "org": "microsoft-ai",
-     "score": 1400,
-     "ci": 4,
-     "votes": 183259,
+     "votes": 2620,
      "open": false,
      "rank": 12
     },
@@ -3090,10 +3059,20 @@
      "model": "Muse Image",
      "org": "meta",
      "score": 1400,
-     "ci": 4,
-     "votes": 211112,
+     "ci": 3,
+     "votes": 234116,
      "open": false,
      "rank": 13
+    },
+    {
+     "key": "maiimage2p5",
+     "model": "MAI-Image-2.5",
+     "org": "microsoft-ai",
+     "score": 1400,
+     "ci": 4,
+     "votes": 183267,
+     "open": false,
+     "rank": 14
     },
     {
      "key": "seedream5p0pro",
@@ -3101,17 +3080,7 @@
      "org": "bytedance",
      "score": 1392,
      "ci": 3,
-     "votes": 358335,
-     "open": false,
-     "rank": 14
-    },
-    {
-     "key": "grokimagineimage",
-     "model": "Grok Imagine Image (Quality, 20260519)",
-     "org": "xai",
-     "score": 1391,
-     "ci": 6,
-     "votes": 37096,
+     "votes": 391837,
      "open": false,
      "rank": 15
     }
@@ -3123,16 +3092,16 @@
    "what": "Text to video",
    "unit": "Elo",
    "higher": true,
-   "updated": "2026-11-09",
+   "updated": "2026-11-30",
    "source": "https://lmarena.ai/leaderboard",
    "rows": [
     {
      "key": "geminiomni1p2flash",
      "model": "Gemini Omni 1.2 Flash",
      "org": "google",
-     "score": 1540,
-     "ci": 16,
-     "votes": 1714,
+     "score": 1541,
+     "ci": 8,
+     "votes": 32626,
      "open": false,
      "rank": 1
     },
@@ -3140,9 +3109,9 @@
      "key": "geminiomni1p1flash",
      "model": "Gemini Omni 1.1 Flash",
      "org": "google",
-     "score": 1513,
+     "score": 1514,
      "ci": 15,
-     "votes": 1792,
+     "votes": 1786,
      "open": false,
      "rank": 2
     },
@@ -3150,19 +3119,19 @@
      "key": "geminiomniflash",
      "model": "gemini-omni-flash",
      "org": "google",
-     "score": 1509,
+     "score": 1511,
      "ci": 8,
-     "votes": 46707,
+     "votes": 57873,
      "open": false,
      "rank": 3
     },
     {
-     "key": "flux3video",
-     "model": "FLUX 3 Video",
-     "org": "bfl",
-     "score": 1491,
-     "ci": 17,
-     "votes": 1314,
+     "key": "kling4p0",
+     "model": "kling-4.0-20261103",
+     "org": "kling",
+     "score": 1505,
+     "ci": 16,
+     "votes": 1366,
      "open": false,
      "rank": 4
     },
@@ -3170,29 +3139,29 @@
      "key": "grokimaginevideo1p5",
      "model": "Grok Imagine Video 1.5",
      "org": "xai",
-     "score": 1488,
+     "score": 1487,
      "ci": 19,
-     "votes": 1249,
+     "votes": 1248,
      "open": false,
      "rank": 5
-    },
-    {
-     "key": "dreaminaseedance2p0",
-     "model": "Dreamina Seedance 2.0 (720p)",
-     "org": "bytedance",
-     "score": 1483,
-     "ci": 8,
-     "votes": 72137,
-     "open": false,
-     "rank": 6
     },
     {
      "key": "dreaminaseedance2p5",
      "model": "Dreamina Seedance 2.5 (720p)",
      "org": "bytedance",
-     "score": 1479,
-     "ci": 8,
-     "votes": 25421,
+     "score": 1487,
+     "ci": 7,
+     "votes": 35571,
+     "open": false,
+     "rank": 6
+    },
+    {
+     "key": "dreaminaseedance2p0",
+     "model": "Dreamina Seedance 2.0 (720p)",
+     "org": "bytedance",
+     "score": 1480,
+     "ci": 7,
+     "votes": 81098,
      "open": false,
      "rank": 7
     },
@@ -3202,27 +3171,27 @@
      "org": "alibaba",
      "score": 1476,
      "ci": 12,
-     "votes": 3060,
+     "votes": 3057,
      "open": false,
      "rank": 8
-    },
-    {
-     "key": "skyreelsv4",
-     "model": "SkyReels V4",
-     "org": "skyreel",
-     "score": 1459,
-     "ci": 18,
-     "votes": 1060,
-     "open": false,
-     "rank": 9
     },
     {
      "key": "musevideo",
      "model": "Muse Video",
      "org": "meta",
-     "score": 1457,
+     "score": 1458,
      "ci": 15,
-     "votes": 2225,
+     "votes": 2223,
+     "open": false,
+     "rank": 9
+    },
+    {
+     "key": "skyreelsv4",
+     "model": "SkyReels V4",
+     "org": "skyreel",
+     "score": 1458,
+     "ci": 18,
+     "votes": 1055,
      "open": false,
      "rank": 10
     },
@@ -3232,47 +3201,47 @@
      "org": "minimax",
      "score": 1456,
      "ci": 8,
-     "votes": 29257,
+     "votes": 39543,
      "open": true,
      "rank": 11
+    },
+    {
+     "key": "flux3video",
+     "model": "FLUX 3 Video",
+     "org": "bfl",
+     "score": 1456,
+     "ci": 8,
+     "votes": 40428,
+     "open": false,
+     "rank": 12
     },
     {
      "key": "happyhorse1p0",
      "model": "HappyHorse 1.0",
      "org": "aorizon",
-     "score": 1429,
+     "score": 1428,
      "ci": 12,
-     "votes": 22896,
+     "votes": 22893,
      "open": false,
-     "rank": 12
+     "rank": 13
     },
     {
      "key": "sora2pro",
      "model": "Sora 2 Pro",
      "org": "openai",
-     "score": 1367,
+     "score": 1368,
      "ci": 7,
-     "votes": 55965,
-     "open": false,
-     "rank": 13
-    },
-    {
-     "key": "veo3p1",
-     "model": "Veo 3.1 (Audio)",
-     "org": "google",
-     "score": 1363,
-     "ci": 14,
-     "votes": 13790,
+     "votes": 55887,
      "open": false,
      "rank": 14
     },
     {
      "key": "veo3p1",
-     "model": "Veo 3.1 (Audio, 1080p)",
+     "model": "Veo 3.1 (Audio)",
      "org": "google",
-     "score": 1363,
-     "ci": 10,
-     "votes": 25636,
+     "score": 1364,
+     "ci": 14,
+     "votes": 13779,
      "open": false,
      "rank": 15
     }
@@ -3333,13 +3302,22 @@
      "rank": 5
     },
     {
+     "key": "gpt6p2sol",
+     "model": "gpt-6.2-sol_max",
+     "org": "OpenAI",
+     "score": 96.2,
+     "released": "2026-11-17",
+     "agent": "",
+     "rank": 6
+    },
+    {
      "key": "claudefable52fallback",
      "model": "claude-fable-5-2-fallback_max",
      "org": "Anthropic",
      "score": 96.0,
      "released": "2026-11-09",
      "agent": "",
-     "rank": 6
+     "rank": 7
     },
     {
      "key": "gpt6astra",
@@ -3348,7 +3326,7 @@
      "score": 95.8,
      "released": "2026-09-03",
      "agent": "",
-     "rank": 7
+     "rank": 8
     },
     {
      "key": "claudesonnet55",
@@ -3357,7 +3335,7 @@
      "score": 95.6,
      "released": "2026-09-28",
      "agent": "",
-     "rank": 8
+     "rank": 9
     },
     {
      "key": "gpt6p1sol",
@@ -3366,7 +3344,7 @@
      "score": 95.4,
      "released": "2026-09-29",
      "agent": "",
-     "rank": 9
+     "rank": 10
     },
     {
      "key": "gemini3p8flash",
@@ -3375,7 +3353,7 @@
      "score": 95.4,
      "released": "2026-09-02",
      "agent": "",
-     "rank": 10
+     "rank": 11
     },
     {
      "key": "gemini3p7flash",
@@ -3384,7 +3362,7 @@
      "score": 94.8,
      "released": "2026-08-13",
      "agent": "",
-     "rank": 11
+     "rank": 12
     },
     {
      "key": "gpt5p4pro",
@@ -3393,7 +3371,7 @@
      "score": 94.6,
      "released": "2026-03-05",
      "agent": "",
-     "rank": 12
+     "rank": 13
     },
     {
      "key": "gemini3p1pro",
@@ -3402,7 +3380,7 @@
      "score": 94.4,
      "released": "2026-02-19",
      "agent": "",
-     "rank": 13
+     "rank": 14
     },
     {
      "key": "gpt6p1terra",
@@ -3410,15 +3388,6 @@
      "org": "OpenAI",
      "score": 94.3,
      "released": "2026-10-26",
-     "agent": "",
-     "rank": 14
-    },
-    {
-     "key": "gpt6sol",
-     "model": "gpt-6-sol_max",
-     "org": "OpenAI",
-     "score": 94.3,
-     "released": "2026-09-22",
      "agent": "",
      "rank": 15
     }
@@ -4317,10 +4286,45 @@
   }
  },
  "market_prices": {
+  "ergo1p0": {
+   "in": 1.0,
+   "out": 3.0,
+   "id": "amazon/ergo-1.0"
+  },
+  "geminihydrogen": {
+   "in": 1.5,
+   "out": 7.5,
+   "id": "~google/gemini-hydrogen-latest"
+  },
+  "geminicarbon": {
+   "in": 4.0,
+   "out": 20.0,
+   "id": "~google/gemini-carbon-latest"
+  },
+  "geminineon": {
+   "in": 3.0,
+   "out": 15.0,
+   "id": "~google/gemini-neon-latest"
+  },
+  "kimipro": {
+   "in": 0.24,
+   "out": 8.152,
+   "id": "~moonshotai/kimi-pro-latest"
+  },
+  "step5": {
+   "in": 1.0,
+   "out": 2.7,
+   "id": "stepfun/step-5"
+  },
   "lingsante3p1airvl": {
    "in": 0.06,
    "out": 0.18,
    "id": "inclusionai/lingsante-3.1-air-vl"
+  },
+  "ling3p2air": {
+   "in": 0.5,
+   "out": 1.0,
+   "id": "inclusionai/ling-3.2-air"
   },
   "solarmini45": {
    "in": 0.01,
@@ -4378,8 +4382,8 @@
    "id": "openai/gpt-6.2-sol"
   },
   "hy4flash": {
-   "in": 0.035,
-   "out": 0.14,
+   "in": 0.07,
+   "out": 0.281,
    "id": "tencent/hy4-flash"
   },
   "qwen4": {
@@ -4403,14 +4407,9 @@
    "id": "baidu/ernie-light-dt-1.0-intl"
   },
   "gemini4carbon": {
-   "in": 2.0,
-   "out": 10.0,
+   "in": 4.0,
+   "out": 20.0,
    "id": "google/gemini-4-carbon"
-  },
-  "nexn2p6": {
-   "in": 0.12,
-   "out": 0.4,
-   "id": "nex-agi/nex-n2.6"
   },
   "inkling2small": {
    "in": 0.15,
@@ -4488,13 +4487,13 @@
    "id": "moonshotai/kimi-k3.1-pro"
   },
   "minimaxm3p1flash": {
-   "in": 0.15,
-   "out": 0.6,
+   "in": 0.075,
+   "out": 0.3,
    "id": "minimax/minimax-m3.1-flash"
   },
   "deepseekv4p1flash1017": {
-   "in": 0.15,
-   "out": 0.6,
+   "in": 0.02,
+   "out": 0.2,
    "id": "deepseek/deepseek-v4.1-flash-1017"
   },
   "glimpse": {
@@ -4503,7 +4502,7 @@
    "id": "elorian/glimpse"
   },
   "beam1p0501ba23b": {
-   "in": 0.3,
+   "in": 0.25,
    "out": 1.0,
    "id": "reflection/beam-1.0-501b-a23b"
   },
@@ -4512,16 +4511,6 @@
    "out": 0.13,
    "id": "prism-ml/ternary-bonsai-2-9b"
   },
-  "moondream3": {
-   "in": 0.3,
-   "out": 2.5,
-   "id": "moondream/moondream3-preview"
-  },
-  "moondream3p19ba2b": {
-   "in": 0.3,
-   "out": 2.5,
-   "id": "moondream/moondream3.1-9b-a2b"
-  },
   "musesparkopen": {
    "in": 1.25,
    "out": 4.25,
@@ -4529,7 +4518,7 @@
   },
   "nemotron3p5supervl": {
    "in": 0.15,
-   "out": 0.45,
+   "out": 0.47,
    "id": "nvidia/nemotron-3.5-super-vl"
   },
   "pareto": {
@@ -4543,8 +4532,8 @@
    "id": "liquid/lfm-2.5-24b-a2b"
   },
   "gemini4argon": {
-   "in": 2.0,
-   "out": 10.0,
+   "in": 4.0,
+   "out": 20.0,
    "id": "google/gemini-4-argon"
   },
   "summarize": {
@@ -4561,11 +4550,6 @@
    "in": 4.0,
    "out": 20.0,
    "id": "meta/muse-wonder"
-  },
-  "step5": {
-   "in": 1.0,
-   "out": 2.7,
-   "id": "stepfun/step-5-preview"
   },
   "claudehaiku5p5": {
    "in": 0.1,
@@ -4704,12 +4688,12 @@
   },
   "deepseekpro": {
    "in": 0.1,
-   "out": 5.0,
+   "out": 4.4,
    "id": "~deepseek/deepseek-pro-latest"
   },
   "deepseekflash": {
-   "in": 0.036,
-   "out": 0.5,
+   "in": 0.02,
+   "out": 0.2,
    "id": "~deepseek/deepseek-flash-latest"
   },
   "schematronv2turbo": {
@@ -4762,16 +4746,6 @@
    "out": 0.567,
    "id": "deepseek/deepseek-v4.1-flash"
   },
-  "nexn2p5mini": {
-   "in": 0.025,
-   "out": 0.1,
-   "id": "nex-agi/nex-n2.5-mini"
-  },
-  "nexn2p5pro": {
-   "in": 0.075,
-   "out": 0.25,
-   "id": "nex-agi/nex-n2.5-pro"
-  },
   "gpt6astra": {
    "in": 10.0,
    "out": 50.0,
@@ -4823,8 +4797,8 @@
    "id": "qwen/qwen3.8-flash"
   },
   "glm5p3flash": {
-   "in": 0.15,
-   "out": 0.5,
+   "in": 0.036,
+   "out": 0.081,
    "id": "z-ai/glm-5.3-flash"
   },
   "musespark1p2contributor": {
@@ -4849,7 +4823,7 @@
   },
   "glm": {
    "in": 0.07,
-   "out": 1.4,
+   "out": 1.32,
    "id": "~z-ai/glm-latest"
   },
   "hymt27b": {
@@ -4883,8 +4857,8 @@
    "id": "qwen/qwen3.8-2.4t-a95b"
   },
   "deepseekv4pro0813": {
-   "in": 0.1,
-   "out": 5.0,
+   "in": 0.111,
+   "out": 4.3,
    "id": "deepseek/deepseek-v4-pro-0813"
   },
   "grok4p6": {
@@ -4893,7 +4867,7 @@
    "id": "x-ai/grok-4.6"
   },
   "nemotron3p5lightning": {
-   "in": 0.05,
+   "in": 0.07,
    "out": 0.2,
    "id": "nvidia/nemotron-3.5-lightning"
   },
@@ -4911,11 +4885,6 @@
    "in": 0.3,
    "out": 1.2,
    "id": "meta/muse-glimmer-30b"
-  },
-  "ling3p0tiny": {
-   "in": 0.015,
-   "out": 0.045,
-   "id": "inclusionai/ling-3.0-tiny"
   },
   "musespark1p2": {
    "in": 1.25,
@@ -4998,13 +4967,13 @@
    "id": "openai/gpt-5.6-terra"
   },
   "gpt5p6solpro": {
-   "in": 4.0,
-   "out": 20.0,
+   "in": 5.0,
+   "out": 30.0,
    "id": "openai/gpt-5.6-sol-pro"
   },
   "gpt5p6sol": {
-   "in": 4.0,
-   "out": 20.0,
+   "in": 5.0,
+   "out": 30.0,
    "id": "openai/gpt-5.6-sol"
   },
   "grok4p5": {
@@ -5028,8 +4997,8 @@
    "id": "aion-labs/aion-3.0"
   },
   "hy3": {
-   "in": 0.132,
-   "out": 0.528,
+   "in": 0.083,
+   "out": 0.33,
    "id": "tencent/hy3"
   },
   "claudesonnet5": {
@@ -5059,12 +5028,12 @@
   },
   "glm5p2": {
    "in": 0.007,
-   "out": 6.8,
+   "out": 5.8,
    "id": "z-ai/glm-5.2"
   },
   "kimik2p7code": {
-   "in": 0.6,
-   "out": 3.0,
+   "in": 0.63,
+   "out": 3.5,
    "id": "moonshotai/kimi-k2.7-code"
   },
   "claudefable": {
@@ -5076,11 +5045,6 @@
    "in": 10.0,
    "out": 50.0,
    "id": "anthropic/claude-fable-5"
-  },
-  "nemotron3p5contentsafety": {
-   "in": 0.2,
-   "out": 0.2,
-   "id": "nvidia/nemotron-3.5-content-safety"
   },
   "nemotron3ultra550ba55b": {
    "in": 0.5,
@@ -5153,8 +5117,8 @@
    "id": "~openai/gpt-mini-latest"
   },
   "geminipro": {
-   "in": 2.0,
-   "out": 10.0,
+   "in": 4.0,
+   "out": 20.0,
    "id": "~google/gemini-pro-latest"
   },
   "kimi": {
@@ -5203,8 +5167,8 @@
    "id": "openai/gpt-5.5"
   },
   "deepseekv4pro": {
-   "in": 0.89,
-   "out": 1.507,
+   "in": 0.847,
+   "out": 1.537,
    "id": "deepseek/deepseek-v4-pro"
   },
   "gpt5p4image2": {
@@ -5233,8 +5197,8 @@
    "id": "z-ai/glm-5.1"
   },
   "gemma426ba4bit": {
-   "in": 0.068,
-   "out": 0.225,
+   "in": 0.076,
+   "out": 0.255,
    "id": "google/gemma-4-26b-a4b-it"
   },
   "gemma431bit": {
@@ -5303,8 +5267,8 @@
    "id": "bytedance-seed/seed-2.0-lite"
   },
   "qwen3p59b": {
-   "in": 0.085,
-   "out": 0.125,
+   "in": 0.083,
+   "out": 0.122,
    "id": "qwen/qwen3.5-9b"
   },
   "gpt5p4pro": {
@@ -5428,8 +5392,8 @@
    "id": "openai/gpt-5.2-codex"
   },
   "glm4p7": {
-   "in": 0.6,
-   "out": 2.2,
+   "in": 0.4,
+   "out": 1.75,
    "id": "z-ai/glm-4.7"
   },
   "gemini3flash": {
@@ -5533,14 +5497,9 @@
    "id": "mistralai/voxtral-small-24b-2507"
   },
   "gptosssafeguard20b": {
-   "in": 0.075,
-   "out": 0.3,
+   "in": 0.17,
+   "out": 0.36,
    "id": "openai/gpt-oss-safeguard-20b"
-  },
-  "gpt5imagemini": {
-   "in": 2.5,
-   "out": 2.0,
-   "id": "openai/gpt-5-image-mini"
   },
   "claudehaiku4p5": {
    "in": 1.0,
@@ -5653,8 +5612,8 @@
    "id": "openai/gpt-oss-120b"
   },
   "gptoss20b": {
-   "in": 0.075,
-   "out": 0.3,
+   "in": 0.17,
+   "out": 0.36,
    "id": "openai/gpt-oss-20b"
   },
   "claudeopus4p1": {
@@ -5732,20 +5691,15 @@
    "out": 0.2,
    "id": "mistralai/mistral-small-3.2-24b-instruct"
   },
-  "gemini2p5flash": {
-   "in": 0.3,
-   "out": 2.5,
-   "id": "google/gemini-2.5-flash"
-  },
-  "gemini2p5pro": {
-   "in": 1.25,
-   "out": 10.0,
-   "id": "google/gemini-2.5-pro"
-  },
   "o3pro": {
    "in": 20.0,
    "out": 80.0,
    "id": "openai/o3-pro"
+  },
+  "gemini2p5pro": {
+   "in": 1.25,
+   "out": 10.0,
+   "id": "google/gemini-2.5-pro-preview"
   },
   "deepseekr10528": {
    "in": 0.5,
@@ -5813,8 +5767,8 @@
    "id": "mistralai/mistral-small-3.1-24b-instruct"
   },
   "gemma34bit": {
-   "in": 0.04,
-   "out": 0.05,
+   "in": 0.05,
+   "out": 0.1,
    "id": "google/gemma-3-4b-it"
   },
   "gemma312bit": {
@@ -5834,7 +5788,7 @@
   },
   "gemma327bit": {
    "in": 0.08,
-   "out": 0.16,
+   "out": 0.45,
    "id": "google/gemma-3-27b-it"
   },
   "skyfall36bv2": {
@@ -5966,11 +5920,6 @@
    "in": 2.5,
    "out": 10.0,
    "id": "cohere/command-r-plus-08-2024"
-  },
-  "l3p1euryale70b": {
-   "in": 0.85,
-   "out": 0.85,
-   "id": "sao10k/l3.1-euryale-70b"
   },
   "l3lunaris8b": {
    "in": 0.04,
