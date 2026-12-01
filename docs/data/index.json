@@ -1,8 +1,15 @@
 {
- "count": 69,
- "latest": "2026-11-30",
+ "count": 70,
+ "latest": "2026-12-01",
  "archive_days": 120,
  "editions": [
+  {
+   "date": "2026-12-01",
+   "edition": 70,
+   "stories": 21,
+   "must_read": 5,
+   "lead": "Anthropic's quantum attack on module lattices is far too costly to threaten NIST standards today"
+  },
   {
    "date": "2026-11-30",
    "edition": 69,
