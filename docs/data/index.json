@@ -1,8 +1,15 @@
 {
- "count": 70,
- "latest": "2026-12-01",
+ "count": 71,
+ "latest": "2026-12-02",
  "archive_days": 120,
  "editions": [
+  {
+   "date": "2026-12-02",
+   "edition": 71,
+   "stories": 14,
+   "must_read": 4,
+   "lead": "Amazon open-sources Ergo, a fast agent model it says beats every open-weights rival it tested"
+  },
   {
    "date": "2026-12-01",
    "edition": 70,
