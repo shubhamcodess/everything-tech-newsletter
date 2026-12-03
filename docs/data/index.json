@@ -1,8 +1,15 @@
 {
- "count": 71,
- "latest": "2026-12-02",
+ "count": 72,
+ "latest": "2026-12-03",
  "archive_days": 120,
  "editions": [
+  {
+   "date": "2026-12-03",
+   "edition": 72,
+   "stories": 27,
+   "must_read": 5,
+   "lead": "NSA tells national security system operators to move to post-quantum cryptography now"
+  },
   {
    "date": "2026-12-02",
    "edition": 71,
