@@ -1,8 +1,15 @@
 {
- "count": 72,
- "latest": "2026-12-03",
+ "count": 73,
+ "latest": "2026-12-04",
  "archive_days": 120,
  "editions": [
+  {
+   "date": "2026-12-04",
+   "edition": 73,
+   "stories": 29,
+   "must_read": 4,
+   "lead": "Eight major tech companies, including Apple and OpenAI, back a faster switch to NIST post-quantum standards"
+  },
   {
    "date": "2026-12-03",
    "edition": 72,
