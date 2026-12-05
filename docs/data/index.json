@@ -1,8 +1,15 @@
 {
- "count": 73,
- "latest": "2026-12-04",
+ "count": 74,
+ "latest": "2026-12-05",
  "archive_days": 120,
  "editions": [
+  {
+   "date": "2026-12-05",
+   "edition": 74,
+   "stories": 15,
+   "must_read": 4,
+   "lead": "NSA's elliptic-curve warning may be a rediscovered 2015 attack that AI can now reproduce"
+  },
   {
    "date": "2026-12-04",
    "edition": 73,
