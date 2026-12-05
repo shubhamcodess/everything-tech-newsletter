@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T03:07:10+00:00",
+ "fetched_at": "2026-12-05T10:38:11+00:00",
  "sources": [
   {
    "name": "models.dev",
@@ -34,6 +34,39 @@
  ],
  "releases": [
   {
+   "key": "qwen435ba3b",
+   "name": "Qwen4 35B-A3B",
+   "lab": "Alibaba (Qwen)",
+   "released": "2026-12-04",
+   "open_weights": true,
+   "context": 1000000,
+   "max_output": 262144,
+   "price_in": 0.06,
+   "price_out": 0.36,
+   "input": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
+   "source": "https://models.dev/?search=qwen4-35b-a3b"
+  },
+  {
+   "key": "sicogui4b",
+   "name": "Sico-GUI-4B",
+   "lab": "microsoft",
+   "released": "2026-12-04",
+   "open_weights": true,
+   "likes": 27,
+   "downloads": 50,
+   "source": "https://huggingface.co/microsoft/Sico-GUI-4B",
+   "pipeline": "image-text-to-text"
+  },
+  {
    "key": "minimaxm4",
    "name": "MiniMax-M4",
    "lab": "MiniMax",
@@ -55,14 +88,14 @@
    "source": "https://models.dev/?search=MiniMax-M4"
   },
   {
-   "key": "qwen435ba3b",
-   "name": "Qwen4-35B-A3B",
-   "lab": "Qwen",
-   "released": "2026-12-03",
+   "key": "molmo38b",
+   "name": "Molmo3-8B",
+   "lab": "allenai",
+   "released": "2026-12-02",
    "open_weights": true,
-   "likes": 624,
-   "downloads": 12,
-   "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "likes": 41,
+   "downloads": 1290,
+   "source": "https://huggingface.co/allenai/Molmo3-8B",
    "pipeline": "image-text-to-text"
   },
   {
@@ -71,8 +104,8 @@
    "lab": "google",
    "released": "2026-12-01",
    "open_weights": true,
-   "likes": 126,
-   "downloads": 1,
+   "likes": 300,
+   "downloads": 2280,
    "source": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
    "pipeline": "image-text-to-text"
   },
@@ -82,8 +115,8 @@
    "lab": "google",
    "released": "2026-12-01",
    "open_weights": true,
-   "likes": 82,
-   "downloads": 10,
+   "likes": 194,
+   "downloads": 1886,
    "source": "https://huggingface.co/google/medgemma-2-E4B-it",
    "pipeline": "any-to-any"
   },
@@ -93,8 +126,8 @@
    "lab": "inclusionAI",
    "released": "2026-12-01",
    "open_weights": true,
-   "likes": 40,
-   "downloads": 1197,
+   "likes": 83,
+   "downloads": 1590,
    "source": "https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree",
    "pipeline": "text-generation"
   },
@@ -104,8 +137,8 @@
    "lab": "allenai",
    "released": "2026-11-30",
    "open_weights": true,
-   "likes": 41,
-   "downloads": 1455,
+   "likes": 81,
+   "downloads": 2437,
    "source": "https://huggingface.co/allenai/DR-Tulu2-4B",
    "pipeline": "text-generation"
   },
@@ -115,8 +148,8 @@
    "lab": "baidu",
    "released": "2026-11-25",
    "open_weights": true,
-   "likes": 1610,
-   "downloads": 20060,
+   "likes": 1853,
+   "downloads": 23118,
    "source": "https://huggingface.co/baidu/Unlimited-SVG",
    "pipeline": "image-text-to-text"
   },
@@ -126,8 +159,8 @@
    "lab": "inclusionAI",
    "released": "2026-11-25",
    "open_weights": true,
-   "likes": 121,
-   "downloads": 217,
+   "likes": 171,
+   "downloads": 561,
    "source": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer",
    "pipeline": "image-text-to-image"
   },
@@ -137,32 +170,10 @@
    "lab": "inclusionAI",
    "released": "2026-11-25",
    "open_weights": true,
-   "likes": 374,
-   "downloads": 2443,
+   "likes": 417,
+   "downloads": 2937,
    "source": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
    "pipeline": "text-to-image"
-  },
-  {
-   "key": "gpt6p2astrahealthcare",
-   "name": "GPT-6.2 Astra Healthcare",
-   "lab": "OpenAI",
-   "released": "2026-11-24",
-   "open_weights": false,
-   "context": 1050000,
-   "max_output": 128000,
-   "price_in": 8,
-   "price_out": 40,
-   "input": [
-    "text",
-    "image",
-    "pdf"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "GPT-6.2 Astra paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
-   "source": "https://models.dev/?search=gpt-6.2-astra-healthcare"
   },
   {
    "key": "gpt6p1solhealthcare",
@@ -209,6 +220,28 @@
    "source": "https://models.dev/?search=gpt-6-astra-healthcare"
   },
   {
+   "key": "gpt6p2astrahealthcare",
+   "name": "GPT-6.2 Astra Healthcare",
+   "lab": "OpenAI",
+   "released": "2026-11-24",
+   "open_weights": false,
+   "context": 1050000,
+   "max_output": 128000,
+   "price_in": 8,
+   "price_out": 40,
+   "input": [
+    "text",
+    "image",
+    "pdf"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "GPT-6.2 Astra paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
+   "source": "https://models.dev/?search=gpt-6.2-astra-healthcare"
+  },
+  {
    "key": "gpt6p2solhealthcare",
    "name": "GPT-6.2 Sol Healthcare",
    "lab": "OpenAI",
@@ -236,8 +269,8 @@
    "lab": "allenai",
    "released": "2026-11-24",
    "open_weights": true,
-   "likes": 27,
-   "downloads": 212,
+   "likes": 74,
+   "downloads": 1356,
    "source": "https://huggingface.co/allenai/Molmo3-4B",
    "pipeline": "image-text-to-text"
   },
@@ -247,8 +280,8 @@
    "lab": "tencent",
    "released": "2026-11-24",
    "open_weights": true,
-   "likes": 116,
-   "downloads": 1956,
+   "likes": 122,
+   "downloads": 2168,
    "source": "https://huggingface.co/tencent/OmniEVIE-4B",
    "pipeline": "feature-extraction"
   },
@@ -302,8 +335,8 @@
    "lab": "ibm-granite",
    "released": "2026-11-23",
    "open_weights": true,
-   "likes": 425,
-   "downloads": 6054,
+   "likes": 517,
+   "downloads": 9540,
    "source": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
    "pipeline": "image-text-to-text"
   },
@@ -313,8 +346,8 @@
    "lab": "baidu",
    "released": "2026-11-23",
    "open_weights": true,
-   "likes": 425,
-   "downloads": 10418,
+   "likes": 430,
+   "downloads": 12485,
    "source": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
    "pipeline": "text-generation"
   },
@@ -324,31 +357,10 @@
    "lab": "inclusionAI",
    "released": "2026-11-23",
    "open_weights": true,
-   "likes": 285,
-   "downloads": 4721,
+   "likes": 289,
+   "downloads": 5198,
    "source": "https://huggingface.co/inclusionAI/Ling-3.2-air",
    "pipeline": null
-  },
-  {
-   "key": "inkling2minipeft262144",
-   "name": "Inkling 2 Mini",
-   "lab": "Thinking Machines",
-   "released": "2026-11-20",
-   "open_weights": true,
-   "context": 1048576,
-   "max_output": 65536,
-   "price_in": 0.15,
-   "price_out": 0.5,
-   "input": [
-    "text",
-    "image"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "Looped MoE reasoning model (26.4B total, 3.4B active) for agentic coding, vision, and knowledge work",
-   "source": "https://models.dev/?search=thinkingmachines/Inkling-2-Mini:peft:262144"
   },
   {
    "key": "inkling2mini",
@@ -372,13 +384,34 @@
    "source": "https://models.dev/?search=thinkingmachines/Inkling-2-Mini"
   },
   {
+   "key": "inkling2minipeft262144",
+   "name": "Inkling 2 Mini",
+   "lab": "Thinking Machines",
+   "released": "2026-11-20",
+   "open_weights": true,
+   "context": 1048576,
+   "max_output": 65536,
+   "price_in": 0.15,
+   "price_out": 0.5,
+   "input": [
+    "text",
+    "image"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "Looped MoE reasoning model (26.4B total, 3.4B active) for agentic coding, vision, and knowledge work",
+   "source": "https://models.dev/?search=thinkingmachines/Inkling-2-Mini:peft:262144"
+  },
+  {
    "key": "lingsante3p1airvl",
    "name": "LingSante-3.1-air-VL",
    "lab": "inclusionAI",
    "released": "2026-11-19",
    "open_weights": true,
-   "likes": 123,
-   "downloads": 6736,
+   "likes": 127,
+   "downloads": 7019,
    "source": "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL",
    "pipeline": "image-text-to-text"
   },
@@ -388,8 +421,8 @@
    "lab": "inclusionAI",
    "released": "2026-11-19",
    "open_weights": true,
-   "likes": 198,
-   "downloads": 3924,
+   "likes": 203,
+   "downloads": 4504,
    "source": "https://huggingface.co/inclusionAI/LingSante-3.1-flash",
    "pipeline": "text-generation"
   },
@@ -423,8 +456,8 @@
    "lab": "mistralai",
    "released": "2026-11-18",
    "open_weights": true,
-   "likes": 353,
-   "downloads": 5017,
+   "likes": 509,
+   "downloads": 6338,
    "source": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
    "pipeline": "feature-extraction"
   },
@@ -434,8 +467,8 @@
    "lab": "microsoft",
    "released": "2026-11-18",
    "open_weights": true,
-   "likes": 168,
-   "downloads": 9952,
+   "likes": 171,
+   "downloads": 10590,
    "source": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B",
    "pipeline": "text-generation"
   },
@@ -445,8 +478,8 @@
    "lab": "thinkingmachines",
    "released": "2026-11-18",
    "open_weights": true,
-   "likes": 117,
-   "downloads": 9839,
+   "likes": 120,
+   "downloads": 10523,
    "source": "https://huggingface.co/thinkingmachines/TML-d24-varloop-research",
    "pipeline": "image-text-to-text"
   },
@@ -524,7 +557,7 @@
    "released": "2026-11-16",
    "open_weights": true,
    "likes": 27,
-   "downloads": 105762,
+   "downloads": 106425,
    "source": "https://huggingface.co/inclusionAI/invoker-render-1.0",
    "pipeline": "video-to-video"
   },
@@ -558,8 +591,8 @@
    "lab": "nvidia",
    "released": "2026-11-11",
    "open_weights": true,
-   "likes": 97,
-   "downloads": 3566,
+   "likes": 98,
+   "downloads": 3788,
    "source": "https://huggingface.co/nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft",
    "pipeline": "text-generation"
   },
@@ -569,8 +602,8 @@
    "lab": "nvidia",
    "released": "2026-11-11",
    "open_weights": true,
-   "likes": 34,
-   "downloads": 3619,
+   "likes": 36,
+   "downloads": 3707,
    "source": "https://huggingface.co/nvidia/Kimi-K3.1-Pro-NVFP4",
    "pipeline": "image-text-to-text"
   },
@@ -650,8 +683,8 @@
    "lab": "MiniMaxAI",
    "released": "2026-11-08",
    "open_weights": true,
-   "likes": 98,
-   "downloads": 6906,
+   "likes": 99,
+   "downloads": 7243,
    "source": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image-PE",
    "pipeline": "text-generation"
   },
@@ -743,27 +776,6 @@
    "source": "https://models.dev/?search=gpt-6.1-terra"
   },
   {
-   "key": "kimik3p1pro",
-   "name": "Kimi K3.1 Pro",
-   "lab": "Alibaba (Qwen)",
-   "released": "2026-10-23",
-   "open_weights": true,
-   "context": 1048576,
-   "max_output": 1048576,
-   "price_in": 2,
-   "price_out": 10,
-   "input": [
-    "text",
-    "image"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "Multimodal Kimi model with a 1M-token context window and always-on reasoning, for coding, 3D creation and financial research",
-   "source": "https://models.dev/?search=kimi-k3.1-pro"
-  },
-  {
    "key": "kimik3p1proprime",
    "name": "Kimi K3.1 Pro Prime",
    "lab": "Alibaba (Qwen)",
@@ -783,6 +795,27 @@
    "reasoning": true,
    "description": "Multimodal Kimi model with a 1M-token context window and always-on reasoning, for coding, 3D creation and financial research",
    "source": "https://models.dev/?search=kimi-k3.1-pro-prime"
+  },
+  {
+   "key": "kimik3p1pro",
+   "name": "Kimi K3.1 Pro",
+   "lab": "Alibaba (Qwen)",
+   "released": "2026-10-23",
+   "open_weights": true,
+   "context": 1048576,
+   "max_output": 1048576,
+   "price_in": 2,
+   "price_out": 10,
+   "input": [
+    "text",
+    "image"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "Multimodal Kimi model with a 1M-token context window and always-on reasoning, for coding, 3D creation and financial research",
+   "source": "https://models.dev/?search=kimi-k3.1-pro"
   },
   {
    "key": "kimik3p1prohighspeed",
@@ -890,27 +923,6 @@
    "source": "https://models.dev/?search=deepseek-v4-1-flash-1017"
   },
   {
-   "key": "deepseekv4flashvision",
-   "name": "DeepSeek V4 Flash Vision Exp",
-   "lab": "DeepSeek",
-   "released": "2026-10-17",
-   "open_weights": true,
-   "context": 1048576,
-   "max_output": 393216,
-   "price_in": 0.15,
-   "price_out": 0.6,
-   "input": [
-    "text",
-    "image"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
-   "source": "https://models.dev/?search=deepseek-v4-flash-vision-exp"
-  },
-  {
    "key": "deepseekflash",
    "name": "DeepSeek V4.1 Flash 1017",
    "lab": "DeepSeek",
@@ -930,6 +942,27 @@
    "reasoning": true,
    "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
    "source": "https://models.dev/?search=deepseek-flash"
+  },
+  {
+   "key": "deepseekv4flashvision",
+   "name": "DeepSeek V4 Flash Vision Exp",
+   "lab": "DeepSeek",
+   "released": "2026-10-17",
+   "open_weights": true,
+   "context": 1048576,
+   "max_output": 393216,
+   "price_in": 0.15,
+   "price_out": 0.6,
+   "input": [
+    "text",
+    "image"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
+   "source": "https://models.dev/?search=deepseek-v4-flash-vision-exp"
   },
   {
    "key": "deepseekv4flash",
@@ -1125,28 +1158,6 @@
    "source": "https://models.dev/?search=claude-haiku-5-5"
   },
   {
-   "key": "mistrallarge4",
-   "name": "Mistral Large 4",
-   "lab": "Mistral",
-   "released": "2026-10-05",
-   "open_weights": true,
-   "context": 1048576,
-   "max_output": 262144,
-   "price_in": 0.7,
-   "price_out": 2.1,
-   "input": [
-    "text",
-    "image",
-    "pdf"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "Mistral's 1T-parameter multimodal MoE for reasoning, coding, and agentic work",
-   "source": "https://models.dev/?search=mistral-large-4"
-  },
-  {
    "key": "mistrallarge",
    "name": "Mistral Large (latest)",
    "lab": "Mistral",
@@ -1167,6 +1178,28 @@
    "reasoning": true,
    "description": "Mistral's 1T-parameter multimodal MoE for reasoning, coding, and agentic work",
    "source": "https://models.dev/?search=mistral-large-latest"
+  },
+  {
+   "key": "mistrallarge4",
+   "name": "Mistral Large 4",
+   "lab": "Mistral",
+   "released": "2026-10-05",
+   "open_weights": true,
+   "context": 1048576,
+   "max_output": 262144,
+   "price_in": 0.7,
+   "price_out": 2.1,
+   "input": [
+    "text",
+    "image",
+    "pdf"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "Mistral's 1T-parameter multimodal MoE for reasoning, coding, and agentic work",
+   "source": "https://models.dev/?search=mistral-large-4"
   },
   {
    "key": "mistrallarge41ta52b",
@@ -1255,28 +1288,6 @@
    "source": "https://models.dev/?search=claude-sonnet-5-5"
   },
   {
-   "key": "gpt6sol",
-   "name": "GPT-6 Sol",
-   "lab": "OpenAI",
-   "released": "2026-09-22",
-   "open_weights": false,
-   "context": 1050000,
-   "max_output": 128000,
-   "price_in": 2,
-   "price_out": 10,
-   "input": [
-    "text",
-    "image",
-    "pdf"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "OpenAI model for complex coding and agentic workflows",
-   "source": "https://models.dev/?search=gpt-6-sol"
-  },
-  {
    "key": "gpt6luna",
    "name": "GPT-6 Luna",
    "lab": "OpenAI",
@@ -1297,6 +1308,28 @@
    "reasoning": true,
    "description": "OpenAI's most efficient model for focused, high-volume tasks",
    "source": "https://models.dev/?search=gpt-6-luna"
+  },
+  {
+   "key": "gpt6sol",
+   "name": "GPT-6 Sol",
+   "lab": "OpenAI",
+   "released": "2026-09-22",
+   "open_weights": false,
+   "context": 1050000,
+   "max_output": 128000,
+   "price_in": 2,
+   "price_out": 10,
+   "input": [
+    "text",
+    "image",
+    "pdf"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "OpenAI model for complex coding and agentic workflows",
+   "source": "https://models.dev/?search=gpt-6-sol"
   },
   {
    "key": "claudeopus55",
@@ -1342,6 +1375,26 @@
    "source": "https://models.dev/?search=mindlab/macaron-v1.1-coding-venti"
   },
   {
+   "key": "macaronv1p1venti",
+   "name": "Macaron V1.1 Venti",
+   "lab": "Alibaba (Qwen)",
+   "released": "2026-09-22",
+   "open_weights": true,
+   "context": 1048576,
+   "max_output": 131072,
+   "price_in": 1.19,
+   "price_out": 3.74,
+   "input": [
+    "text"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "GLM-5.3-based Mixture-of-LoRA model with specialists for chat, personal agents, coding, and generative UI",
+   "source": "https://models.dev/?search=mindlab/macaron-v1.1-venti"
+  },
+  {
    "key": "macaronv1p1ventipro",
    "name": "Macaron V1.1 Venti Pro",
    "lab": "Alibaba (Qwen)",
@@ -1361,26 +1414,6 @@
    "reasoning": true,
    "description": "GLM-5.3-based Mixture-of-LoRA model with specialists for chat, personal agents, coding, and generative UI",
    "source": "https://models.dev/?search=mindlab/macaron-v1.1-venti-pro"
-  },
-  {
-   "key": "macaronv1p1venti",
-   "name": "Macaron V1.1 Venti",
-   "lab": "Alibaba (Qwen)",
-   "released": "2026-09-22",
-   "open_weights": true,
-   "context": 1048576,
-   "max_output": 131072,
-   "price_in": 1.19,
-   "price_out": 3.74,
-   "input": [
-    "text"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "GLM-5.3-based Mixture-of-LoRA model with specialists for chat, personal agents, coding, and generative UI",
-   "source": "https://models.dev/?search=mindlab/macaron-v1.1-venti"
   },
   {
    "key": "solarmini4",
@@ -1403,15 +1436,15 @@
    "source": "https://models.dev/?search=solar-mini4"
   },
   {
-   "key": "mimov2p6flash",
-   "name": "MiMo-V2.6-Flash",
+   "key": "mimov2p6pro",
+   "name": "MiMo-V2.6-Pro",
    "lab": "Xiaomi",
    "released": "2026-09-22",
    "open_weights": true,
    "context": 1048576,
    "max_output": 131072,
-   "price_in": 0.14,
-   "price_out": 0.28,
+   "price_in": 0.435,
+   "price_out": 0.87,
    "input": [
     "text",
     "image",
@@ -1422,8 +1455,8 @@
     "text"
    ],
    "reasoning": true,
-   "description": "MiMo Flash model for multimodal coding agents and long-context automation",
-   "source": "https://models.dev/?search=mimo-v2.6-flash"
+   "description": "MiMo Pro model for multimodal coding agents and long-context automation",
+   "source": "https://models.dev/?search=mimo-v2.6-pro"
   },
   {
    "key": "mimov2p6proultraspeed",
@@ -1449,15 +1482,15 @@
    "source": "https://models.dev/?search=mimo-v2.6-pro-ultraspeed"
   },
   {
-   "key": "mimov2p6pro",
-   "name": "MiMo-V2.6-Pro",
+   "key": "mimov2p6flash",
+   "name": "MiMo-V2.6-Flash",
    "lab": "Xiaomi",
    "released": "2026-09-22",
    "open_weights": true,
    "context": 1048576,
    "max_output": 131072,
-   "price_in": 0.435,
-   "price_out": 0.87,
+   "price_in": 0.14,
+   "price_out": 0.28,
    "input": [
     "text",
     "image",
@@ -1468,8 +1501,8 @@
     "text"
    ],
    "reasoning": true,
-   "description": "MiMo Pro model for multimodal coding agents and long-context automation",
-   "source": "https://models.dev/?search=mimo-v2.6-pro"
+   "description": "MiMo Flash model for multimodal coding agents and long-context automation",
+   "source": "https://models.dev/?search=mimo-v2.6-flash"
   },
   {
    "key": "grok4p7",
@@ -1581,26 +1614,6 @@
    "source": "https://models.dev/?search=deepseek-ai/DeepSeek-V4.1-Flash:peft:262144"
   },
   {
-   "key": "northsmalltranslate1p0",
-   "name": "North Small Translate",
-   "lab": "Cohere",
-   "released": "2026-09-09",
-   "open_weights": true,
-   "context": 32768,
-   "max_output": 16000,
-   "price_in": 0,
-   "price_out": 0,
-   "input": [
-    "text"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": false,
-   "description": "Open-weight translation model for more than 50 languages and locale variants",
-   "source": "https://models.dev/?search=north-small-translate-1.0"
-  },
-  {
    "key": "northsmalltranslate092026",
    "name": "North Small Translate",
    "lab": "Cohere",
@@ -1619,6 +1632,26 @@
    "reasoning": false,
    "description": "Open-weight translation model for more than 50 languages and locale variants",
    "source": "https://models.dev/?search=north-small-translate-09-2026"
+  },
+  {
+   "key": "northsmalltranslate1p0",
+   "name": "North Small Translate",
+   "lab": "Cohere",
+   "released": "2026-09-09",
+   "open_weights": true,
+   "context": 32768,
+   "max_output": 16000,
+   "price_in": 0,
+   "price_out": 0,
+   "input": [
+    "text"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": false,
+   "description": "Open-weight translation model for more than 50 languages and locale variants",
+   "source": "https://models.dev/?search=north-small-translate-1.0"
   },
   {
    "key": "mercury2p5",
@@ -2074,26 +2107,6 @@
    "source": "https://models.dev/?search=nvidia/nemotron-3.5-lightning-30b-a3b"
   },
   {
-   "key": "nvidianemotron3p5lightning30ba3bbf16",
-   "name": "Nemotron 3.5 Lightning 30B A3B",
-   "lab": "Thinking Machines",
-   "released": "2026-08-11",
-   "open_weights": true,
-   "context": 65536,
-   "max_output": 65536,
-   "price_in": 0.184,
-   "price_out": 0.495,
-   "input": [
-    "text"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "Fast NVIDIA Nemotron MoE for reliable agentic tasks across enterprise workloads",
-   "source": "https://models.dev/?search=nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16"
-  },
-  {
    "key": "nvidianemotron3p5lightning30ba3bbf16peft262144",
    "name": "Nemotron 3.5 Lightning 30B A3B",
    "lab": "Thinking Machines",
@@ -2112,6 +2125,26 @@
    "reasoning": true,
    "description": "Fast NVIDIA Nemotron MoE for reliable agentic tasks across enterprise workloads",
    "source": "https://models.dev/?search=nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16:peft:262144"
+  },
+  {
+   "key": "nvidianemotron3p5lightning30ba3bbf16",
+   "name": "Nemotron 3.5 Lightning 30B A3B",
+   "lab": "Thinking Machines",
+   "released": "2026-08-11",
+   "open_weights": true,
+   "context": 65536,
+   "max_output": 65536,
+   "price_in": 0.184,
+   "price_out": 0.495,
+   "input": [
+    "text"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "Fast NVIDIA Nemotron MoE for reliable agentic tasks across enterprise workloads",
+   "source": "https://models.dev/?search=nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16"
   },
   {
    "key": "gptdaybreakred",
@@ -2155,26 +2188,6 @@
    "reasoning": true,
    "description": "Alias for flagship general-purpose models with safeguards for defensive cybersecurity work",
    "source": "https://models.dev/?search=gpt-daybreak-blue-latest"
-  },
-  {
-   "key": "solarpro4",
-   "name": "Solar Pro 4",
-   "lab": "Upstage",
-   "released": "2026-08-06",
-   "open_weights": false,
-   "context": 524288,
-   "max_output": 131072,
-   "price_in": 0.3,
-   "price_out": 1.2,
-   "input": [
-    "text"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "Upstage's flagship model, specialized for agentic use",
-   "source": "https://models.dev/?search=solar-pro4"
   }
  ],
  "boards": {
@@ -2345,16 +2358,16 @@
    "what": "Building working web apps from a prompt",
    "unit": "Elo",
    "higher": true,
-   "updated": "2026-12-02",
+   "updated": "2026-12-04",
    "source": "https://lmarena.ai/leaderboard",
    "rows": [
     {
      "key": "claudeopus5p5",
      "model": "Claude Opus 5.5 (Max)",
      "org": "anthropic",
-     "score": 1817,
+     "score": 1818,
      "ci": 10,
-     "votes": 5627,
+     "votes": 5737,
      "open": false,
      "rank": 1
     },
@@ -2362,9 +2375,9 @@
      "key": "claudefable5p2",
      "model": "Claude Fable 5.2 (xHigh)",
      "org": "anthropic",
-     "score": 1816,
+     "score": 1818,
      "ci": 14,
-     "votes": 2669,
+     "votes": 2712,
      "open": false,
      "rank": 2
     },
@@ -2372,9 +2385,9 @@
      "key": "claudesonnet5p5",
      "model": "Claude Sonnet 5.5 (xHigh)",
      "org": "anthropic",
-     "score": 1771,
+     "score": 1772,
      "ci": 9,
-     "votes": 7590,
+     "votes": 7715,
      "open": false,
      "rank": 3
     },
@@ -2382,9 +2395,9 @@
      "key": "gpt6p2astra",
      "model": "GPT-6.2 Astra (Max)",
      "org": "openai",
-     "score": 1770,
-     "ci": 13,
-     "votes": 2993,
+     "score": 1771,
+     "ci": 12,
+     "votes": 3167,
      "open": false,
      "rank": 4
     },
@@ -2394,7 +2407,7 @@
      "org": "openai",
      "score": 1763,
      "ci": 8,
-     "votes": 10161,
+     "votes": 10294,
      "open": false,
      "rank": 5
     },
@@ -2402,9 +2415,9 @@
      "key": "gemini4carbon",
      "model": "Gemini 4 Carbon (High)",
      "org": "google",
-     "score": 1760,
-     "ci": 12,
-     "votes": 3499,
+     "score": 1759,
+     "ci": 11,
+     "votes": 3931,
      "open": false,
      "rank": 6
     },
@@ -2412,9 +2425,9 @@
      "key": "gemini4neon",
      "model": "Gemini 4 Neon (xHigh)",
      "org": "google",
-     "score": 1757,
+     "score": 1759,
      "ci": 11,
-     "votes": 3619,
+     "votes": 3678,
      "open": false,
      "rank": 7
     },
@@ -2422,9 +2435,9 @@
      "key": "gpt6p2sol",
      "model": "GPT-6.2 Sol (Max)",
      "org": "openai",
-     "score": 1751,
+     "score": 1752,
      "ci": 12,
-     "votes": 3162,
+     "votes": 3230,
      "open": false,
      "rank": 8
     },
@@ -2432,9 +2445,9 @@
      "key": "qwen4",
      "model": "Qwen4-Max (xHigh)",
      "org": "alibaba",
-     "score": 1750,
+     "score": 1749,
      "ci": 15,
-     "votes": 1946,
+     "votes": 2002,
      "open": false,
      "rank": 9
     },
@@ -2444,7 +2457,7 @@
      "org": "openai",
      "score": 1747,
      "ci": 9,
-     "votes": 7281,
+     "votes": 7341,
      "open": false,
      "rank": 10
     },
@@ -2454,7 +2467,7 @@
      "org": "anthropic",
      "score": 1742,
      "ci": 7,
-     "votes": 11365,
+     "votes": 11391,
      "open": false,
      "rank": 11
     },
@@ -2462,9 +2475,9 @@
      "key": "musewonderfull",
      "model": "Muse Wonder Full (Max)",
      "org": "meta",
-     "score": 1725,
+     "score": 1724,
      "ci": 15,
-     "votes": 2022,
+     "votes": 2019,
      "open": false,
      "rank": 12
     },
@@ -2472,9 +2485,9 @@
      "key": "claudesonnet5p5",
      "model": "Claude Sonnet 5.5 (High)",
      "org": "anthropic",
-     "score": 1714,
+     "score": 1713,
      "ci": 8,
-     "votes": 9772,
+     "votes": 9812,
      "open": false,
      "rank": 13
     },
@@ -2482,9 +2495,9 @@
      "key": "gemini4hydrogen",
      "model": "Gemini 4 Hydrogen (xHigh)",
      "org": "google",
-     "score": 1700,
+     "score": 1701,
      "ci": 11,
-     "votes": 3295,
+     "votes": 3358,
      "open": false,
      "rank": 14
     },
@@ -2494,7 +2507,7 @@
      "org": "anthropic",
      "score": 1692,
      "ci": 6,
-     "votes": 19329,
+     "votes": 19298,
      "open": false,
      "rank": 15
     }
@@ -4344,6 +4357,11 @@
   }
  },
  "market_prices": {
+  "qwen435ba3b": {
+   "in": 0.06,
+   "out": 0.36,
+   "id": "qwen/qwen4-35b-a3b"
+  },
   "minimaxm4": {
    "in": 0.8,
    "out": 3.1,
@@ -4489,6 +4507,11 @@
    "out": 0.5,
    "id": "meta/muse-ember"
   },
+  "claudemythos5p2": {
+   "in": 8.0,
+   "out": 40.0,
+   "id": "anthropic/claude-mythos-5.2"
+  },
   "lfm31p7b": {
    "in": 0.08,
    "out": 0.2,
@@ -4515,8 +4538,8 @@
    "id": "ricursiveai/ripple-65b-preview"
   },
   "hy4": {
-   "in": 0.417,
-   "out": 1.25,
+   "in": 0.834,
+   "out": 2.501,
    "id": "tencent/hy4"
   },
   "motif3": {
@@ -4528,6 +4551,21 @@
    "in": 0.37,
    "out": 1.25,
    "id": "z-ai/glm-5.3-flashx-legal"
+  },
+  "gpt5p6cyber": {
+   "in": 12.5,
+   "out": 75.0,
+   "id": "openai/gpt-5.6-cyber"
+  },
+  "claudemythos5": {
+   "in": 10.0,
+   "out": 50.0,
+   "id": "anthropic/claude-mythos-5"
+  },
+  "claudemythos5p1": {
+   "in": 10.0,
+   "out": 50.0,
+   "id": "anthropic/claude-mythos-5.1"
   },
   "particle1": {
    "in": 0.07,
@@ -4745,7 +4783,7 @@
    "id": "z-ai/glm-5.3-flashx"
   },
   "deepseekpro": {
-   "in": 0.294,
+   "in": 0.131,
    "out": 4.4,
    "id": "~deepseek/deepseek-pro-latest"
   },
@@ -4800,7 +4838,7 @@
    "id": "inclusionai/ling-3.0-flash-vl"
   },
   "deepseekv4p1flash": {
-   "in": 0.051,
+   "in": 0.05,
    "out": 0.48,
    "id": "deepseek/deepseek-v4.1-flash"
   },
@@ -4915,7 +4953,7 @@
    "id": "qwen/qwen3.8-2.4t-a95b"
   },
   "deepseekv4pro0813": {
-   "in": 0.294,
+   "in": 0.131,
    "out": 4.4,
    "id": "deepseek/deepseek-v4-pro-0813"
   },
@@ -4996,7 +5034,7 @@
   },
   "kimik3": {
    "in": 0.192,
-   "out": 16.0,
+   "out": 15.9,
    "id": "moonshotai/kimi-k3"
   },
   "musespark1p1": {
@@ -5205,8 +5243,8 @@
    "id": "qwen/qwen3.6-flash"
   },
   "qwen3p635ba3b": {
-   "in": 0.12,
-   "out": 0.9,
+   "in": 0.109,
+   "out": 0.815,
    "id": "qwen/qwen3.6-35b-a3b"
   },
   "qwen3p627b": {
@@ -5225,8 +5263,8 @@
    "id": "openai/gpt-5.5"
   },
   "deepseekv4pro": {
-   "in": 0.89,
-   "out": 1.507,
+   "in": 0.321,
+   "out": 1.529,
    "id": "deepseek/deepseek-v4-pro"
   },
   "gpt5p4image2": {
@@ -5240,8 +5278,8 @@
    "id": "~anthropic/claude-opus-latest"
   },
   "kimik2p6": {
-   "in": 0.65,
-   "out": 3.41,
+   "in": 0.95,
+   "out": 4.0,
    "id": "moonshotai/kimi-k2.6"
   },
   "claudeopus4p7": {
@@ -5255,8 +5293,8 @@
    "id": "z-ai/glm-5.1"
   },
   "gemma426ba4bit": {
-   "in": 0.076,
-   "out": 0.255,
+   "in": 0.068,
+   "out": 0.225,
    "id": "google/gemma-4-26b-a4b-it"
   },
   "gemma431bit": {
@@ -5325,8 +5363,8 @@
    "id": "bytedance-seed/seed-2.0-lite"
   },
   "qwen3p59b": {
-   "in": 0.085,
-   "out": 0.125,
+   "in": 0.083,
+   "out": 0.122,
    "id": "qwen/qwen3.5-9b"
   },
   "gpt5p4pro": {
@@ -5495,8 +5533,8 @@
    "id": "openai/gpt-5.1-codex-max"
   },
   "nova2litev1": {
-   "in": 0.3,
-   "out": 2.5,
+   "in": 0.33,
+   "out": 2.75,
    "id": "amazon/nova-2-lite-v1"
   },
   "ministral14b2512": {
@@ -5520,8 +5558,8 @@
    "id": "mistralai/mistral-large-2512"
   },
   "deepseekv3p2": {
-   "in": 0.26,
-   "out": 0.38,
+   "in": 0.259,
+   "out": 0.8,
    "id": "deepseek/deepseek-v3.2"
   },
   "claudeopus4p5": {
@@ -5660,8 +5698,8 @@
    "id": "openai/gpt-5-nano"
   },
   "gptoss120b": {
-   "in": 0.03,
-   "out": 0.187,
+   "in": 0.09,
+   "out": 0.36,
    "id": "openai/gpt-oss-120b"
   },
   "gptoss20b": {
@@ -5723,6 +5761,11 @@
    "in": 0.2,
    "out": 0.9,
    "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+  },
+  "deepseekr1t2chimera": {
+   "in": 1.0,
+   "out": 2.625,
+   "id": "tngtech/deepseek-r1t2-chimera"
   },
   "morphv3large": {
    "in": 0.9,
@@ -5944,11 +5987,6 @@
    "out": 0.4,
    "id": "thedrummer/unslopnemo-12b"
   },
-  "magnumv472b": {
-   "in": 2.5,
-   "out": 5.0,
-   "id": "anthracite-org/magnum-v4-72b"
-  },
   "llama3p23b": {
    "in": 0.05,
    "out": 0.33,
@@ -6019,19 +6057,9 @@
    "out": 4.0,
    "id": "openai/gpt-3.5-turbo-16k"
   },
-  "weaver": {
-   "in": 0.3,
-   "out": 0.5,
-   "id": "mancer/weaver"
-  },
-  "remmslerpl213b": {
-   "in": 0.3,
-   "out": 0.5,
-   "id": "undi95/remm-slerp-l2-13b"
-  },
   "mythomaxl213b": {
-   "in": 0.3,
-   "out": 0.5,
+   "in": 0.08,
+   "out": 0.11,
    "id": "gryphe/mythomax-l2-13b"
   },
   "gpt4": {
