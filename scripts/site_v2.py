@@ -382,7 +382,6 @@ def github_issue(module):
     new_today = set(today.get("new_trending") or [])
     for r in trend["daily"]:
         r["new_today"] = r["repo"] in new_today
-    trend["newtoday"] = [r for r in trend["daily"] if r["new_today"]]
     langs = {}
     for r in trend["daily"] + trend["weekly"]:
         if r["language"]:

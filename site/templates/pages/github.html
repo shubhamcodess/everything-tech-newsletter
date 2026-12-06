@@ -28,19 +28,18 @@
   <section class="m-sec" id="trending">
     <div class="sec-head"><h2>Trending</h2><span class="line"></span><span class="note">stars gained on GitHub</span></div>
     <div class="board-tabs" role="tablist" data-tabs>
-      {% for k, label in [("daily", "Today"), ("newtoday", "New today"), ("weekly", "This week"), ("monthly", "This month")] %}
+      {% for k, label in [("daily", "Today"), ("weekly", "This week"), ("monthly", "This month")] %}
       <button class="pill" type="button" role="tab" data-tab="trend-{{ k }}" aria-pressed="{{ 'true' if loop.first else 'false' }}" aria-selected="{{ 'true' if loop.first else 'false' }}">{{ label }} <small>{{ issue.trend[k] | length }}</small></button>
       {% endfor %}
     </div>
-    {% for k in ["daily", "newtoday", "weekly", "monthly"] %}
+    {% for k in ["daily", "weekly", "monthly"] %}
     <ol class="repo-grid" data-panel="trend-{{ k }}"{% if not loop.first %} hidden{% endif %}>
-      {% if k == "newtoday" and not issue.trend.newtoday %}<p class="radar-empty">Nothing new to trending today.</p>{% endif %}
       {% for r in issue.trend[k] %}
       <li class="repo-card story box" style="--c:{{ r.color or 'var(--accent)' }}" data-since="{{ issue.published_on.isoformat() if r.new_today else '' }}">
-        <div class="kicker"><span class="rank">No.{{ "%02d" % r.n }}</span>{% if r.language %}<span class="topic">{{ r.language }}</span>{% endif %}{% if r.new_today %}<em class="tag-new">new</em>{% elif r.day > 1 %}<span class="stamp">day {{ r.day }}</span>{% endif %}</div>
+        <div class="kicker"><span class="rank">No.{{ "%02d" % r.n }}</span>{% if r.language %}<span class="topic">{{ r.language }}</span>{% endif %}{% if r.new_today %}<em class="tag-new">new</em>{% endif %}</div>
         <h3>{% call ui.ext(r.url) %}{{ repo_name(r) }}{% endcall %}</h3>
         <p class="dek">{{ r.what or "No description." }}</p>
-        <div class="repo-gain"><span class="bar"><i style="width: {{ r.pct }}%"></i></span><b>+{{ r.gained | compact }}</b><span>{{ {"daily": "today", "newtoday": "today", "weekly": "this week", "monthly": "this month"}[k] }}</span></div>
+        <div class="repo-gain"><span class="bar"><i style="width: {{ r.pct }}%"></i></span><b>+{{ r.gained | compact }}</b><span>{{ {"daily": "today", "weekly": "this week", "monthly": "this month"}[k] }}</span></div>
         <div class="byline mono"><span>{{ ui.icon("star") }} {{ r.stars | compact }}</span><span>{{ r.forks | compact }} forks</span></div>
       </li>
       {% endfor %}
