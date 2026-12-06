@@ -1,8 +1,15 @@
 {
- "count": 74,
- "latest": "2026-12-05",
+ "count": 75,
+ "latest": "2026-12-06",
  "archive_days": 120,
  "editions": [
+  {
+   "date": "2026-12-06",
+   "edition": 75,
+   "stories": 19,
+   "must_read": 4,
+   "lead": "Anthropic and OpenAI disclose cryptography weaknesses they found while testing unreleased models"
+  },
   {
    "date": "2026-12-05",
    "edition": 74,
