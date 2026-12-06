@@ -334,6 +334,12 @@ def models_issue(module):
 
     groups = [{"title": t, "boards": [dict(boards[b], id=b) for b in ids if b in boards]} for t, ids in BOARD_GROUPS]
     groups = [g for g in groups if g["boards"]]
+
+    today = raw.get("today") or {}
+    new_keys = {r["key"] for r in today.get("new_releases") or []}
+    for r in fresh:
+        r["new_today"] = r["key"] in new_keys
+
     return {
         "module": "models", "key": "", "number": 1, "preview": False,
         "published_at": raw["fetched_at"], "title": ", ".join(r["name"] for r in fresh[:3]),
@@ -342,6 +348,7 @@ def models_issue(module):
                     if not re.search(r"healthcare|abliterated|uncensored", r["name"], re.I)],
         "sources": raw["sources"], "items": fresh,
         "boards_count": len(boards), "open_count": sum(r["open_weights"] for r in fresh),
+        "today": today, "possibly_missed": raw.get("possibly_missed") or [],
     }
 
 
@@ -363,11 +370,18 @@ def github_issue(module):
     if not os.path.exists(path):
         return None
     raw = json.load(open(path))
+    fetched = datetime.fromisoformat(raw["fetched_at"]).date()
     trend = {k: raw.get(f"trending_{k}") or [] for k in ("daily", "weekly", "monthly")}
     for rows in trend.values():
         top = max((r["gained"] for r in rows), default=1) or 1
         for n, r in enumerate(rows, 1):
             r["n"], r["pct"] = n, round(100 * r["gained"] / top, 1)
+            r.setdefault("day", 1)
+            r.setdefault("new_today", False)
+    today = raw.get("today") or {}
+    new_today = set(today.get("new_trending") or [])
+    for r in trend["daily"]:
+        r["new_today"] = r["repo"] in new_today
     langs = {}
     for r in trend["daily"] + trend["weekly"]:
         if r["language"]:
@@ -382,6 +396,9 @@ def github_issue(module):
         r.setdefault("pre", False)
         r.setdefault("highlights", [])
         r.setdefault("changes", 0)
+    # release radar: the last 7 days, newest first
+    recent = (fetched - timedelta(days=7)).isoformat()
+    radar = sorted((r for r in releases if r["date"] >= recent), key=lambda r: r["date"], reverse=True)
     cats = []
     for r in releases:
         if r["category"] not in cats:
@@ -392,14 +409,53 @@ def github_issue(module):
         for r in cur["repos"]:
             r["spark"] = sparkline(r.get("weeks") or [])
             r["commits"] = sum(r.get("weeks") or [])
+
+    sec_path = os.path.join(ROOT, "data", "security.json")
+    sec_teaser = None
+    if os.path.exists(sec_path):
+        sec = json.load(open(sec_path))
+        sec_teaser = {"critical": sum(1 for a in sec.get("advisories", []) if a["severity"] == "critical"),
+                      "high": sum(1 for a in sec.get("advisories", []) if a["severity"] == "high"),
+                      "kev": len(sec.get("kev") or []), "fetched_at": sec.get("fetched_at")}
+
     return {
         "module": "github", "key": "", "number": 1, "preview": False, "published_at": raw["fetched_at"],
         "title": ", ".join(r["repo"] for r in trend["daily"][:2]),
         "trend": trend, "lang_mix": [(l, n, LANG_COLORS[i % len(LANG_COLORS)]) for i, (l, n) in enumerate(lang_mix)],
         "lang_max": max((n for _, n in lang_mix), default=1),
-        "developers": raw.get("developers") or [], "breakouts": breakouts, "topics": [t for t in (raw.get("topics") or []) if t["repos"]],
-        "releases": releases, "release_cats": cats, "advisories": raw.get("advisories") or [], "curator": cur,
-        "sources": raw["sources"], "items": trend["daily"],
+        "breakouts": breakouts, "topics": [t for t in (raw.get("topics") or []) if t["repos"]],
+        "releases": releases, "radar": radar, "release_cats": cats, "curator": cur,
+        "sources": raw["sources"], "items": trend["daily"], "today": today, "security_teaser": sec_teaser,
+    }
+
+
+SEV_COLOR = {"critical": "coral", "high": "amber"}
+
+
+def security_issue(module):
+    """The Security page, from data/security.json (scripts/fetch_security.py)."""
+    path = os.path.join(ROOT, "data", "security.json")
+    if not os.path.exists(path):
+        return None
+    raw = json.load(open(path))
+    cves, advisories = raw.get("cves") or [], raw.get("advisories") or []
+    kev = raw.get("kev") or []
+    today = raw.get("today") or {}
+    new_kev = set(today.get("new_kev") or [])
+    for v in kev:
+        v["new_today"] = v["cve"] in new_kev
+    ecosystems = sorted({a["ecosystem"] for a in advisories if a["ecosystem"]})
+    max_day = max((d["n"] for d in raw.get("counts_by_day") or []), default=1) or 1
+    for d in raw.get("counts_by_day") or []:
+        d["pct"] = round(100 * d["n"] / max_day, 1)
+    return {
+        "module": "security", "key": "", "number": 1, "preview": False, "published_at": raw["fetched_at"],
+        "title": f"{len(kev)} actively exploited, {len(cves)} new critical/high CVEs",
+        "kev": kev, "cves": sorted(cves, key=lambda c: c["published"], reverse=True),
+        "advisories": advisories, "ecosystems": ecosystems,
+        "counts_by_day": raw.get("counts_by_day") or [], "counts_by_severity": raw.get("counts_by_severity") or {},
+        "sources": raw["sources"], "items": cves,
+        "today": today,
     }
 
 
@@ -520,6 +576,8 @@ def build(site_url="http://localhost:8000/"):
         issues["models"] = mi
     if "github" in by_id and (gi := github_issue(by_id["github"])):
         issues["github"] = gi
+    if "security" in by_id and (si := security_issue(by_id["security"])):
+        issues["security"] = si
     modules = [m for m in modules if m["id"] in issues]
     for mid, issue in [("news", e) for e in editions] + [(k, v) for k, v in issues.items() if k != "news"]:
         published = clock.local(issue["published_at"]).date()
@@ -527,6 +585,21 @@ def build(site_url="http://localhost:8000/"):
         issue["next_on"] = next_issue(by_id[mid], published)
         issue["url"] = f"{by_id[mid]['path']}/{issue['key']}" if issue["key"] else by_id[mid]["path"]
         issue.setdefault("preview", False)
+
+    # desk archive: content/<desk>/<date>.json is written by the fetch scripts
+    # (scripts/fetch_models.py etc, run by data-refresh.yml, which can commit it) --
+    # the build only reads what's there, same as it reads editions/.
+    desk_archive = {}
+    for mid in ("models", "github", "security"):
+        if mid not in issues:
+            continue
+        content_dir = os.path.join(ROOT, "content", mid)
+        days = {}
+        if os.path.isdir(content_dir):
+            for f in os.listdir(content_dir):
+                if f.endswith(".json"):
+                    days[f[:-5]] = json.load(open(os.path.join(content_dir, f)))["band"]
+        desk_archive[mid] = days
 
     # archive: months newest first, each with its calendar and its issues
     months = {}
@@ -604,6 +677,12 @@ def build(site_url="http://localhost:8000/"):
         page("models", "pages/models.html", active="models", issue=issues["models"])
     if "github" in issues:
         page("github", "pages/github.html", active="github", issue=issues["github"])
+    if "security" in issues:
+        page("security", "pages/security.html", active="security", issue=issues["security"])
+    for mid, days in desk_archive.items():
+        for d, band in days.items():
+            page(f"{by_id[mid]['path']}/{d}", "pages/desk_day.html", active=mid, mod=by_id[mid],
+                 date=date.fromisoformat(d), band=band)
     page("about", "pages/about.html", active="about")
     page("about/stats", "pages/stats.html", active="about", editions=editions,
          stats=pipeline_stats(editions, sources, topic_order, editions[0]["published_on"]))

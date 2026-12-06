@@ -1,6 +1,45 @@
 {
  "trending_daily": [
   {
+   "repo": "Infisical/infisical",
+   "owner": "Infisical",
+   "name": "infisical",
+   "url": "https://github.com/Infisical/infisical",
+   "what": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+   "language": "TypeScript",
+   "color": "#3178c6",
+   "stars": 32155,
+   "forks": 2733,
+   "gained": 499,
+   "day": 3
+  },
+  {
+   "repo": "jundot/omlx",
+   "owner": "jundot",
+   "name": "omlx",
+   "url": "https://github.com/jundot/omlx",
+   "what": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+   "language": "Python",
+   "color": "#3572A5",
+   "stars": 24557,
+   "forks": 2363,
+   "gained": 81,
+   "day": 3
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "owner": "unslothai",
+   "name": "unsloth",
+   "url": "https://github.com/unslothai/unsloth",
+   "what": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+   "language": "Python",
+   "color": "#3572A5",
+   "stars": 81341,
+   "forks": 7683,
+   "gained": 181,
+   "day": 3
+  },
+  {
    "repo": "mattpocock/skills",
    "owner": "mattpocock",
    "name": "skills",
@@ -8,9 +47,10 @@
    "what": "Skills for Real Engineers. Straight from my .agents directory.",
    "language": "Shell",
    "color": "#89e051",
-   "stars": 339948,
-   "forks": 28788,
-   "gained": 694
+   "stars": 340716,
+   "forks": 28913,
+   "gained": 1125,
+   "day": 3
   },
   {
    "repo": "bitcoin/bitcoin",
@@ -20,81 +60,36 @@
    "what": "Bitcoin Core integration/staging tree",
    "language": "C++",
    "color": "#f34b7d",
-   "stars": 91157,
-   "forks": 39583,
-   "gained": 49
+   "stars": 91370,
+   "forks": 39668,
+   "gained": 307,
+   "day": 3
   },
   {
-   "repo": "thesysdev/openui",
-   "owner": "thesysdev",
-   "name": "openui",
-   "url": "https://github.com/thesysdev/openui",
-   "what": "The Open Standard for Generative UI",
-   "language": "TypeScript",
-   "color": "#3178c6",
-   "stars": 17615,
-   "forks": 1248,
-   "gained": 231
+   "repo": "Niko1221/Strata",
+   "owner": "Niko1221",
+   "name": "Strata",
+   "url": "https://github.com/Niko1221/Strata",
+   "what": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+   "language": "C++",
+   "color": "#f34b7d",
+   "stars": 52329,
+   "forks": 6060,
+   "gained": 804,
+   "day": 3
   },
   {
-   "repo": "andrewyng/openworker",
-   "owner": "andrewyng",
-   "name": "openworker",
-   "url": "https://github.com/andrewyng/openworker",
-   "what": "",
-   "language": "Python",
-   "color": "#3572A5",
-   "stars": 20611,
-   "forks": 3005,
-   "gained": 297
-  },
-  {
-   "repo": "Universidade-Livre/ciencia-da-computacao",
-   "owner": "Universidade-Livre",
-   "name": "ciencia-da-computacao",
-   "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
-   "what": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
-   "language": "",
-   "color": "",
-   "stars": 21378,
-   "forks": 1773,
-   "gained": 59
-  },
-  {
-   "repo": "ravindu644/Droidspaces-OSS",
-   "owner": "ravindu644",
-   "name": "Droidspaces-OSS",
-   "url": "https://github.com/ravindu644/Droidspaces-OSS",
-   "what": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
-   "language": "Kotlin",
-   "color": "#A97BFF",
-   "stars": 3241,
-   "forks": 416,
-   "gained": 135
-  },
-  {
-   "repo": "BitterSecurity/Decepticon",
-   "owner": "BitterSecurity",
-   "name": "Decepticon",
-   "url": "https://github.com/BitterSecurity/Decepticon",
-   "what": "Autonomous Hacking Agent for Red Team",
-   "language": "Python",
-   "color": "#3572A5",
-   "stars": 7405,
-   "forks": 1496,
-   "gained": 28
-  },
-  {
-   "repo": "Infisical/infisical",
-   "owner": "Infisical",
-   "name": "infisical",
-   "url": "https://github.com/Infisical/infisical",
-   "what": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-   "language": "TypeScript",
-   "color": "#3178c6",
-   "stars": 31561,
-   "forks": 2629,
-   "gained": 66
+   "repo": "ggml-org/llama.cpp",
+   "owner": "ggml-org",
+   "name": "llama.cpp",
+   "url": "https://github.com/ggml-org/llama.cpp",
+   "what": "LLM inference in C/C++",
+   "language": "C++",
+   "color": "#f34b7d",
+   "stars": 137751,
+   "forks": 26691,
+   "gained": 173,
+   "day": 3
   },
   {
    "repo": "cursor/plugins",
@@ -104,9 +99,49 @@
    "what": "Cursor plugin specification and official plugins",
    "language": "TypeScript",
    "color": "#3178c6",
-   "stars": 21763,
-   "forks": 2683,
-   "gained": 279
+   "stars": 21975,
+   "forks": 2764,
+   "gained": 274,
+   "day": 3
+  },
+  {
+   "repo": "thesysdev/openui",
+   "owner": "thesysdev",
+   "name": "openui",
+   "url": "https://github.com/thesysdev/openui",
+   "what": "The Open Standard for Generative UI",
+   "language": "TypeScript",
+   "color": "#3178c6",
+   "stars": 18502,
+   "forks": 1351,
+   "gained": 964,
+   "day": 3
+  },
+  {
+   "repo": "Alishahryar1/free-claude-code",
+   "owner": "Alishahryar1",
+   "name": "free-claude-code",
+   "url": "https://github.com/Alishahryar1/free-claude-code",
+   "what": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+   "language": "Python",
+   "color": "#3572A5",
+   "stars": 77513,
+   "forks": 12111,
+   "gained": 397,
+   "day": 3
+  },
+  {
+   "repo": "figma/mcp-server-guide",
+   "owner": "figma",
+   "name": "mcp-server-guide",
+   "url": "https://github.com/figma/mcp-server-guide",
+   "what": "A guide on how to use the Figma MCP server",
+   "language": "Python",
+   "color": "#3572A5",
+   "stars": 2447,
+   "forks": 308,
+   "gained": 14,
+   "day": 3
   },
   {
    "repo": "ChromeDevTools/chrome-devtools-mcp",
@@ -116,21 +151,36 @@
    "what": "Chrome DevTools for coding agents",
    "language": "TypeScript",
    "color": "#3178c6",
-   "stars": 60763,
-   "forks": 4956,
-   "gained": 158
+   "stars": 61096,
+   "forks": 5053,
+   "gained": 345,
+   "day": 3
   },
   {
-   "repo": "TauricResearch/TradingAgents",
-   "owner": "TauricResearch",
-   "name": "TradingAgents",
-   "url": "https://github.com/TauricResearch/TradingAgents",
-   "what": "TradingAgents: Towards Agentic Finance Research",
+   "repo": "VoltAgent/awesome-design-md",
+   "owner": "VoltAgent",
+   "name": "awesome-design-md",
+   "url": "https://github.com/VoltAgent/awesome-design-md",
+   "what": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+   "language": "",
+   "color": "",
+   "stars": 135156,
+   "forks": 14847,
+   "gained": 1600,
+   "day": 3
+  },
+  {
+   "repo": "ArnasDon/wacrm",
+   "owner": "ArnasDon",
+   "name": "wacrm",
+   "url": "https://github.com/ArnasDon/wacrm",
+   "what": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
    "language": "TypeScript",
    "color": "#3178c6",
-   "stars": 125395,
-   "forks": 23982,
-   "gained": 215
+   "stars": 3346,
+   "forks": 7372,
+   "gained": 167,
+   "day": 3
   }
  ],
  "trending_weekly": [
@@ -142,9 +192,9 @@
    "what": "",
    "language": "Lean",
    "color": "#3d6ac9",
-   "stars": 1977,
-   "forks": 256,
-   "gained": 761
+   "stars": 2054,
+   "forks": 263,
+   "gained": 864
   },
   {
    "repo": "p-e-w/heretic",
@@ -154,33 +204,9 @@
    "what": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
    "language": "Python",
    "color": "#3572A5",
-   "stars": 45592,
-   "forks": 8660,
-   "gained": 2050
-  },
-  {
-   "repo": "zhouxiaoka/autoclip",
-   "owner": "zhouxiaoka",
-   "name": "autoclip",
-   "url": "https://github.com/zhouxiaoka/autoclip",
-   "what": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-   "language": "Python",
-   "color": "#3572A5",
-   "stars": 22217,
-   "forks": 3086,
-   "gained": 4676
-  },
-  {
-   "repo": "mvanhorn/last30days-skill",
-   "owner": "mvanhorn",
-   "name": "last30days-skill",
-   "url": "https://github.com/mvanhorn/last30days-skill",
-   "what": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-   "language": "Python",
-   "color": "#3572A5",
-   "stars": 80850,
-   "forks": 7512,
-   "gained": 4550
+   "stars": 45765,
+   "forks": 8788,
+   "gained": 2158
   },
   {
    "repo": "VoltAgent/awesome-design-md",
@@ -190,9 +216,33 @@
    "what": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
    "language": "",
    "color": "",
-   "stars": 133935,
-   "forks": 14676,
-   "gained": 3289
+   "stars": 135156,
+   "forks": 14847,
+   "gained": 4625
+  },
+  {
+   "repo": "mvanhorn/last30days-skill",
+   "owner": "mvanhorn",
+   "name": "last30days-skill",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "what": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+   "language": "Python",
+   "color": "#3572A5",
+   "stars": 81162,
+   "forks": 7541,
+   "gained": 4425
+  },
+  {
+   "repo": "zhouxiaoka/autoclip",
+   "owner": "zhouxiaoka",
+   "name": "autoclip",
+   "url": "https://github.com/zhouxiaoka/autoclip",
+   "what": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+   "language": "Python",
+   "color": "#3572A5",
+   "stars": 22432,
+   "forks": 3112,
+   "gained": 4478
   },
   {
    "repo": "cathrynlavery/diagram-design",
@@ -202,45 +252,9 @@
    "what": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
    "language": "HTML",
    "color": "#e34c26",
-   "stars": 79342,
-   "forks": 5557,
-   "gained": 4880
-  },
-  {
-   "repo": "HKUDS/CLI-Anything",
-   "owner": "HKUDS",
-   "name": "CLI-Anything",
-   "url": "https://github.com/HKUDS/CLI-Anything",
-   "what": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-   "language": "Python",
-   "color": "#3572A5",
-   "stars": 71129,
-   "forks": 6701,
-   "gained": 4236
-  },
-  {
-   "repo": "obra/superpowers",
-   "owner": "obra",
-   "name": "superpowers",
-   "url": "https://github.com/obra/superpowers",
-   "what": "An agentic skills framework & software development methodology that works.",
-   "language": "Shell",
-   "color": "#89e051",
-   "stars": 333038,
-   "forks": 29846,
-   "gained": 6175
-  },
-  {
-   "repo": "google-labs-code/stitch-skills",
-   "owner": "google-labs-code",
-   "name": "stitch-skills",
-   "url": "https://github.com/google-labs-code/stitch-skills",
-   "what": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-   "language": "TypeScript",
-   "color": "#3178c6",
-   "stars": 16596,
-   "forks": 1909,
-   "gained": 2963
+   "stars": 79663,
+   "forks": 5591,
+   "gained": 4816
   },
   {
    "repo": "stablyai/orca",
@@ -250,21 +264,33 @@
    "what": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
    "language": "TypeScript",
    "color": "#3178c6",
-   "stars": 157282,
-   "forks": 10123,
-   "gained": 14211
+   "stars": 158804,
+   "forks": 10248,
+   "gained": 14537
   },
   {
-   "repo": "toeverything/AFFiNE",
-   "owner": "toeverything",
-   "name": "AFFiNE",
-   "url": "https://github.com/toeverything/AFFiNE",
-   "what": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+   "repo": "obra/superpowers",
+   "owner": "obra",
+   "name": "superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "what": "An agentic skills framework & software development methodology that works.",
+   "language": "Shell",
+   "color": "#89e051",
+   "stars": 333453,
+   "forks": 29901,
+   "gained": 5922
+  },
+  {
+   "repo": "google-labs-code/stitch-skills",
+   "owner": "google-labs-code",
+   "name": "stitch-skills",
+   "url": "https://github.com/google-labs-code/stitch-skills",
+   "what": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
    "language": "TypeScript",
    "color": "#3178c6",
-   "stars": 82447,
-   "forks": 6229,
-   "gained": 3257
+   "stars": 16809,
+   "forks": 1931,
+   "gained": 2930
   },
   {
    "repo": "yc-software/qm",
@@ -274,9 +300,9 @@
    "what": "Multiplayer agent harness for teams",
    "language": "TypeScript",
    "color": "#3178c6",
-   "stars": 16316,
-   "forks": 2022,
-   "gained": 440
+   "stars": 16380,
+   "forks": 2029,
+   "gained": 530
   },
   {
    "repo": "cursor/plugins",
@@ -286,9 +312,33 @@
    "what": "Cursor plugin specification and official plugins",
    "language": "TypeScript",
    "color": "#3178c6",
-   "stars": 21763,
-   "forks": 2683,
-   "gained": 1667
+   "stars": 21975,
+   "forks": 2764,
+   "gained": 1728
+  },
+  {
+   "repo": "thesysdev/openui",
+   "owner": "thesysdev",
+   "name": "openui",
+   "url": "https://github.com/thesysdev/openui",
+   "what": "The Open Standard for Generative UI",
+   "language": "TypeScript",
+   "color": "#3178c6",
+   "stars": 18502,
+   "forks": 1351,
+   "gained": 2111
+  },
+  {
+   "repo": "mjmirza/app-store-compliance",
+   "owner": "mjmirza",
+   "name": "app-store-compliance",
+   "url": "https://github.com/mjmirza/app-store-compliance",
+   "what": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+   "language": "Shell",
+   "color": "#89e051",
+   "stars": 11289,
+   "forks": 956,
+   "gained": 3008
   }
  ],
  "trending_monthly": [
@@ -300,9 +350,9 @@
    "what": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
    "language": "TypeScript",
    "color": "#3178c6",
-   "stars": 16541,
-   "forks": 1397,
-   "gained": 6704
+   "stars": 16645,
+   "forks": 1439,
+   "gained": 6788
   },
   {
    "repo": "google-labs-code/stitch-skills",
@@ -312,9 +362,9 @@
    "what": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
    "language": "TypeScript",
    "color": "#3178c6",
-   "stars": 16596,
-   "forks": 1909,
-   "gained": 7782
+   "stars": 16809,
+   "forks": 1931,
+   "gained": 8026
   },
   {
    "repo": "anthropics/skills",
@@ -324,21 +374,9 @@
    "what": "Public repository for Agent Skills",
    "language": "Python",
    "color": "#3572A5",
-   "stars": 204543,
-   "forks": 23968,
-   "gained": 17628
-  },
-  {
-   "repo": "milind-soni/OpenMausBot",
-   "owner": "milind-soni",
-   "name": "OpenMausBot",
-   "url": "https://github.com/milind-soni/OpenMausBot",
-   "what": "Open-source Grok Bot alternative with a virtual machine that bots can use",
-   "language": "TypeScript",
-   "color": "#3178c6",
-   "stars": 30720,
-   "forks": 4372,
-   "gained": 18877
+   "stars": 204868,
+   "forks": 24018,
+   "gained": 17641
   },
   {
    "repo": "mvanhorn/last30days-skill",
@@ -348,9 +386,9 @@
    "what": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
    "language": "Python",
    "color": "#3572A5",
-   "stars": 80850,
-   "forks": 7512,
-   "gained": 14334
+   "stars": 81162,
+   "forks": 7541,
+   "gained": 14560
   },
   {
    "repo": "HKUDS/CLI-Anything",
@@ -360,33 +398,9 @@
    "what": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
    "language": "Python",
    "color": "#3572A5",
-   "stars": 71129,
-   "forks": 6701,
-   "gained": 12922
-  },
-  {
-   "repo": "pingdotgg/t3code",
-   "owner": "pingdotgg",
-   "name": "t3code",
-   "url": "https://github.com/pingdotgg/t3code",
-   "what": "The best way to control Claude Code, Codex and more from any computer or phone",
-   "language": "TypeScript",
-   "color": "#3178c6",
-   "stars": 89829,
-   "forks": 15494,
-   "gained": 44283
-  },
-  {
-   "repo": "sherlock-project/sherlock",
-   "owner": "sherlock-project",
-   "name": "sherlock",
-   "url": "https://github.com/sherlock-project/sherlock",
-   "what": "Hunt down social media accounts by username across social networks",
-   "language": "Python",
-   "color": "#3572A5",
-   "stars": 121186,
-   "forks": 13745,
-   "gained": 25867
+   "stars": 71333,
+   "forks": 6732,
+   "gained": 13168
   },
   {
    "repo": "p-e-w/heretic",
@@ -396,21 +410,21 @@
    "what": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
    "language": "Python",
    "color": "#3572A5",
-   "stars": 45592,
-   "forks": 8660,
-   "gained": 6402
+   "stars": 45765,
+   "forks": 8788,
+   "gained": 6332
   },
   {
-   "repo": "NVIDIA/auto-ontology",
-   "owner": "NVIDIA",
-   "name": "auto-ontology",
-   "url": "https://github.com/NVIDIA/auto-ontology",
-   "what": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
-   "language": "Python",
-   "color": "#3572A5",
-   "stars": 19252,
-   "forks": 1755,
-   "gained": 15591
+   "repo": "pingdotgg/t3code",
+   "owner": "pingdotgg",
+   "name": "t3code",
+   "url": "https://github.com/pingdotgg/t3code",
+   "what": "The best way to control Claude Code, Codex and more from any computer or phone",
+   "language": "TypeScript",
+   "color": "#3178c6",
+   "stars": 90517,
+   "forks": 15609,
+   "gained": 43200
   },
   {
    "repo": "kajisho5/ffmpeg-skill",
@@ -420,9 +434,33 @@
    "what": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
    "language": "Python",
    "color": "#3572A5",
-   "stars": 14376,
-   "forks": 1122,
-   "gained": 9734
+   "stars": 14566,
+   "forks": 1132,
+   "gained": 9887
+  },
+  {
+   "repo": "milind-soni/OpenMausBot",
+   "owner": "milind-soni",
+   "name": "OpenMausBot",
+   "url": "https://github.com/milind-soni/OpenMausBot",
+   "what": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+   "language": "TypeScript",
+   "color": "#3178c6",
+   "stars": 30892,
+   "forks": 4393,
+   "gained": 18546
+  },
+  {
+   "repo": "sherlock-project/sherlock",
+   "owner": "sherlock-project",
+   "name": "sherlock",
+   "url": "https://github.com/sherlock-project/sherlock",
+   "what": "Hunt down social media accounts by username across social networks",
+   "language": "Python",
+   "color": "#3572A5",
+   "stars": 121415,
+   "forks": 13763,
+   "gained": 25862
   },
   {
    "repo": "tradermonty/claude-trading-skills",
@@ -432,9 +470,9 @@
    "what": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
    "language": "Python",
    "color": "#3572A5",
-   "stars": 9822,
-   "forks": 1531,
-   "gained": 6149
+   "stars": 9953,
+   "forks": 1549,
+   "gained": 6238
   },
   {
    "repo": "vercel-labs/agent-browser",
@@ -444,21 +482,9 @@
    "what": "Browser automation CLI for AI agents",
    "language": "Rust",
    "color": "#dea584",
-   "stars": 55580,
-   "forks": 3872,
-   "gained": 10163
-  },
-  {
-   "repo": "google/elephant-goldfish-model",
-   "owner": "google",
-   "name": "elephant-goldfish-model",
-   "url": "https://github.com/google/elephant-goldfish-model",
-   "what": "Open-source plugin for designing and reviewing software with agents",
-   "language": "Python",
-   "color": "#3572A5",
-   "stars": 25127,
-   "forks": 1861,
-   "gained": 13408
+   "stars": 55681,
+   "forks": 3881,
+   "gained": 10182
   },
   {
    "repo": "obra/superpowers",
@@ -468,9 +494,21 @@
    "what": "An agentic skills framework & software development methodology that works.",
    "language": "Shell",
    "color": "#89e051",
-   "stars": 333038,
-   "forks": 29846,
-   "gained": 24626
+   "stars": 333453,
+   "forks": 29901,
+   "gained": 24523
+  },
+  {
+   "repo": "google/elephant-goldfish-model",
+   "owner": "google",
+   "name": "elephant-goldfish-model",
+   "url": "https://github.com/google/elephant-goldfish-model",
+   "what": "Open-source plugin for designing and reviewing software with agents",
+   "language": "Python",
+   "color": "#3572A5",
+   "stars": 25354,
+   "forks": 1879,
+   "gained": 13183
   },
   {
    "repo": "ZhuLinsen/daily_stock_analysis",
@@ -480,119 +518,33 @@
    "what": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
    "language": "Python",
    "color": "#3572A5",
-   "stars": 76060,
-   "forks": 59498,
-   "gained": 8748
+   "stars": 76230,
+   "forks": 59565,
+   "gained": 8847
   },
   {
-   "repo": "LadybirdBrowser/ladybird",
-   "owner": "LadybirdBrowser",
-   "name": "ladybird",
-   "url": "https://github.com/LadybirdBrowser/ladybird",
-   "what": "Truly independent web browser",
-   "language": "Rust",
-   "color": "#dea584",
-   "stars": 70507,
-   "forks": 3393,
-   "gained": 3790
-  }
- ],
- "developers": [
-  {
-   "login": "pbakaus",
-   "name": "Paul Bakaus",
-   "avatar": "https://avatars.githubusercontent.com/u/43004?s=96&v=4",
-   "url": "https://github.com/pbakaus",
-   "repo": "pbakaus/impeccable",
-   "repo_what": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
+   "repo": "NVIDIA/auto-ontology",
+   "owner": "NVIDIA",
+   "name": "auto-ontology",
+   "url": "https://github.com/NVIDIA/auto-ontology",
+   "what": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
+   "language": "Python",
+   "color": "#3572A5",
+   "stars": 19408,
+   "forks": 1769,
+   "gained": 13148
   },
   {
-   "login": "derekross",
-   "name": "Derek Ross",
-   "avatar": "https://avatars.githubusercontent.com/u/755144?s=96&v=4",
-   "url": "https://github.com/derekross",
-   "repo": "derekross/omamobile",
-   "repo_what": "Omamobile: an independent community project running Omarchy on phones. Arch Linux ARM, Hyprland and Omarchy on a mainline kernel (work in…"
-  },
-  {
-   "login": "sam-goodwin",
-   "name": "sam",
-   "avatar": "https://avatars.githubusercontent.com/u/38672686?s=96&v=4",
-   "url": "https://github.com/sam-goodwin",
-   "repo": "sam-goodwin/vocs",
-   "repo_what": "Minimal Docs for Agents & Humans."
-  },
-  {
-   "login": "deepcoldy",
-   "name": "DeepCold",
-   "avatar": "https://avatars.githubusercontent.com/u/10922642?s=96&v=4",
-   "url": "https://github.com/deepcoldy",
-   "repo": "deepcoldy/botmux",
-   "repo_what": "Bridge Feishu/Lark to AI coding CLIs — Claude Code, Codex, Antigravity, Grok, Pi, OpenCode… every DM, group or topic spawns its own live-…"
-  },
-  {
-   "login": "backnotprop",
-   "name": "Michael Ramos",
-   "avatar": "https://avatars.githubusercontent.com/u/7244317?s=96&v=4",
-   "url": "https://github.com/backnotprop",
-   "repo": "backnotprop/plannotator",
-   "repo_what": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedba…"
-  },
-  {
-   "login": "andreknieriem",
-   "name": "Andre Rinas",
-   "avatar": "https://avatars.githubusercontent.com/u/4500367?s=96&v=4",
-   "url": "https://github.com/andreknieriem",
-   "repo": "andreknieriem/open-headunit",
-   "repo_what": "Headunit App for displaying Android Auto and Apple CarPlay"
-  },
-  {
-   "login": "zhayujie",
-   "name": "zhayujie",
-   "avatar": "https://avatars.githubusercontent.com/u/26161723?s=96&v=4",
-   "url": "https://github.com/zhayujie",
-   "repo": "zhayujie/CowAgent",
-   "repo_what": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agen…"
-  },
-  {
-   "login": "slavakurilyak",
-   "name": "Slava Kurilyak",
-   "avatar": "https://avatars.githubusercontent.com/u/6625584?s=96&v=4",
-   "url": "https://github.com/slavakurilyak",
-   "repo": "slavakurilyak/awesome-ai-agents",
-   "repo_what": "Awesome list of 300+ agentic AI resources"
-  },
-  {
-   "login": "lalalune",
-   "name": "Shaw",
-   "avatar": "https://avatars.githubusercontent.com/u/18633264?s=96&v=4",
-   "url": "https://github.com/lalalune",
-   "repo": "lalalune/vibestack",
-   "repo_what": "Ship apps. Not slop."
-  },
-  {
-   "login": "yzhangcs",
-   "name": "Yu Zhang",
-   "avatar": "https://avatars.githubusercontent.com/u/18402347?s=96&v=4",
-   "url": "https://github.com/yzhangcs",
-   "repo": "yzhangcs/parser",
-   "repo_what": "🚀 State-of-the-art parsers for natural language."
-  },
-  {
-   "login": "jxxghp",
-   "name": "jxxghp",
-   "avatar": "https://avatars.githubusercontent.com/u/51039935?s=96&v=4",
-   "url": "https://github.com/jxxghp",
-   "repo": "jxxghp/MoviePilot",
-   "repo_what": "NAS媒体库自动化管理工具"
-  },
-  {
-   "login": "chenyme",
-   "name": "Chenyme",
-   "avatar": "https://avatars.githubusercontent.com/u/118253778?s=96&v=4",
-   "url": "https://github.com/chenyme",
-   "repo": "chenyme/grok2api",
-   "repo_what": "Multi-account API gateway for Grok Build, Grok Web, and Grok Console"
+   "repo": "obsidianmd/obsidian-skills",
+   "owner": "obsidianmd",
+   "name": "obsidian-skills",
+   "url": "https://github.com/obsidianmd/obsidian-skills",
+   "what": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+   "language": "Shell",
+   "color": "#89e051",
+   "stars": 56538,
+   "forks": 3986,
+   "gained": 5713
   }
  ],
  "breakouts": [
@@ -603,8 +555,8 @@
    "url": "https://github.com/erkamyaman/rust-anything",
    "what": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
    "language": "Rust",
-   "stars": 14187,
-   "forks": 1195,
+   "stars": 14466,
+   "forks": 1227,
    "created": "2026-11-16",
    "pushed": "2026-12-05",
    "topics": [
@@ -629,8 +581,8 @@
     "rust",
     "typescript"
    ],
-   "age": 19,
-   "per_day": 747
+   "age": 20,
+   "per_day": 723
   },
   {
    "repo": "ersinkoc/phonebox",
@@ -639,10 +591,10 @@
    "url": "https://github.com/ersinkoc/phonebox",
    "what": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
    "language": "JavaScript",
-   "stars": 12166,
-   "forks": 1220,
+   "stars": 12582,
+   "forks": 1271,
    "created": "2026-11-07",
-   "pushed": "2026-12-05",
+   "pushed": "2026-12-06",
    "topics": [
     "android",
     "claude-code",
@@ -662,38 +614,8 @@
     "widgets",
     "windows"
    ],
-   "age": 28,
+   "age": 29,
    "per_day": 434
-  },
-  {
-   "repo": "huami1314/GestaltX",
-   "owner": "huami1314",
-   "name": "GestaltX",
-   "url": "https://github.com/huami1314/GestaltX",
-   "what": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
-   "language": "Swift",
-   "stars": 9327,
-   "forks": 2795,
-   "created": "2026-11-09",
-   "pushed": "2026-12-03",
-   "topics": [],
-   "age": 26,
-   "per_day": 359
-  },
-  {
-   "repo": "4lwayz/portwatch-vi",
-   "owner": "4lwayz",
-   "name": "portwatch-vi",
-   "url": "https://github.com/4lwayz/portwatch-vi",
-   "what": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
-   "language": "JavaScript",
-   "stars": 8502,
-   "forks": 257,
-   "created": "2026-11-21",
-   "pushed": "2026-12-05",
-   "topics": [],
-   "age": 14,
-   "per_day": 607
   },
   {
    "repo": "wrong-nebula/forma",
@@ -702,10 +624,10 @@
    "url": "https://github.com/wrong-nebula/forma",
    "what": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "language": "Rust",
-   "stars": 8433,
-   "forks": 679,
+   "stars": 10292,
+   "forks": 813,
    "created": "2026-12-02",
-   "pushed": "2026-12-04",
+   "pushed": "2026-12-05",
    "topics": [
     "3d",
     "3mf",
@@ -716,8 +638,38 @@
     "rust",
     "step"
    ],
-   "age": 3,
-   "per_day": 2811
+   "age": 4,
+   "per_day": 2573
+  },
+  {
+   "repo": "huami1314/GestaltX",
+   "owner": "huami1314",
+   "name": "GestaltX",
+   "url": "https://github.com/huami1314/GestaltX",
+   "what": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
+   "language": "Swift",
+   "stars": 9365,
+   "forks": 2799,
+   "created": "2026-11-09",
+   "pushed": "2026-12-03",
+   "topics": [],
+   "age": 27,
+   "per_day": 347
+  },
+  {
+   "repo": "4lwayz/portwatch-vi",
+   "owner": "4lwayz",
+   "name": "portwatch-vi",
+   "url": "https://github.com/4lwayz/portwatch-vi",
+   "what": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+   "language": "JavaScript",
+   "stars": 8593,
+   "forks": 261,
+   "created": "2026-11-21",
+   "pushed": "2026-12-06",
+   "topics": [],
+   "age": 15,
+   "per_day": 573
   },
   {
    "repo": "Hut-hzf/ung220z-tool",
@@ -726,13 +678,13 @@
    "url": "https://github.com/Hut-hzf/ung220z-tool",
    "what": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
    "language": "Python",
-   "stars": 7319,
-   "forks": 1578,
+   "stars": 7414,
+   "forks": 1597,
    "created": "2026-11-15",
    "pushed": "2026-11-29",
    "topics": [],
-   "age": 20,
-   "per_day": 366
+   "age": 21,
+   "per_day": 353
   },
   {
    "repo": "nvdriver/nvdriver",
@@ -741,13 +693,13 @@
    "url": "https://github.com/nvdriver/nvdriver",
    "what": "",
    "language": "Rust",
-   "stars": 6775,
-   "forks": 882,
+   "stars": 7139,
+   "forks": 920,
    "created": "2026-11-27",
-   "pushed": "2026-12-05",
+   "pushed": "2026-12-06",
    "topics": [],
-   "age": 8,
-   "per_day": 847
+   "age": 9,
+   "per_day": 793
   },
   {
    "repo": "EL4CTEO/fast-anything",
@@ -756,10 +708,10 @@
    "url": "https://github.com/EL4CTEO/fast-anything",
    "what": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
    "language": "Rust",
-   "stars": 6552,
-   "forks": 515,
+   "stars": 6701,
+   "forks": 525,
    "created": "2026-11-21",
-   "pushed": "2026-12-04",
+   "pushed": "2026-12-05",
    "topics": [
     "agent-skills",
     "ai-agents",
@@ -782,8 +734,8 @@
     "rust",
     "typescript"
    ],
-   "age": 14,
-   "per_day": 468
+   "age": 15,
+   "per_day": 447
   },
   {
    "repo": "pithings/unkernel",
@@ -792,13 +744,13 @@
    "url": "https://github.com/pithings/unkernel",
    "what": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
    "language": "TypeScript",
-   "stars": 6385,
-   "forks": 496,
+   "stars": 6543,
+   "forks": 504,
    "created": "2026-11-12",
    "pushed": "2026-12-05",
    "topics": [],
-   "age": 23,
-   "per_day": 278
+   "age": 24,
+   "per_day": 273
   },
   {
    "repo": "krisgfx9/Wireless-Device-Battery-Monitor",
@@ -807,13 +759,13 @@
    "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
    "what": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
    "language": "C++",
-   "stars": 6280,
-   "forks": 536,
+   "stars": 6349,
+   "forks": 542,
    "created": "2026-11-16",
-   "pushed": "2026-11-22",
+   "pushed": "2026-12-06",
    "topics": [],
-   "age": 19,
-   "per_day": 331
+   "age": 20,
+   "per_day": 317
   },
   {
    "repo": "simplexai-labs/linger",
@@ -822,10 +774,10 @@
    "url": "https://github.com/simplexai-labs/linger",
    "what": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
    "language": "TypeScript",
-   "stars": 6144,
-   "forks": 553,
+   "stars": 6229,
+   "forks": 556,
    "created": "2026-11-10",
-   "pushed": "2026-12-05",
+   "pushed": "2026-12-06",
    "topics": [
     "agent-teams",
     "ai-agent",
@@ -842,8 +794,8 @@
     "self-hosted",
     "voice-assistant"
    ],
-   "age": 25,
-   "per_day": 246
+   "age": 26,
+   "per_day": 240
   },
   {
    "repo": "alesha-pro/llm.asm",
@@ -852,8 +804,8 @@
    "url": "https://github.com/alesha-pro/llm.asm",
    "what": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
    "language": "Assembly",
-   "stars": 5931,
-   "forks": 878,
+   "stars": 6196,
+   "forks": 914,
    "created": "2026-11-25",
    "pushed": "2026-12-05",
    "topics": [
@@ -872,8 +824,8 @@
     "transformer",
     "x86-64"
    ],
-   "age": 10,
-   "per_day": 593
+   "age": 11,
+   "per_day": 563
   },
   {
    "repo": "Eynnzerr/TelemetryCleaner",
@@ -882,28 +834,13 @@
    "url": "https://github.com/Eynnzerr/TelemetryCleaner",
    "what": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
    "language": "Kotlin",
-   "stars": 5749,
-   "forks": 369,
+   "stars": 5880,
+   "forks": 374,
    "created": "2026-11-11",
    "pushed": "2026-12-02",
    "topics": [],
-   "age": 24,
-   "per_day": 240
-  },
-  {
-   "repo": "deepseek-ai/chat-demo",
-   "owner": "deepseek-ai",
-   "name": "chat-demo",
-   "url": "https://github.com/deepseek-ai/chat-demo",
-   "what": "Chat Demo",
-   "language": "TypeScript",
-   "stars": 5662,
-   "forks": 1376,
-   "created": "2026-11-12",
-   "pushed": "2026-11-24",
-   "topics": [],
-   "age": 23,
-   "per_day": 246
+   "age": 25,
+   "per_day": 235
   },
   {
    "repo": "AFK-surf/xnulinux",
@@ -912,13 +849,49 @@
    "url": "https://github.com/AFK-surf/xnulinux",
    "what": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
    "language": "C",
-   "stars": 5656,
-   "forks": 328,
+   "stars": 5744,
+   "forks": 342,
    "created": "2026-11-20",
-   "pushed": "2026-12-04",
+   "pushed": "2026-12-06",
    "topics": [],
-   "age": 15,
-   "per_day": 377
+   "age": 16,
+   "per_day": 359
+  },
+  {
+   "repo": "nexu-io/opengame",
+   "owner": "nexu-io",
+   "name": "opengame",
+   "url": "https://github.com/nexu-io/opengame",
+   "what": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+   "language": "TypeScript",
+   "stars": 5694,
+   "forks": 875,
+   "created": "2026-11-25",
+   "pushed": "2026-12-06",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "ai-game-generator",
+    "claude-code",
+    "codex",
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "game-development",
+    "game-engine",
+    "indie-game",
+    "local-first",
+    "mcp",
+    "mini-games",
+    "playable-ads",
+    "threejs",
+    "unity",
+    "unreal-engine",
+    "vibe-coding",
+    "wechat-minigame"
+   ],
+   "age": 11,
+   "per_day": 518
   }
  ],
  "topics": [
@@ -932,10 +905,10 @@
      "url": "https://github.com/ccch1mneyyy/dsh-Go",
      "what": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
      "language": "Dart",
-     "stars": 38528,
-     "forks": 1826,
+     "stars": 39145,
+     "forks": 1875,
      "created": "2026-10-25",
-     "pushed": "2026-12-05",
+     "pushed": "2026-12-06",
      "topics": [
       "ai-agent",
       "android",
@@ -957,10 +930,10 @@
      "url": "https://github.com/BaaRai/ARTEX",
      "what": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
      "language": "Go",
-     "stars": 32501,
-     "forks": 11624,
+     "stars": 33003,
+     "forks": 11853,
      "created": "2026-10-08",
-     "pushed": "2026-12-05",
+     "pushed": "2026-12-06",
      "topics": [
       "ai",
       "ai-agents",
@@ -991,10 +964,10 @@
      "url": "https://github.com/wangzan101/Mika",
      "what": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
      "language": "Kotlin",
-     "stars": 10800,
-     "forks": 2380,
+     "stars": 10851,
+     "forks": 2388,
      "created": "2026-10-29",
-     "pushed": "2026-12-04",
+     "pushed": "2026-12-05",
      "topics": [
       "accessibility",
       "ai-agent",
@@ -1013,10 +986,10 @@
      "url": "https://github.com/mdiri-ai/SoduWork",
      "what": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
      "language": "JavaScript",
-     "stars": 10048,
-     "forks": 993,
+     "stars": 10156,
+     "forks": 1007,
      "created": "2026-10-29",
-     "pushed": "2026-12-05",
+     "pushed": "2026-12-06",
      "topics": [
       "agent-harness",
       "agent-orchestration",
@@ -1052,10 +1025,10 @@
      "url": "https://github.com/wrong-nebula/forma",
      "what": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
      "language": "Rust",
-     "stars": 8433,
-     "forks": 679,
+     "stars": 10292,
+     "forks": 813,
      "created": "2026-12-02",
-     "pushed": "2026-12-04",
+     "pushed": "2026-12-05",
      "topics": [
       "3d",
       "3mf",
@@ -1074,10 +1047,10 @@
      "url": "https://github.com/KKKKhazix/agent-autoloop",
      "what": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
      "language": "TypeScript",
-     "stars": 7136,
-     "forks": 1310,
+     "stars": 7160,
+     "forks": 1314,
      "created": "2026-11-03",
-     "pushed": "2026-12-05",
+     "pushed": "2026-12-06",
      "topics": [
       "ai-agents",
       "automation",
@@ -1099,10 +1072,10 @@
      "url": "https://github.com/EL4CTEO/fast-anything",
      "what": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
      "language": "Rust",
-     "stars": 6552,
-     "forks": 515,
+     "stars": 6701,
+     "forks": 525,
      "created": "2026-11-21",
-     "pushed": "2026-12-04",
+     "pushed": "2026-12-05",
      "topics": [
       "agent-skills",
       "ai-agents",
@@ -1133,8 +1106,8 @@
      "url": "https://github.com/Leonxlnx/earshot",
      "what": "Sound effects for coding agents: ask in plain words and earshot renders the sound in code. CPU-only, no audio model, open source.",
      "language": "Python",
-     "stars": 6481,
-     "forks": 484,
+     "stars": 6536,
+     "forks": 489,
      "created": "2026-10-15",
      "pushed": "2026-11-22",
      "topics": [
@@ -1153,37 +1126,14 @@
    "topic": "mcp",
    "repos": [
     {
-     "repo": "tangency-labs/solidcraft",
-     "owner": "tangency-labs",
-     "name": "solidcraft",
-     "url": "https://github.com/tangency-labs/solidcraft",
-     "what": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
-     "language": "Rust",
-     "stars": 19935,
-     "forks": 2865,
-     "created": "2026-10-07",
-     "pushed": "2026-12-05",
-     "topics": [
-      "3d-modeling",
-      "brep",
-      "cad",
-      "egui",
-      "mcp",
-      "parametric-cad",
-      "rust",
-      "step",
-      "wasm"
-     ]
-    },
-    {
      "repo": "erkamyaman/rust-anything",
      "owner": "erkamyaman",
      "name": "rust-anything",
      "url": "https://github.com/erkamyaman/rust-anything",
      "what": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
      "language": "Rust",
-     "stars": 14187,
-     "forks": 1195,
+     "stars": 14466,
+     "forks": 1227,
      "created": "2026-11-16",
      "pushed": "2026-12-05",
      "topics": [
@@ -1216,10 +1166,10 @@
      "url": "https://github.com/vercel-labs/ui",
      "what": "A library of behaviors for agents to build and drive the next generation of user interfaces.",
      "language": "TypeScript",
-     "stars": 8614,
+     "stars": 8656,
      "forks": 313,
      "created": "2026-10-26",
-     "pushed": "2026-12-05",
+     "pushed": "2026-12-06",
      "topics": [
       "accessibility",
       "agent",
@@ -1247,10 +1197,10 @@
      "url": "https://github.com/qybaihe/bla",
      "what": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
      "language": "TypeScript",
-     "stars": 8281,
-     "forks": 990,
+     "stars": 8349,
+     "forks": 996,
      "created": "2026-10-25",
-     "pushed": "2026-12-05",
+     "pushed": "2026-12-06",
      "topics": [
       "adversarial-ai",
       "ai-security",
@@ -1285,8 +1235,8 @@
      "url": "https://github.com/Gathin23/cleanyourtv",
      "what": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
      "language": "Python",
-     "stars": 63192,
-     "forks": 8372,
+     "stars": 63384,
+     "forks": 8409,
      "created": "2026-10-17",
      "pushed": "2026-12-04",
      "topics": [
@@ -1316,8 +1266,8 @@
      "url": "https://github.com/JuneYaooo/rea-video",
      "what": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
      "language": "Python",
-     "stars": 16330,
-     "forks": 2352,
+     "stars": 16527,
+     "forks": 2380,
      "created": "2026-10-29",
      "pushed": "2026-12-05",
      "topics": [
@@ -1348,10 +1298,10 @@
      "url": "https://github.com/ersinkoc/phonebox",
      "what": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
      "language": "JavaScript",
-     "stars": 12166,
-     "forks": 1220,
+     "stars": 12582,
+     "forks": 1271,
      "created": "2026-11-07",
-     "pushed": "2026-12-05",
+     "pushed": "2026-12-06",
      "topics": [
       "android",
       "claude-code",
@@ -1379,8 +1329,8 @@
      "url": "https://github.com/microsoft/TokenEconomizer",
      "what": "Experience-Driven Black-Box Cost Control for Coding Agents",
      "language": "Python",
-     "stars": 8385,
-     "forks": 606,
+     "stars": 8412,
+     "forks": 608,
      "created": "2026-10-13",
      "pushed": "2026-12-01",
      "topics": [
@@ -1417,8 +1367,8 @@
      "url": "https://github.com/D3voz/openjutsu",
      "what": "One-click character swap for videos: an open-source, local Higgsfield Genjutsu alternative built on ComfyUI and MiniMax H3, with FLUX.3 Klein relighting.",
      "language": "TypeScript",
-     "stars": 2799,
-     "forks": 462,
+     "stars": 2814,
+     "forks": 466,
      "created": "2026-10-26",
      "pushed": "2026-10-30",
      "topics": [
@@ -1432,35 +1382,13 @@
      ]
     },
     {
-     "repo": "HelixDB/helix-foundry",
-     "owner": "HelixDB",
-     "name": "helix-foundry",
-     "url": "https://github.com/HelixDB/helix-foundry",
-     "what": "Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.",
-     "language": "Go",
-     "stars": 2349,
-     "forks": 329,
-     "created": "2026-10-07",
-     "pushed": "2026-12-04",
-     "topics": [
-      "ai-agents",
-      "data-integration",
-      "golang",
-      "graph-database",
-      "helixdb",
-      "knowledge-graph",
-      "nextjs",
-      "ontology"
-     ]
-    },
-    {
      "repo": "marclou/mailcheap",
      "owner": "marclou",
      "name": "mailcheap",
      "url": "https://github.com/marclou/mailcheap",
      "what": "Newsletters where you pay for the emails you send, not for dormant subscribers, at a fraction of the price of beehiiv and the like. Open source: self-host it, or use mailcheap.ai.",
      "language": "JavaScript",
-     "stars": 1814,
+     "stars": 1817,
      "forks": 466,
      "created": "2026-10-10",
      "pushed": "2026-12-01",
@@ -1487,8 +1415,8 @@
      "url": "https://github.com/juliobsz/skills",
      "what": "An agent skill that builds award-caliber websites from one line",
      "language": "JavaScript",
-     "stars": 1768,
-     "forks": 89,
+     "stars": 1800,
+     "forks": 91,
      "created": "2026-10-12",
      "pushed": "2026-11-30",
      "topics": [
@@ -1505,6 +1433,35 @@
       "web-design",
       "webgl"
      ]
+    },
+    {
+     "repo": "thesysdev/open-intelligent-ui",
+     "owner": "thesysdev",
+     "name": "open-intelligent-ui",
+     "url": "https://github.com/thesysdev/open-intelligent-ui",
+     "what": "An open-source take on ChatGPT's Intelligent UI: answers stream as interactive UI (maps, photos, charts, drawings and working tools). Built with OpenUI.",
+     "language": "TypeScript",
+     "stars": 1122,
+     "forks": 103,
+     "created": "2026-10-08",
+     "pushed": "2026-11-26",
+     "topics": [
+      "agents",
+      "ai",
+      "ai-agents",
+      "ai-ui",
+      "chat-ui",
+      "chatgpt",
+      "generative-ui",
+      "intelligent-ui",
+      "llm",
+      "nextjs",
+      "open-source",
+      "openui",
+      "react",
+      "streaming-ui",
+      "typescript"
+     ]
     }
    ]
   },
@@ -1518,10 +1475,10 @@
      "url": "https://github.com/shinyobjectz/raea",
      "what": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
      "language": "TypeScript",
-     "stars": 5720,
-     "forks": 451,
+     "stars": 5808,
+     "forks": 457,
      "created": "2026-10-18",
-     "pushed": "2026-12-05",
+     "pushed": "2026-12-06",
      "topics": [
       "3d",
       "agent-skills",
@@ -1551,8 +1508,8 @@
      "url": "https://github.com/designfuchen/word-atlas",
      "what": "词光 · Word Atlas — Illustrated IELTS vocabulary with 7,298 words, UK/US audio and FSRS review. Open-source app + CC BY 4.0 dataset.",
      "language": "TypeScript",
-     "stars": 5657,
-     "forks": 1210,
+     "stars": 5674,
+     "forks": 1213,
      "created": "2026-10-25",
      "pushed": "2026-11-28",
      "topics": [
@@ -1577,10 +1534,10 @@
      "url": "https://github.com/shaongitbd/doory",
      "what": "Open source canva alternative",
      "language": "TypeScript",
-     "stars": 3096,
-     "forks": 308,
+     "stars": 3104,
+     "forks": 309,
      "created": "2026-10-10",
-     "pushed": "2026-11-19",
+     "pushed": "2026-12-06",
      "topics": [
       "canva-alternative",
       "collaborative-editing",
@@ -1604,7 +1561,7 @@
      "url": "https://github.com/deeplethe/solid-glass",
      "what": "A design system for AI applications. Material, physical, tactile, technical.",
      "language": "TypeScript",
-     "stars": 2257,
+     "stars": 2259,
      "forks": 64,
      "created": "2026-10-12",
      "pushed": "2026-10-31",
@@ -1634,10 +1591,10 @@
      "url": "https://github.com/anefzaoui/misterdownloadmanager",
      "what": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
      "language": "Rust",
-     "stars": 21391,
-     "forks": 1830,
+     "stars": 21716,
+     "forks": 1859,
      "created": "2026-10-29",
-     "pushed": "2026-12-05",
+     "pushed": "2026-12-06",
      "topics": [
       "bittorrent-client",
       "debrid",
@@ -1668,10 +1625,10 @@
      "url": "https://github.com/l0ng-ai/openidea",
      "what": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
      "language": "TypeScript",
-     "stars": 12763,
-     "forks": 1219,
+     "stars": 12958,
+     "forks": 1236,
      "created": "2026-10-21",
-     "pushed": "2026-12-05",
+     "pushed": "2026-12-06",
      "topics": [
       "code-editor",
       "cross-platform",
@@ -1697,10 +1654,10 @@
      "url": "https://github.com/expo/exact",
      "what": "Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms. ",
      "language": "Rust",
-     "stars": 5934,
-     "forks": 200,
+     "stars": 5961,
+     "forks": 203,
      "created": "2026-11-02",
-     "pushed": "2026-12-05",
+     "pushed": "2026-12-06",
      "topics": [
       "ai-agents",
       "appkit",
@@ -1724,10 +1681,10 @@
      "url": "https://github.com/storytold/figcraft",
      "what": "FigCraft: interface design and prototyping; an open-source, clean-room reimplementation of collaborative design workflows in pure Rust",
      "language": "Rust",
-     "stars": 5757,
-     "forks": 2056,
+     "stars": 5785,
+     "forks": 2065,
      "created": "2026-10-09",
-     "pushed": "2026-12-05",
+     "pushed": "2026-12-06",
      "topics": [
       "design",
       "rust",
@@ -1770,7 +1727,7 @@
      "stars": 163,
      "forks": 0,
      "created": "2026-11-26",
-     "pushed": "2026-12-05",
+     "pushed": "2026-12-06",
      "topics": [
       "asyncio",
       "ats",
@@ -1797,10 +1754,10 @@
      "url": "https://github.com/libracoder/kiri",
      "what": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running.",
      "language": "Rust",
-     "stars": 16089,
-     "forks": 787,
+     "stars": 16291,
+     "forks": 802,
      "created": "2026-11-02",
-     "pushed": "2026-12-05",
+     "pushed": "2026-12-06",
      "topics": [
       "containers",
       "docker",
@@ -1821,7 +1778,7 @@
      "stars": 737,
      "forks": 123,
      "created": "2026-10-24",
-     "pushed": "2026-12-05",
+     "pushed": "2026-12-06",
      "topics": [
       "databases",
       "deployment",
@@ -1902,8 +1859,8 @@
      "url": "https://github.com/shirudo-dev/shirudo",
      "what": "eBPF-based security platform",
      "language": "C",
-     "stars": 2711,
-     "forks": 298,
+     "stars": 2721,
+     "forks": 299,
      "created": "2026-10-13",
      "pushed": "2026-12-05",
      "topics": [
@@ -1922,8 +1879,8 @@
      "url": "https://github.com/morluto/awesome-reverse-engineering",
      "what": "Curated reverse-engineering tools and learning resources for binaries, apps, firmware, formats, and protocols.",
      "language": "Python",
-     "stars": 2465,
-     "forks": 535,
+     "stars": 2476,
+     "forks": 538,
      "created": "2026-10-09",
      "pushed": "2026-12-01",
      "topics": [
@@ -1956,10 +1913,10 @@
      "url": "https://github.com/scottsturrock/open-suite",
      "what": "A free, open-source alternative to Burp Suite: an intercepting proxy and web app security testing suite with Repeater, Intruder, Collaborator and a built-in OWASP ZAP scanner. Linux, AGPL-3.0.",
      "language": "Java",
-     "stars": 1942,
-     "forks": 151,
+     "stars": 2088,
+     "forks": 194,
      "created": "2026-10-19",
-     "pushed": "2026-12-05",
+     "pushed": "2026-12-06",
      "topics": [
       "application-security",
       "appsec",
@@ -1989,7 +1946,7 @@
      "url": "https://github.com/zgsfsec/Full-Chain-Sentinel-System",
      "what": "全链哨兵，是集Web 渗透、安卓 App 安全测试、iOS APP安全测试、攻防批量打点、自动化应急响应、开源漏洞监测、网络安全检查为一体的网络安全 Agent，用于安全服务交付自动化辅助，禁止用于非法用途。",
      "language": "TypeScript",
-     "stars": 1247,
+     "stars": 1250,
      "forks": 374,
      "created": "2026-10-16",
      "pushed": "2026-12-05",
@@ -2018,10 +1975,10 @@
      "url": "https://github.com/serveroshq/panel",
      "what": "The open source ServerOS panel: one place to run the Linux servers you already own.",
      "language": "PHP",
-     "stars": 1340,
-     "forks": 134,
+     "stars": 1342,
+     "forks": 135,
      "created": "2026-11-09",
-     "pushed": "2026-12-05",
+     "pushed": "2026-12-06",
      "topics": [
       "agpl",
       "control-panel",
@@ -2041,10 +1998,10 @@
      "url": "https://github.com/2hjaito/davish",
      "what": "Your server, as a desktop. A lightweight SSH client with an OS-like UI. Nothing to install on the server.",
      "language": "Go",
-     "stars": 706,
+     "stars": 715,
      "forks": 60,
      "created": "2026-10-26",
-     "pushed": "2026-12-05",
+     "pushed": "2026-12-06",
      "topics": [
       "devops",
       "golang",
@@ -2091,7 +2048,7 @@
      "url": "https://github.com/zzusec/forkiq",
      "what": "GitHub fork 同步面板：自动发现、安全合并、版本对比与事件追踪",
      "language": "Python",
-     "stars": 159,
+     "stars": 160,
      "forks": 69,
      "created": "2026-10-12",
      "pushed": "2026-10-29",
@@ -2115,10 +2072,10 @@
      "url": "https://github.com/gary23w/f-ck_data_brokers",
      "what": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
      "language": "Python",
-     "stars": 4622,
-     "forks": 429,
+     "stars": 4723,
+     "forks": 440,
      "created": "2026-11-26",
-     "pushed": "2026-12-05",
+     "pushed": "2026-12-06",
      "topics": [
       "ccpa",
       "cli",
@@ -2143,8 +2100,8 @@
      "url": "https://github.com/Sandflow-ai/sand3d",
      "what": "3D modeling in Python, built for LLMs.",
      "language": "HTML",
-     "stars": 2499,
-     "forks": 274,
+     "stars": 2513,
+     "forks": 275,
      "created": "2026-11-03",
      "pushed": "2026-12-04",
      "topics": [
@@ -2158,14 +2115,45 @@
      ]
     },
     {
+     "repo": "haziqahmedqasmi/PeakCut",
+     "owner": "haziqahmedqasmi",
+     "name": "PeakCut",
+     "url": "https://github.com/haziqahmedqasmi/PeakCut",
+     "what": "AI clipping for long videos and live streams: captioned 9:16 clips for Shorts, Reels and TikTok. Self-hosted with your own AI key, or the full version at peakcut.live.",
+     "language": "Python",
+     "stars": 2214,
+     "forks": 649,
+     "created": "2026-11-14",
+     "pushed": "2026-12-06",
+     "topics": [
+      "ai",
+      "ai-video",
+      "captions",
+      "clipping",
+      "content-creation",
+      "fastapi",
+      "ffmpeg",
+      "instagram-reels",
+      "kick",
+      "live-streaming",
+      "python",
+      "self-hosted",
+      "shorts",
+      "tiktok",
+      "twitch",
+      "video-editing",
+      "youtube-shorts"
+     ]
+    },
+    {
      "repo": "cyber-xiaoya/cyber-xiaoya-live",
      "owner": "cyber-xiaoya",
      "name": "cyber-xiaoya-live",
      "url": "https://github.com/cyber-xiaoya/cyber-xiaoya-live",
      "what": "赛博小雅直播版 · 组件版数字人（Vidu s2）· 免费开源 AGPL-3.0 · 作者：天工开帧（抖音/B站/YouTube 同名）",
      "language": "Python",
-     "stars": 1791,
-     "forks": 557,
+     "stars": 1798,
+     "forks": 561,
      "created": "2026-10-24",
      "pushed": "2026-11-16",
      "topics": [
@@ -2177,93 +2165,430 @@
       "tts",
       "vidu"
      ]
-    },
-    {
-     "repo": "Nimbleway/webrouter",
-     "owner": "Nimbleway",
-     "name": "webrouter",
-     "url": "https://github.com/Nimbleway/webrouter",
-     "what": "WebRouter is an open source standard that connects your agent to the web",
-     "language": "Python",
-     "stars": 1511,
-     "forks": 126,
-     "created": "2026-10-08",
-     "pushed": "2026-12-04",
-     "topics": [
-      "ai-agents",
-      "llm-tools",
-      "mcp",
-      "python",
-      "router",
-      "web-search"
-     ]
     }
    ]
   }
  ],
+ "release_candidates": {
+  "AI tooling": [
+   "affaan-m/ECC",
+   "NousResearch/hermes-agent",
+   "firecrawl/firecrawl",
+   "ollama/ollama",
+   "Significant-Gravitas/AutoGPT",
+   "f/prompts.chat",
+   "deepseek-ai/deepseek-harness",
+   "stablyai/orca",
+   "morluto/rea",
+   "n8n-io/n8n",
+   "langgenius/dify",
+   "open-webui/open-webui",
+   "tensorflow/tensorflow",
+   "huggingface/transformers",
+   "rasbt/LLMs-from-scratch",
+   "pytorch/pytorch",
+   "microsoft/ML-For-Beginners"
+  ],
+  "Web": [
+   "vercel/next.js",
+   "shadcn-ui/ui",
+   "supabase/supabase",
+   "coollabsio/coolify",
+   "freeCodeCamp/freeCodeCamp",
+   "react/react",
+   "nextlevelbuilder/ui-ux-pro-max-skill",
+   "Leonxlnx/taste-skill",
+   "vitejs/vite",
+   "typicode/json-server",
+   "thedaviddias/Front-End-Checklist",
+   "expo/expo"
+  ],
+  "Backend & languages": [
+   "farion1231/cc-switch",
+   "rustdesk/rustdesk",
+   "rust-lang/rust",
+   "tauri-apps/tauri",
+   "denoland/deno",
+   "vinta/awesome-python",
+   "practical-tutorials/project-based-learning",
+   "yt-dlp/yt-dlp",
+   "avelino/awesome-go",
+   "golang/go",
+   "mvanhorn/last30days-skill",
+   "caddyserver/caddy",
+   "spring-projects/spring-boot",
+   "conductor-oss/conductor",
+   "apolloconfig/apollo",
+   "jhipster/generator-jhipster",
+   "elunez/eladmin",
+   "langchain4j/langchain4j"
+  ],
+  "Infra & DevOps": [
+   "kubernetes/kubernetes",
+   "netdata/netdata",
+   "traefik/traefik",
+   "etcd-io/etcd",
+   "gogs/gogs",
+   "ToolJet/ToolJet",
+   "nektos/act",
+   "go-gitea/gitea",
+   "getsentry/sentry",
+   "Dokploy/dokploy",
+   "floci-io/floci",
+   "Stirling-Tools/Stirling-PDF",
+   "louislam/uptime-kuma",
+   "moby/moby",
+   "dani-garcia/vaultwarden"
+  ],
+  "Security": [
+   "swisskyrepo/PayloadsAllTheThings",
+   "usestrix/strix",
+   "KeygraphHQ/shannon",
+   "x64dbg/x64dbg",
+   "sherlock-project/sherlock",
+   "WerWolv/ImHex",
+   "GyulyVGC/sniffnet"
+  ],
+  "Developer tools": [
+   "Graphify-Labs/graphify",
+   "tt-a1i/archify",
+   "puppeteer/puppeteer",
+   "Ebony-Vinyl/dsh-our-free-model",
+   "OpenHands/OpenHands",
+   "ohmyzsh/ohmyzsh",
+   "Panniantong/Agent-Reach"
+  ],
+  "Trending": [
+   "Infisical/infisical",
+   "jundot/omlx",
+   "unslothai/unsloth",
+   "mattpocock/skills",
+   "bitcoin/bitcoin",
+   "Niko1221/Strata",
+   "ggml-org/llama.cpp",
+   "cursor/plugins",
+   "thesysdev/openui",
+   "Alishahryar1/free-claude-code",
+   "figma/mcp-server-guide",
+   "ChromeDevTools/chrome-devtools-mcp",
+   "VoltAgent/awesome-design-md",
+   "ArnasDon/wacrm",
+   "erkamyaman/rust-anything",
+   "ersinkoc/phonebox",
+   "wrong-nebula/forma",
+   "huami1314/GestaltX",
+   "4lwayz/portwatch-vi",
+   "Hut-hzf/ung220z-tool",
+   "nvdriver/nvdriver",
+   "EL4CTEO/fast-anything",
+   "pithings/unkernel",
+   "krisgfx9/Wireless-Device-Battery-Monitor",
+   "simplexai-labs/linger",
+   "alesha-pro/llm.asm",
+   "Eynnzerr/TelemetryCleaner",
+   "AFK-surf/xnulinux",
+   "nexu-io/opengame"
+  ]
+ },
  "releases": [
   {
-   "repo": "openai/codex",
+   "repo": "pytorch/pytorch",
    "category": "AI tooling",
-   "title": "0.176.0-alpha.16",
-   "date": "2026-12-05",
-   "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.16",
-   "pre": true,
+   "title": "viable/strict/1796539813",
+   "date": "2026-12-06",
+   "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796539813",
+   "pre": false,
    "highlights": [],
    "changes": 0,
-   "tag": "rust-v0.176.0-alpha.16"
+   "tag": "viable/strict/1796539813"
   },
   {
-   "repo": "anthropics/claude-code",
-   "category": "AI tooling",
-   "title": "v2.1.337",
-   "date": "2026-12-04",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+   "repo": "yt-dlp/yt-dlp",
+   "category": "Backend & languages",
+   "title": "yt-dlp 2026.12.06",
+   "date": "2026-12-06",
+   "url": "https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.06",
    "pre": false,
    "highlights": [
-    "Added overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key , a spinner for a running Progress , and c…",
-    "Added /plugin install <git address> in the terminal: type or paste a git@ , https:// or owner/repo address to …",
-    "Added picture cards for mods: in the terminal, a Button can hold Box and Image elements as one control"
+    "utils Deprecate encodeArgument by doe1080",
+    "Deprecate long_to_bytes and bytes_to_long by doe1080",
+    "LenientJSONDecoder : Fix error reporting by doe1080"
    ],
-   "changes": 120,
-   "tag": "v2.1.337"
+   "changes": 47,
+   "tag": "2026.12.06"
   },
   {
-   "repo": "openai/openai-agents-python",
-   "category": "AI tooling",
-   "title": "OpenAI Agents SDK v1.0.0-alpha.4",
-   "date": "2026-12-04",
-   "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4",
+   "repo": "apolloconfig/apollo",
+   "category": "Backend & languages",
+   "title": "Apollo 3.1.0 Release",
+   "date": "2026-12-06",
+   "url": "https://github.com/apolloconfig/apollo/releases/tag/v3.1.0",
+   "pre": false,
+   "highlights": [
+    "Change: migrate the deprecated stale bot to GitHub Actions by @shalk in #5690",
+    "Change: standardize Maven POM formatting with Spotless SortPom by @shalk in #5702",
+    "Docs: clarify consumer token salt configuration and existing-token rotation by @nobodyiam in #5703"
+   ],
+   "changes": 30,
+   "tag": "v3.1.0"
+  },
+  {
+   "repo": "jhipster/generator-jhipster",
+   "category": "Backend & languages",
+   "title": "v10.0.0-beta.0",
+   "date": "2026-12-06",
+   "url": "https://github.com/jhipster/generator-jhipster/releases/tag/v10.0.0-beta.0",
    "pre": true,
    "highlights": [
-    "Validate final answers against JSON Schema before returning them to callers.",
-    "Apply tool policies and defer individual function definitions. Let Codex recover from invalid arguments in the…",
-    "Connect MCP servers, including stdio servers running in sandboxes. Call another agent as a tool."
+    "The account and login forms and the entity update forms use signal forms",
+    "Invalid forms mark their fields on submit instead of disabling the save button",
+    "Sign in on a page instead of a modal"
+   ],
+   "changes": 87,
+   "tag": "v10.0.0-beta.0"
+  },
+  {
+   "repo": "tt-a1i/archify",
+   "category": "Developer tools",
+   "title": "v3.3.4",
+   "date": "2026-12-06",
+   "url": "https://github.com/tt-a1i/archify/releases/tag/v3.3.4",
+   "pre": false,
+   "highlights": [
+    "Lighter default for one-page Explainers ( offer mode): Agents answer in chat first and suggest a one-page Expl…",
+    "Interactive Contributor Cards: Merged PR replies now link straight to each contributor's bilingual, downloadab…",
+    "Try Archify v3.3.4 : Interactive gallery · Demo PR walkthrough ( pr-lens-demo#5 ) · Compare delivery models"
    ],
    "changes": 9,
-   "tag": "v1.0.0-alpha.4"
+   "tag": "v3.3.4"
+  },
+  {
+   "repo": "ggml-org/llama.cpp",
+   "category": "Trending",
+   "title": "b13024",
+   "date": "2026-12-06",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13024",
+   "pre": false,
+   "highlights": [
+    "https://llama.app",
+    "https://github.com/ggml-org/llama.cpp/attestations/76994157",
+    "macOS Apple Silicon (arm64)"
+   ],
+   "changes": 40,
+   "tag": "b13024"
   },
   {
    "repo": "ollama/ollama",
    "category": "AI tooling",
-   "title": "v0.40.22-rc0",
-   "date": "2026-12-04",
+   "title": "v0.40.22",
+   "date": "2026-12-05",
    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
    "pre": true,
-   "highlights": [],
-   "changes": 0,
+   "highlights": [
+    "renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in #20178",
+    "inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127",
+    "mlxrunner: persist inactive conversation caches by @dhiltgen in #19745"
+   ],
+   "changes": 4,
    "tag": "v0.40.22-rc0"
   },
   {
-   "repo": "vllm-project/vllm",
+   "repo": "deepseek-ai/deepseek-harness",
    "category": "AI tooling",
-   "title": "v0.35.0rc1",
+   "title": "v0.2.3-alpha.4",
+   "date": "2026-12-05",
+   "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4",
+   "pre": true,
+   "highlights": [
+    "新增 Environment 插件（实验性），可通过 SSH 让工具（文件读写、搜索、Shell 与程序化调用）在远端主机上遵循沙箱策略运行。 @turtle2099 , @turtle1999",
+    "新增会话续跑插件（实验性），可在重启后自动或显式确认被中断需要继续的会话。 @turtle2099 , @CreatixChu , @LegGasai , @imccyu , @tianyicui , @turtle19…",
+    "工作区菜单新增“归档所有会话”，可一次归档该工作区的全部未归档会话。 @std4453"
+   ],
+   "changes": 124,
+   "tag": "dsh-v0.2.3-alpha.4"
+  },
+  {
+   "repo": "stablyai/orca",
+   "category": "AI tooling",
+   "title": "v1.4.291",
+   "date": "2026-12-05",
+   "url": "https://github.com/stablyai/orca/releases/tag/v1.4.291",
+   "pre": false,
+   "highlights": [
+    "💬 Reply to a message and bigger chat text: Reply to one specific message in a chat, set chat text up to 28 px …",
+    "✨ Smarter agent pickers: Agents sit in a left rail with one shared model row and search bar, effort is a slide…",
+    "🤖 Bots that hand off and stay quiet: Reassign a bot item to another bot or to yourself, bots leave an item ope…"
+   ],
+   "changes": 398,
+   "tag": "v1.4.291"
+  },
+  {
+   "repo": "rustdesk/rustdesk",
+   "category": "Backend & languages",
+   "title": "1.5.4",
+   "date": "2026-12-05",
+   "url": "https://github.com/rustdesk/rustdesk/releases/tag/1.5.4",
+   "pre": false,
+   "highlights": [
+    "feat: support custom Quit button text in incoming-only clients #16968",
+    "feat: allow custom clients to hide username and password login #17092",
+    "Feat: Windows, and an option to skip firewall rules #17107"
+   ],
+   "changes": 66,
+   "tag": "1.5.4"
+  },
+  {
+   "repo": "conductor-oss/conductor",
+   "category": "Backend & languages",
+   "title": "ui-v3.34.0-rc8.1",
+   "date": "2026-12-05",
+   "url": "https://github.com/conductor-oss/conductor/releases/tag/ui-v3.34.0-rc8.1",
+   "pre": true,
+   "highlights": [],
+   "changes": 0,
+   "tag": "ui-v3.34.0-rc8.1"
+  },
+  {
+   "repo": "elunez/eladmin",
+   "category": "Backend & languages",
+   "title": "ELADMIN JPA v2.8",
+   "date": "2026-12-05",
+   "url": "https://github.com/elunez/eladmin/releases/tag/v2.8",
+   "pre": false,
+   "highlights": [
+    "代码生成器 可直接预览或下载新建数据表的前后端代码，无需先保存生成配置。支持跨页选中多张表，再一次性下载生成结果。 Issue #856 · 免保存预览 · 批量下载",
+    "文件存储 新增 S3 兼容对象存储，提供配置、上传和文件管理，替代七牛云集成。 存储变更",
+    "定时任务 支持 Quartz 集群部署，默认按单机模式运行。 Quartz 集群"
+   ],
+   "changes": 12,
+   "tag": "v2.8"
+  },
+  {
+   "repo": "Graphify-Labs/graphify",
+   "category": "Developer tools",
+   "title": "v0.9.127",
+   "date": "2026-12-05",
+   "url": "https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.127",
+   "pre": false,
+   "highlights": [
+    "cli new terse lookup subcommands that return file:line answers in tens of tokens, a cheaper alternative to gra…",
+    "cpp a project-qualified type reference ( ns::Clock::duration ) binds only to a matching definition instead of …",
+    "bash a source resolves through a variable a loaded file itself sets, last-load-wins and fail-closed on unknown…"
+   ],
+   "changes": 17,
+   "tag": "v0.9.127"
+  },
+  {
+   "repo": "Ebony-Vinyl/dsh-our-free-model",
+   "category": "Developer tools",
+   "title": "3.0.0 — 扩展市场现在真的能装了",
+   "date": "2026-12-05",
+   "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/tag/v3.0.0",
+   "pre": false,
+   "highlights": [
+    "原生索引优先读取，legacy registry 作为 fallback",
+    "内置包和市场的包走 同一个 installation store ，所以装/更新/回滚/卸载是同一套操作",
+    "官方源随内置源一起带上 —— 只带内置源的话控制台只会列出随包的 22 个，市场里 137 个对用户仍然不可见"
+   ],
+   "changes": 9,
+   "tag": "v3.0.0"
+  },
+  {
+   "repo": "OpenHands/OpenHands",
+   "category": "Developer tools",
+   "title": "v1.49.0",
+   "date": "2026-12-05",
+   "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.49.0",
+   "pre": false,
+   "highlights": [
+    "feat(automations): select multiple events with searchable provider labels by @ak684 in #19462",
+    "fix(settings): stop combobox chevron from covering clear button by @alaettin10 in #20133",
+    "docs(verify-openhands): map maintenance 2026-12-02 by @enyst in #20226"
+   ],
+   "changes": 15,
+   "tag": "v1.49.0"
+  },
+  {
+   "repo": "Niko1221/Strata",
+   "category": "Trending",
+   "title": "Strata 0.2.28",
+   "date": "2026-12-05",
+   "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.28",
+   "pre": false,
+   "highlights": [
+    "Downloads. A download service runs in the background with a queue, per-file progress, speed and time left, and…",
+    "Use model files I have. The app and strata scan PATH tell by content what a folder or file of your own holds, …",
+    "Download source. Automatic, Hugging Face or ModelScope for the Qwen4 files that both hold, with the same pinne…"
+   ],
+   "changes": 61,
+   "tag": "v0.2.28"
+  },
+  {
+   "repo": "ersinkoc/phonebox",
+   "category": "Trending",
+   "title": "PhoneBox 0.10.13",
+   "date": "2026-12-05",
+   "url": "https://github.com/ersinkoc/phonebox/releases/tag/v0.10.13",
+   "pre": false,
+   "highlights": [
+    "Phone app, for a freeze after about an hour with the computer away ( #1291 , report by heysosa18 ): while the …",
+    "AI quotas: OpenCode can be ticked in Settings › General › AI quotas & CodexBar. Its quota comes through CodexB…",
+    "AI sessions: Mistral Vibe sessions can be shown on the widget next to Claude Code, Codex, Grok and the others,…"
+   ],
+   "changes": 16,
+   "tag": "v0.10.13"
+  },
+  {
+   "repo": "EL4CTEO/fast-anything",
+   "category": "Trending",
+   "title": "v1.7.0",
+   "date": "2026-12-05",
+   "url": "https://github.com/EL4CTEO/fast-anything/releases/tag/v1.7.0",
+   "pre": false,
+   "highlights": [
+    "Swift 6+ support for SwiftPM executable products and macOS Xcode app schemes. Scan, record, verify and benchma…",
+    "CUDA host profiling and verified Rust ports for deterministic host functions in nvcc builds. Use cuda-trace to…",
+    "Experimental cuda-device builds a GPU module by linking explicit Rust device code into a CUDA kernel wrapper. …"
+   ],
+   "changes": 5,
+   "tag": "v1.7.0"
+  },
+  {
+   "repo": "firecrawl/firecrawl",
+   "category": "AI tooling",
+   "title": "v2.11.900",
    "date": "2026-12-04",
-   "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc1",
+   "url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.900",
    "pre": false,
    "highlights": [],
    "changes": 0,
-   "tag": "v0.35.0rc1"
+   "tag": "v2.11.900"
+  },
+  {
+   "repo": "Significant-Gravitas/AutoGPT",
+   "category": "AI tooling",
+   "title": "Preview seed fixture (rolling)",
+   "date": "2026-12-04",
+   "url": "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/preview-seed-fixture",
+   "pre": true,
+   "highlights": [],
+   "changes": 0,
+   "tag": "preview-seed-fixture"
+  },
+  {
+   "repo": "n8n-io/n8n",
+   "category": "AI tooling",
+   "title": "v2",
+   "date": "2026-12-04",
+   "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
+   "pre": false,
+   "highlights": [
+    "core: Catch throwing non-enumerable cause getters in Error transfer",
+    "core: Only clear leader key on shutdown if this instance still holds it",
+    "core: Validate the resolved request target before dispatch"
+   ],
+   "changes": 7,
+   "tag": "v2"
   },
   {
    "repo": "huggingface/transformers",
@@ -2281,60 +2606,33 @@
    "tag": "v5.26.0"
   },
   {
-   "repo": "langchain-ai/langchain",
-   "category": "AI tooling",
-   "title": "langchain-openai==1.8.7",
-   "date": "2026-12-04",
-   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.7",
-   "pre": false,
-   "highlights": [],
-   "changes": 0,
-   "tag": "langchain-openai==1.8.7"
-  },
-  {
-   "repo": "BerriAI/litellm",
-   "category": "AI tooling",
-   "title": "v1.114.0-dev.1",
-   "date": "2026-12-04",
-   "url": "https://github.com/BerriAI/litellm/releases/tag/v1.114.0-dev.1",
-   "pre": true,
-   "highlights": [
-    "style(gateway): make rust-lint pass on main again by @yujonglee-berri in #54956",
-    "feat(proxy): per-key and per-team model ITPM/OTPM limits in the v3 rate limiter by @jesus-berri in #54311",
-    "feat(lens): forward virtual key alias and user email with Lens traces by @moe-berri in #54952"
-   ],
-   "changes": 468,
-   "tag": "v1.114.0-dev.1"
-  },
-  {
-   "repo": "sveltejs/svelte",
+   "repo": "shadcn-ui/ui",
    "category": "Web",
-   "title": "svelte@5.60.2",
+   "title": "shadcn@4.24.1",
    "date": "2026-12-04",
-   "url": "https://github.com/sveltejs/svelte/releases/tag/svelte%405.60.2",
+   "url": "https://github.com/shadcn-ui/ui/releases/tag/shadcn%404.24.1",
    "pre": false,
    "highlights": [
-    "fix: preserve enclosing DOM boundaries when hydrating async components",
-    "fix: release pending async initialization when its branch is destroyed",
-    "fix: add a migration task instead of declaring children twice when a component has both a children prop and a …"
+    "#12964 40533c6 Thanks @shadcn ! - Fix import rewriting for projects whose alias root isn't src/ (e.g. @/* -> r…",
+    "Updated dependencies: @shadcn/registry@0.3.1"
    ],
-   "changes": 21,
-   "tag": "svelte@5.60.2"
+   "changes": 2,
+   "tag": "shadcn@4.24.1"
   },
   {
-   "repo": "astral-sh/uv",
+   "repo": "farion1231/cc-switch",
    "category": "Backend & languages",
-   "title": "0.13.13",
+   "title": "CC Switch v4.0.48",
    "date": "2026-12-04",
-   "url": "https://github.com/astral-sh/uv/releases/tag/0.13.13",
+   "url": "https://github.com/farion1231/cc-switch/releases/tag/v4.0.48",
    "pre": false,
    "highlights": [
-    "Add the wasm32-pyemscripten_2026_0 target triple ( astral-sh/uv#23504 )",
-    "Accept wasm32-pyemscripten_2025_0 as an alias for the Pyodide 2025 target triple ( astral-sh/uv#23505 )",
-    "Show the correct inline-metadata hint when a PEP 723 script references an undeclared index ( astral-sh/uv#2348…"
+    "供应商 ：和 Kimi Code 等共存式应用一样，卡片「添加」写进 Qoder 的 settings.json ，「移除」从文件里删掉、卡片保留；文件里已有的供应商打开时自动导入成卡片。两个版本共用卡片，「已添加」按当…",
+    "官方账号 ：授权中心收录的每个 Qoder 账号各有一张官方卡，「添加」另一个号的卡就切换 Qoder 的登录。只在你要求时收录，删除账号不会退出 Qoder 的登录。",
+    "MCP、Skills、 AGENTS.md 同步到所选版本，两个版本的会话和用量都会导入；托盘里可以添加供应商。暂不支持本地路由。"
    ],
-   "changes": 20,
-   "tag": "0.13.13"
+   "changes": 27,
+   "tag": "v4.0.48"
   },
   {
    "repo": "kubernetes/kubernetes",
@@ -2348,71 +2646,178 @@
    "tag": "v1.39.0-alpha.0"
   },
   {
-   "repo": "zed-industries/zed",
-   "category": "Developer tools",
-   "title": "collab-production: collab: Store the current extension description (#67489)",
+   "repo": "ToolJet/ToolJet",
+   "category": "Infra & DevOps",
+   "title": "v4.0.10-lts",
    "date": "2026-12-04",
-   "url": "https://github.com/zed-industries/zed/releases/tag/collab-production",
+   "url": "https://github.com/ToolJet/ToolJet/releases/tag/v4.0.10-lts",
    "pre": false,
-   "highlights": [],
+   "highlights": [
+    "Fix: Show error when adding an item already in the folder by @RndmCodeGuy20 in #19262",
+    "Feature: Analytics for released app usage (V1) by @shubh22 in #19060",
+    "Feat/bitbucket cloud git sync by @Pratush613 in #18141"
+   ],
+   "changes": 17,
+   "tag": "v4.0.10-lts"
+  },
+  {
+   "repo": "Dokploy/dokploy",
+   "category": "Infra & DevOps",
+   "title": "v0.31.8",
+   "date": "2026-12-04",
+   "url": "https://github.com/Dokploy/dokploy/releases/tag/v0.31.8",
+   "pre": false,
+   "highlights": [
+    "test: run real integration tests in a separate command by @Siumauricio in #6157",
+    "fix(backups): scope retention to each backup's own files by @imrja8 in #6163",
+    "fix(wss): stop container log streams when the browser leaves early by @imrja8 in #6165"
+   ],
+   "changes": 24,
+   "tag": "v0.31.8"
+  },
+  {
+   "repo": "Infisical/infisical",
+   "category": "Trending",
+   "title": "v0.167.23",
+   "date": "2026-12-04",
+   "url": "https://github.com/Infisical/infisical/releases/tag/v0.167.23",
+   "pre": false,
+   "highlights": [
+    "feat(api): apply the org's plan write limit to machine identity logins by @Thiago-AS in #10241",
+    "chore(release): upgrade impact and Helm chart for v0.167.22 by @github-actions[bot] in #10247",
+    "fix: fallback to old endpoint in case of configurationId by @mathnogueira in #10252"
+   ],
+   "changes": 16,
+   "tag": "v0.167.23"
+  },
+  {
+   "repo": "jundot/omlx",
+   "category": "Trending",
+   "title": "0.8.5",
+   "date": "2026-12-04",
+   "url": "https://github.com/jundot/omlx/releases/tag/v0.8.5",
+   "pre": false,
+   "highlights": [
+    "Inkling 2 Mini batches Lightning MTP across requests ( @iggerask in #5680 ), prefills about 4% faster ( @avife…",
+    "Inkling 2 Small decodes after a 16K prompt at 28.9 -> 33.3 tok/s on M3 Ultra (+15%).",
+    "Hy4 Flash oQh on M5 decodes four requests at 79.0 -> 90.2 tok/s in total (+14%) ( @bleugreen in #5797 )."
+   ],
+   "changes": 68,
+   "tag": "v0.8.5"
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "category": "Trending",
+   "title": "Qwen4 is here!",
+   "date": "2026-12-04",
+   "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.929-beta",
+   "pre": true,
+   "highlights": [
+    "Run Qwen4-35B-A3B : with vision + 1M context. Unsloth automatically setups engram for optimal performance. Gui…",
+    "Qwen4 Fixes MLX vision support + Mac fixes, Windows fixes, training fixes, preserve thinking by default",
+    "New engines : ExLlamaV3 for EXL3 models and Strata for GGUFs"
+   ],
+   "changes": 28,
+   "tag": "v0.1.929-beta"
+  },
+  {
+   "repo": "thesysdev/openui",
+   "category": "Trending",
+   "title": "@openuidev/react-lang@1.2.1",
+   "date": "2026-12-04",
+   "url": "https://github.com/thesysdev/openui/releases/tag/%40openuidev%2Freact-lang%401.2.1",
+   "pre": false,
+   "highlights": [
+    "Updated dependencies: @openuidev/lang-core@1.2.1"
+   ],
    "changes": 1,
-   "tag": "collab-production"
+   "tag": "@openuidev/react-lang@1.2.1"
   },
   {
-   "repo": "cli/cli",
-   "category": "Developer tools",
-   "title": "GitHub CLI 2.106.1",
+   "repo": "wrong-nebula/forma",
+   "category": "Trending",
+   "title": "v0.4.5",
    "date": "2026-12-04",
-   "url": "https://github.com/cli/cli/releases/tag/v2.106.1",
+   "url": "https://github.com/wrong-nebula/forma/releases/tag/v0.4.5",
    "pre": false,
    "highlights": [
-    "Add WordPress Studio support to gh skill by @BagToad in #15175",
-    "Show gh event listen hints only when Event Subscriptions are enabled by @babakks in #15223",
-    "fix(auth): report credential storage failures during token refresh by @babakks in #15178"
+    "perf(core): algebraic kernel optimizations across UV, remesh, subsurf, render, and CSG by @wrong-nebula in #88",
+    "feat(ergonomics): cache Scene invariants, improve error scent, and add native MCP inline PNG parity by @wrong-…",
+    "fix(core): detect pinch vertices, harden BVH/overlap frames, and add adversarial soundness suite by @wrong-neb…"
    ],
-   "changes": 12,
-   "tag": "v2.106.1"
+   "changes": 29,
+   "tag": "v0.4.5"
   },
   {
-   "repo": "fastapi/fastapi",
-   "category": "Backend & languages",
-   "title": "0.165.1",
-   "date": "2026-12-03",
-   "url": "https://github.com/fastapi/fastapi/releases/tag/0.165.1",
+   "repo": "simplexai-labs/linger",
+   "category": "Trending",
+   "title": "Linger Desktop 0.2.1 (Beta)",
+   "date": "2026-12-04",
+   "url": "https://github.com/simplexai-labs/linger/releases/tag/desktop-v0.2.1",
+   "pre": true,
+   "highlights": [
+    "Local models runtime is now 0.1.0.dev111 : All PolyStrata recipes upgrade to v0.2.20-poly.10 while llama.cpp r…",
+    "Choose your local model download source : Adds a Download source control for Auto, ModelScope, and Hugging Fac…",
+    "Kokoro INT8 voices and safer Live browsing : Selects Kokoro v1.0 INT8 voice models with simplified voice selec…"
+   ],
+   "changes": 16,
+   "tag": "desktop-v0.2.1"
+  },
+  {
+   "repo": "AFK-surf/xnulinux",
+   "category": "Trending",
+   "title": "v2026.12.5",
+   "date": "2026-12-04",
+   "url": "https://github.com/AFK-surf/xnulinux/releases/tag/v2026.12.5",
    "pre": false,
    "highlights": [
-    "🐛 Fix multiple file upload pickers in Swagger UI. PR #16861 by @tiangolo .",
-    "🌐 Update translations for hi (add-missing). PR #16839 by @pr-submit[bot] .",
-    "🌐 Update translations for de (add-missing). PR #16838 by @pr-submit[bot] ."
+    "fix(xnu-ko): provide a default Apple CPU brand by @CommaBot in #182"
    ],
-   "changes": 25,
-   "tag": "0.165.1"
+   "changes": 1,
+   "tag": "v2026.12.5"
   },
   {
-   "repo": "sigstore/cosign",
-   "category": "Security",
-   "title": "v2.6.6",
+   "repo": "getsentry/sentry",
+   "category": "Infra & DevOps",
+   "title": "scraps@0.9.0",
    "date": "2026-12-03",
-   "url": "https://github.com/sigstore/cosign/releases/tag/v2.6.6",
+   "url": "https://github.com/getsentry/sentry/releases/tag/scraps%400.9.0",
    "pre": false,
    "highlights": [
-    "GHSA-vv3j-mww7-7h5p",
-    "GHSA-m887-h3mp-ww97)",
-    "75f97a8 Get timestamp bytes from payload for attestations"
+    "(scraps) Require accessible names for SegmentedControl and Tabs by @TkDodo in #133191",
+    "Publish simple components in the shadcn registry by @priscilawebdev with @sentry-junior in #133355",
+    "Export the props types of 10 components by @priscilawebdev in #133369"
    ],
-   "changes": 5,
-   "tag": "v2.6.6"
+   "changes": 10,
+   "tag": "scraps@0.9.0"
   },
   {
-   "repo": "zaproxy/zaproxy",
-   "category": "Security",
-   "title": "w2026-12-03",
+   "repo": "Alishahryar1/free-claude-code",
+   "category": "Trending",
+   "title": "v6.19.71",
    "date": "2026-12-03",
-   "url": "https://github.com/zaproxy/zaproxy/releases/tag/w2026-12-03",
+   "url": "https://github.com/Alishahryar1/free-claude-code/releases/tag/v6.19.71",
    "pre": false,
-   "highlights": [],
-   "changes": 0,
-   "tag": "w2026-12-03"
+   "highlights": [
+    "patch: Drop PowerShell 7 module paths when the installer runs in Windows PowerShell by @Alishahryar1 in #2618"
+   ],
+   "changes": 1,
+   "tag": "v6.19.71"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "category": "AI tooling",
+   "title": "Hermes Agent v0.23.6",
+   "date": "2026-12-02",
+   "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6",
+   "pre": false,
+   "highlights": [
+    "Feishu / Lark, QQ Bot, DingTalk and Weixin now run as plugins instead of in core. Existing homes that use them…",
+    "The ByteRover and RetainDB memory providers are removed.",
+    "Microsoft Store app: updates through the Store."
+   ],
+   "changes": 6,
+   "tag": "v0.23.6"
   },
   {
    "repo": "vercel/next.js",
@@ -2445,479 +2850,237 @@
    "tag": "v8.4.1"
   },
   {
-   "repo": "hashicorp/terraform",
-   "category": "Infra & DevOps",
-   "title": "v1.17.3",
-   "date": "2026-12-02",
-   "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.3",
-   "pre": false,
-   "highlights": [],
-   "changes": 0,
-   "tag": "v1.17.3"
-  },
-  {
-   "repo": "argoproj/argo-cd",
-   "category": "Infra & DevOps",
-   "title": "v3.6.4",
-   "date": "2026-12-02",
-   "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.4",
-   "pre": false,
-   "highlights": [
-    "c5d80f0 : fix(controller)!: exclude target resources filtered out by resource.selectors (cherry-pick #31225 fo…",
-    "5700a84 : fix(cli): clean up temporary directory in PrintDiff (cherry-pick #31153 for 3.6) (@argo-cd-cherry-pi…",
-    "a69b253 : fix(dev): run the local Dex container as the invoking user (cherry-pick #31246 for 3.6) ( @crenshaw-…"
-   ],
-   "changes": 25,
-   "tag": "v3.6.4"
-  },
-  {
-   "repo": "microsoft/vscode",
-   "category": "Developer tools",
-   "title": "1.149.0",
-   "date": "2026-12-02",
-   "url": "https://github.com/microsoft/vscode/releases/tag/1.149.0",
-   "pre": false,
-   "highlights": [],
-   "changes": 0,
-   "tag": "1.149.0"
-  },
-  {
-   "repo": "withastro/astro",
+   "repo": "expo/expo",
    "category": "Web",
-   "title": "create-astro@5.3.3",
-   "date": "2026-12-01",
-   "url": "https://github.com/withastro/astro/releases/tag/create-astro%405.3.3",
+   "title": "patch-project@58.0.23",
+   "date": "2026-12-02",
+   "url": "https://github.com/expo/expo/releases/tag/patch-project%4058.0.23",
    "pre": false,
    "highlights": [
-    "#18806 4c72ca5 Thanks @astro-factory ! - Fixes create astro overwriting an AGENTS.md file shipped by the selec…"
+    "Restore the original android or ios directory and the old patch files when patch-project fails, instead of del…"
    ],
    "changes": 1,
-   "tag": "create-astro@5.3.3"
+   "tag": "patch-project@58.0.23"
   },
   {
-   "repo": "aquasecurity/trivy",
+   "repo": "mvanhorn/last30days-skill",
+   "category": "Backend & languages",
+   "title": "v4.9.0",
+   "date": "2026-12-02",
+   "url": "https://github.com/mvanhorn/last30days-skill/releases/tag/v4.9.0",
+   "pre": false,
+   "highlights": [
+    "fix(http): honor HTTP-date Retry-After headers by @shuhuNB515 in #1656",
+    "fix(grok-audit): size the local fixture listen backlog by @iliaal in #1660",
+    "docs: disclose the plugin Stop hook and pin Techmeme upgrade hints by @mvanhorn in #1714"
+   ],
+   "changes": 45,
+   "tag": "v4.9.0"
+  },
+  {
+   "repo": "KeygraphHQ/shannon",
    "category": "Security",
-   "title": "v0.77.0",
-   "date": "2026-12-01",
-   "url": "https://github.com/aquasecurity/trivy/releases/tag/v0.77.0",
+   "title": "v3.7.0",
+   "date": "2026-12-02",
+   "url": "https://github.com/KeygraphHQ/shannon/releases/tag/v3.7.0",
    "pre": false,
-   "highlights": [],
-   "changes": 0,
-   "tag": "v0.77.0"
+   "highlights": [
+    "plugin: prepare Shannon plugin for Claude and OpenAI directory listings, closes #524",
+    "worker: verify xAI cyber access before the scan"
+   ],
+   "changes": 2,
+   "tag": "v3.7.0"
   },
   {
-   "repo": "neovim/neovim",
+   "repo": "puppeteer/puppeteer",
    "category": "Developer tools",
-   "title": "Nvim release build",
-   "date": "2026-12-01",
-   "url": "https://github.com/neovim/neovim/releases/tag/v0.12.7",
+   "title": "puppeteer: v26.0.0",
+   "date": "2026-12-02",
+   "url": "https://github.com/puppeteer/puppeteer/releases/tag/puppeteer-v26.0.0",
    "pre": false,
    "highlights": [
-    "Changelog (fixes + features)",
-    "News ( :help news in Nvim)",
-    "Download nvim-win64.zip (or nvim-win-arm64.zip for ARM)"
-   ],
-   "changes": 27,
-   "tag": "v0.12.7"
-  },
-  {
-   "repo": "nodejs/node",
-   "category": "Backend & languages",
-   "title": "2026-11-30, Version 26.14.0 'Lithium' (LTS), @aduh95",
-   "date": "2026-11-30",
-   "url": "https://github.com/nodejs/node/releases/tag/v26.14.0",
-   "pre": false,
-   "highlights": [
-    "(SEMVER-MINOR) child_process : add subprocess.timedOut (Marco) #66639",
-    "doc : add efekrskl to collaborators (Efe Karasakal) #67376",
-    "doc : add Philipp Dunkel to contributors (Philipp Dunkel) #67378"
-   ],
-   "changes": 343,
-   "tag": "v26.14.0"
-  },
-  {
-   "repo": "opentofu/opentofu",
-   "category": "Infra & DevOps",
-   "title": "v1.13.11",
-   "date": "2026-11-30",
-   "url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.11",
-   "pre": false,
-   "highlights": [
-    "ssh connection for provisioners now uses bastion_host_key correctly instead of using the host_key as it did be…",
-    "Downloading metadata of a provider from a network mirror now bounds the read bytes based on the received Conte…",
-    "Interruption during backend configuration prompt now is handled correctly."
-   ],
-   "changes": 4,
-   "tag": "v1.13.11"
-  },
-  {
-   "repo": "grafana/grafana",
-   "category": "Infra & DevOps",
-   "title": "@grafana/plugin-compat@0.13.1",
-   "date": "2026-11-30",
-   "url": "https://github.com/grafana/grafana/releases/tag/%40grafana%2Fplugin-compat%400.13.1",
-   "pre": false,
-   "highlights": [],
-   "changes": 0,
-   "tag": "@grafana/plugin-compat@0.13.1"
-  },
-  {
-   "repo": "rust-lang/rust",
-   "category": "Backend & languages",
-   "title": "Rust 1.100.1",
-   "date": "2026-11-27",
-   "url": "https://github.com/rust-lang/rust/releases/tag/1.100.1",
-   "pre": false,
-   "highlights": [
-    "library: fix regression where some types were not inferred as having Iterator impls This backports a change to…"
-   ],
-   "changes": 1,
-   "tag": "1.100.1"
-  },
-  {
-   "repo": "docker/compose",
-   "category": "Infra & DevOps",
-   "title": "v5.8.1",
-   "date": "2026-11-27",
-   "url": "https://github.com/docker/compose/releases/tag/v5.8.1",
-   "pre": false,
-   "highlights": [
-    "Feat(oci): directly load from cache if possible by @gzm0 in #14466",
-    "Fix(up): wait for every replica in --wait and service_completed_successfully by @Zoomish in #14523",
-    "Fix(watch): delete a large batch of synced paths in several execs by @htoyoda18 in #14528"
-   ],
-   "changes": 24,
-   "tag": "v5.8.1"
-  },
-  {
-   "repo": "spring-projects/spring-boot",
-   "category": "Backend & languages",
-   "title": "v4.2.0",
-   "date": "2026-11-25",
-   "url": "https://github.com/spring-projects/spring-boot/releases/tag/v4.2.0",
-   "pre": false,
-   "highlights": [
-    "Refine forwarded header support #52800",
-    "Deprecate Apache Pulsar support #52752",
-    "Properties migrator does not migrate some properties renamed in 4.0 #52809"
-   ],
-   "changes": 46,
-   "tag": "v4.2.0"
-  },
-  {
-   "repo": "oven-sh/bun",
-   "category": "Backend & languages",
-   "title": "Bun v1.4.5",
-   "date": "2026-11-19",
-   "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.4.5",
-   "pre": false,
-   "highlights": [
-    "@dylan-conway",
-    "@Jarred-Sumner"
+    "puppeteer: Synchronize puppeteer versions",
+    "The following workspace dependencies were updated dependencies @puppeteer/browsers bumped from 3.3.0 to 3.3.1",
+    "puppeteer-core bumped from 25.19.0 to 26.0.0"
    ],
    "changes": 3,
-   "tag": "bun-v1.4.5"
+   "tag": "puppeteer-v26.0.0"
   },
   {
-   "repo": "tailwindlabs/tailwindcss",
-   "category": "Web",
-   "title": "v4.3.5",
-   "date": "2026-11-06",
-   "url": "https://github.com/tailwindlabs/tailwindcss/releases/tag/v4.3.5",
-   "pre": false,
+   "repo": "ChromeDevTools/chrome-devtools-mcp",
+   "category": "Trending",
+   "title": "chrome-devtools-mcp: v1.15.0",
+   "date": "2026-12-02",
+   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.15.0",
+   "pre": true,
    "highlights": [
-    "Canonicalization: improve performance in projects with many functional variant values (e.g. a matchVariant plu…",
-    "Don't crash or create a fallback with the wrong color for a color-mix(…) without a color interpolation method …",
-    "Ensure @tailwindcss/oxide-wasm32-wasi loads instead of hanging forever (e.g. with NAPI_RS_FORCE_WASI=error or …"
+    "add agents plugin marketplace",
+    "add Codex plugin manifest",
+    "cli: document --sessionId and add CHROME_DEVTOOLS_SESSION_ID"
    ],
-   "changes": 7,
-   "tag": "v4.3.5"
+   "changes": 40,
+   "tag": "chrome-devtools-mcp-v1.15.0"
   },
   {
-   "repo": "falcosecurity/falco",
-   "category": "Security",
-   "title": "0.45.2",
-   "date": "2026-10-29",
-   "url": "https://github.com/falcosecurity/falco/releases/tag/0.45.2",
+   "repo": "erkamyaman/rust-anything",
+   "category": "Trending",
+   "title": "v5.1.1",
+   "date": "2026-12-02",
+   "url": "https://github.com/erkamyaman/rust-anything/releases/tag/v5.1.1",
    "pre": false,
    "highlights": [
-    "update(cmake): bump bundled OpenSSL to 3.5.9 LTS, adopting TLS security level 2 (RSA/DSA/DH keys must be at le…",
-    "fix(packaging): refresh image CA trust stores for the eMudhra incident, retain the Buster loader with correcte…",
-    "fix(ci): combine image indexes with buildx imagetools [ #4054 ] - @leogr"
+    "fuzz --generator fails, naming the command and the seed, when the generator prints no input in a round. Before…",
+    "The site's CLI reference is regenerated for 5.1.0: it was missing 13 options ( gate 's --held-out-cases , --he…",
+    "app record --float-tolerance above 1e-6 now needs --allow-large-tolerance , like record , and the MCP app_reco…"
+   ],
+   "changes": 167,
+   "tag": "v5.1.1"
+  },
+  {
+   "repo": "pithings/unkernel",
+   "category": "Trending",
+   "title": "v0.3.0-261202-b033dc7",
+   "date": "2026-12-02",
+   "url": "https://github.com/pithings/unkernel/releases/tag/v0.3.0-261202-b033dc7",
+   "pre": false,
+   "highlights": [
+    "JIT rework : a compiled module now enters the next one itself instead of returning to the run loop (chaining),…",
+    "Chaining in desktop Safari : 10-16% faster on Perl on an M4. It stays off on iOS and in Bun. The new /jit-prob…",
+    "Floating-point and vector fast paths in the JIT: flush-to-zero no longer drops code off the fast paths, double…"
+   ],
+   "changes": 21,
+   "tag": "v0.3.0-261202-b033dc7"
+  },
+  {
+   "repo": "louislam/uptime-kuma",
+   "category": "Infra & DevOps",
+   "title": "3.0.0-beta.4",
+   "date": "2026-12-01",
+   "url": "https://github.com/louislam/uptime-kuma/releases/tag/3.0.0-beta.4",
+   "pre": true,
+   "highlights": [
+    "#8308 fix(smsmanager): encode the message and number in the request URL (Thanks @yuvrajtiwary-bitmesraece )",
+    "#8304 fix(auth): use MariaDB SSL options for the better-auth pool (Thanks @MayankTripathi033 )",
+    "#8290 fix(docker): clean unused Chromium libs on arm64 as well as amd64 (Thanks @rasty94 )"
+   ],
+   "changes": 9,
+   "tag": "3.0.0-beta.4"
+  },
+  {
+   "repo": "Eynnzerr/TelemetryCleaner",
+   "category": "Trending",
+   "title": "TelemetryCleaner v1.6",
+   "date": "2026-12-01",
+   "url": "https://github.com/Eynnzerr/TelemetryCleaner/releases/tag/v1.6",
+   "pre": false,
+   "highlights": [
+    "Shizuku 模式新增可选的「Dhizuku 增强」通道（需到“设置 → 权限来源”开启，默认关闭）：已实测能够卸载受保护的 oppo OLC 组件， 本项目长久以来一直遗留未支持的 vivo Device Manag…",
+    "操作结果面板在已开启 Dhizuku 增强且主空间操作失败、但 Dhizuku 未安装 / 未激活 / 未授权时，直接展示状态提示与快捷操作按钮，授权或激活后实时更新就绪状态；",
+    "移除「卸载失败时尝试冻结」设置项及卸载自动回落停用逻辑，保留操作确认页中的手动「仅冻结」切换。"
    ],
    "changes": 3,
-   "tag": "0.45.2"
+   "tag": "v1.6"
   },
   {
-   "repo": "denoland/deno",
-   "category": "Backend & languages",
-   "title": "v2.9.8",
-   "date": "2026-10-21",
-   "url": "https://github.com/denoland/deno/releases/tag/v2.9.8",
-   "pre": false,
-   "highlights": [
-    "fix(compile): check read permission for dynamically imported local files",
-    "fix(completions): complete script paths for bare deno run in zsh",
-    "fix(core): keep op contexts alive until the isolate is disposed"
-   ],
-   "changes": 13,
-   "tag": "v2.9.8"
-  },
-  {
-   "repo": "facebook/react",
-   "category": "Web",
-   "title": "19.3.1 (October 14th, 2026)",
-   "date": "2026-10-14",
-   "url": "https://github.com/react/react/releases/tag/v19.3.1",
-   "pre": false,
-   "highlights": [
-    "Improve transport protocol ( #37845 by @unstubbable and @eps1lon )"
-   ],
-   "changes": 1,
-   "tag": "v19.3.1"
-  },
-  {
-   "repo": "modelcontextprotocol/python-sdk",
+   "repo": "morluto/rea",
    "category": "AI tooling",
-   "title": "v2.3.0",
-   "date": "2026-10-02",
-   "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.3.0",
+   "title": "rea-release-attempt/fc6867c5145d81031fe7637a56b75e4b720f20c9: chore(main): release rea-agents 7.0.0 (#15143)",
+   "date": "2026-11-30",
+   "url": "https://github.com/morluto/rea/releases/tag/rea-release-attempt%2Ffc6867c5145d81031fe7637a56b75e4b720f20c9",
    "pre": false,
    "highlights": [
-    "It was >=2.5.0 . The new max_sse_event_size option needs it.",
-    "Nothing to do unless you pin httpx2 below 2.10.",
-    "@mcp.tool() , add_tool and Tool.from_function raise InvalidSignature , naming the tool and the problem."
-   ],
-   "changes": 59,
-   "tag": "v2.3.0"
-  },
-  {
-   "repo": "projectdiscovery/nuclei",
-   "category": "Security",
-   "title": "v3.11.1",
-   "date": "2026-08-08",
-   "url": "https://github.com/projectdiscovery/nuclei/releases/tag/v3.11.1",
-   "pre": false,
-   "highlights": [
-    "Improving lua script with args and values by @Mzack9999 in #6561",
-    "feat(lib): reuse metadata cache across thread-safe scans by @dwisiswant0 in #7608",
-    "chore(deps): bump the modules group with 5 updates by @dependabot [bot] in #7528"
-   ],
-   "changes": 48,
-   "tag": "v3.11.1"
-  },
-  {
-   "repo": "gitleaks/gitleaks",
-   "category": "Security",
-   "title": "v8.30.1",
-   "date": "2026-03-21",
-   "url": "https://github.com/gitleaks/gitleaks/releases/tag/v8.30.1",
-   "pre": false,
-   "highlights": [
-    "83d9cd6 update goreleaser",
-    "8d1f98c Removed unnecessary functions from report template",
-    "ca20267 its the simple things"
+    "chore(main): release rea-agents 6.11.0",
+    "chore(release): finalize REA 7.0.0 notes and metadata",
+    "chore(release): format the 7.0.0 contribution inventory"
    ],
    "changes": 4,
-   "tag": "v8.30.1"
-  }
- ],
- "advisories": [
-  {
-   "id": "GHSA-9239-v992-p74f",
-   "cve": "CVE-2026-140229",
-   "severity": "high",
-   "summary": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
-   "published": "2026-12-05",
-   "url": "https://github.com/advisories/GHSA-9239-v992-p74f",
-   "packages": [
-    "npm:tar"
-   ],
-   "score": 0.0
+   "tag": "rea-release-attempt/fc6867c5145d81031fe7637a56b75e4b720f20c9"
   },
   {
-   "id": "GHSA-vm84-8c4p-64hx",
-   "cve": "CVE-2026-68548",
-   "severity": "critical",
-   "summary": "Algernon: Authorization bypass on case-insensitive filesystems",
-   "published": "2026-12-04",
-   "url": "https://github.com/advisories/GHSA-vm84-8c4p-64hx",
-   "packages": [
-    "go:github.com/xyproto/algernon"
+   "repo": "tensorflow/tensorflow",
+   "category": "AI tooling",
+   "title": "TensorFlow 2.22.0",
+   "date": "2026-11-30",
+   "url": "https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0",
+   "pre": false,
+   "highlights": [
+    "The TensorBoard dependency is no longer included by default. If you use tf.summary.* APIs or tf.keras.callback…",
+    "In tensorflow/c/experimental/filesystem/filesystem_interface.h , removed TF_TransactionToken and associated AP…",
+    "Added official support for Python 3.14 ( cp314 ) across Linux, macOS, and Windows (supporting Python 3.10–3.14…"
    ],
-   "score": 9.4
+   "changes": 23,
+   "tag": "v2.22.0"
   },
   {
-   "id": "GHSA-jjv7-h974-mjch",
-   "cve": "CVE-2026-145366",
-   "severity": "high",
-   "summary": "Istio: Workload identity impersonation via a mis-encoded SAN when using an external certificate signer",
-   "published": "2026-12-04",
-   "url": "https://github.com/advisories/GHSA-jjv7-h974-mjch",
-   "packages": [
-    "go:istio.io/istio"
-   ],
-   "score": 8.2
+   "repo": "supabase/supabase",
+   "category": "Web",
+   "title": "self-hosted/v0.8.6",
+   "date": "2026-11-30",
+   "url": "https://github.com/supabase/supabase/releases/tag/self-hosted%2Fv0.8.6",
+   "pre": false,
+   "highlights": [],
+   "changes": 0,
+   "tag": "self-hosted/v0.8.6"
   },
   {
-   "id": "GHSA-g435-phf9-7g5m",
-   "cve": "CVE-2026-145371",
-   "severity": "high",
-   "summary": "Istio: istiod crash (DoS) via an endpointless DNS ServiceEntry attached to a waypoint",
-   "published": "2026-12-04",
-   "url": "https://github.com/advisories/GHSA-g435-phf9-7g5m",
-   "packages": [
-    "go:istio.io/istio"
+   "repo": "floci-io/floci",
+   "category": "Infra & DevOps",
+   "title": "2.6.0",
+   "date": "2026-11-30",
+   "url": "https://github.com/floci-io/floci/releases/tag/2.6.0",
+   "pre": false,
+   "highlights": [
+    "account: implement GetAccountInformation and PutAccountName",
+    "apigateway: generate REST and WebSocket model templates, closes #TODO #foreach",
+    "athena: check the Glue permissions a DDL statement needs as the caller"
    ],
-   "score": 7.7
+   "changes": 503,
+   "tag": "2.6.0"
   },
   {
-   "id": "GHSA-r567-vfff-9c27",
-   "cve": "CVE-2026-145368",
-   "severity": "high",
-   "summary": "Istio: istiod crash (DoS) on an xDS NACK for an unsubscribed resource type",
-   "published": "2026-12-04",
-   "url": "https://github.com/advisories/GHSA-r567-vfff-9c27",
-   "packages": [
-    "go:istio.io/istio"
+   "repo": "usestrix/strix",
+   "category": "Security",
+   "title": "v1.8.0",
+   "date": "2026-11-30",
+   "url": "https://github.com/usestrix/strix/releases/tag/v1.8.0",
+   "pre": false,
+   "highlights": [
+    "fix(tui): allow a longer startup when launching through go run by @aniyow07 in #1647",
+    "feat(skills): strengthen security impact-chain detection by @theo-at-strix in #1739",
+    "test(runner): give the mock settings a telemetry namespace by @seanturner83 in #1577"
    ],
-   "score": 8.6
+   "changes": 20,
+   "tag": "v1.8.0"
   },
   {
-   "id": "GHSA-vwc3-94w5-r373",
-   "cve": "CVE-2026-145372",
-   "severity": "high",
-   "summary": "istiod crash-loop (DoS) via the gateway-name pod label when Gateway API is disabled",
-   "published": "2026-12-04",
-   "url": "https://github.com/advisories/GHSA-vwc3-94w5-r373",
-   "packages": [
-    "go:istio.io/istio"
+   "repo": "coollabsio/coolify",
+   "category": "Web",
+   "title": "v4.8.0-rc.1",
+   "date": "2026-11-29",
+   "url": "https://github.com/coollabsio/coolify/releases/tag/v4.8.0-rc.1",
+   "pre": true,
+   "highlights": [
+    "Returned the GET /api/v1/audit-events , GET /api/v1/vulnerabilities , and backup executions API lists as plain…",
+    "Kept the copied production values of preview variables out of public PR previews also after the production val…",
+    "Limited the environment variables of a Docker Compose application or service to the containers that you select…"
    ],
-   "score": 7.7
+   "changes": 75,
+   "tag": "v4.8.0-rc.1"
   },
   {
-   "id": "GHSA-7vw6-2xxx-fch6",
-   "cve": "CVE-2026-145370",
-   "severity": "high",
-   "summary": "Istio: Control-plane DoS via unbounded JWKS fetch in `RequestAuthentication`",
-   "published": "2026-12-04",
-   "url": "https://github.com/advisories/GHSA-7vw6-2xxx-fch6",
-   "packages": [
-    "go:istio.io/istio"
+   "repo": "nvdriver/nvdriver",
+   "category": "Trending",
+   "title": "nvdriver v0.1.0 — 8x Tesla V100-SXM2-32GB Milestone",
+   "date": "2026-11-29",
+   "url": "https://github.com/nvdriver/nvdriver/releases/tag/v0.1.0",
+   "pre": false,
+   "highlights": [
+    "Clean-room #![no_std] Rust Linux kernel driver ( nvidia_rs.ko ) passing 10/10 kernel ABI hygiene checks ( larg…",
+    "Verified live on 8× Tesla V100-SXM2-32GB (256 GiB VRAM): Live VBIOS 88.00.80.00.01 parsed from PROM BIT BIOSDA…",
+    "1107 MHz HBM2 unlock (V100S spec, +26.2%): 1,041.7 GB/s per card / 8.33 TB/s aggregate STREAM Triad."
    ],
-   "score": 7.7
-  },
-  {
-   "id": "GHSA-9qc3-h48f-7h96",
-   "cve": "CVE-2026-144408",
-   "severity": "high",
-   "summary": "Vue I18n: sanitizeTranslatedHtml bypass via unterminated attribute values",
-   "published": "2026-12-04",
-   "url": "https://github.com/advisories/GHSA-9qc3-h48f-7h96",
-   "packages": [
-    "npm:vue-i18n",
-    "npm:vue-i18n",
-    "npm:vue-i18n"
-   ],
-   "score": 7.2
-  },
-  {
-   "id": "GHSA-cxwg-46mx-q8hf",
-   "cve": "CVE-2026-145240",
-   "severity": "high",
-   "summary": "Istio: Sidecar TPROXY mode: mTLS/AuthorizationPolicy bypass via stale conntrack entry",
-   "published": "2026-12-04",
-   "url": "https://github.com/advisories/GHSA-cxwg-46mx-q8hf",
-   "packages": [
-    "go:istio.io/istio"
-   ],
-   "score": 7.4
-  },
-  {
-   "id": "GHSA-635j-qv98-9275",
-   "cve": "CVE-2026-145238",
-   "severity": "high",
-   "summary": "Istio: istiod crash (DoS) via istio.io/debug XDS request with a malformed resource name",
-   "published": "2026-12-04",
-   "url": "https://github.com/advisories/GHSA-635j-qv98-9275",
-   "packages": [
-    "go:istio.io/istio"
-   ],
-   "score": 7.7
-  },
-  {
-   "id": "GHSA-fc57-wfhg-7c2w",
-   "cve": "CVE-2026-144412",
-   "severity": "high",
-   "summary": "GotaTun: Oversized UDP datagram can stop default Windows Device reception",
-   "published": "2026-12-04",
-   "url": "https://github.com/advisories/GHSA-fc57-wfhg-7c2w",
-   "packages": [
-    "rust:gotatun"
-   ],
-   "score": 7.5
-  },
-  {
-   "id": "GHSA-rr2c-p22p-6r9r",
-   "cve": "CVE-2026-145364",
-   "severity": "high",
-   "summary": "Istio: Ambient mode mTLS bypass via PeerAuthentication bug",
-   "published": "2026-12-04",
-   "url": "https://github.com/advisories/GHSA-rr2c-p22p-6r9r",
-   "packages": [
-    "go:istio.io/istio"
-   ],
-   "score": 8.2
-  },
-  {
-   "id": "GHSA-q3c8-h5pg-2836",
-   "cve": "CVE-2026-144293",
-   "severity": "high",
-   "summary": "websocket-driver: Excessive memory use caused by draft-75/76 buffering",
-   "published": "2026-12-04",
-   "url": "https://github.com/advisories/GHSA-q3c8-h5pg-2836",
-   "packages": [
-    "rubygems:websocket-driver"
-   ],
-   "score": 7.5
-  },
-  {
-   "id": "GHSA-vxjw-gv4f-vq58",
-   "cve": "CVE-2026-65840",
-   "severity": "critical",
-   "summary": "Fider: Multi-tenant verification-key bypass enables cross-tenant account takeover",
-   "published": "2026-12-03",
-   "url": "https://github.com/advisories/GHSA-vxjw-gv4f-vq58",
-   "packages": [
-    "go:github.com/getfider/fider"
-   ],
-   "score": 9.6
-  },
-  {
-   "id": "GHSA-hhpj-h56m-9f2p",
-   "cve": "CVE-2026-135389",
-   "severity": "critical",
-   "summary": "Pion DTLS: Client authentication bypass through premature DTLS 1.2 session caching",
-   "published": "2026-12-03",
-   "url": "https://github.com/advisories/GHSA-hhpj-h56m-9f2p",
-   "packages": [
-    "go:github.com/pion/dtls/v2",
-    "go:github.com/pion/dtls/v3",
-    "go:github.com/pion/dtls/v4"
-   ],
-   "score": 9.1
-  },
-  {
-   "id": "GHSA-pf93-24xc-xgxc",
-   "cve": "CVE-2026-140016",
-   "severity": "critical",
-   "summary": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
-   "published": "2026-12-01",
-   "url": "https://github.com/advisories/GHSA-pf93-24xc-xgxc",
-   "packages": [
-    "rubygems:websocket-driver"
-   ],
-   "score": 9.1
+   "changes": 9,
+   "tag": "v0.1.0"
   }
  ],
  "curator": {
@@ -2947,10 +3110,10 @@
      "newsletter"
     ],
     "homepage": "https://shubhamcodess.github.io/everything-tech-newsletter/",
-    "pushed": "2026-12-05",
+    "pushed": "2026-12-06",
     "created": "2026-09-23",
     "contributors": 2,
-    "prs_merged": 90,
+    "prs_merged": 92,
     "issues_closed": 7,
     "issues_open": 7,
     "weeks": [
@@ -2969,7 +3132,7 @@
      0,
      0,
      0,
-     34,
+     35,
      7,
      7,
      7,
@@ -2979,7 +3142,7 @@
      7,
      7,
      7,
-     30
+     31
     ]
    },
    {
@@ -3025,8 +3188,8 @@
      0,
      0,
      15,
-     0,
-     27,
+     25,
+     2,
      6,
      0,
      0,
@@ -3188,7 +3351,113 @@
    }
   ]
  },
- "fetched_at": "2026-12-05T10:39:49+00:00",
+ "today": {
+  "new_trending": [],
+  "new_releases": [
+   {
+    "repo": "pytorch/pytorch",
+    "tag": "viable/strict/1796539813",
+    "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796539813"
+   },
+   {
+    "repo": "yt-dlp/yt-dlp",
+    "tag": "2026.12.06",
+    "url": "https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.06"
+   },
+   {
+    "repo": "apolloconfig/apollo",
+    "tag": "v3.1.0",
+    "url": "https://github.com/apolloconfig/apollo/releases/tag/v3.1.0"
+   },
+   {
+    "repo": "jhipster/generator-jhipster",
+    "tag": "v10.0.0-beta.0",
+    "url": "https://github.com/jhipster/generator-jhipster/releases/tag/v10.0.0-beta.0"
+   },
+   {
+    "repo": "tt-a1i/archify",
+    "tag": "v3.3.4",
+    "url": "https://github.com/tt-a1i/archify/releases/tag/v3.3.4"
+   },
+   {
+    "repo": "ggml-org/llama.cpp",
+    "tag": "b13024",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13024"
+   },
+   {
+    "repo": "deepseek-ai/deepseek-harness",
+    "tag": "dsh-v0.2.3-alpha.4",
+    "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4"
+   },
+   {
+    "repo": "stablyai/orca",
+    "tag": "v1.4.291",
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.291"
+   },
+   {
+    "repo": "rustdesk/rustdesk",
+    "tag": "1.5.4",
+    "url": "https://github.com/rustdesk/rustdesk/releases/tag/1.5.4"
+   },
+   {
+    "repo": "conductor-oss/conductor",
+    "tag": "ui-v3.34.0-rc8.1",
+    "url": "https://github.com/conductor-oss/conductor/releases/tag/ui-v3.34.0-rc8.1"
+   },
+   {
+    "repo": "elunez/eladmin",
+    "tag": "v2.8",
+    "url": "https://github.com/elunez/eladmin/releases/tag/v2.8"
+   },
+   {
+    "repo": "Graphify-Labs/graphify",
+    "tag": "v0.9.127",
+    "url": "https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.127"
+   },
+   {
+    "repo": "Ebony-Vinyl/dsh-our-free-model",
+    "tag": "v3.0.0",
+    "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/tag/v3.0.0"
+   },
+   {
+    "repo": "OpenHands/OpenHands",
+    "tag": "v1.49.0",
+    "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.49.0"
+   },
+   {
+    "repo": "Niko1221/Strata",
+    "tag": "v0.2.28",
+    "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.28"
+   },
+   {
+    "repo": "ersinkoc/phonebox",
+    "tag": "v0.10.13",
+    "url": "https://github.com/ersinkoc/phonebox/releases/tag/v0.10.13"
+   },
+   {
+    "repo": "EL4CTEO/fast-anything",
+    "tag": "v1.7.0",
+    "url": "https://github.com/EL4CTEO/fast-anything/releases/tag/v1.7.0"
+   },
+   {
+    "repo": "firecrawl/firecrawl",
+    "tag": "v2.11.900",
+    "url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.900"
+   },
+   {
+    "repo": "Significant-Gravitas/AutoGPT",
+    "tag": "preview-seed-fixture",
+    "url": "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/preview-seed-fixture"
+   },
+   {
+    "repo": "n8n-io/n8n",
+    "tag": "v2",
+    "url": "https://github.com/n8n-io/n8n/releases/tag/v2"
+   }
+  ],
+  "is_first_run": false
+ },
+ "fetched_at": "2026-12-06T07:33:26+00:00",
  "sources": [
   {
    "name": "trending_daily",
@@ -3206,11 +3475,6 @@
    "ok": true
   },
   {
-   "name": "developers",
-   "url": "https://github.com/trending/developers",
-   "ok": true
-  },
-  {
    "name": "breakouts",
    "url": "https://github.com/search?q=stars%3A%3E200&s=stars",
    "ok": true
@@ -3221,13 +3485,13 @@
    "ok": true
   },
   {
-   "name": "releases",
-   "url": "https://github.com",
+   "name": "release_candidates",
+   "url": "https://github.com/topics",
    "ok": true
   },
   {
-   "name": "advisories",
-   "url": "https://github.com/advisories",
+   "name": "releases",
+   "url": "https://github.com",
    "ok": true
   },
   {

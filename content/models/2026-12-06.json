@@ -1,0 +1,52 @@
+{
+ "desk": "models",
+ "date": "2026-12-06",
+ "band": {
+  "new_releases": [],
+  "moves": [
+   {
+    "model": "Claude Opus 5 (Max)",
+    "board": "Text",
+    "rank": 6,
+    "delta": 2,
+    "kind": "up"
+   },
+   {
+    "model": "Claude Opus 4.7",
+    "board": "Vision",
+    "rank": 4,
+    "delta": 5,
+    "kind": "up"
+   },
+   {
+    "model": "Claude Opus 4.6 (High)",
+    "board": "Vision",
+    "rank": 7,
+    "delta": 3,
+    "kind": "up"
+   },
+   {
+    "model": "Grok Imagine Image 2.0",
+    "board": "Image editing",
+    "rank": 7,
+    "delta": 2,
+    "kind": "up"
+   }
+  ],
+  "price_changes": [
+   {
+    "key": "qwen3p635ba3b",
+    "name": "qwen3p635ba3b",
+    "was_in": 0.12,
+    "now_in": 0.113
+   },
+   {
+    "key": "deepseekv3p2",
+    "name": "deepseekv3p2",
+    "was_in": 0.259,
+    "now_in": 0.27
+   }
+  ],
+  "is_first_run": false
+ }
+}

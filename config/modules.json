@@ -53,7 +53,25 @@
         "repo",
         "repos"
       ],
-      "description": "What's trending on GitHub: rising repos, breakouts, releases from the projects that matter, security advisories."
+      "description": "What's trending on GitHub: rising repos, breakouts, releases from the projects that matter."
+    },
+    {
+      "id": "security",
+      "title": "Security",
+      "path": "/security",
+      "enabled": true,
+      "color": "coral",
+      "cadence": {
+        "kind": "daily",
+        "time": "06:00"
+      },
+      "cadence_label": "Updated daily",
+      "key": "none",
+      "item_noun": [
+        "advisory",
+        "advisories"
+      ],
+      "description": "Actively exploited vulnerabilities, new critical and high CVEs, and patch-now advisories for open source -- from CISA, NVD, GitHub and OSV."
     }
   ]
 }

@@ -1,0 +1,110 @@
+{
+ "desk": "github",
+ "date": "2026-12-06",
+ "band": {
+  "new_trending": [],
+  "new_releases": [
+   {
+    "repo": "pytorch/pytorch",
+    "tag": "viable/strict/1796539813",
+    "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796539813"
+   },
+   {
+    "repo": "yt-dlp/yt-dlp",
+    "tag": "2026.12.06",
+    "url": "https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.06"
+   },
+   {
+    "repo": "apolloconfig/apollo",
+    "tag": "v3.1.0",
+    "url": "https://github.com/apolloconfig/apollo/releases/tag/v3.1.0"
+   },
+   {
+    "repo": "jhipster/generator-jhipster",
+    "tag": "v10.0.0-beta.0",
+    "url": "https://github.com/jhipster/generator-jhipster/releases/tag/v10.0.0-beta.0"
+   },
+   {
+    "repo": "tt-a1i/archify",
+    "tag": "v3.3.4",
+    "url": "https://github.com/tt-a1i/archify/releases/tag/v3.3.4"
+   },
+   {
+    "repo": "ggml-org/llama.cpp",
+    "tag": "b13024",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13024"
+   },
+   {
+    "repo": "deepseek-ai/deepseek-harness",
+    "tag": "dsh-v0.2.3-alpha.4",
+    "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4"
+   },
+   {
+    "repo": "stablyai/orca",
+    "tag": "v1.4.291",
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.291"
+   },
+   {
+    "repo": "rustdesk/rustdesk",
+    "tag": "1.5.4",
+    "url": "https://github.com/rustdesk/rustdesk/releases/tag/1.5.4"
+   },
+   {
+    "repo": "conductor-oss/conductor",
+    "tag": "ui-v3.34.0-rc8.1",
+    "url": "https://github.com/conductor-oss/conductor/releases/tag/ui-v3.34.0-rc8.1"
+   },
+   {
+    "repo": "elunez/eladmin",
+    "tag": "v2.8",
+    "url": "https://github.com/elunez/eladmin/releases/tag/v2.8"
+   },
+   {
+    "repo": "Graphify-Labs/graphify",
+    "tag": "v0.9.127",
+    "url": "https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.127"
+   },
+   {
+    "repo": "Ebony-Vinyl/dsh-our-free-model",
+    "tag": "v3.0.0",
+    "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/tag/v3.0.0"
+   },
+   {
+    "repo": "OpenHands/OpenHands",
+    "tag": "v1.49.0",
+    "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.49.0"
+   },
+   {
+    "repo": "Niko1221/Strata",
+    "tag": "v0.2.28",
+    "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.28"
+   },
+   {
+    "repo": "ersinkoc/phonebox",
+    "tag": "v0.10.13",
+    "url": "https://github.com/ersinkoc/phonebox/releases/tag/v0.10.13"
+   },
+   {
+    "repo": "EL4CTEO/fast-anything",
+    "tag": "v1.7.0",
+    "url": "https://github.com/EL4CTEO/fast-anything/releases/tag/v1.7.0"
+   },
+   {
+    "repo": "firecrawl/firecrawl",
+    "tag": "v2.11.900",
+    "url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.900"
+   },
+   {
+    "repo": "Significant-Gravitas/AutoGPT",
+    "tag": "preview-seed-fixture",
+    "url": "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/preview-seed-fixture"
+   },
+   {
+    "repo": "n8n-io/n8n",
+    "tag": "v2",
+    "url": "https://github.com/n8n-io/n8n/releases/tag/v2"
+   }
+  ],
+  "is_first_run": false
+ }
+}

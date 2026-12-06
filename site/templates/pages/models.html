@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% import "macros/ui.html" as ui %}
+{% import "macros/jumpnav.html" as jump %}
 {% set mod = modules | selectattr("id", "equalto", "models") | first %}
 {% block title %}Models · {{ site.name }}{% endblock %}
 {% block description %}New AI model releases, frontier and open weights, with independent benchmark results and prices.{% endblock %}
@@ -20,10 +21,13 @@
   <span class="folio-meta"><span class="fl">Next update </span><span class="fs">Next </span>{{ issue.next_on.day }} {{ issue.next_on.strftime("%b") }}</span>
 </div></div>
 
-<div class="wrap models">
+{{ jump.strip([("movers", "Who beat whom"), ("fresh", "New"), ("boards", "Leaderboards"), ("value", "Price"), ("tracker", "Tracker")]) }}
+
+<div class="wrap models" data-since-visit="models">
+
 
   {% if issue.movers %}
-  <section class="m-sec">
+  <section class="m-sec" id="movers">
     <div class="sec-head"><h2>Who beat whom</h2><span class="line"></span><span class="note">new models in a top 10</span></div>
     <ol class="movers">
       {% for m in issue.movers %}
@@ -37,12 +41,12 @@
   </section>
   {% endif %}
 
-  <section class="m-sec">
+  <section class="m-sec" id="fresh">
     <div class="sec-head"><h2>New this fortnight</h2><span class="line"></span><span class="note">{{ issue.fresh | length }} releases · {{ issue.open_count }} open weights</span></div>
     <div class="release-grid">
       {% for r in issue.fresh[:12] %}
-      <article class="release box" style="--c:var(--{{ 'mint' if r.open_weights else 'violet' }})">
-        <div class="kicker"><span class="topic">{{ r.lab }}</span><span class="kind kind-{{ 'open-weights' if r.open_weights else 'proprietary' }}">{{ "Open weights" if r.open_weights else "Proprietary" }}</span><span class="sig">{{ r.released | shortdate }}</span></div>
+      <article class="release box" style="--c:var(--{{ 'mint' if r.open_weights else 'violet' }})" data-since="{{ r.released }}">
+        <div class="kicker"><span class="topic">{{ r.lab }}</span><span class="kind kind-{{ 'open-weights' if r.open_weights else 'proprietary' }}">{{ "Open weights" if r.open_weights else "Proprietary" }}</span>{% if r.new_today %}<em class="tag-new">new</em>{% endif %}<span class="sig">{{ r.released | shortdate }}</span></div>
         <h3>{% call ui.ext(r.source) %}{{ r.name }}{% endcall %}</h3>
         {% if r.description %}<p class="dek">{{ r.description }}</p>{% endif %}
         {% if r.placements %}
@@ -59,7 +63,7 @@
     </div>
   </section>
 
-  <section class="m-sec">
+  <section class="m-sec" id="boards">
     <div class="sec-head"><h2>Leaderboards</h2><span class="line"></span><span class="note">independent results · each board shows its own date</span></div>
     {% set first = issue.groups[0].boards[0].id %}
     <div class="board-tabs" role="tablist" data-tabs>
@@ -89,7 +93,7 @@
   </section>
 
   {% if issue.plot %}{% set P = issue.plot %}
-  <section class="m-sec">
+  <section class="m-sec" id="value">
     <div class="sec-head"><h2>Quality for the price</h2><span class="line"></span><span class="note">text arena rating against price</span></div>
     <div class="box value-box" data-chart>
       <button class="icon-btn chart-zoom" type="button" data-chart-open aria-label="Enlarge the chart" title="Enlarge">{{ ui.icon("expand") }}</button>
@@ -156,7 +160,7 @@
   </section>
   {% endif %}
 
-  <section class="m-sec">
+  <section class="m-sec" id="tracker">
     <div class="sec-head"><h2>Model tracker</h2><span class="line"></span><span class="note">{{ issue.tracker | length }} models · last 120 days · click a column to sort</span></div>
     <div class="filters list-filters" role="toolbar" aria-label="Filter models">
       <div class="group"><span class="label">Type</span>

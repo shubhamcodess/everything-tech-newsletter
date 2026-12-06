@@ -11,6 +11,8 @@ import { initPrint } from "./print.js";
 import { initArchive } from "./archive.js";
 import { initPreview } from "./preview.js";
 import { initCharts } from "./chart.js";
+import { initJumpNav } from "./jumpnav.js";
+import { initSinceVisit } from "./since.js";
 
 initTheme();
 initAppBar();
@@ -23,3 +25,5 @@ initLists();
 initArchive();
 initPreview();
 initCharts();
+initJumpNav();
+initSinceVisit();
