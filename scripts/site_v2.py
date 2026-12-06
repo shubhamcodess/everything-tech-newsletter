@@ -589,7 +589,7 @@ def build(site_url="http://localhost:8000/"):
     # desk archive: content/<desk>/<date>.json is written by the fetch scripts
     # (scripts/fetch_models.py etc, run by data-refresh.yml, which can commit it) --
     # the build only reads what's there, same as it reads editions/.
-    desk_archive, desk_dots = {}, {}
+    desk_archive = {}
     for mid in ("models", "github", "security"):
         if mid not in issues:
             continue
@@ -600,8 +600,6 @@ def build(site_url="http://localhost:8000/"):
                 if f.endswith(".json"):
                     days[f[:-5]] = json.load(open(os.path.join(content_dir, f)))["band"]
         desk_archive[mid] = days
-        for day in days:
-            desk_dots.setdefault(day, []).append(by_id[mid]["color"])
 
     # archive: months newest first, each with its calendar and its issues
     months = {}
@@ -674,7 +672,7 @@ def build(site_url="http://localhost:8000/"):
             # /news, /today and /news/today always show the latest paper (canonical: its dated page)
             for alias in ("news", "today", "news/today"):
                 page(alias, "pages/news.html", active="news", nameplate=True, ed=e, canonical=e["url"].strip("/"), **nav)
-    page("archive", "pages/archive.html", active="archive", archive=archive, calendar=calendar, editions=editions, desk_dots=desk_dots)
+    page("archive", "pages/archive.html", active="archive", archive=archive, calendar=calendar, editions=editions)
     if "models" in issues:
         page("models", "pages/models.html", active="models", issue=issues["models"])
     if "github" in issues:
