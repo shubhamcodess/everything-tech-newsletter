@@ -58,8 +58,16 @@ MAKER_NAMES = dict(LABS, **{
     "alibaba-cn": "Alibaba (Qwen)", "microsoft": "Microsoft", "baidu": "Baidu", "tencent": "Tencent",
     "allenai": "Allen AI", "meta-llama": "Meta", "mistralai": "Mistral", "deepseek-ai": "DeepSeek",
     "zai-org": "Z.ai", "minimaxai": "MiniMax", "huggingfacetb": "Hugging Face", "inclusionai": "Ant Group",
-    "ibm-granite": "IBM",
+    "ibm-granite": "IBM", "xiaomimimo": "Xiaomi", "sakana": "Sakana AI", "reflection": "Reflection AI",
 })
+# Lookup by a normalised vendor key ("z-ai", "~google", "deepseek-ai" -> "zai", "google", "deepseekai"),
+# so the same maker spelled differently by different hosts maps to one display name.
+def norm_vendor(v):
+    return re.sub(r"[^a-z0-9]", "", (v or "").lower())
+KNOWN_MAKERS = {norm_vendor(k): name for k, name in MAKER_NAMES.items()}
+# Serving variants of a model already listed (a faster tier, a confidential-compute "TEE"
+# copy, a reseller's fine-tune), not new models: skipped so each release shows once.
+VARIANT_RE = re.compile(r"[-_ (](fast|ultrafast|turbo-fast|tee|heretic|cyber|cybersecurity)\b|:", re.I)
 # Providers whose own model ids carry no vendor marker and that aren't a lab themselves
 # (gateways, routers, "uncensored" resellers): skipped rather than misattributed. Models.dev
 # lists hundreds of these; only ids matched by maker_of()'s id-prefix rules are kept from them.
@@ -117,8 +125,6 @@ def get(url, tries=3, **kw):
                 raise
 
 
-JUNK_TOKENS = {"accounts", "models", "model", "api", "v1", "v2", "system", "router", "gateway",
-               "infer", "inference", "scaledown", "requesty", "default", "chat", "completions"}
 
 
 def bare_id(mid):
@@ -150,13 +156,12 @@ def maker_of(pid, model_id):
         cands.append(parts[0])
     for c in cands:
         cl = c.lower()
-        if cl not in REGION_CODES and cl not in JUNK_TOKENS and re.fullmatch(r"[a-z][a-z0-9]*", cl):
-            return cl, MAKER_NAMES.get(cl, cl.replace("-", " ").title())
+        if cl not in REGION_CODES and norm_vendor(cl) in KNOWN_MAKERS:
+            return norm_vendor(cl), KNOWN_MAKERS[norm_vendor(cl)]
     if mid.count("/") == 1:   # "org/model", not a multi-segment path like "accounts/x/models/y"
-        left = mid.split("/")[0]
-        cl = left.lower().strip()
-        if cl and cl not in JUNK_TOKENS:
-            return cl, MAKER_NAMES.get(cl, left.replace("-", " ").replace("_", " ").title())
+        v = norm_vendor(mid.split("/")[0])
+        if v in KNOWN_MAKERS:   # unknown orgs on gateways are resellers or stealth names: skipped
+            return v, KNOWN_MAKERS[v]
     if pid.lower() in LABS:
         return pid.lower(), LABS[pid.lower()]
     return None, None
@@ -172,7 +177,7 @@ def from_models_dev(since):
     for pid, provider in data.items():
         for m in (provider.get("models") or {}).values():
             mid, name = m.get("id") or "", m.get("name") or m.get("id") or ""
-            if not name or RESELLER_RE.search(mid) or RESELLER_RE.search(name):
+            if not name or RESELLER_RE.search(mid) or RESELLER_RE.search(name) or VARIANT_RE.search(mid):
                 continue
             maker_key, lab = maker_of(pid, mid)
             if not maker_key:
@@ -306,7 +311,8 @@ def from_openrouter():
             continue
         k = key(m["id"])
         if pin and (k not in out or pin < out[k]["in"]):
-            out[k] = {"in": round(pin, 3), "out": round(pout, 3), "id": m["id"]}
+            out[k] = {"in": round(pin, 3), "out": round(pout, 3), "id": m["id"],
+                      "name": (m.get("name") or m["id"]).split(": ", 1)[-1]}
     return out
 
 
@@ -394,7 +400,7 @@ def update_history(releases, boards, prices, today):
         for k, p in prices.items():
             was = prev_prices.get(k)
             if was and (was.get("in") != p.get("in") or was.get("out") != p.get("out")):
-                name = releases.get(k, {}).get("name", k)
+                name = releases.get(k, {}).get("name") or p.get("name") or was.get("name") or p.get("id") or k
                 price_changes.append({"key": k, "name": name, "was_in": was.get("in"), "now_in": p.get("in")})
 
     json.dump({"first_seen": first_seen, "board_ranks": ranks_now, "prices": prices, "updated": today_s},

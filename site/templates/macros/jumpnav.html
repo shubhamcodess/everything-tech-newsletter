@@ -1,10 +1,12 @@
-{# Sticky strip of section pills under the header: scrollspy-highlighted, one line
-   on phones, hides on scroll down and returns on scroll up (site/static/js/jumpnav.js).
-   `sections` is a list of (id, label) for the ids this page actually rendered. #}
+{# Sections menu: a floating button just above back-to-top. It appears once you've
+   scrolled down and paused, and opens a list of this page's sections; the one you're
+   reading is marked (site/static/js/jumpnav.js). `sections` is a list of (id, label). #}
 {% macro strip(sections) %}
-<div class="wrap"><nav class="jumpnav" data-jumpnav aria-label="Jump to section">
-  {% for id, label in sections %}
-  <a class="pill" href="#{{ id }}" data-jump="{{ id }}">{{ label }}</a>
-  {% endfor %}
-</nav></div>
+<button class="fab fab-sections box" type="button" popovertarget="sections-menu" data-jumpnav-btn aria-label="Sections" title="Sections">
+  <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+</button>
+<nav class="sections-menu box" id="sections-menu" popover data-jumpnav aria-label="Sections on this page">
+  <p class="menu-label">On this page</p>
+  {% for id, label in sections %}<a href="#{{ id }}" data-jump="{{ id }}"><span>{{ "%02d" % loop.index }}</span>{{ label }}</a>{% endfor %}
+</nav>
 {% endmacro %}

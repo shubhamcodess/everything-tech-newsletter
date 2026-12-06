@@ -148,25 +148,6 @@ def from_epss(cve_ids):
     return out
 
 
-# ---------- "your stack": advisories touching a watched GitHub repo ----------
-
-def your_stack(advisories, watch):
-    repos = [r for repos in watch.values() for r in repos]
-    tokens = {}
-    for r in repos:
-        name = r.split("/")[-1]
-        tok = "".join(ch for ch in name.lower() if ch.isalnum())
-        tokens[tok] = r
-    out = []
-    for a in advisories:
-        pkg = "".join(ch for ch in a["package"].lower() if ch.isalnum())
-        for tok, repo in tokens.items():
-            if tok and (tok == pkg or (len(tok) > 3 and (tok in pkg or pkg in tok))):
-                out.append(dict(a, repo=repo))
-                break
-    return out
-
-
 def main():
     cfg = json.load(open(os.path.join(ROOT, "config", "github.json")))
     today = datetime.now(timezone.utc).date()
@@ -199,7 +180,6 @@ def main():
     for a in advisories:
         a["epss"] = epss.get(a["cve"], {}).get("epss") if a["cve"] else None
 
-    stack = your_stack(advisories, cfg.get("watch", {}))
 
     by_day, by_sev = {}, {"critical": 0, "high": 0}
     for group in (cves, advisories):
@@ -230,12 +210,12 @@ def main():
 
     json.dump({"fetched_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "sources": sources,
                "kev": kev, "cves": sorted(cves, key=lambda c: c["published"], reverse=True),
-               "advisories": advisories, "your_stack": stack,
+               "advisories": advisories,
                "counts_by_day": counts_by_day, "counts_by_severity": by_sev, "today": band},
               open(OUT, "w"), indent=1, ensure_ascii=False)
     ok = sum(s["ok"] for s in sources)
     print(f"{ok}/{len(sources)} sources ok · {len(kev)} actively exploited · {len(cves)} new CVEs · "
-          f"{len(advisories)} advisories · {len(stack)} touch your stack → {os.path.relpath(OUT, ROOT)}")
+          f"{len(advisories)} advisories → {os.path.relpath(OUT, ROOT)}")
 
 
 if __name__ == "__main__":

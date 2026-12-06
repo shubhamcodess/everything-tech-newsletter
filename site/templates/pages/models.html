@@ -1,7 +1,6 @@
 {% extends "base.html" %}
 {% import "macros/ui.html" as ui %}
 {% import "macros/jumpnav.html" as jump %}
-{% import "macros/todayband.html" as tb %}
 {% set mod = modules | selectattr("id", "equalto", "models") | first %}
 {% block title %}Models · {{ site.name }}{% endblock %}
 {% block description %}New AI model releases, frontier and open weights, with independent benchmark results and prices.{% endblock %}
@@ -22,16 +21,10 @@
   <span class="folio-meta"><span class="fl">Next update </span><span class="fs">Next </span>{{ issue.next_on.day }} {{ issue.next_on.strftime("%b") }}</span>
 </div></div>
 
-{{ jump.strip([("today", "Today"), ("movers", "Who beat whom"), ("fresh", "New"), ("boards", "Leaderboards"), ("value", "Price"), ("tracker", "Tracker")]) }}
+{{ jump.strip([("movers", "Who beat whom"), ("fresh", "New"), ("boards", "Leaderboards"), ("value", "Price"), ("tracker", "Tracker")]) }}
 
 <div class="wrap models" data-since-visit="models">
 
-  <section class="m-sec" id="today">
-    <div class="box stat-today today-band">
-      <h2>Today</h2>
-      {{ tb.band("models", issue.today) }}
-    </div>
-  </section>
 
   {% if issue.movers %}
   <section class="m-sec" id="movers">

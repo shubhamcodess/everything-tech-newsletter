@@ -1,7 +1,6 @@
 {% extends "base.html" %}
 {% import "macros/ui.html" as ui %}
 {% import "macros/jumpnav.html" as jump %}
-{% import "macros/todayband.html" as tb %}
 {% set mod = modules | selectattr("id", "equalto", "github") | first %}
 {% block title %}GitHub · {{ site.name }}{% endblock %}
 {% block description %}What's trending on GitHub: rising repos, new breakouts, and releases from the projects that matter. Refreshed daily.{% endblock %}
@@ -20,16 +19,10 @@
   <span class="folio-meta"><span class="fl">Next update </span><span class="fs">Next </span>{{ issue.next_on.day }} {{ issue.next_on.strftime("%b") }}</span>
 </div></div>
 
-{{ jump.strip([("today", "Today"), ("trending", "Trending"), ("breakouts", "Breakouts"), ("releases", "Release radar"), ("topics", "By topic"), ("curator", "Curator")]) }}
+{{ jump.strip([("trending", "Trending"), ("breakouts", "Breakouts"), ("releases", "Release radar"), ("topics", "By topic"), ("curator", "Curator")]) }}
 
 <div class="wrap models gh" data-since-visit="github">
 
-  <section class="m-sec" id="today">
-    <div class="box stat-today today-band">
-      <h2>Today</h2>
-      {{ tb.band("github", issue.today) }}
-    </div>
-  </section>
 
   {# ---------- trending ---------- #}
   <section class="m-sec" id="trending">
@@ -82,9 +75,9 @@
     {% endif %}
   </div>
 
-  {# ---------- release radar + watched projects ---------- #}
+  {# ---------- release radar ---------- #}
   <section class="m-sec" id="releases">
-    <div class="sec-head"><h2>Release radar</h2><span class="line"></span><span class="note">published in the last 7 days</span></div>
+    <div class="sec-head"><h2>Release radar</h2><span class="line"></span><span class="note">last 7 days · most-starred active repos in each area, plus trending</span></div>
     {% if issue.radar %}
     <div class="filters list-filters" role="toolbar" aria-label="Filter releases">
       <div class="group"><span class="label">Area</span>
@@ -104,27 +97,9 @@
       {% endfor %}
     </ol>
     {% else %}
-    <p class="radar-empty">No watched project released in the last 7 days.</p>
+    <p class="radar-empty">No releases in the last 7 days.</p>
     {% endif %}
 
-    {% if issue.watched %}
-    <h3 class="sub-head">Watched projects <small>{{ issue.watched | length }} tracked · latest release of each, click a column to sort</small></h3>
-    <div class="table-wrap box tall">
-      <table class="stat-table" data-sortable>
-        <thead><tr><th data-sort="text">Repo</th><th data-sort="text">Area</th><th data-sort="text">Latest version</th><th data-sort="text" aria-sort="descending">Released</th></tr></thead>
-        <tbody>
-        {% for r in issue.watched %}
-          <tr>
-            <td data-v="{{ r.repo }}">{% call ui.ext(r.url) %}<b>{{ r.repo }}</b>{% endcall %}</td>
-            <td data-v="{{ r.category }}">{{ r.category }}</td>
-            <td data-v="{{ r.tag }}">{{ r.tag }}{% if r.pre %} <em>pre</em>{% endif %}</td>
-            <td data-v="{{ r.date }}">{{ r.date | shortdate }}</td>
-          </tr>
-        {% endfor %}
-        </tbody>
-      </table>
-    </div>
-    {% endif %}
   </section>
 
   {# ---------- topics ---------- #}
@@ -141,34 +116,13 @@
   </section>
   {% endif %}
 
-  {# ---------- featured developers (placeholder) + security teaser ---------- #}
-  <div class="gh-2">
-    <section class="m-sec">
-      <div class="sec-head"><h2>Featured developers</h2><span class="line"></span><span class="note">coming soon</span></div>
-      {% if issue.featured_developers.enabled and issue.featured_developers.people %}
-      <ol class="devs">
-        {% for d in issue.featured_developers.people %}
-        <li class="dev box">
-          <span class="dev-body"><b>{{ d.name }}</b><small>@{{ d.login }}</small>{% if d.note %}<span class="dev-repo">{{ d.note }}</span>{% endif %}</span>
-        </li>
-        {% endfor %}
-      </ol>
-      {% else %}
-      <div class="box devs-placeholder">This section will showcase submitted developers once there's a way to submit one. Nothing is scraped here any more.</div>
-      {% endif %}
-    </section>
-    <section class="m-sec">
-      <div class="sec-head"><h2>Security</h2><span class="line"></span><span class="note">moved to its own desk</span></div>
-      <div class="box sec-teaser">
-        {% if issue.security_teaser %}
-        <p><b>{{ issue.security_teaser.critical }}</b> critical and <b>{{ issue.security_teaser.high }}</b> high advisories, <b>{{ issue.security_teaser.kev }}</b> actively exploited this month.</p>
-        {% else %}
-        <p>Vulnerabilities, CVEs and patch-now advisories now live on their own desk.</p>
-        {% endif %}
-        <a href="{{ url('security') }}">Open the Security desk →</a>
-      </div>
-    </section>
-  </div>
+  {# ---------- security teaser ---------- #}
+  <section class="m-sec">
+    <div class="box sec-teaser">
+      {% if issue.security_teaser %}<p><b>{{ issue.security_teaser.critical }}</b> critical and <b>{{ issue.security_teaser.high }}</b> high advisories, <b>{{ issue.security_teaser.kev }}</b> actively exploited this month.</p>{% endif %}
+      <a href="{{ url('security') }}">Open the Security desk →</a>
+    </div>
+  </section>
 
   {# ---------- the curator ---------- #}
   {% set c = issue.curator %}

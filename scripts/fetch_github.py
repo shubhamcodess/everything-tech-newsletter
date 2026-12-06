@@ -3,21 +3,19 @@
     python scripts/fetch_github.py            writes data/github.json
     GITHUB_TOKEN=... python scripts/...       optional; raises the API rate limit
 
-What it collects (config/github.json says which projects and topics to watch):
+What it collects (config/github.json says which topics and release areas to follow):
   trending      github.com/trending, today / this week / this month
   breakouts     repos created in the last 30 days with the most stars (search API)
   topics        new repos rising in each watched topic (search API)
-  releases      the latest release of each watched project (public releases.atom feeds)
+  releases      releases from the last 7 days of repos chosen daily: the most-starred
+                repos active this week in each release area, plus trending and breakouts
   curator       the curator's profile and top public repos, with stars, forks,
                 contributors, merged PRs, closed issues and a year of weekly commits
 
-Security advisories moved to scripts/fetch_security.py (the Security desk); this
-script no longer scrapes github.com/trending/developers either -- a future
-"Featured developers" slot on the GitHub page will come from manual submissions
-in config/github.json, not a scrape (see config/github.json's featured_developers).
+Security advisories live in scripts/fetch_security.py (the Security desk).
 
 A small history file, data/history/github.json, tracks what's new since the last
-run (repos new to trending, releases since yesterday) for the page's "Today" band.
+run (repos new to trending, releases since yesterday) for the `new` / `day N` badges.
 
 A part that fails is logged in `sources` and left out; the page shows the rest.
 Run every morning by .github/workflows/data-refresh.yml, which opens a PR with the result.
@@ -94,9 +92,28 @@ def trending(since):
     return out
 
 
-def releases(watch):
+def release_candidates(areas, extra, today):
+    """Repos to check for releases, chosen fresh each day: the most-starred repos in
+    each area's topics that were pushed this week, plus today's trending/breakouts."""
+    since = (today - timedelta(days=7)).isoformat()
+    out, seen = {}, set()
+    for area, topics_ in areas.items():
+        for t in topics_:
+            for r in search(f"topic:{t} stars:>3000 pushed:>{since}", 6):
+                if r["repo"] not in seen:
+                    seen.add(r["repo"])
+                    out.setdefault(area, []).append(r["repo"])
+    for r in extra:
+        if r["repo"] not in seen:
+            seen.add(r["repo"])
+            out.setdefault("Trending", []).append(r["repo"])
+    return out
+
+
+def releases(watch, today):
     out = []
     ns = {"a": "http://www.w3.org/2005/Atom"}
+    cutoff = (today - timedelta(days=7)).isoformat()
     for category, repos in watch.items():
         for repo in repos:
             try:
@@ -122,6 +139,7 @@ def releases(watch):
                 out.append({"repo": repo, "category": category, "title": title, "date": updated[:10], "url": link, "pre": pre,
                             "highlights": highlights, "changes": len(items),
                             "tag": unquote(link.rsplit("/", 1)[-1]) if "/tag/" in link else title})
+    out = [r for r in out if r["date"] >= cutoff]
     out.sort(key=lambda r: r["date"], reverse=True)
     return out
 
@@ -272,13 +290,14 @@ def main():
     run("trending_monthly", "https://github.com/trending?since=monthly", trending, "monthly")
     run("breakouts", "https://github.com/search?q=stars%3A%3E200&s=stars", breakouts, today)
     run("topics", "https://github.com/topics", topics, cfg["topics"], today)
-    run("releases", "https://github.com", releases, cfg["watch"])
+    extra = (data.get("trending_daily") or []) + (data.get("breakouts") or [])
+    run("release_candidates", "https://github.com/topics", release_candidates, cfg["release_areas"], extra, today)
+    run("releases", "https://github.com", releases, data.get("release_candidates") or {}, today)
     run("curator", f"https://github.com/{cfg['curator']}", curator, cfg["curator"], cfg.get("curator_repos", 6),
         cfg.get("curator_exclude", []), today)
 
     os.makedirs(os.path.dirname(HISTORY), exist_ok=True)
     data["today"] = update_history(data.get("trending_daily") or [], data.get("releases") or [], today)
-    data["featured_developers"] = cfg.get("featured_developers") or {"enabled": False, "people": []}
     data["fetched_at"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
     data["sources"] = sources
     json.dump(data, open(OUT, "w"), indent=1, ensure_ascii=False)

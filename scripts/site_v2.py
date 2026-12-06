@@ -397,10 +397,9 @@ def github_issue(module):
         r.setdefault("pre", False)
         r.setdefault("highlights", [])
         r.setdefault("changes", 0)
-    # release radar: only the last 7 days, newest first; the rest is a reference table
+    # release radar: the last 7 days, newest first
     recent = (fetched - timedelta(days=7)).isoformat()
     radar = sorted((r for r in releases if r["date"] >= recent), key=lambda r: r["date"], reverse=True)
-    watched = sorted(releases, key=lambda r: r["date"], reverse=True)
     cats = []
     for r in releases:
         if r["category"] not in cats:
@@ -425,9 +424,8 @@ def github_issue(module):
         "title": ", ".join(r["repo"] for r in trend["daily"][:2]),
         "trend": trend, "lang_mix": [(l, n, LANG_COLORS[i % len(LANG_COLORS)]) for i, (l, n) in enumerate(lang_mix)],
         "lang_max": max((n for _, n in lang_mix), default=1),
-        "featured_developers": raw.get("featured_developers") or {"enabled": False, "people": []},
         "breakouts": breakouts, "topics": [t for t in (raw.get("topics") or []) if t["repos"]],
-        "releases": releases, "radar": radar, "watched": watched, "release_cats": cats, "curator": cur,
+        "releases": releases, "radar": radar, "release_cats": cats, "curator": cur,
         "sources": raw["sources"], "items": trend["daily"], "today": today, "security_teaser": sec_teaser,
     }
 
@@ -435,7 +433,7 @@ def github_issue(module):
 SEV_COLOR = {"critical": "coral", "high": "amber"}
 
 
-def security_issue(module, watch):
+def security_issue(module):
     """The Security page, from data/security.json (scripts/fetch_security.py)."""
     path = os.path.join(ROOT, "data", "security.json")
     if not os.path.exists(path):
@@ -455,9 +453,9 @@ def security_issue(module, watch):
         "module": "security", "key": "", "number": 1, "preview": False, "published_at": raw["fetched_at"],
         "title": f"{len(kev)} actively exploited, {len(cves)} new critical/high CVEs",
         "kev": kev, "cves": sorted(cves, key=lambda c: c["published"], reverse=True),
-        "advisories": advisories, "ecosystems": ecosystems, "your_stack": raw.get("your_stack") or [],
+        "advisories": advisories, "ecosystems": ecosystems,
         "counts_by_day": raw.get("counts_by_day") or [], "counts_by_severity": raw.get("counts_by_severity") or {},
-        "sources": raw["sources"], "items": cves, "watch_count": sum(len(v) for v in watch.values()),
+        "sources": raw["sources"], "items": cves,
         "today": today,
     }
 
@@ -579,7 +577,7 @@ def build(site_url="http://localhost:8000/"):
         issues["models"] = mi
     if "github" in by_id and (gi := github_issue(by_id["github"])):
         issues["github"] = gi
-    if "security" in by_id and (si := security_issue(by_id["security"], load("config/github.json")["watch"])):
+    if "security" in by_id and (si := security_issue(by_id["security"])):
         issues["security"] = si
     modules = [m for m in modules if m["id"] in issues]
     for mid, issue in [("news", e) for e in editions] + [(k, v) for k, v in issues.items() if k != "news"]:

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T07:12:39+00:00",
+ "fetched_at": "2026-12-06T07:34:00+00:00",
  "sources": [
   {
    "name": "CISA KEV",
@@ -1402,24 +1402,6 @@
    "epss": null
   },
   {
-   "id": "CVE-2026-141455",
-   "published": "2026-12-03",
-   "severity": "critical",
-   "score": 9.8,
-   "desc": "The WP Event Aggregator: Import Eventbrite events, Meetup events, social events and any iCal Events into Event Calendar plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 1.9.5 via the 'atts' parameter parameter. This is due to insuf",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141455",
-   "epss": 1.7
-  },
-  {
-   "id": "CVE-2026-18919",
-   "published": "2026-12-03",
-   "severity": "critical",
-   "score": 9.9,
-   "desc": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks i",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18919",
-   "epss": 0.8
-  },
-  {
    "id": "CVE-2026-142709",
    "published": "2026-12-03",
    "severity": "critical",
@@ -2328,7 +2310,6 @@
    "epss": null
   }
  ],
- "your_stack": [],
  "counts_by_day": [
   {
    "date": "2026-11-30",
@@ -2340,7 +2321,7 @@
   },
   {
    "date": "2026-12-03",
-   "n": 20
+   "n": 18
   },
   {
    "date": "2026-12-04",
@@ -2356,7 +2337,7 @@
   }
  ],
  "counts_by_severity": {
-  "critical": 35,
+  "critical": 33,
   "high": 140
  },
  "today": {

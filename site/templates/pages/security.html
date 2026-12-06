@@ -1,7 +1,6 @@
 {% extends "base.html" %}
 {% import "macros/ui.html" as ui %}
 {% import "macros/jumpnav.html" as jump %}
-{% import "macros/todayband.html" as tb %}
 {% set mod = modules | selectattr("id", "equalto", "security") | first %}
 {% block title %}Security · {{ site.name }}{% endblock %}
 {% block description %}Actively exploited vulnerabilities, new critical and high CVEs, and patch-now advisories for open source, checked daily against CISA, NVD, GitHub and OSV.{% endblock %}
@@ -18,28 +17,28 @@
   <span class="folio-meta"><span class="fl">Next update </span><span class="fs">Next </span>{{ issue.next_on.day }} {{ issue.next_on.strftime("%b") }}</span>
 </div></div>
 
-{{ jump.strip([("exploited", "Exploited"), ("cves", "Critical & high"), ("patch", "Patch now"), ("stack", "Your stack"), ("stats", "By day")]) }}
+{{ jump.strip([("exploited", "Exploited"), ("cves", "Critical & high"), ("patch", "Patch now"), ("stats", "By day")]) }}
 
 <div class="wrap models" data-since-visit="security">
 
-  <section class="m-sec" id="today">
-    <div class="box stat-today today-band">
-      <h2>Today</h2>
-      {{ tb.band("security", issue.today) }}
-    </div>
-  </section>
 
   <section class="m-sec" id="exploited">
     <div class="sec-head"><h2>Actively exploited</h2><span class="line"></span><span class="note">CISA's known-exploited catalog · last 30 days</span></div>
     {% if issue.kev %}
     <ol class="advisories box">
-      {% for v in issue.kev[:20] %}
+      {% macro kev_row(v) %}
       <li class="adv-critical" data-since="{{ v.date_added }}">
         <span class="adv-sev">KEV{% if v.new_today %}<em class="tag-new">new</em>{% endif %}</span>
         <span class="adv-body">{% call ui.ext(v.url) %}{{ v.name }}{% endcall %}<small>{{ v.vendor }} {{ v.product }} · patch by {{ v.due_date }}{% if v.ransomware %} · known ransomware use{% endif %} · added {{ v.date_added | shortdate }}</small></span>
       </li>
-      {% endfor %}
+      {% endmacro %}
+      {% for v in issue.kev[:10] %}{{ kev_row(v) }}{% endfor %}
     </ol>
+    {% if issue.kev | length > 10 %}
+    <details class="more-list"><summary>Show all {{ issue.kev | length }}</summary>
+      <ol class="advisories box">{% for v in issue.kev[10:] %}{{ kev_row(v) }}{% endfor %}</ol>
+    </details>
+    {% endif %}
     {% else %}<p class="stat-note">None in the last 30 days.</p>{% endif %}
   </section>
 
@@ -89,19 +88,6 @@
     {% else %}<p class="stat-note">No open-source advisories right now.</p>{% endif %}
   </section>
 
-  {% if issue.your_stack %}
-  <section class="m-sec" id="stack">
-    <div class="sec-head"><h2>Your stack</h2><span class="line"></span><span class="note">advisories touching the {{ issue.watch_count }} projects watched on the GitHub desk</span></div>
-    <ol class="advisories box">
-      {% for a in issue.your_stack %}
-      <li class="adv-{{ a.severity }}">
-        <span class="adv-sev">{{ a.severity }}</span>
-        <span class="adv-body">{% call ui.ext(a.url) %}{{ a.summary }}{% endcall %}<small>{{ a.repo }} · {{ a.package }} · {{ a.published | shortdate }}</small></span>
-      </li>
-      {% endfor %}
-    </ol>
-  </section>
-  {% endif %}
 
   <section class="m-sec" id="stats">
     <div class="sec-head"><h2>By day</h2><span class="line"></span><span class="note">{{ issue.counts_by_severity.get("critical", 0) }} critical · {{ issue.counts_by_severity.get("high", 0) }} high · last 14 days</span></div>
