@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T07:34:00+00:00",
+ "fetched_at": "2026-12-06T10:19:41+00:00",
  "sources": [
   {
    "name": "CISA KEV",
@@ -1402,24 +1402,6 @@
    "epss": null
   },
   {
-   "id": "CVE-2026-142709",
-   "published": "2026-12-03",
-   "severity": "critical",
-   "score": 9.1,
-   "desc": "A vulnerability has been found in TRENDnet TEW-821DAP 1.12B01. The impacted element is an unknown function of the file /www/cgi/ssi of the component Configuration Backup Export. The manipulation of the argument encrypt_pass leads to os command injection. Remote exploitation of th",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142709",
-   "epss": 3.3
-  },
-  {
-   "id": "CVE-2026-60051",
-   "published": "2026-12-03",
-   "severity": "critical",
-   "score": 9.8,
-   "desc": "An unauthenticated remote attacker can use static login data for the devices MQTT service allowing changing arbitrary device configs. This can result in a total loss of confidentiality, integrity and availability.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-60051",
-   "epss": 0.6
-  },
-  {
    "id": "CVE-2026-143883",
    "published": "2026-12-03",
    "severity": "critical",
@@ -2321,7 +2303,7 @@
   },
   {
    "date": "2026-12-03",
-   "n": 18
+   "n": 16
   },
   {
    "date": "2026-12-04",
@@ -2337,7 +2319,7 @@
   }
  ],
  "counts_by_severity": {
-  "critical": 33,
+  "critical": 31,
   "high": 140
  },
  "today": {

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T07:28:36+00:00",
+ "fetched_at": "2026-12-06T10:16:14+00:00",
  "sources": [
   {
    "name": "models.dev",
@@ -113,7 +113,7 @@
    "lab": "Allen AI",
    "released": "2026-12-02",
    "open_weights": true,
-   "likes": 78,
+   "likes": 80,
    "downloads": 1831,
    "source": "https://huggingface.co/allenai/Molmo3-8B",
    "pipeline": "image-text-to-text"
@@ -164,7 +164,7 @@
    "lab": "Google",
    "released": "2026-12-01",
    "open_weights": true,
-   "likes": 386,
+   "likes": 389,
    "downloads": 3509,
    "source": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
    "pipeline": "image-text-to-text"
@@ -175,7 +175,7 @@
    "lab": "Google",
    "released": "2026-12-01",
    "open_weights": true,
-   "likes": 272,
+   "likes": 276,
    "downloads": 3193,
    "source": "https://huggingface.co/google/medgemma-2-E4B-it",
    "pipeline": "any-to-any"
@@ -291,7 +291,7 @@
    "lab": "NVIDIA",
    "released": "2026-11-30",
    "open_weights": true,
-   "likes": 27,
+   "likes": 28,
    "downloads": 431,
    "source": "https://huggingface.co/nvidia/Alpamayo2-Edge-Robotics",
    "pipeline": "robotics"
@@ -303,7 +303,7 @@
    "released": "2026-11-30",
    "open_weights": true,
    "likes": 83,
-   "downloads": 2792,
+   "downloads": 3339,
    "source": "https://huggingface.co/allenai/DR-Tulu2-4B",
    "pipeline": "text-generation"
   },
@@ -334,8 +334,8 @@
    "lab": "Baidu",
    "released": "2026-11-25",
    "open_weights": true,
-   "likes": 2369,
-   "downloads": 24016,
+   "likes": 2384,
+   "downloads": 25432,
    "source": "https://huggingface.co/baidu/Unlimited-SVG",
    "pipeline": "image-text-to-text"
   },
@@ -345,8 +345,8 @@
    "lab": "Ant Group",
    "released": "2026-11-25",
    "open_weights": true,
-   "likes": 210,
-   "downloads": 649,
+   "likes": 211,
+   "downloads": 765,
    "source": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer",
    "pipeline": "image-text-to-image"
   },
@@ -357,7 +357,7 @@
    "released": "2026-11-25",
    "open_weights": true,
    "likes": 457,
-   "downloads": 3060,
+   "downloads": 3238,
    "source": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
    "pipeline": "text-to-image"
   },
@@ -407,8 +407,8 @@
    "lab": "Allen AI",
    "released": "2026-11-24",
    "open_weights": true,
-   "likes": 79,
-   "downloads": 1931,
+   "likes": 80,
+   "downloads": 3341,
    "source": "https://huggingface.co/allenai/Molmo3-4B",
    "pipeline": "image-text-to-text"
   },
@@ -418,8 +418,8 @@
    "lab": "Tencent",
    "released": "2026-11-24",
    "open_weights": true,
-   "likes": 123,
-   "downloads": 2227,
+   "likes": 124,
+   "downloads": 2413,
    "source": "https://huggingface.co/tencent/OmniEVIE-4B",
    "pipeline": "feature-extraction"
   },
@@ -472,8 +472,8 @@
    "lab": "IBM",
    "released": "2026-11-23",
    "open_weights": true,
-   "likes": 572,
-   "downloads": 10472,
+   "likes": 588,
+   "downloads": 12872,
    "source": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
    "pipeline": "image-text-to-text"
   },
@@ -484,7 +484,7 @@
    "released": "2026-11-23",
    "open_weights": true,
    "likes": 432,
-   "downloads": 12838,
+   "downloads": 13439,
    "source": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
    "pipeline": "text-generation"
   },
@@ -536,8 +536,8 @@
    "lab": "Ant Group",
    "released": "2026-11-19",
    "open_weights": true,
-   "likes": 204,
-   "downloads": 4614,
+   "likes": 205,
+   "downloads": 4770,
    "source": "https://huggingface.co/inclusionAI/LingSante-3.1-flash",
    "pipeline": "text-generation"
   },
@@ -547,7 +547,7 @@
    "lab": "Apple",
    "released": "2026-11-19",
    "open_weights": true,
-   "likes": 40,
+   "likes": 41,
    "downloads": 0,
    "source": "https://huggingface.co/apple/dStreamer",
    "pipeline": null
@@ -579,8 +579,8 @@
    "lab": "Mistral",
    "released": "2026-11-18",
    "open_weights": true,
-   "likes": 707,
-   "downloads": 6779,
+   "likes": 710,
+   "downloads": 7498,
    "source": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
    "pipeline": "feature-extraction"
   },
@@ -591,7 +591,7 @@
    "released": "2026-11-18",
    "open_weights": true,
    "likes": 172,
-   "downloads": 10735,
+   "downloads": 11051,
    "source": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B",
    "pipeline": "text-generation"
   },
@@ -602,7 +602,7 @@
    "released": "2026-11-18",
    "open_weights": true,
    "likes": 120,
-   "downloads": 10844,
+   "downloads": 11629,
    "source": "https://huggingface.co/thinkingmachines/TML-d24-varloop-research",
    "pipeline": "image-text-to-text"
   },
@@ -742,7 +742,7 @@
    "released": "2026-11-16",
    "open_weights": true,
    "likes": 27,
-   "downloads": 106694,
+   "downloads": 106830,
    "source": "https://huggingface.co/inclusionAI/invoker-render-1.0",
    "pipeline": "video-to-video"
   },
@@ -799,7 +799,7 @@
    "released": "2026-11-11",
    "open_weights": true,
    "likes": 98,
-   "downloads": 3882,
+   "downloads": 4072,
    "source": "https://huggingface.co/nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft",
    "pipeline": "text-generation"
   },
@@ -810,7 +810,7 @@
    "released": "2026-11-11",
    "open_weights": true,
    "likes": 36,
-   "downloads": 3756,
+   "downloads": 3806,
    "source": "https://huggingface.co/nvidia/Kimi-K3.1-Pro-NVFP4",
    "pipeline": "image-text-to-text"
   },
@@ -979,7 +979,7 @@
    "released": "2026-11-08",
    "open_weights": true,
    "likes": 99,
-   "downloads": 7349,
+   "downloads": 7503,
    "source": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image-PE",
    "pipeline": "text-generation"
   },
@@ -7302,8 +7302,8 @@
    "name": "Qwen3.8 Flash"
   },
   "glm5p3flash": {
-   "in": 0.15,
-   "out": 0.5,
+   "in": 0.225,
+   "out": 0.75,
    "id": "z-ai/glm-5.3-flash",
    "name": "GLM 5.3 Flash"
   },
@@ -8677,14 +8677,7 @@
   }
  },
  "today": {
-  "new_releases": [
-   {
-    "key": "auto",
-    "name": "Liquid Auto",
-    "lab": "Liquid AI",
-    "released": "2026-10-20"
-   }
-  ],
+  "new_releases": [],
   "moves": [
    {
     "model": "Claude Opus 5 (Max)",
@@ -8717,10 +8710,10 @@
   ],
   "price_changes": [
    {
-    "key": "qwen3p635ba3b",
-    "name": "Qwen3.6 35B A3B",
-    "was_in": 0.113,
-    "now_in": 0.12
+    "key": "glm5p3flash",
+    "name": "GLM-5.3-Flash",
+    "was_in": 0.15,
+    "now_in": 0.225
    }
   ],
   "is_first_run": false
