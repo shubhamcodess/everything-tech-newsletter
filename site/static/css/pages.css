@@ -447,6 +447,14 @@
 .adv-body a { color: var(--ink); text-decoration: none; font-size: 14.5px; line-height: 1.35; }
 .adv-body a:hover { color: var(--accent); }
 .adv-body small { display: block; margin-top: 3px; font-family: var(--font-mono); font-size: 11px; color: var(--muted); }
+@media (max-width: 640px) {
+  .advisories { padding: 4px 14px; }
+  .advisories li { grid-template-columns: minmax(0, 1fr); gap: 4px; padding: 12px 0; }
+  .adv-sev { flex-direction: row; align-items: baseline; gap: 8px; }
+  .adv-sev b { font-size: 12px; }
+  .adv-body { line-height: 1.4; }
+  .adv-body a { font-size: 15px; }
+}
 
 .curator-card { padding: 20px 22px; }
 .cc-head { display: flex; gap: 16px; align-items: center; padding-bottom: 16px; border-bottom: 2px solid var(--ink); }
