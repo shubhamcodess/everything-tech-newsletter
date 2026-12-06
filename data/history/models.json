@@ -1173,8 +1173,8 @@
    "name": "Qwen3.8 Flash"
   },
   "glm5p3flash": {
-   "in": 0.15,
-   "out": 0.5,
+   "in": 0.225,
+   "out": 0.75,
    "id": "z-ai/glm-5.3-flash",
    "name": "GLM 5.3 Flash"
   },
