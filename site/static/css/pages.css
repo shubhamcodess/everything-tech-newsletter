@@ -63,6 +63,9 @@
 .cal td span { color: var(--faint); }
 .cal td a.has { color: var(--ink); background: var(--surface); border: 1px solid var(--line-strong); text-decoration: none; font-weight: 700; box-shadow: inset 0 -3px 0 var(--pink); }
 .cal td a.has:hover { background: var(--pink); color: var(--on-accent); }
+.cal td { position: relative; }
+.day-dots { position: absolute; left: 50%; bottom: 1px; transform: translateX(-50%); display: flex; gap: 1.5px; pointer-events: none; }
+.day-dots i { width: 3px; height: 3px; border-radius: 50%; display: block; }
 
 .arc-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 0 var(--gap); }
 .arc-ed { display: flex; flex-direction: column; gap: 6px; padding: 14px 0; border-top: 1px dashed var(--line); text-decoration: none; }
@@ -479,3 +482,49 @@
 .tracker-wrap.tall { max-height: min(820px, 78vh); }
 .src-link { margin: 54px 0 0; font-family: var(--font-mono); font-size: 12.5px; color: var(--muted); }
 .src-link a { color: var(--accent); text-decoration: none; font-weight: 700; }
+
+/* ---------- jump-to-section strip (Models, GitHub, Stats, Security) ---------- */
+.jumpnav {
+  position: sticky; top: var(--appbar-h, 53px); z-index: 25;
+  display: flex; gap: 8px; align-items: center; flex-wrap: wrap;
+  padding: 10px 0; margin: 4px 0 0;
+  background: color-mix(in srgb, var(--bg) 92%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+  transition: transform .18s ease;
+}
+.jumpnav.is-hidden { transform: translateY(-110%); }
+.jumpnav .pill[aria-current="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); box-shadow: 3px 3px 0 var(--accent); }
+@media (max-width: 720px) {
+  .jumpnav { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-left: -16px; margin-right: -16px; padding-left: 16px; padding-right: 16px; }
+  .jumpnav::-webkit-scrollbar { display: none; }
+}
+
+/* ---------- Today band ---------- */
+.today-band h2 { margin: 0 0 10px; font-family: var(--font-display); font-weight: 800; font-size: 17px; letter-spacing: -0.01em; }
+.today-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: var(--ink-2); line-height: 1.45; }
+.today-list li { position: relative; padding-left: 16px; }
+.today-list li::before { content: "●"; position: absolute; left: 0; top: 1px; color: var(--hot); font-size: 10px; }
+.today-list b { color: var(--ink); }
+
+/* ---------- since-your-last-visit ---------- */
+[data-since] { transition: box-shadow .2s ease; }
+.is-sincevisit { box-shadow: inset 3px 0 0 var(--hot); }
+.is-sincevisit.release, .is-sincevisit.rel { box-shadow: 3px 0 0 var(--hot); }
+
+/* ---------- watched-projects table (GitHub) ---------- */
+.radar-empty { color: var(--muted); font-family: var(--font-mono); font-size: 13px; padding: 8px 0; }
+.sub-head { margin: 40px 0 16px; font-family: var(--font-display); font-weight: 700; font-size: 17px; }
+.sub-head small { margin-left: 8px; font-family: var(--font-mono); font-weight: 400; font-size: 12px; color: var(--muted); }
+
+/* ---------- featured developers placeholder ---------- */
+.devs-placeholder { padding: 18px 20px; display: flex; align-items: center; gap: 12px; color: var(--muted); font-family: var(--font-mono); font-size: 13px; }
+
+/* ---------- Security desk severity table badges ---------- */
+.act-badge.act-active { color: var(--coral); }
+
+/* ---------- GitHub security teaser ---------- */
+.sec-teaser { padding: 16px 20px; display: flex; flex-direction: column; gap: 6px; }
+.sec-teaser p { margin: 0; color: var(--ink-2); font-size: 14.5px; line-height: 1.5; }
+.sec-teaser a { color: var(--coral); text-decoration: none; font-weight: 700; }
+.sec-teaser a:hover { text-decoration: underline; }

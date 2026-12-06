@@ -1,0 +1,10 @@
+{# Sticky strip of section pills under the header: scrollspy-highlighted, one line
+   on phones, hides on scroll down and returns on scroll up (site/static/js/jumpnav.js).
+   `sections` is a list of (id, label) for the ids this page actually rendered. #}
+{% macro strip(sections) %}
+<div class="wrap"><nav class="jumpnav" data-jumpnav aria-label="Jump to section">
+  {% for id, label in sections %}
+  <a class="pill" href="#{{ id }}" data-jump="{{ id }}">{{ label }}</a>
+  {% endfor %}
+</nav></div>
+{% endmacro %}

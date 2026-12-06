@@ -1,0 +1,118 @@
+{% extends "base.html" %}
+{% import "macros/ui.html" as ui %}
+{% import "macros/jumpnav.html" as jump %}
+{% import "macros/todayband.html" as tb %}
+{% set mod = modules | selectattr("id", "equalto", "security") | first %}
+{% block title %}Security · {{ site.name }}{% endblock %}
+{% block description %}Actively exploited vulnerabilities, new critical and high CVEs, and patch-now advisories for open source, checked daily against CISA, NVD, GitHub and OSV.{% endblock %}
+
+{% block main %}
+<section class="page-head wrap">
+  <p class="page-kicker" style="--c:var(--{{ mod.color }})">Security</p>
+  <h1 class="np-name page-title">The security desk</h1>
+  <p class="page-lede">What's being actively exploited right now, every new critical and high-severity CVE, and the open-source packages that need a patch today. Checked every morning against CISA, NVD, GitHub and OSV.</p>
+</section>
+<div class="wrap"><div class="folio models-folio">
+  <span class="folio-ed"><span class="fl">Updated </span><b>{{ issue.published_on | shortdate }}<span class="fl">, {{ clock.time(issue.published_at) }}</span></b></span>
+  <span class="folio-center"><span class="folio-date">{{ issue.kev | length }} actively exploited<span class="fl"> · {{ issue.cves | length }} new CVEs</span></span></span>
+  <span class="folio-meta"><span class="fl">Next update </span><span class="fs">Next </span>{{ issue.next_on.day }} {{ issue.next_on.strftime("%b") }}</span>
+</div></div>
+
+{{ jump.strip([("exploited", "Exploited"), ("cves", "Critical & high"), ("patch", "Patch now"), ("stack", "Your stack"), ("stats", "By day")]) }}
+
+<div class="wrap models" data-since-visit="security">
+
+  <section class="m-sec" id="today">
+    <div class="box stat-today today-band">
+      <h2>Today</h2>
+      {{ tb.band("security", issue.today) }}
+    </div>
+  </section>
+
+  <section class="m-sec" id="exploited">
+    <div class="sec-head"><h2>Actively exploited</h2><span class="line"></span><span class="note">CISA's known-exploited catalog · last 30 days</span></div>
+    {% if issue.kev %}
+    <ol class="advisories box">
+      {% for v in issue.kev[:20] %}
+      <li class="adv-critical" data-since="{{ v.date_added }}">
+        <span class="adv-sev">KEV{% if v.new_today %}<em class="tag-new">new</em>{% endif %}</span>
+        <span class="adv-body">{% call ui.ext(v.url) %}{{ v.name }}{% endcall %}<small>{{ v.vendor }} {{ v.product }} · patch by {{ v.due_date }}{% if v.ransomware %} · known ransomware use{% endif %} · added {{ v.date_added | shortdate }}</small></span>
+      </li>
+      {% endfor %}
+    </ol>
+    {% else %}<p class="stat-note">None in the last 30 days.</p>{% endif %}
+  </section>
+
+  <section class="m-sec" id="cves">
+    <div class="sec-head"><h2>Critical &amp; high</h2><span class="line"></span><span class="note">new CVEs, last 3 days · CVSS + EPSS where known</span></div>
+    {% if issue.cves %}
+    <ol class="advisories box">
+      {% for c in issue.cves[:30] %}
+      <li class="adv-{{ c.severity }}" data-since="{{ c.published }}">
+        <span class="adv-sev">{{ c.severity }}{% if c.score %}<b>{{ c.score }}</b>{% endif %}</span>
+        <span class="adv-body">{% call ui.ext(c.url) %}{{ c.id }}{% endcall %} — {{ c.desc }}<small>{% if c.epss is not none %}{{ c.epss }}% EPSS (30-day exploit odds) · {% endif %}{{ c.published | shortdate }}</small></span>
+      </li>
+      {% endfor %}
+    </ol>
+    {% else %}<p class="stat-note">No new critical or high CVEs in the last 3 days.</p>{% endif %}
+  </section>
+
+  <section class="m-sec" id="patch">
+    <div class="sec-head"><h2>Patch now</h2><span class="line"></span><span class="note">{{ issue.advisories | length }} open-source advisories · critical and high · click a column to sort</span></div>
+    {% if issue.advisories %}
+    <div class="filters list-filters" role="toolbar" aria-label="Filter by ecosystem">
+      <div class="group"><span class="label">Ecosystem</span>
+        <button class="pill" type="button" data-list-filter="eco" data-value="" aria-pressed="true">All</button>
+        {% for e in issue.ecosystems %}<button class="pill" type="button" data-list-filter="eco" data-value="{{ e }}" aria-pressed="false">{{ e }}</button>{% endfor %}
+      </div>
+    </div>
+    <div class="table-wrap box tall">
+      <table class="stat-table" data-sortable>
+        <thead><tr>
+          <th data-sort="text">Package</th><th data-sort="text">Ecosystem</th><th data-sort="text">Severity</th>
+          <th data-sort="text">Vulnerable</th><th data-sort="text">Patched</th><th data-sort="text" aria-sort="descending">Published</th>
+        </tr></thead>
+        <tbody data-list>
+        {% for a in issue.advisories %}
+          <tr data-eco="{{ a.ecosystem }}">
+            <td data-v="{{ a.package }}"><b>{% call ui.ext(a.url) %}{{ a.package }}{% endcall %}</b></td>
+            <td data-v="{{ a.ecosystem }}">{{ a.ecosystem }}</td>
+            <td data-v="{{ a.severity }}"><span class="act-badge {{ 'act-idle' if a.severity == 'high' else 'act-active' }}">{{ a.severity }}</span></td>
+            <td data-v="{{ a.vulnerable_range }}">{{ a.vulnerable_range or "–" }}</td>
+            <td data-v="{{ a.patched }}">{{ a.patched or "–" }}</td>
+            <td data-v="{{ a.published }}">{{ a.published | shortdate }}</td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% else %}<p class="stat-note">No open-source advisories right now.</p>{% endif %}
+  </section>
+
+  {% if issue.your_stack %}
+  <section class="m-sec" id="stack">
+    <div class="sec-head"><h2>Your stack</h2><span class="line"></span><span class="note">advisories touching the {{ issue.watch_count }} projects watched on the GitHub desk</span></div>
+    <ol class="advisories box">
+      {% for a in issue.your_stack %}
+      <li class="adv-{{ a.severity }}">
+        <span class="adv-sev">{{ a.severity }}</span>
+        <span class="adv-body">{% call ui.ext(a.url) %}{{ a.summary }}{% endcall %}<small>{{ a.repo }} · {{ a.package }} · {{ a.published | shortdate }}</small></span>
+      </li>
+      {% endfor %}
+    </ol>
+  </section>
+  {% endif %}
+
+  <section class="m-sec" id="stats">
+    <div class="sec-head"><h2>By day</h2><span class="line"></span><span class="note">{{ issue.counts_by_severity.get("critical", 0) }} critical · {{ issue.counts_by_severity.get("high", 0) }} high · last 14 days</span></div>
+    <div class="panel box"><div class="hbars">
+      {% for d in issue.counts_by_day %}
+      <div class="hbar" style="--c:var(--coral)"><span>{{ d.date | shortdate }}</span><span class="track"><i style="width: {{ d.pct }}%"></i></span><b>{{ d.n }}</b></div>
+      {% endfor %}
+    </div></div>
+    <p class="stat-note">Counts of new CVEs and open-source advisories published that day (critical and high only).</p>
+  </section>
+
+  <p class="src-link">Where every number comes from, and whether each source answered today: <a href="{{ url('about/stats') }}">Stats for nerds →</a></p>
+</div>
+{% endblock %}

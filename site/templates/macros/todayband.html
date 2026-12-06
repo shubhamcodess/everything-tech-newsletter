@@ -1,0 +1,27 @@
+{# The "Today" band's content: what changed since the last run, by desk. Shared
+   between each desk's live page and its /models/<date>, /github/<date>, /security/<date>
+   archive pages (scripts/site_v2.py's desk_archive), so the wording never drifts. #}
+{% macro band(mid, b) %}
+{% if b.is_first_run %}
+<p class="stat-note">First run: nothing to compare against yet. The Today band starts tomorrow.</p>
+{% elif mid == "models" and (b.new_releases or b.moves or b.price_changes) %}
+<ul class="today-list">
+  {% if b.new_releases %}<li><b>{{ b.new_releases | length }}</b> new since yesterday: {{ b.new_releases[:6] | map(attribute="name") | join(", ") }}</li>{% endif %}
+  {% for m in b.moves[:5] %}
+  <li>{% if m.kind == "entered" %}<b>{{ m.model }}</b> entered the top 10 on {{ m.board }} at #{{ m.rank }}{% else %}<b>{{ m.model }}</b> ▲{{ m.delta }} on {{ m.board }}, now #{{ m.rank }}{% endif %}</li>
+  {% endfor %}
+  {% for p in b.price_changes[:4] %}
+  <li><b>{{ p.name }}</b> price changed{% if p.now_in is not none %} to {{ p.now_in | price }}/1M in{% endif %}</li>
+  {% endfor %}
+</ul>
+{% elif mid == "github" and (b.new_trending or b.new_releases) %}
+<ul class="today-list">
+  {% if b.new_trending %}<li><b>{{ b.new_trending | length }}</b> new to today's trending: {{ b.new_trending[:6] | join(", ") }}</li>{% endif %}
+  {% for r in b.new_releases[:6] %}<li><b>{{ r.repo }}</b> released {{ r.tag }}</li>{% endfor %}
+</ul>
+{% elif mid == "security" and b.new_kev %}
+<ul class="today-list"><li><b>{{ b.new_kev | length }}</b> newly added to CISA's known-exploited list: <b>{{ b.new_kev | join(", ") }}</b></li></ul>
+{% else %}
+<p class="stat-note">Nothing changed since yesterday's run.</p>
+{% endif %}
+{% endmacro %}

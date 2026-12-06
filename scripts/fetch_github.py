@@ -5,13 +5,19 @@
 
 What it collects (config/github.json says which projects and topics to watch):
   trending      github.com/trending, today / this week / this month
-  developers    github.com/trending/developers, today
   breakouts     repos created in the last 30 days with the most stars (search API)
   topics        new repos rising in each watched topic (search API)
   releases      the latest release of each watched project (public releases.atom feeds)
-  advisories    the newest critical and high GitHub security advisories
   curator       the curator's profile and top public repos, with stars, forks,
                 contributors, merged PRs, closed issues and a year of weekly commits
+
+Security advisories moved to scripts/fetch_security.py (the Security desk); this
+script no longer scrapes github.com/trending/developers either -- a future
+"Featured developers" slot on the GitHub page will come from manual submissions
+in config/github.json, not a scrape (see config/github.json's featured_developers).
+
+A small history file, data/history/github.json, tracks what's new since the last
+run (repos new to trending, releases since yesterday) for the page's "Today" band.
 
 A part that fails is logged in `sources` and left out; the page shows the rest.
 Run every morning by .github/workflows/data-refresh.yml, which opens a PR with the result.
@@ -88,23 +94,6 @@ def trending(since):
     return out
 
 
-def developers():
-    page = get("https://github.com/trending/developers", params={"since": "daily"}).text
-    out = []
-    for block in page.split('<article class="Box-row d-flex"')[1:]:
-        login = re.search(r'id="pa-([\w-]+)"', block)
-        if not login:
-            continue
-        avatar = re.search(r'<img class="rounded avatar-user" src="([^"]+)"', block)
-        name = re.search(r'<h1 class="h3 lh-condensed"\s*>\s*<a[^>]*>(.*?)</a>', block, re.S)
-        repo = re.search(r'<h1 class="h4 lh-condensed">\s*<a[^>]*href="/([\w.-]+/[\w.-]+)"', block)
-        repo_desc = re.search(r'<div class="f6 color-fg-muted mt-1">(.*?)</div>', block, re.S)
-        out.append({"login": login.group(1), "name": text(name.group(1)) if name else login.group(1),
-                    "avatar": html.unescape(avatar.group(1)) if avatar else "", "url": f"https://github.com/{login.group(1)}",
-                    "repo": repo.group(1) if repo else "", "repo_what": text(repo_desc.group(1)) if repo_desc else ""})
-    return out[:12]
-
-
 def releases(watch):
     out = []
     ns = {"a": "http://www.w3.org/2005/Atom"}
@@ -167,18 +156,6 @@ def topics(names, today):
     return out
 
 
-def advisories():
-    out = []
-    for sev in ("critical", "high"):
-        for a in api("/advisories", type="reviewed", severity=sev, per_page=12, sort="published", direction="desc").json():
-            pkgs = [f"{v['package']['ecosystem']}:{v['package']['name']}" for v in (a.get("vulnerabilities") or []) if v.get("package")]
-            out.append({"id": a["ghsa_id"], "cve": a.get("cve_id") or "", "severity": a["severity"], "summary": a["summary"],
-                        "published": a["published_at"][:10], "url": a["html_url"], "packages": pkgs[:3],
-                        "score": (a.get("cvss") or {}).get("score") or (a.get("cvss_severities", {}).get("cvss_v3") or {}).get("score")})
-    out.sort(key=lambda a: a["published"], reverse=True)
-    return out[:16]
-
-
 def count(path, **params):
     """Number of items behind a paginated endpoint, read from the Link header."""
     r = api(path, per_page=1, **params)
@@ -230,6 +207,52 @@ def curator(login, n, exclude, today):
             "since": (user.get("created_at") or "")[:4], "blog": user.get("blog") or "", "repos": cards}
 
 
+HISTORY = os.path.join(ROOT, "data", "history", "github.json")
+
+
+def update_history(trending_daily, releases, today):
+    """What's new since the last run: repos new to daily trending (and how many
+    days running, for the 'day N' badge) and releases published since yesterday.
+    Keeps a small history file of yesterday's state for next time."""
+    prev = {}
+    if os.path.exists(HISTORY):
+        try:
+            prev = json.load(open(HISTORY))
+        except (ValueError, OSError):
+            prev = {}
+    prev_daily = set(prev.get("trending_daily") or [])
+    prev_streak = prev.get("trending_streak") or {}
+    prev_tags = prev.get("release_tags") or {}
+    today_s = today.isoformat()
+
+    streak_today = {}
+    new_trending = []
+    for r in trending_daily:
+        n = prev_streak.get(r["repo"], 0) + 1 if r["repo"] in prev_daily else 1
+        streak_today[r["repo"]] = n
+        r["day"] = n
+        if prev and r["repo"] not in prev_daily:
+            new_trending.append(r["repo"])
+
+    new_releases, tags_today = [], {}
+    for rel in releases:
+        tags_today[rel["repo"]] = rel["tag"]
+        if prev and prev_tags.get(rel["repo"]) != rel["tag"]:
+            new_releases.append({"repo": rel["repo"], "tag": rel["tag"], "url": rel["url"]})
+
+    json.dump({"trending_daily": [r["repo"] for r in trending_daily], "trending_streak": streak_today,
+               "release_tags": tags_today, "updated": today_s}, open(HISTORY, "w"), indent=1)
+    band = {"new_trending": new_trending[:20], "new_releases": new_releases[:20], "is_first_run": not bool(prev)}
+    # the archive: today's band, saved once, for site_v2.py's /github/<date> pages.
+    if prev and (new_trending or new_releases):
+        archive_dir = os.path.join(ROOT, "content", "github")
+        os.makedirs(archive_dir, exist_ok=True)
+        path = os.path.join(archive_dir, f"{today_s}.json")
+        if not os.path.exists(path):
+            json.dump({"desk": "github", "date": today_s, "band": band}, open(path, "w"), indent=1, ensure_ascii=False)
+    return band
+
+
 def main():
     cfg = json.load(open(os.path.join(ROOT, "config", "github.json")))
     today = datetime.now(timezone.utc).date()
@@ -247,20 +270,21 @@ def main():
     run("trending_daily", "https://github.com/trending", trending, "daily")
     run("trending_weekly", "https://github.com/trending?since=weekly", trending, "weekly")
     run("trending_monthly", "https://github.com/trending?since=monthly", trending, "monthly")
-    run("developers", "https://github.com/trending/developers", developers)
     run("breakouts", "https://github.com/search?q=stars%3A%3E200&s=stars", breakouts, today)
     run("topics", "https://github.com/topics", topics, cfg["topics"], today)
     run("releases", "https://github.com", releases, cfg["watch"])
-    run("advisories", "https://github.com/advisories", advisories)
     run("curator", f"https://github.com/{cfg['curator']}", curator, cfg["curator"], cfg.get("curator_repos", 6),
         cfg.get("curator_exclude", []), today)
 
+    os.makedirs(os.path.dirname(HISTORY), exist_ok=True)
+    data["today"] = update_history(data.get("trending_daily") or [], data.get("releases") or [], today)
+    data["featured_developers"] = cfg.get("featured_developers") or {"enabled": False, "people": []}
     data["fetched_at"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
     data["sources"] = sources
     json.dump(data, open(OUT, "w"), indent=1, ensure_ascii=False)
     ok = sum(s["ok"] for s in sources)
     print(f"{ok}/{len(sources)} parts ok · {len(data.get('trending_daily') or [])} trending · "
-          f"{len(data.get('releases') or [])} releases · {len(data.get('advisories') or [])} advisories → {os.path.relpath(OUT, ROOT)}")
+          f"{len(data.get('releases') or [])} releases → {os.path.relpath(OUT, ROOT)}")
 
 
 if __name__ == "__main__":

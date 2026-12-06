@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% import "macros/ui.html" as ui %}
+{% import "macros/jumpnav.html" as jump %}
 {% block title %}Stats for nerds · {{ site.name }}{% endblock %}
 {% block description %}The pipeline behind {{ site.name }}: sources, what each run fetched and printed, topics, and every edition.{% endblock %}
 
@@ -10,9 +11,9 @@
   <h1 class="np-name page-title">Stats for nerds</h1>
   <p class="page-lede">What the presses did: every source, every run, every edition. Rebuilt with each edition, from the editions themselves.</p>
 </section>
-<div class="wrap"><div class="rule"></div></div>
+{{ jump.strip([("overview", "Overview"), ("topics", "Topics"), ("every-run", "Every run"), ("sources", "Sources"), ("desks", "Desks"), ("editions", "Editions")]) }}
 
-<div class="wrap stats">
+<div class="wrap stats" id="overview">
   <div class="kpis">
     {% for label, value, note in stats.kpis %}
     <div class="kpi box"><span class="kpi-label">{{ label }}</span><b class="kpi-value">{{ value }}</b><span class="kpi-note">{{ note }}</span></div>
@@ -32,7 +33,7 @@
     </section>
     {% endif %}
 
-    <section class="panel box">
+    <section class="panel box" id="topics">
       <h2>Topics <small>all {{ editions | length }} editions</small></h2>
       <div class="hbars">
         {% for t, n, c in stats.topics %}
@@ -49,7 +50,7 @@
     <a class="record box" href="{{ url(r.discussed[0].url) }}#s-{{ r.discussed[1].n }}" style="--c:var(--amber)"><small>Most discussed story</small><b>{{ r.discussed[1].headline }}</b><span>{{ r.discussed[1].points }} points · {{ r.discussed[1].comments }} comments on {{ r.discussed[1].discuss_via or "Hacker News" }} · {{ r.discussed[0].key | shortdate }}</span></a>
   </div>
 
-  <section class="panel box chart-panel">
+  <section class="panel box chart-panel" id="every-run">
     <h2>Every run <small>last {{ stats.series | length }} editions · stories printed, with sources up underneath</small></h2>
     <div class="vbars" role="img" aria-label="Stories printed per edition">
       {% for e in stats.series %}
@@ -65,7 +66,7 @@
     <div class="vbars-axis"><span>{{ stats.series[0].key | shortdate }}</span><span class="legend"><i class="must"></i>must-read <i class="rest"></i>other stories <i class="upk"></i>sources up</span><span>{{ stats.series[-1].key | shortdate }}</span></div>
   </section>
 
-  <section class="stat-sec">
+  <section class="stat-sec" id="sources">
     <div class="sec-head"><h2>Sources</h2><span class="line"></span><span class="note">{{ stats.sources | length }} sources · {{ stats.active }} printed this week · click a column to sort</span></div>
     <div class="table-wrap box">
       <table class="stat-table" data-sortable>
@@ -100,11 +101,15 @@
       "SWE-bench": "The official SWE-bench Verified leaderboard",
       "OpenRouter": "Live market prices",
       "trending_daily": "Trending repositories, today", "trending_weekly": "Trending repositories, this week",
-      "trending_monthly": "Trending repositories, this month", "developers": "Trending developers, today",
+      "trending_monthly": "Trending repositories, this month",
       "breakouts": "New repos with the most stars (search API)", "topics": "New repos rising in 12 topics (search API)",
-      "releases": "Latest release of each watched project (releases feeds)", "advisories": "Critical and high security advisories",
-      "curator": "The curator's public projects"} %}
-  {% for desk, mid in [("Models desk", "models"), ("GitHub desk", "github")] %}
+      "releases": "Latest release of each watched project (releases feeds)",
+      "curator": "The curator's public projects",
+      "CISA KEV": "Vulnerabilities being actively exploited, with the federal patch-by date",
+      "NVD": "Every new CVE, CVSS score and severity", "GitHub Advisory Database": "Open-source package advisories, ecosystem, patched version",
+      "OSV.dev": "Fills in a patched version an advisory left out", "FIRST EPSS": "Probability each CVE gets exploited in the next 30 days"} %}
+  <div id="desks"></div>
+  {% for desk, mid in [("Models desk", "models"), ("GitHub desk", "github"), ("Security desk", "security")] %}
   {% if issues[mid] is defined %}{% set d = issues[mid] %}
   <section class="stat-sec">
     <div class="sec-head"><h2>{{ desk }}</h2><span class="line"></span><span class="note">fetched {{ d.published_on | shortdate }}, {{ clock.time(d.published_at) }} · next {{ d.next_on | shortdate }}</span></div>
@@ -114,11 +119,16 @@
       <div class="kpi box"><span class="kpi-label">Models tracked</span><b class="kpi-value">{{ d.tracker | length }}</b><span class="kpi-note">released in 120 days</span></div>
       <div class="kpi box"><span class="kpi-label">Leaderboards</span><b class="kpi-value">{{ d.boards_count }}</b><span class="kpi-note">from 3 benchmark sources</span></div>
       <div class="kpi box"><span class="kpi-label">New this fortnight</span><b class="kpi-value">{{ d.fresh | length }}</b><span class="kpi-note">{{ d.open_count }} open weights</span></div>
-      {% else %}
+      {% elif mid == "github" %}
       <div class="kpi box"><span class="kpi-label">Parts up</span><b class="kpi-value">{{ d.sources | selectattr("ok") | list | length }}/{{ d.sources | length }}</b><span class="kpi-note">this run</span></div>
       <div class="kpi box"><span class="kpi-label">Trending repos</span><b class="kpi-value">{{ d.trend.daily | length + d.trend.weekly | length + d.trend.monthly | length }}</b><span class="kpi-note">today, week, month</span></div>
       <div class="kpi box"><span class="kpi-label">Projects watched</span><b class="kpi-value">{{ d.releases | length }}</b><span class="kpi-note">in {{ d.release_cats | length }} areas</span></div>
-      <div class="kpi box"><span class="kpi-label">Advisories</span><b class="kpi-value">{{ d.advisories | length }}</b><span class="kpi-note">critical and high</span></div>
+      <div class="kpi box"><span class="kpi-label">Release radar</span><b class="kpi-value">{{ d.radar | length }}</b><span class="kpi-note">published in the last 7 days</span></div>
+      {% else %}
+      <div class="kpi box"><span class="kpi-label">Sources up</span><b class="kpi-value">{{ d.sources | selectattr("ok") | list | length }}/{{ d.sources | length }}</b><span class="kpi-note">this run</span></div>
+      <div class="kpi box"><span class="kpi-label">Actively exploited</span><b class="kpi-value">{{ d.kev | length }}</b><span class="kpi-note">CISA KEV, last 30 days</span></div>
+      <div class="kpi box"><span class="kpi-label">New critical/high CVEs</span><b class="kpi-value">{{ d.cves | length }}</b><span class="kpi-note">last 3 days</span></div>
+      <div class="kpi box"><span class="kpi-label">Patch-now advisories</span><b class="kpi-value">{{ d.advisories | length }}</b><span class="kpi-note">{{ d.your_stack | length }} touch your stack</span></div>
       {% endif %}
     </div>
     <div class="table-wrap box" style="margin-top: var(--gap)">
@@ -133,11 +143,17 @@
         </tbody>
       </table>
     </div>
+    {% if mid == "models" and d.possibly_missed %}
+    <p class="stat-note"><em>●</em> Possibly missed: the last 7 days of AI stories named a model the tracker doesn't know about yet.</p>
+    <ul class="today-list" style="margin-top: 8px;">
+      {% for m in d.possibly_missed %}<li><b>{{ m.name }}</b> -- "{{ m.headline }}" ({{ m.date }})</li>{% endfor %}
+    </ul>
+    {% endif %}
   </section>
   {% endif %}
   {% endfor %}
 
-  <section class="stat-sec">
+  <section class="stat-sec" id="editions">
     <div class="sec-head"><h2>Every edition</h2><span class="line"></span><span class="note">{{ editions | length }} editions</span></div>
     <div class="table-wrap box tall">
       <table class="stat-table" data-sortable>

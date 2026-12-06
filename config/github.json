@@ -1,5 +1,6 @@
 {
-  "notes": "What the GitHub page watches. 'watch' repos have their latest releases tracked (from each repo's public releases feed). 'topics' list new repos rising in that topic. 'curator' is shown as the curator's card. Edit freely; scripts/fetch_github.py reads this file. 'curator_exclude' lists repos never shown on the curator card (profile READMEs, the portfolio site, experiments); the rest are ranked by how finished they look: a live site or release, a description, topics, recent pushes.",
+  "notes": "What the GitHub page watches. 'watch' repos have their latest releases tracked (from each repo's public releases feed). 'topics' list new repos rising in that topic. 'curator' is shown as the curator's card. Edit freely; scripts/fetch_github.py reads this file. 'curator_exclude' lists repos never shown on the curator card (profile READMEs, the portfolio site, experiments); the rest are ranked by how finished they look: a live site or release, a description, topics, recent pushes. 'featured_developers' replaces the old scraped 'Trending developers' section: set enabled true and list people (login, name, note) once there's a real submissions process; the page shows a placeholder until then.",
+  "featured_developers": { "enabled": false, "people": [] },
   "curator": "shubhamcodess",
   "curator_repos": 5,
   "topics": [

@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% import "macros/todayband.html" as tb %}
+{% block title %}{{ mod.title }} · {{ date | longdate }} · {{ site.name }}{% endblock %}
+{% block description %}What changed on the {{ mod.title }} desk, {{ date | longdate }}.{% endblock %}
+
+{% block main %}
+<section class="page-head wrap">
+  <p class="page-kicker" style="--c:var(--{{ mod.color }})">{{ mod.title }}</p>
+  <h1 class="np-name page-title">What changed, {{ date | shortdate }}</h1>
+  <p class="page-lede"><a href="{{ url(mod.path) }}">← back to the live {{ mod.title }} desk</a></p>
+</section>
+<div class="wrap models">
+  <section class="m-sec">
+    <div class="box stat-today today-band">
+      <h2>{{ date | longdate }}</h2>
+      {{ tb.band(mod.id, band) }}
+    </div>
+  </section>
+</div>
+{% endblock %}
