@@ -361,7 +361,9 @@
   "dstreamer": "2026-12-06",
   "fastframess": "2026-12-06",
   "fastframesl": "2026-12-06",
-  "auto": "2026-12-06"
+  "auto": "2026-12-06",
+  "nvidianemotron3p5bolte2b2gb": "2026-12-07",
+  "depthpro2focal": "2026-12-07"
  },
  "board_ranks": {
   "arena-text": {
@@ -585,8 +587,8 @@
    "name": "Step 5"
   },
   "lingsante3p1airvl": {
-   "in": 0.06,
-   "out": 0.18,
+   "in": 0.12,
+   "out": 0.36,
    "id": "inclusionai/lingsante-3.1-air-vl",
    "name": "LingSante 3.1 Air VL"
   },
@@ -609,8 +611,8 @@
    "name": "Solar Pro 4 Contributor"
   },
   "mimov2p6flashmopd": {
-   "in": 0.25,
-   "out": 0.5,
+   "in": 0.5,
+   "out": 1.0,
    "id": "xiaomi/mimo-v2.6-flash-mopd",
    "name": "MiMo-V2.6-Flash-MOPD"
   },
@@ -679,6 +681,12 @@
    "out": 7.5,
    "id": "google/gemini-4-hydrogen",
    "name": "Gemini 4 Hydrogen"
+  },
+  "ernie5p5flash": {
+   "in": 0.28,
+   "out": 1.13,
+   "id": "baidu/ernie-5.5-flash-preview",
+   "name": "ERNIE-5.5-Flash-Preview"
   },
   "ernielightdt1p0intl": {
    "in": 1.13,
@@ -1041,7 +1049,7 @@
    "name": "GLM 5.3 FlashX"
   },
   "deepseekpro": {
-   "in": 0.131,
+   "in": 0.3,
    "out": 4.4,
    "id": "~deepseek/deepseek-pro-latest",
    "name": "DeepSeek Pro Latest"
@@ -1173,8 +1181,8 @@
    "name": "Qwen3.8 Flash"
   },
   "glm5p3flash": {
-   "in": 0.225,
-   "out": 0.75,
+   "in": 0.036,
+   "out": 0.081,
    "id": "z-ai/glm-5.3-flash",
    "name": "GLM 5.3 Flash"
   },
@@ -1245,7 +1253,7 @@
    "name": "Qwen3.8 2.4T A95B"
   },
   "deepseekv4pro0813": {
-   "in": 0.131,
+   "in": 0.3,
    "out": 4.4,
    "id": "deepseek/deepseek-v4-pro-0813",
    "name": "DeepSeek V4 Pro 0813"
@@ -1593,8 +1601,8 @@
    "name": "Qwen3.6 Flash"
   },
   "qwen3p635ba3b": {
-   "in": 0.12,
-   "out": 0.9,
+   "in": 0.117,
+   "out": 0.878,
    "id": "qwen/qwen3.6-35b-a3b",
    "name": "Qwen3.6 35B A3B"
   },
@@ -1653,8 +1661,8 @@
    "name": "GLM 5.1"
   },
   "gemma426ba4bit": {
-   "in": 0.068,
-   "out": 0.225,
+   "in": 0.09,
+   "out": 0.3,
    "id": "google/gemma-4-26b-a4b-it",
    "name": "Gemma 4 26B A4B "
   },
@@ -2350,7 +2358,7 @@
   },
   "gemma327bit": {
    "in": 0.08,
-   "out": 0.45,
+   "out": 0.16,
    "id": "google/gemma-3-27b-it",
    "name": "Gemma 3 27B"
   },
@@ -2547,5 +2555,5 @@
    "name": "Switchyard"
   }
  },
- "updated": "2026-12-06"
+ "updated": "2026-12-07"
 }

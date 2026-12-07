@@ -1,0 +1,95 @@
+{
+ "desk": "github",
+ "date": "2026-12-07",
+ "band": {
+  "new_trending": [
+   "RinDig/icm-architect",
+   "jesdga95/basalt",
+   "magnitudedev/magnitude",
+   "lukasz-madon/awesome-remote-job",
+   "flectar/mail",
+   "jackwener/OpenCLI",
+   "avelino/awesome-go",
+   "tt-a1i/archify",
+   "BitterSecurity/Decepticon"
+  ],
+  "new_releases": [
+   {
+    "repo": "stablyai/orca",
+    "tag": "v1.4.295",
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.295"
+   },
+   {
+    "repo": "pytorch/pytorch",
+    "tag": "viable/strict/1796642493",
+    "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796642493"
+   },
+   {
+    "repo": "traefik/traefik",
+    "tag": "v3.8.1",
+    "url": "https://github.com/traefik/traefik/releases/tag/v3.8.1"
+   },
+   {
+    "repo": "Ebony-Vinyl/dsh-our-free-model",
+    "tag": "v3.0.1",
+    "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/tag/v3.0.1"
+   },
+   {
+    "repo": "OpenHands/OpenHands",
+    "tag": "v1.50.0",
+    "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.50.0"
+   },
+   {
+    "repo": "jundot/omlx",
+    "tag": "v0.8.6rc1",
+    "url": "https://github.com/jundot/omlx/releases/tag/v0.8.6rc1"
+   },
+   {
+    "repo": "erkamyaman/rust-anything",
+    "tag": "v5.2.0",
+    "url": "https://github.com/erkamyaman/rust-anything/releases/tag/v5.2.0"
+   },
+   {
+    "repo": "wrong-nebula/forma",
+    "tag": "v0.4.6",
+    "url": "https://github.com/wrong-nebula/forma/releases/tag/v0.4.6"
+   },
+   {
+    "repo": "larpcity/larp",
+    "tag": "v1.2.3",
+    "url": "https://github.com/larpcity/larp/releases/tag/v1.2.3"
+   },
+   {
+    "repo": "simplexai-labs/linger",
+    "tag": "desktop-v0.2.2",
+    "url": "https://github.com/simplexai-labs/linger/releases/tag/desktop-v0.2.2"
+   },
+   {
+    "repo": "farion1231/cc-switch",
+    "tag": "v4.0.49",
+    "url": "https://github.com/farion1231/cc-switch/releases/tag/v4.0.49"
+   },
+   {
+    "repo": "tt-a1i/archify",
+    "tag": "v3.3.5",
+    "url": "https://github.com/tt-a1i/archify/releases/tag/v3.3.5"
+   },
+   {
+    "repo": "jesdga95/basalt",
+    "tag": "v0.7.1",
+    "url": "https://github.com/jesdga95/basalt/releases/tag/v0.7.1"
+   },
+   {
+    "repo": "magnitudedev/magnitude",
+    "tag": "@magnitudedev/cli@0.3.19",
+    "url": "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev%2Fcli%400.3.19"
+   },
+   {
+    "repo": "flectar/mail",
+    "tag": "v0.1.0-beta.1",
+    "url": "https://github.com/flectar/mail/releases/tag/v0.1.0-beta.1"
+   }
+  ],
+  "is_first_run": false
+ }
+}
