@@ -1,8 +1,15 @@
 {
- "count": 76,
- "latest": "2026-12-07",
+ "count": 77,
+ "latest": "2026-12-08",
  "archive_days": 120,
  "editions": [
+  {
+   "date": "2026-12-08",
+   "edition": 77,
+   "stories": 22,
+   "must_read": 5,
+   "lead": "Unprivileged users can hijack TCP ports on Linux kernels going back to 2017"
+  },
   {
    "date": "2026-12-07",
    "edition": 76,
