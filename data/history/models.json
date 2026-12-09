@@ -365,7 +365,10 @@
   "nvidianemotron3p5bolte2b2gb": "2026-12-07",
   "depthpro2focal": "2026-12-07",
   "ling3p2flash": "2026-12-08",
-  "glm5p3flashultra": "2026-12-08"
+  "glm5p3flashultra": "2026-12-08",
+  "gemininanobanana3": "2026-12-09",
+  "museember1p1": "2026-12-09",
+  "magentarealtime3": "2026-12-09"
  },
  "board_ranks": {
   "arena-text": {
@@ -380,16 +383,16 @@
    "claudeopus4p6": 10
   },
   "arena-webdev": {
-   "claudeopus5p5": 1,
-   "claudefable5p2": 2,
+   "claudefable5p2": 1,
+   "claudeopus5p5": 2,
    "claudesonnet5p5": 3,
    "gpt6p2astra": 4,
    "gpt6astra": 5,
-   "gemini4carbon": 6,
-   "gemini4neon": 7,
+   "gemini4neon": 6,
+   "gemini4carbon": 7,
    "gpt6p2sol": 8,
-   "qwen4": 9,
-   "gpt6p1sol": 10
+   "gpt6p1sol": 9,
+   "qwen4": 10
   },
   "arena-vision": {
    "claudefable5": 1,
@@ -420,21 +423,21 @@
    "gptimage2": 4,
    "maiimage2p7": 5,
    "gptimage2p6flare": 6,
-   "maiimage2p6": 7,
-   "grokimagineimage2p0": 8,
-   "gemininanobanana2p1": 9,
-   "reve2p1": 10
+   "gemininanobanana3": 7,
+   "maiimage2p6": 8,
+   "grokimagineimage2p0": 9,
+   "gemininanobanana2p1": 10
   },
   "arena-image_edit": {
    "gptimage2p5sunburst": 1,
    "gptimage2p5flare": 2,
    "gptimage2p6sunburst": 3,
-   "maiimage2p7": 4,
-   "gptimage2": 5,
-   "gptimage2p6flare": 6,
-   "grokimagineimage2p0": 9,
-   "maiimage2p6": 8,
-   "gemininanobanana2p1": 10
+   "gemininanobanana3": 4,
+   "maiimage2p7": 5,
+   "gptimage2": 6,
+   "gptimage2p6flare": 7,
+   "grokimagineimage2p0": 10,
+   "maiimage2p6": 9
   },
   "arena-text_to_video": {
    "geminiomni1p2flash": 1,
@@ -534,9 +537,15 @@
   }
  },
  "prices": {
+  "gemininanobanana3": {
+   "in": 1.5,
+   "out": 7.5,
+   "id": "google/gemini-nano-banana-3",
+   "name": "Nano Banana 3"
+  },
   "qwen435ba3b": {
-   "in": 0.06,
-   "out": 0.36,
+   "in": 0.024,
+   "out": 0.144,
    "id": "qwen/qwen4-35b-a3b",
    "name": "Qwen4 35B A3B"
   },
@@ -619,8 +628,8 @@
    "name": "MiMo-V2.6-Flash-MOPD"
   },
   "inkling2mini": {
-   "in": 0.025,
-   "out": 0.099,
+   "in": 0.06,
+   "out": 0.24,
    "id": "thinkingmachines/inkling-2-mini",
    "name": "Inkling 2 Mini"
   },
@@ -1057,7 +1066,7 @@
    "name": "GLM 5.3 FlashX"
   },
   "deepseekpro": {
-   "in": 0.27,
+   "in": 0.129,
    "out": 4.4,
    "id": "~deepseek/deepseek-pro-latest",
    "name": "DeepSeek Pro Latest"
@@ -1123,7 +1132,7 @@
    "name": "Ling 3.0 Flash VL"
   },
   "deepseekv4p1flash": {
-   "in": 0.05,
+   "in": 0.12,
    "out": 0.48,
    "id": "deepseek/deepseek-v4.1-flash",
    "name": "DeepSeek V4.1 Flash"
@@ -1189,8 +1198,8 @@
    "name": "Qwen3.8 Flash"
   },
   "glm5p3flash": {
-   "in": 0.04,
-   "out": 0.078,
+   "in": 0.042,
+   "out": 0.184,
    "id": "z-ai/glm-5.3-flash",
    "name": "GLM 5.3 Flash"
   },
@@ -1261,7 +1270,7 @@
    "name": "Qwen3.8 2.4T A95B"
   },
   "deepseekv4pro0813": {
-   "in": 0.27,
+   "in": 0.129,
    "out": 4.4,
    "id": "deepseek/deepseek-v4-pro-0813",
    "name": "DeepSeek V4 Pro 0813"
@@ -1489,8 +1498,8 @@
    "name": "Claude Fable 5"
   },
   "nemotron3ultra550ba55b": {
-   "in": 0.25,
-   "out": 2.0,
+   "in": 0.6,
+   "out": 2.4,
    "id": "nvidia/nemotron-3-ultra-550b-a55b",
    "name": "Nemotron 3 Ultra"
   },
@@ -1615,7 +1624,7 @@
    "name": "Qwen3.6 35B A3B"
   },
   "qwen3p627b": {
-   "in": 0.25,
+   "in": 0.249,
    "out": 2.43,
    "id": "qwen/qwen3.6-27b",
    "name": "Qwen3.6 27B"
@@ -1633,8 +1642,8 @@
    "name": "GPT-5.5"
   },
   "deepseekv4pro": {
-   "in": 0.89,
-   "out": 1.507,
+   "in": 0.838,
+   "out": 1.536,
    "id": "deepseek/deepseek-v4-pro",
    "name": "DeepSeek V4 Pro 0423"
   },
@@ -1663,14 +1672,14 @@
    "name": "Claude Opus 4.7"
   },
   "glm5p1": {
-   "in": 1.4,
-   "out": 4.4,
+   "in": 0.939,
+   "out": 2.952,
    "id": "z-ai/glm-5.1",
    "name": "GLM 5.1"
   },
   "gemma426ba4bit": {
-   "in": 0.045,
-   "out": 0.163,
+   "in": 0.09,
+   "out": 0.27,
    "id": "google/gemma-4-26b-a4b-it",
    "name": "Gemma 4 26B A4B "
   },
@@ -2167,8 +2176,8 @@
    "name": "Codestral 2508"
   },
   "qwen3coder30ba3b": {
-   "in": 0.07,
-   "out": 0.28,
+   "in": 0.15,
+   "out": 0.6,
    "id": "qwen/qwen3-coder-30b-a3b-instruct",
    "name": "Qwen3 Coder 30B A3B Instruct"
   },
@@ -2209,8 +2218,8 @@
    "name": "Gemini 2.5 Flash Lite"
   },
   "qwen3235ba22b2507": {
-   "in": 0.14,
-   "out": 0.8,
+   "in": 0.09,
+   "out": 0.55,
    "id": "qwen/qwen3-235b-a22b-2507",
    "name": "Qwen3 235B A22B Instruct 2507"
   },
@@ -2335,8 +2344,8 @@
    "name": "Mistral Small 3.1 24B"
   },
   "gemma34bit": {
-   "in": 0.04,
-   "out": 0.05,
+   "in": 0.05,
+   "out": 0.1,
    "id": "google/gemma-3-4b-it",
    "name": "Gemma 3 4B"
   },
@@ -2557,5 +2566,5 @@
    "name": "Switchyard"
   }
  },
- "updated": "2026-12-08"
+ "updated": "2026-12-09"
 }

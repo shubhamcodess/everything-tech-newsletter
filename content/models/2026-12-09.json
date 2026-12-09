@@ -1,0 +1,176 @@
+{
+ "desk": "models",
+ "date": "2026-12-09",
+ "band": {
+  "new_releases": [
+   {
+    "key": "gemininanobanana3",
+    "name": "Nano Banana 3",
+    "lab": "Google",
+    "released": "2026-12-08"
+   },
+   {
+    "key": "museember1p1",
+    "name": "Muse Ember 1.1",
+    "lab": "Meta",
+    "released": "2026-12-08"
+   },
+   {
+    "key": "magentarealtime3",
+    "name": "magenta-realtime-3",
+    "lab": "Google",
+    "released": "2026-12-07"
+   }
+  ],
+  "moves": [
+   {
+    "model": "Claude Opus 5 (Max)",
+    "board": "Text",
+    "rank": 6,
+    "delta": 2,
+    "kind": "up"
+   },
+   {
+    "model": "Claude Fable 5.2 (xHigh)",
+    "board": "WebDev",
+    "rank": 1,
+    "delta": 1,
+    "kind": "up"
+   },
+   {
+    "model": "Gemini 4 Neon (xHigh)",
+    "board": "WebDev",
+    "rank": 6,
+    "delta": 1,
+    "kind": "up"
+   },
+   {
+    "model": "GPT-6.1 Sol (Max)",
+    "board": "WebDev",
+    "rank": 9,
+    "delta": 1,
+    "kind": "up"
+   },
+   {
+    "model": "Claude Opus 4.7",
+    "board": "Vision",
+    "rank": 4,
+    "delta": 5,
+    "kind": "up"
+   },
+   {
+    "model": "Claude Opus 4.6 (High)",
+    "board": "Vision",
+    "rank": 7,
+    "delta": 3,
+    "kind": "up"
+   },
+   {
+    "model": "Gemini Nano Banana 3",
+    "board": "Image generation",
+    "rank": 7,
+    "kind": "entered"
+   },
+   {
+    "model": "Gemini Nano Banana 3",
+    "board": "Image editing",
+    "rank": 4,
+    "kind": "entered"
+   },
+   {
+    "model": "Grok Imagine Image 2.0",
+    "board": "Image editing",
+    "rank": 8,
+    "delta": 1,
+    "kind": "up"
+   }
+  ],
+  "price_changes": [
+   {
+    "key": "qwen435ba3b",
+    "name": "Qwen4 35B-A3B",
+    "was_in": 0.06,
+    "now_in": 0.024
+   },
+   {
+    "key": "inkling2mini",
+    "name": "Inkling 2 Mini",
+    "was_in": 0.025,
+    "now_in": 0.06
+   },
+   {
+    "key": "deepseekpro",
+    "name": "DeepSeek Pro Latest",
+    "was_in": 0.27,
+    "now_in": 0.129
+   },
+   {
+    "key": "deepseekv4p1flash",
+    "name": "DeepSeek V4.1 Flash",
+    "was_in": 0.05,
+    "now_in": 0.12
+   },
+   {
+    "key": "glm5p3flash",
+    "name": "GLM 5.3 Flash",
+    "was_in": 0.04,
+    "now_in": 0.042
+   },
+   {
+    "key": "deepseekv4pro0813",
+    "name": "DeepSeek V4 Pro 0813",
+    "was_in": 0.27,
+    "now_in": 0.129
+   },
+   {
+    "key": "nemotron3ultra550ba55b",
+    "name": "Nemotron 3 Ultra",
+    "was_in": 0.25,
+    "now_in": 0.6
+   },
+   {
+    "key": "qwen3p627b",
+    "name": "Qwen3.6 27B",
+    "was_in": 0.25,
+    "now_in": 0.249
+   },
+   {
+    "key": "deepseekv4pro",
+    "name": "DeepSeek V4 Pro 0423",
+    "was_in": 0.89,
+    "now_in": 0.838
+   },
+   {
+    "key": "glm5p1",
+    "name": "GLM 5.1",
+    "was_in": 1.4,
+    "now_in": 0.939
+   },
+   {
+    "key": "gemma426ba4bit",
+    "name": "Gemma 4 26B A4B ",
+    "was_in": 0.045,
+    "now_in": 0.09
+   },
+   {
+    "key": "qwen3coder30ba3b",
+    "name": "Qwen3 Coder 30B A3B Instruct",
+    "was_in": 0.07,
+    "now_in": 0.15
+   },
+   {
+    "key": "qwen3235ba22b2507",
+    "name": "Qwen3 235B A22B Instruct 2507",
+    "was_in": 0.14,
+    "now_in": 0.09
+   },
+   {
+    "key": "gemma34bit",
+    "name": "Gemma 3 4B",
+    "was_in": 0.04,
+    "now_in": 0.05
+   }
+  ],
+  "is_first_run": false
+ }
+}
