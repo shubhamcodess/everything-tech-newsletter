@@ -1,0 +1,116 @@
+{
+ "desk": "github",
+ "date": "2026-12-10",
+ "band": {
+  "new_trending": [
+   "forcedotcom/sf-skills",
+   "NousResearch/hermes-agent",
+   "zed-industries/gpui",
+   "koala73/worldmonitor",
+   "MiniMax-AI/minimax-code"
+  ],
+  "new_releases": [
+   {
+    "repo": "firecrawl/firecrawl",
+    "tag": "v2.11.940",
+    "url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.940"
+   },
+   {
+    "repo": "n8n-io/n8n",
+    "tag": "v2",
+    "url": "https://github.com/n8n-io/n8n/releases/tag/v2"
+   },
+   {
+    "repo": "pytorch/pytorch",
+    "tag": "viable/strict/1796921487",
+    "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1796921487"
+   },
+   {
+    "repo": "vitejs/vite",
+    "tag": "plugin-legacy@8.2.5",
+    "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.5"
+   },
+   {
+    "repo": "farion1231/cc-switch",
+    "tag": "v4.0.52",
+    "url": "https://github.com/farion1231/cc-switch/releases/tag/v4.0.52"
+   },
+   {
+    "repo": "mvanhorn/last30days-skill",
+    "tag": "v4.10.0",
+    "url": "https://github.com/mvanhorn/last30days-skill/releases/tag/v4.10.0"
+   },
+   {
+    "repo": "moby/moby",
+    "tag": "client/v0.6.4",
+    "url": "https://github.com/moby/moby/releases/tag/client%2Fv0.6.4"
+   },
+   {
+    "repo": "conductor-oss/conductor",
+    "tag": "v3.35.0-rc3",
+    "url": "https://github.com/conductor-oss/conductor/releases/tag/v3.35.0-rc3"
+   },
+   {
+    "repo": "kubernetes/kubernetes",
+    "tag": "v1.38.0-rc.1",
+    "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0-rc.1"
+   },
+   {
+    "repo": "ToolJet/ToolJet",
+    "tag": "v4.0.12-lts",
+    "url": "https://github.com/ToolJet/ToolJet/releases/tag/v4.0.12-lts"
+   },
+   {
+    "repo": "getsentry/sentry",
+    "tag": "icons@0.2.0",
+    "url": "https://github.com/getsentry/sentry/releases/tag/icons%400.2.0"
+   },
+   {
+    "repo": "Ebony-Vinyl/dsh-our-free-model",
+    "tag": "v3.0.3",
+    "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/tag/v3.0.3"
+   },
+   {
+    "repo": "magnitudedev/magnitude",
+    "tag": "@magnitudedev/cli@0.3.25",
+    "url": "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev%2Fcli%400.3.25"
+   },
+   {
+    "repo": "mksglu/context-mode",
+    "tag": "v2.2.12",
+    "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.12"
+   },
+   {
+    "repo": "koala73/worldmonitor",
+    "tag": "convex-deployed",
+    "url": "https://github.com/koala73/worldmonitor/releases/tag/convex-deployed"
+   },
+   {
+    "repo": "erkamyaman/rust-anything",
+    "tag": "v5.3.0",
+    "url": "https://github.com/erkamyaman/rust-anything/releases/tag/v5.3.0"
+   },
+   {
+    "repo": "mxhm11cr/WSM",
+    "tag": "v0.2.7",
+    "url": "https://github.com/mxhm11cr/WSM/releases/tag/v0.2.7"
+   },
+   {
+    "repo": "Significant-Gravitas/AutoGPT",
+    "tag": "autogpt-platform-beta-v0.12.3",
+    "url": "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.3"
+   },
+   {
+    "repo": "morluto/rea",
+    "tag": "rea-release-attempt/81f9b692259d0b09fc4aa0a3b9840f10c2fdd414",
+    "url": "https://github.com/morluto/rea/releases/tag/rea-release-attempt%2F81f9b692259d0b09fc4aa0a3b9840f10c2fdd414"
+   },
+   {
+    "repo": "expo/expo",
+    "tag": "uri-scheme@2.4.0",
+    "url": "https://github.com/expo/expo/releases/tag/uri-scheme%402.4.0"
+   }
+  ],
+  "is_first_run": false
+ }
+}
