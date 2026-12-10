@@ -1,0 +1,131 @@
+{
+ "desk": "models",
+ "date": "2026-12-10",
+ "band": {
+  "new_releases": [
+   {
+    "key": "qwenaudio3p1understanding",
+    "name": "Qwen Audio 3.1 Understanding",
+    "lab": "Alibaba (Qwen)",
+    "released": "2026-12-08"
+   }
+  ],
+  "moves": [
+   {
+    "model": "Claude Opus 5 (Max)",
+    "board": "Text",
+    "rank": 6,
+    "delta": 2,
+    "kind": "up"
+   },
+   {
+    "model": "Claude Opus 4.7",
+    "board": "Vision",
+    "rank": 4,
+    "delta": 5,
+    "kind": "up"
+   },
+   {
+    "model": "Claude Opus 4.6 (High)",
+    "board": "Vision",
+    "rank": 7,
+    "delta": 3,
+    "kind": "up"
+   },
+   {
+    "model": "Grok Imagine Image 2.0",
+    "board": "Image editing",
+    "rank": 8,
+    "delta": 2,
+    "kind": "up"
+   }
+  ],
+  "price_changes": [
+   {
+    "key": "minimaxm3p1flash",
+    "name": "MiniMax-M3.1-Flash",
+    "was_in": 0.15,
+    "now_in": 0.075
+   },
+   {
+    "key": "deepseekv4p1flash1017",
+    "name": "DeepSeek V4.1 Flash 1017",
+    "was_in": 0.02,
+    "now_in": 0.045
+   },
+   {
+    "key": "deepseekpro",
+    "name": "DeepSeek: DeepSeek Pro Latest",
+    "was_in": 0.129,
+    "now_in": 0.139
+   },
+   {
+    "key": "glmflash",
+    "name": "Z.ai: GLM Flash Latest",
+    "was_in": 0.04,
+    "now_in": 0.036
+   },
+   {
+    "key": "glm5p3flash",
+    "name": "GLM-5.3-Flash",
+    "was_in": 0.042,
+    "now_in": 0.105
+   },
+   {
+    "key": "deepseekv4pro0813",
+    "name": "DeepSeek V4 Pro 0813",
+    "was_in": 0.129,
+    "now_in": 0.55
+   },
+   {
+    "key": "nemotron3p5lightning",
+    "name": "Nemotron 3.5 Lightning",
+    "was_in": 0.06,
+    "now_in": 0.025
+   },
+   {
+    "key": "deepseekv4flash0731",
+    "name": "DeepSeek V4 Flash 0731",
+    "was_in": 0.046,
+    "now_in": 0.06
+   },
+   {
+    "key": "inkling",
+    "name": "Inkling",
+    "was_in": 1.0,
+    "now_in": 1.25
+   },
+   {
+    "key": "hy3",
+    "name": "Hy3",
+    "was_in": 0.132,
+    "now_in": 0.083
+   },
+   {
+    "key": "nemotron3ultra550ba55b",
+    "name": "Nemotron 3 Ultra",
+    "was_in": 0.6,
+    "now_in": 0.3
+   },
+   {
+    "key": "kimi",
+    "name": "Kimi Latest",
+    "was_in": 0.145,
+    "now_in": 0.192
+   },
+   {
+    "key": "qwen3p635ba3b",
+    "name": "Qwen3.6 35B A3B",
+    "was_in": 0.12,
+    "now_in": 0.116
+   },
+   {
+    "key": "deepseekv4pro",
+    "name": "DeepSeek V4 Pro 0423",
+    "was_in": 0.838,
+    "now_in": 0.745
+   }
+  ],
+  "is_first_run": false
+ }
+}
