@@ -1,0 +1,99 @@
+{
+ "desk": "models",
+ "date": "2026-12-11",
+ "band": {
+  "new_releases": [
+   {
+    "key": "deepseekv4p1flash1017spot",
+    "name": "DeepSeek V4.1 Flash 1017 Spot",
+    "lab": "DeepSeek",
+    "released": "2026-10-17"
+   },
+   {
+    "key": "wemmembeddingomni0p9b",
+    "name": "WeMM-Embedding-Omni-0.9B",
+    "lab": "Tencent",
+    "released": "2026-12-07"
+   },
+   {
+    "key": "chronos3large",
+    "name": "chronos-3-large",
+    "lab": "Amazon",
+    "released": "2026-11-30"
+   }
+  ],
+  "moves": [
+   {
+    "model": "Claude Opus 4.7",
+    "board": "Vision",
+    "rank": 4,
+    "delta": 5,
+    "kind": "up"
+   },
+   {
+    "model": "Claude Opus 4.6 (High)",
+    "board": "Vision",
+    "rank": 7,
+    "delta": 3,
+    "kind": "up"
+   }
+  ],
+  "price_changes": [
+   {
+    "key": "hy4",
+    "name": "Tencent Hy4",
+    "was_in": 0.834,
+    "now_in": 0.417
+   },
+   {
+    "key": "deepseekpro",
+    "name": "DeepSeek: DeepSeek Pro Latest",
+    "was_in": 0.139,
+    "now_in": 0.549
+   },
+   {
+    "key": "deepseekflash",
+    "name": "DeepSeek: DeepSeek Flash Latest",
+    "was_in": 0.02,
+    "now_in": 0.026
+   },
+   {
+    "key": "deepseekv4p1flash",
+    "name": "DeepSeek V4.1 Flash",
+    "was_in": 0.12,
+    "now_in": 0.05
+   },
+   {
+    "key": "qwen3p635ba3b",
+    "name": "Qwen3.6 35B A3B",
+    "was_in": 0.116,
+    "now_in": 0.12
+   },
+   {
+    "key": "deepseekv4pro",
+    "name": "DeepSeek V4 Pro 0423",
+    "was_in": 0.745,
+    "now_in": 0.614
+   },
+   {
+    "key": "kimik2p6",
+    "name": "Kimi K2.6",
+    "was_in": 0.95,
+    "now_in": 0.65
+   },
+   {
+    "key": "qwen3p5397ba17b",
+    "name": "Qwen3.5 397B A17B",
+    "was_in": 0.5,
+    "now_in": 0.45
+   },
+   {
+    "key": "qwen3next80ba3b",
+    "name": "Qwen3 Next 80B A3B Instruct",
+    "was_in": 0.1,
+    "now_in": 0.09
+   }
+  ],
+  "is_first_run": false
+ }
+}
