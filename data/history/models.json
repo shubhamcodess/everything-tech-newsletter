@@ -369,32 +369,12 @@
   "gemininanobanana3": "2026-12-09",
   "museember1p1": "2026-12-09",
   "magentarealtime3": "2026-12-09",
-  "qwenaudio3p1understanding": "2026-12-10"
+  "qwenaudio3p1understanding": "2026-12-10",
+  "deepseekv4p1flash1017spot": "2026-12-11",
+  "wemmembeddingomni0p9b": "2026-12-11",
+  "chronos3large": "2026-12-11"
  },
  "board_ranks": {
-  "arena-text": {
-   "gemini4carbon": 1,
-   "gemini4argon": 2,
-   "gemini4neon": 3,
-   "claudeopus5p5": 4,
-   "claudefable5p1": 5,
-   "claudeopus5": 8,
-   "musewonder": 7,
-   "gemini4hydrogen": 9,
-   "claudeopus4p6": 10
-  },
-  "arena-webdev": {
-   "claudefable5p2": 1,
-   "claudeopus5p5": 2,
-   "claudesonnet5p5": 3,
-   "gpt6p2astra": 4,
-   "gpt6astra": 5,
-   "gemini4neon": 6,
-   "gemini4carbon": 7,
-   "gpt6p2sol": 8,
-   "gpt6p1sol": 9,
-   "qwen4": 10
-  },
   "arena-vision": {
    "claudefable5": 1,
    "claudefable5p1": 2,
@@ -404,18 +384,6 @@
    "gemini3p8flash": 6,
    "claudeopus4p6": 10,
    "gemini3p7flash": 8
-  },
-  "arena-search": {
-   "amazonwebsearchagent": 1,
-   "qwen3p8": 2,
-   "gpt5p6sol": 3,
-   "claudeopus4p6": 4,
-   "gpt5p5": 5,
-   "claudeopus5": 6,
-   "claudefable5p1": 7,
-   "gpt6astra": 8,
-   "claudeopus4p7": 9,
-   "gpt6p1sol": 10
   },
   "arena-text_to_image": {
    "gptimage2p5sunburst": 1,
@@ -428,17 +396,6 @@
    "maiimage2p6": 8,
    "grokimagineimage2p0": 9,
    "gemininanobanana2p1": 10
-  },
-  "arena-image_edit": {
-   "gptimage2p5sunburst": 1,
-   "gptimage2p5flare": 2,
-   "gptimage2p6sunburst": 3,
-   "gemininanobanana3": 4,
-   "maiimage2p7": 5,
-   "gptimage2": 6,
-   "gptimage2p6flare": 7,
-   "grokimagineimage2p0": 10,
-   "maiimage2p6": 9
   },
   "arena-text_to_video": {
    "geminiomni1p2flash": 1,
@@ -773,8 +730,8 @@
    "name": "Ripple 65B Preview"
   },
   "hy4": {
-   "in": 0.834,
-   "out": 2.501,
+   "in": 0.417,
+   "out": 1.25,
    "id": "tencent/hy4",
    "name": "Hy4"
   },
@@ -1067,14 +1024,14 @@
    "name": "GLM 5.3 FlashX"
   },
   "deepseekpro": {
-   "in": 0.139,
-   "out": 0.416,
+   "in": 0.549,
+   "out": 1.647,
    "id": "~deepseek/deepseek-pro-latest",
    "name": "DeepSeek Pro Latest"
   },
   "deepseekflash": {
-   "in": 0.02,
-   "out": 0.2,
+   "in": 0.026,
+   "out": 0.26,
    "id": "~deepseek/deepseek-flash-latest",
    "name": "DeepSeek Flash Latest"
   },
@@ -1133,7 +1090,7 @@
    "name": "Ling 3.0 Flash VL"
   },
   "deepseekv4p1flash": {
-   "in": 0.12,
+   "in": 0.05,
    "out": 0.48,
    "id": "deepseek/deepseek-v4.1-flash",
    "name": "DeepSeek V4.1 Flash"
@@ -1438,12 +1395,6 @@
    "id": "aion-labs/aion-3.0",
    "name": "Aion-3.0"
   },
-  "hy3": {
-   "in": 0.083,
-   "out": 0.33,
-   "id": "tencent/hy3",
-   "name": "Hy3"
-  },
   "claudesonnet5": {
    "in": 2.0,
    "out": 10.0,
@@ -1619,8 +1570,8 @@
    "name": "Qwen3.6 Flash"
   },
   "qwen3p635ba3b": {
-   "in": 0.116,
-   "out": 0.869,
+   "in": 0.12,
+   "out": 0.9,
    "id": "qwen/qwen3.6-35b-a3b",
    "name": "Qwen3.6 35B A3B"
   },
@@ -1643,8 +1594,8 @@
    "name": "GPT-5.5"
   },
   "deepseekv4pro": {
-   "in": 0.745,
-   "out": 1.508,
+   "in": 0.614,
+   "out": 1.502,
    "id": "deepseek/deepseek-v4-pro",
    "name": "DeepSeek V4 Pro 0423"
   },
@@ -1661,8 +1612,8 @@
    "name": "Claude Opus Latest"
   },
   "kimik2p6": {
-   "in": 0.95,
-   "out": 4.0,
+   "in": 0.65,
+   "out": 3.41,
    "id": "moonshotai/kimi-k2.6",
    "name": "Kimi K2.6"
   },
@@ -1847,8 +1798,8 @@
    "name": "Qwen3.5 Plus 2026-02-15"
   },
   "qwen3p5397ba17b": {
-   "in": 0.5,
-   "out": 3.6,
+   "in": 0.45,
+   "out": 3.0,
    "id": "qwen/qwen3.5-397b-a17b",
    "name": "Qwen3.5 397B A17B"
   },
@@ -2044,12 +1995,6 @@
    "id": "qwen/qwen3-vl-8b-instruct",
    "name": "Qwen3 VL 8B Instruct"
   },
-  "gpt5image": {
-   "in": 10.0,
-   "out": 10.0,
-   "id": "openai/gpt-5-image",
-   "name": "GPT-5 Image"
-  },
   "gemini2p5flashimage": {
    "in": 0.3,
    "out": 2.5,
@@ -2061,12 +2006,6 @@
    "out": 0.6,
    "id": "qwen/qwen3-vl-30b-a3b-instruct",
    "name": "Qwen3 VL 30B A3B Instruct"
-  },
-  "gpt5pro": {
-   "in": 15.0,
-   "out": 120.0,
-   "id": "openai/gpt-5-pro",
-   "name": "GPT-5 Pro"
   },
   "glm4p6": {
    "in": 0.5,
@@ -2111,7 +2050,7 @@
    "name": "Qwen3 Coder Flash"
   },
   "qwen3next80ba3b": {
-   "in": 0.1,
+   "in": 0.09,
    "out": 1.1,
    "id": "qwen/qwen3-next-80b-a3b-instruct",
    "name": "Qwen3 Next 80B A3B Instruct"
@@ -2254,12 +2193,6 @@
    "id": "mistralai/mistral-small-3.2-24b-instruct",
    "name": "Mistral Small 3.2 24B"
   },
-  "o3pro": {
-   "in": 20.0,
-   "out": 80.0,
-   "id": "openai/o3-pro",
-   "name": "o3 Pro"
-  },
   "gemini2p5pro": {
    "in": 1.25,
    "out": 10.0,
@@ -2295,12 +2228,6 @@
    "out": 0.28,
    "id": "qwen/qwen3-32b",
    "name": "Qwen3 32B"
-  },
-  "o3": {
-   "in": 2.0,
-   "out": 8.0,
-   "id": "openai/o3",
-   "name": "o3"
   },
   "gpt4p1": {
    "in": 2.0,
@@ -2567,5 +2494,5 @@
    "name": "Switchyard"
   }
  },
- "updated": "2026-12-10"
+ "updated": "2026-12-11"
 }

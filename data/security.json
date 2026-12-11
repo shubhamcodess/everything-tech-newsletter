@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-10T16:54:04+00:00",
+ "fetched_at": "2026-12-11T18:22:21+00:00",
  "sources": [
   {
    "name": "CISA KEV",
@@ -65,6 +65,18 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342"
   },
   {
+   "cve": "CVE-2026-105519",
+   "vendor": "Microsoft",
+   "product": "Windows",
+   "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+   "desc": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
+   "date_added": "2026-12-10",
+   "due_date": "2026-12-13",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+  },
+  {
    "cve": "CVE-2026-23871",
    "vendor": "Meta Platforms",
    "product": "WhatsApp",
@@ -97,7 +109,7 @@
    "date_added": "2026-12-09",
    "due_date": "2026-12-12",
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "ransomware": false,
+   "ransomware": true,
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
   },
   {
@@ -495,101 +507,152 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "ransomware": true,
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-10441"
-  },
-  {
-   "cve": "CVE-2026-40217",
-   "vendor": "BerriAI",
-   "product": "LiteLLM",
-   "name": "BerriAI LiteLLM Unprotected Alternate Channel Vulnerability",
-   "desc": "BerriAI LiteLLM contains an unprotected alternate channel vulnerability that could allow remote attackers to execute arbitrary code via bytecode rewriting at the /guardrails/test_custom_code URI.",
-   "date_added": "2026-11-18",
-   "due_date": "2026-12-02",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40217"
   }
  ],
  "cves": [
   {
-   "id": "CVE-2026-148952",
-   "published": "2026-12-10",
+   "id": "CVE-2026-149967",
+   "published": "2026-12-11",
    "severity": "critical",
-   "score": 9.9,
-   "desc": "A vulnerability was determined in D-Link DIR-685 1.01/2.02b02. The affected element is the function is_valid_DT_TIME of the file /usr/sbin/cm.cgi of the component CGI. This manipulation of the argument starttime causes stack-based buffer overflow. The attack can be initiated remo",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148952",
+   "score": 9.6,
+   "desc": "Pangolin before 1.27.0 contains an incorrect authorization vulnerability in createTarget() and updateTarget() that fails to verify the supplied site belongs to the resource's organization. Attackers holding an API key with target creation rights can bind a resource to another org",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149967",
    "epss": 0.7
   },
   {
-   "id": "CVE-2026-148954",
-   "published": "2026-12-10",
+   "id": "CVE-2026-149991",
+   "published": "2026-12-11",
    "severity": "critical",
    "score": 9.1,
-   "desc": "A vulnerability was identified in D-Link DIR-816 1.01CNB04. The impacted element is the function check of the file /cgi-bin/upload.cgi of the component Firmware Upgrade Handler. Such manipulation leads to insufficient verification of data authenticity. The attack can be launched ",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148954",
-   "epss": 0.5
-  },
-  {
-   "id": "CVE-2026-148955",
-   "published": "2026-12-10",
-   "severity": "critical",
-   "score": 10.0,
-   "desc": "A security flaw has been discovered in D-Link DIR-2150 1.06B01. This affects the function wfaStaCliCommand of the file /sbin/wfa_dut. Performing a manipulation results in os command injection. The attack may be initiated remotely. The exploit has been released to the public and m",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148955",
-   "epss": 2.5
-  },
-  {
-   "id": "CVE-2026-142540",
-   "published": "2026-12-10",
-   "severity": "critical",
-   "score": 9.1,
-   "desc": "The WP Database Backup – Unlimited Database & Files Backup by Backup for WP plugin for WordPress is vulnerable to Arbitrary File Write leading to Remote Code Execution in all versions up to, and including, 7.16 via the migration upload/extract AJAX handlers ('wpdbbkp_upload_site_",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142540",
+   "desc": "Ocelot through 25.0.3 contains an incorrect comparison vulnerability in IPSecurityPolicy.Security that allows unauthenticated remote attackers to bypass route IPBlockedList restrictions by connecting over dual-stack listeners. Kestrel reports blocked IPv4 clients as IPv4-mapped I",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149991",
    "epss": 1.1
   },
   {
-   "id": "CVE-2026-131840",
-   "published": "2026-12-10",
+   "id": "CVE-2026-144346",
+   "published": "2026-12-11",
+   "severity": "critical",
+   "score": 9.8,
+   "desc": "The JetAppointment (jet-appointments-booking) plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 2.5.3 via deserialization of untrusted input in the appointment booking submission. The public booking-form endpoint is reachable without",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144346",
+   "epss": 1.4
+  },
+  {
+   "id": "CVE-2026-121840",
+   "published": "2026-12-11",
    "severity": "critical",
    "score": 9.1,
-   "desc": "The ProfilePress – Paid Membership, Online Courses (LMS), Ecommerce, User Registration & Login Form, User Profile & Restrict Content plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 4.18.1. This is due to the plugin not properly ver",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131840",
-   "epss": 0.7
-  },
-  {
-   "id": "CVE-2026-130636",
-   "published": "2026-12-10",
-   "severity": "critical",
-   "score": 9.8,
-   "desc": "The Infocob CRM Forms plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 2.7.0 via the persistOneFile function. This is due to missing file-type validation in the persistOneFile function, which copies every raw $_FILES entry without ",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130636",
-   "epss": 1.1
-  },
-  {
-   "id": "CVE-2026-129842",
-   "published": "2026-12-10",
-   "severity": "critical",
-   "score": 9.8,
-   "desc": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Signum Teknoloji Tanıtım ve Eğitim windesk.fm allows SQL Injection.\n\nThis issue affects windesk.fm: from 2026-02-27 through 2026-12-01.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129842",
-   "epss": 0.4
-  },
-  {
-   "id": "CVE-2026-94303",
-   "published": "2026-12-10",
-   "severity": "critical",
-   "score": 9.8,
-   "desc": "The firmware update process checks a device-model identifier and an unkeyed MD5 checksum but does not verify a vendor signature. An unauthenticated  remote attacker who can deliver an image through the update paths can modify the image and its checksum, causing the device to inst",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94303",
-   "epss": 0.4
-  },
-  {
-   "id": "CVE-2026-135497",
-   "published": "2026-12-10",
-   "severity": "critical",
-   "score": 9.8,
-   "desc": "Xiaomi Mi Router 3 (R3), Mi Router Pro (R3P), Mi Router HD (R3D), and Mi Router 3C (R3L) contain a path traversal vulnerability in the sysapihttpd nginx configuration that allows unauthenticated attackers to read arbitrary files as root by exploiting a mismatched alias mapping at",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135497",
+   "desc": "A flaw was found in the Quarkus HTTP security component, which is used to manage access controls for web applications. The issue occurs when the system incorrectly merges different security policies for the same web path, causing it to ignore required authentication rules in favo",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121840",
    "epss": null
+  },
+  {
+   "id": "CVE-2026-121844",
+   "published": "2026-12-11",
+   "severity": "critical",
+   "score": 9.1,
+   "desc": "A flaw was found in the Quarkus HTTP security component, which is used to protect web applications and services. The issue occurs because the security layer and the web router handle special characters in web addresses differently. An attacker can use specially crafted addresses ",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121844",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-149954",
+   "published": "2026-12-11",
+   "severity": "high",
+   "score": 7.1,
+   "desc": "smolvm before 1.36.0 contains a link following vulnerability in safe_unpack_skipping() that allows attackers to escape the extraction root via symlinks planted in earlier layers of multi-layer .smolmachine packs. Attackers can supply a crafted .smolmachine file whose .wh. whiteou",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149954",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-149957",
+   "published": "2026-12-11",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "VoidAuth 1.18.1 before 1.19.2 contains an infinite loop vulnerability in its optional LDAP server where readLength() decodes four-byte BER lengths into negative values. Unauthenticated attackers can send a six-byte frame with length 0x80000000 before binding, causing processBuffe",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149957",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-149959",
+   "published": "2026-12-11",
+   "severity": "high",
+   "score": 8.3,
+   "desc": "Kite before 0.19.0 contains a cross-site WebSocket hijacking vulnerability because the shared upgrader in pkg/wsutil/wsutil.go accepts every request origin. Attackers controlling a same-site page can lure signed-in users to open log and terminal WebSockets, reading pod logs and d",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149959",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-149978",
+   "published": "2026-12-11",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "Bastillion before 6.0.5 contains an insufficient session expiration vulnerability in the /admin/terms.ws terminal WebSocket because SecureShellWS checks authentication only in onOpen(). Users with an already open WebSocket can keep sending commands to cached SSH sessions after ac",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149978",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-149986",
+   "published": "2026-12-11",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "Mailu before 2024.06.74 contains an incorrect authorization vulnerability in its Nginx configuration that allows unauthenticated attackers to bypass the /internal route restriction via the unanchored ~ /api regex location. Attackers can request /internal/rspamd/vault/v1/dkim/ pat",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149986",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-149759",
+   "published": "2026-12-11",
+   "severity": "high",
+   "score": 7.0,
+   "desc": "A flaw was found in the DVI backend of Evince. When decoding packed glyphs from a PK font, attacker-controlled run counts can overflow a signed integer and cause a heap out-of-bounds write. Opening a crafted DVI document with a crafted PK font available on the font search path ca",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149759",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-16795",
+   "published": "2026-12-11",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "The Quiz Maker Business, Developer, and Agency plugins for WordPress is vulnerable to SQL Injection via the 'user_id' parameter in all versions up to, and including, 8.8.6 (Business), up to, and including, 21.8.6 (Developer), and up to, and including, 31.8.6 (Agency) due to insuf",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16795",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-119082",
+   "published": "2026-12-11",
+   "severity": "high",
+   "score": 8.1,
+   "desc": "The OTP Authenticator plugin for WordPress is vulnerable to Authentication Bypass in versions up to, and including, 1.1 This is due to the plugin's passwordless-login API handler returning the generated one-time password inside the JSON response of the unauthenticated `request_ot",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119082",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-136525",
+   "published": "2026-12-11",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "The Support Genix – Helpdesk, AI Chatbot, Knowledge Base & Customer Support Ticketing System plugin for WordPress is vulnerable to time-based SQL Injection via the 'payload' parameter in all versions up to, and including, 1.4.59 due to insufficient escaping on the user supplied p",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136525",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-3420",
+   "published": "2026-12-11",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "The Advanced Access Manager – Access Governance for WordPress plugin for WordPress is vulnerable to Local PHP File Inclusion in all versions up to, and including, 7.0.11 via the 'aam-post-list' shortcode. This makes it possible for authenticated attackers, with Contributor-level ",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-3420",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-80468",
+   "published": "2026-12-10",
+   "severity": "critical",
+   "score": 9.8,
+   "desc": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Talentsoft Yazılım e-BAP allows SQL Injection.\n\nThis issue affects e-BAP: before 49555.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80468",
+   "epss": 0.7
   },
   {
    "id": "CVE-2026-149307",
@@ -598,7 +661,7 @@
    "score": 10.0,
    "desc": "A vulnerability was found in D-Link DIR-868L 2.01b05/2.03b01/2.05/2.05WW/2.05b01. This issue affects some unknown processing of the file /etc/scripts/mydlink/MYDLINKMAIL.php of the component E-Mail Settings Handler. The manipulation of the argument config.smtp_email_from_email_ad",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149307",
-   "epss": null
+   "epss": 3.3
   },
   {
    "id": "CVE-2026-149437",
@@ -607,52 +670,7 @@
    "score": 9.6,
    "desc": "SiYuan before 3.9.0 contains a stored cross-site scripting vulnerability that allows attackers to inject markup through an unencoded database field identifier in calendar HTML attributes. Attackers can deliver a crafted .sy.zip import whose field identifier executes script when t",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149437",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-149438",
-   "published": "2026-12-10",
-   "severity": "critical",
-   "score": 9.6,
-   "desc": "SiYuan Desktop before 3.9.0 contains a stored cross-site scripting vulnerability that allows attackers to inject markup through an unencoded database view identifier rendered in view tabs. Attackers can deliver a crafted .sy.zip import that executes code with SiYuan process privi",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149438",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-149466",
-   "published": "2026-12-10",
-   "severity": "critical",
-   "score": 9.8,
-   "desc": "Grav from 2.0.0 before 2.2.35 contains an authorization bypass vulnerability that allows page editors to overwrite or strip permissions from pages through front-end Flex pages forms. Attackers can resubmit stale form flash storage keys to overwrite protected pages, or post an emp",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149466",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-149483",
-   "published": "2026-12-10",
-   "severity": "critical",
-   "score": 9.8,
-   "desc": "Reposilite from 3.0.0 before 3.6.7 contains an authentication bypass vulnerability in LdapAuthenticator.authenticate that allows unauthenticated attackers to log in by supplying an empty password. Attackers who know an LDAP username can send HTTP Basic credentials with an empty p",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149483",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-149491",
-   "published": "2026-12-10",
-   "severity": "critical",
-   "score": 9.0,
-   "desc": "OpenRemote core before 1.35.0 contains a stored cross-site scripting vulnerability that allows realm asset writers to inject markup by storing malicious direction or label values on located ThingAssets. When a superuser views the Map page, the unescaped marker HTML executes in th",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149491",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-149308",
-   "published": "2026-12-10",
-   "severity": "critical",
-   "score": 10.0,
-   "desc": "A vulnerability was identified in D-Link DIR-868L 2.03b01. The affected element is an unknown function of the file /htdocs/cgibin of the component ssdpcgi. Such manipulation of the argument ST leads to os command injection. It is possible to launch the attack remotely. The exploi",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149308",
-   "epss": null
+   "epss": 0.4
   },
   {
    "id": "CVE-2026-149309",
@@ -661,15 +679,492 @@
    "score": 10.0,
    "desc": "A vulnerability was determined in D-Link DIR-868L 2.03b01. Impacted is the function SetMACFilters2 of the component HNAP. This manipulation of the argument MacAddress causes os command injection. It is possible to initiate the attack remotely. The exploit has been publicly disclo",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149309",
-   "epss": null
+   "epss": 2.6
   },
   {
-   "id": "CVE-2026-149667",
+   "id": "CVE-2026-127238",
    "published": "2026-12-10",
    "severity": "critical",
    "score": 9.8,
-   "desc": "An Otter Wiki 2.2.0 before 2.27.0 contains an improper link resolution vulnerability in Wiki.upload_attachments that allows attackers with upload permission to write files into the repository's .git directory. Attackers can push a symlink pointing at .git via git smart HTTP, then",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149667",
+   "desc": "SolarWinds Web Help Desk was found to be affected by a broken access control vulnerability that may allow an authenticated user to escalate privileges to that of an administrator.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127238",
+   "epss": 1.4
+  },
+  {
+   "id": "CVE-2026-28333",
+   "published": "2026-12-10",
+   "severity": "critical",
+   "score": 9.9,
+   "desc": "SolarWinds Web Help Desk was found to be affected by a remote code execution vulnerability when an injected malicious payload is processed by the application. User authentication is required.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-28333",
+   "epss": 2.3
+  },
+  {
+   "id": "CVE-2026-139933",
+   "published": "2026-12-10",
+   "severity": "critical",
+   "score": 9.1,
+   "desc": "Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthorized attacker to perform spoofing over a network.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139933",
+   "epss": 0.9
+  },
+  {
+   "id": "CVE-2026-148951",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "A vulnerability was found in D-Link DIR-830M and DWR-921 up to 20261118. Impacted is the function json_loads of the file /usr/sbin/anweb of the component JSON Request Parser. The manipulation results in uncontrolled recursion. It is possible to launch the attack remotely. The exp",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148951",
+   "epss": 1.0
+  },
+  {
+   "id": "CVE-2026-147812",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "OpenJPEG through 2.5.4 contains an infinite loop vulnerability in the OpenJPIP server's receive_stream() function in src/lib/openjpip/sock_manager.c that allows remote attackers to cause a denial of service by half-closing a TCP connection before expected data arrives. Attackers ",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147812",
+   "epss": 0.8
+  },
+  {
+   "id": "CVE-2026-149201",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.2,
+   "desc": "nopCommerce before 5.00.2 contains an incorrect authorization vulnerability in the CustomerController Edit and RemoveBindMFA actions that allows staff users to modify administrator accounts. Attackers holding customer edit permission can change an administrator's e-mail, clear th",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149201",
+   "epss": 0.3
+  },
+  {
+   "id": "CVE-2026-149205",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 8.8,
+   "desc": "numcodecs 0.1.0 before 0.15.2, 0.16.0 before 0.16.6, and 0.17.0 before 0.17.1 contains a deserialization of untrusted data vulnerability in Pickle.decode that passes chunk bytes directly to pickle.loads. Attackers can publish arrays whose metadata, such as a Zarr v2 .zarray file,",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149205",
+   "epss": 0.5
+  },
+  {
+   "id": "CVE-2026-149209",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "KiwiFS 0.3.0 before 0.19.65 and 0.20.0 contains a missing authentication vulnerability because Server.setupRoutes applies authMiddleware only to the /api/kiwi route group, leaving /raw/*, /llms.txt and /llms-full.txt unprotected. Unauthenticated attackers can read raw page and fi",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149209",
+   "epss": 0.4
+  },
+  {
+   "id": "CVE-2026-149210",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.1,
+   "desc": "Corteza before 2026.9.0 contains a missing authorization vulnerability in the Compose attachment Read and Delete handlers that allows any authenticated user to access attachments in unauthorized namespaces. Attackers can enumerate Sonyflake attachment ids via GET or DELETE reques",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149210",
+   "epss": 0.2
+  },
+  {
+   "id": "CVE-2026-135623",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "The GamiPress – Gamification plugin to reward points, badges & ranks in WordPress, now with AI plugin for WordPress is vulnerable to Information Exposure in all versions up to, and including, 8.1.8 via the 'context' parameter due to insufficient restrictions on which posts can be",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135623",
+   "epss": 0.3
+  },
+  {
+   "id": "CVE-2026-100165",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "The WPCargo Track & Trace plugin for WordPress is vulnerable to Insecure Direct Object Reference in all versions up to, and including, 8.0.5 via the 'shipmentID' parameter due to missing validation on a user controlled key. This makes it possible for unauthenticated attackers to ",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100165",
+   "epss": 0.6
+  },
+  {
+   "id": "CVE-2026-125057",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "The Material Dashboard plugin for WordPress is vulnerable to Directory Traversal in all versions up to, and including, 1.4.13 via the '_avatar' parameter parameter. This makes it possible for unauthenticated attackers to read the contents of arbitrary files on the server, which c",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125057",
+   "epss": 1.7
+  },
+  {
+   "id": "CVE-2026-142342",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.2,
+   "desc": "InHand Networks IR302 prior to 3.5.120 and IR305 and IR315 prior to 1.0.130 contain an OS command injection vulnerability in the DHCP pool configuration function that allows authenticated attackers with configuration privileges to execute arbitrary commands as root. Attackers can",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142342",
+   "epss": 1.8
+  },
+  {
+   "id": "CVE-2026-142343",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.2,
+   "desc": "InHand Networks IR302 prior to 3.5.120 and IR305 and IR315 prior to 1.0.130 contain an OS command injection vulnerability in the Inex configuration import function that allows authenticated attackers with configuration privileges to execute arbitrary commands as root. Attackers c",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142343",
+   "epss": 1.8
+  },
+  {
+   "id": "CVE-2026-142347",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 8.1,
+   "desc": "InHand Networks IR302 prior to 3.5.120 and IR305 and IR315 prior to 1.0.130 contain an OS command injection vulnerability in the SMS management function that allows unauthenticated remote attackers to execute arbitrary commands as root by sending crafted SMS messages to the devic",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142347",
+   "epss": 1.4
+  },
+  {
+   "id": "CVE-2026-142351",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.2,
+   "desc": "InHand Networks IR302 prior to 3.5.120 and IR305 and IR315 prior to 1.0.130 contain an OS command injection vulnerability in the serial number handling function that allows authenticated attackers with configuration privileges to execute arbitrary commands as root. Attackers can ",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142351",
+   "epss": 1.8
+  },
+  {
+   "id": "CVE-2026-142352",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.2,
+   "desc": "InHand Networks IR302 prior to 3.5.120 and IR305 and IR315 prior to 1.0.130 contain an OS command injection vulnerability in the WDS configuration function that allows authenticated attackers with configuration privileges to execute arbitrary commands as root. Attackers can place",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142352",
+   "epss": 4.0
+  },
+  {
+   "id": "CVE-2026-142356",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.2,
+   "desc": "InHand Networks ER805 prior to 2.0.30 contains an OS command injection vulnerability in the Captive Portal deletion function that allows authenticated attackers to execute arbitrary commands as root. Attackers can append a semicolon and shell commands to a valid 16-character port",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142356",
+   "epss": 3.4
+  },
+  {
+   "id": "CVE-2026-142357",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.2,
+   "desc": "InHand Networks ER805 prior to 2.0.30 contains an OS command injection vulnerability in the DDNS configuration function that allows authenticated attackers to execute arbitrary commands as root. Attackers can embed a newline and an Inadyn checkip-command directive in the DDNS hos",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142357",
+   "epss": 3.4
+  },
+  {
+   "id": "CVE-2026-142360",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.2,
+   "desc": "InHand Networks ER805 prior to 2.0.30 contains an OS command injection vulnerability in the packet capture function that allows authenticated attackers to execute arbitrary commands as root. Attackers can set a WAN interface alias containing a single quote and shell syntax, then ",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142360",
+   "epss": 4.1
+  },
+  {
+   "id": "CVE-2026-142361",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.2,
+   "desc": "InHand Networks ER805 prior to 2.0.30 contains an OS command injection vulnerability in the link quality monitoring function that allows authenticated attackers to execute arbitrary commands as root. Attackers can place shell expressions in the link quality detection DNS domain, ",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142361",
+   "epss": 3.4
+  },
+  {
+   "id": "CVE-2026-142364",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.2,
+   "desc": "InHand Networks ER805 prior to 2.0.30 contains an OS command injection vulnerability in the VXLAN configuration function that allows authenticated attackers to execute arbitrary commands as root. Attackers can append a newline and shell syntax to the IPv4 address in the VXLAN rem",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142364",
+   "epss": 4.1
+  },
+  {
+   "id": "CVE-2026-142365",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.2,
+   "desc": "InHand Networks ER805 prior to 2.0.30 contains an OS command injection vulnerability in the static routing function that allows authenticated attackers to execute arbitrary commands as root. Attackers can add a static route whose gateway begins with a valid IPv4 address followed ",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142365",
+   "epss": 3.4
+  },
+  {
+   "id": "CVE-2026-142366",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.2,
+   "desc": "InHand Networks ER805 prior to 2.0.30 contains an OS command injection vulnerability in the IPsec peer configuration function that allows authenticated attackers to execute arbitrary commands as root. Attackers can insert a strongSwan leftupdown directive into the IPsec peer addr",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142366",
+   "epss": 3.4
+  },
+  {
+   "id": "CVE-2026-149398",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.1,
+   "desc": "MikoPBX Core before 2026.6.99 contains an absolute path traversal vulnerability in the DELETE /pbxcore/api/v3/files/{id} endpoint that allows authenticated users to delete arbitrary audio files. Attackers with sound file save permission can supply absolute paths in the id paramet",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149398",
+   "epss": 0.7
+  },
+  {
+   "id": "CVE-2026-149409",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 8.8,
+   "desc": "Dockhand through 1.0.58 contains an authentication bypass vulnerability that allows non-admin users with settings:edit to disable authentication globally via PUT /api/auth/settings. Attackers can set authEnabled to false, after which every endpoint grants unauthenticated full-adm",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149409",
+   "epss": 1.1
+  },
+  {
+   "id": "CVE-2026-149414",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "n8n before 2.49.2 and 3.x before 3.4.0 contains a sandbox escape vulnerability in workflow expression evaluation, where a flaw in how the bundled V8 engine internalizes certain strings lets a crafted expression corrupt memory and escape the V8 isolate. Authenticated users who can",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149414",
+   "epss": 0.7
+  },
+  {
+   "id": "CVE-2026-149428",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 8.1,
+   "desc": "SiYuan before 3.9.0 fails to consistently identify JavaScript query embeds during clipboard sanitization, allowing attackers to persist executable content in documents. Attackers can lure users into pasting untrusted clipboard content that runs with the renderer's privileges when",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149428",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-149451",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 8.1,
+   "desc": "NocoDB before 2026.10.0 does not verify that attachment paths or URLs supplied to data-import preview and import operations belong to the caller's base or workspace. An authenticated user with the base Editor role can reference other tenants' attachment paths, which are exposed i",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149451",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-149459",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "NocoDB before 2026.10.2 contains a race condition vulnerability in signup that allows unauthenticated attackers to create duplicate accounts by sending concurrent registration requests for one email. Attackers can win the non-transactional check-then-insert window in users.servic",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149459",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-149460",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "NocoDB before 2026.08.0 contains an information disclosure vulnerability that allows anonymous attackers to read hidden column values by abusing the public shared-view bulk read endpoint. Attackers can include the unstripped response-shape flag in each bulk read request body elem",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149460",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-149464",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "Grav from 2.0.0 before 2.2.35 and the Grav Flex Objects plugin before 1.4.20 contain an authorization bypass in front-end Flex user-accounts forms: the create task does not reject existing objects, and FlexObject::check() skips its permission test when no user is passed. An attac",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149464",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-149469",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 8.0,
+   "desc": "Grav 2.0.0 before 2.2.35 names the temporary folder for pending form uploads after the visitor's raw PHP session id, and the Form plugin writes that path into saved form entries. A publisher with page edit rights can create a form with a file field and save action, wait for a sig",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149469",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-149473",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 8.8,
+   "desc": "Admidio before 5.0.19 contains an improper privilege management vulnerability allowing group leaders and contact editors to change an Administrator's email address via profile_new.php. Attackers can assign the Administrator to their group, rewrite the EMAIL field, then trigger a ",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149473",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-149480",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "markdown-exec from 0.1.0 before 1.14.1 contains a code injection vulnerability in the code_block() helper that wraps output in a fixed backtick fence without checking content for longer backtick runs. Attackers controlling displayed data such as files, command output, or tracebac",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149480",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-149492",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.1,
+   "desc": "Budibase before 4.0.0 contains an incorrect authorization vulnerability that allows workspace-scoped creators to modify tenant-wide environment variables via the env variables endpoint. Attackers can send PATCH requests to /api/env/variables/:varName with their own workspace ID i",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149492",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-149497",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "SvelteKit from 2.49.0 before 3.4.1 contains a memory exhaustion vulnerability that allows unauthenticated attackers to crash the server by submitting crafted remote form request bodies. Attackers can split application/x-sveltekit-formdata bodies into many chunks or leave them inc",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149497",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-149502",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "@sveltejs/kit from 3.0.0-next.25 before 3.4.1 attempts to add a header to responses with immutable headers, such as those from fetch or Response.redirect, outside its error handling when the reroute hook changes a request's pathname. In apps with no server-rendered routes using @",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149502",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-149506",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "SvelteKit (@sveltejs/kit) from 2.42.0 before 3.4.1 contains a denial of service vulnerability that allows unauthenticated attackers to create unbounded array lengths in parsed form data. Attackers can submit crafted form data to the experimental form remote function, causing vali",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149506",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-149552",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.8,
+   "desc": "tmuxinator from 0.10.0 before 3.4.3 contains an OS command injection vulnerability in new_project_with_session in lib/tmuxinator/cli.rb that writes unescaped pane_current_path values into 'cd' commands. Attackers controlling a directory name open in a victim's tmux pane can embed",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149552",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-149664",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.2,
+   "desc": "Akaunting through 3.3.2 contains an authorization bypass vulnerability in app/Http/Controllers/Auth/Users.php that allows authenticated users to manage users outside their company by supplying arbitrary user IDs. Attackers with user-management permissions in one company can read,",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149664",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-149682",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 8.8,
+   "desc": "LocalAI 4.2.0 through 5.2.0 contains a server-side template injection vulnerability in the tinygrad backend that renders model chat_template values with an unsandboxed jinja2 Environment. Attackers supplying a malicious model can embed a chat template in tokenizer_config.json tha",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149682",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-149693",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "SGLang through 1.0.0 contains an improper input validation vulnerability that allows unauthenticated attackers to crash the server by sending malformed input_embeds to POST /generate. Attackers can submit ragged or wrong-width embedding rows when --disable-radix-cache is enabled,",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149693",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-147818",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.1,
+   "desc": "Open-Generative-AI desktop (Electron) through build 2.1.0, prior to commit 33a4c53, contains a DOM-based cross-site scripting vulnerability that allows an attacker controlling or intercepting the configured Wan2GP MCP server to inject unescaped progress status strings into the ge",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147818",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-149763",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer dereference vulnerability in sudo_logsrvd that allows unauthenticated remote attackers to crash the log server via a RestartMessage. Attackers can obtain a log_id, reconnect with a RestartMessage and ExitMessage to trigger do_sy",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149763",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-149782",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.2,
+   "desc": "APScheduler 3.0.0 through 3.11.3 contains an unsafe deserialization vulnerability that allows attackers to execute code by tampering with persistent job store records. The _reconstitute_job() methods pass stored job_state bytes to pickle.loads() without integrity checks, letting ",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149782",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-149798",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 8.3,
+   "desc": "Sharry 1.9.0 through 1.17.0 contains an authorization bypass vulnerability that allows authenticated attackers to modify other accounts' alias members via POST /api/v2/sec/alias/{id}. Attackers who know a victim's alias id can replace its member list with their own account to lis",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149798",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-149801",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.8,
+   "desc": "TUXEDO Control Center 2.1.8 before 3.0.10 contains an OS command injection vulnerability in the root tccd daemon that allows local unprivileged users to execute commands as root via harvested environment variables. Attackers can start a process with shell metacharacters in DISPLA",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149801",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-149831",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.8,
+   "desc": "PyMeasure 0.8.0 through 0.16.0 contains an eval injection vulnerability in SequenceHandler.eval_string() that allows attackers to escape the restricted eval namespace via the exposed sorted builtin. Attackers can supply a crafted sequence file using sorted.__self__.__import__ tha",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149831",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-149833",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "gptme before 0.39.0 contains an incomplete disallowed input check in the shell tool's auto-approval hook that lets attackers bypass confirmation via bash ${var@P} parameter transformations. Attackers using prompt injection can make the agent emit commands like echo '$(CMD)' && ec",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149833",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-149835",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.8,
+   "desc": "ScopeFoundry through 2.4.0 contains a code injection vulnerability in generate_loaders() that writes unescaped HDF5 dataset names into the generated h5_data_loaders.py file. Attackers who place a crafted HDF5 file in a data folder can name a dataset with a Python expression that ",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149835",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-149836",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.8,
+   "desc": "DSI through 1.2.8 contains an eval injection vulnerability in Sqlite.find_cell() that allows attackers to execute Python code by crafting SQLite column names containing unescaped double quotes. Attackers can supply a malicious SQLite database whose column names use char() concate",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149836",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-149838",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.8,
+   "desc": "CellProfiler through 4.2.9 contains an eval injection vulnerability in Joiner.parse() that allows attackers to execute code via crafted pipeline or project settings. Attackers can craft .cppipe or .cpproj files that escape the empty builtins namespace through object subclasses, e",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149838",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-149840",
+   "published": "2026-12-10",
+   "severity": "high",
+   "score": 7.8,
+   "desc": "OCELOT through 26.6.1 contains a code injection vulnerability in the MAD-X lattice importer that allows attackers to execute code by supplying crafted sequence files. The madx2ocelot() function rewrites MAD-X assignment lines into Python source with minimal transformation and run",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149840",
    "epss": null
   },
   {
@@ -679,7 +1174,7 @@
    "score": 9.8,
    "desc": "The CI-T10 Auto-Tracking PTZ Conferencing Camera developed by AREC has an Initialization of a Resource with an Insecure Default vulnerability. An unauthenticated remote attacker can read and modify system settings, and reboot the system.",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148486",
-   "epss": 0.7
+   "epss": 0.9
   },
   {
    "id": "CVE-2026-147791",
@@ -715,7 +1210,7 @@
    "score": 7.3,
    "desc": "A security flaw has been discovered in AnQiCMS up to 3.8.4. This issue affects some unknown processing of the file /search. Performing a manipulation of the argument q results in sql injection. It is possible to initiate the attack remotely. The exploit has been released to the p",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147537",
-   "epss": null
+   "epss": 0.4
   },
   {
    "id": "CVE-2026-147543",
@@ -724,7 +1219,7 @@
    "score": 7.3,
    "desc": "A flaw has been found in drylikov SupaNext CMS up to 74170af31eee24700232de9bc67ca5b6a398abb5. This affects an unknown function of the component Supabase Data Access Handler. This manipulation causes missing authorization. The attack may be initiated remotely. This product uses a",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147543",
-   "epss": null
+   "epss": 0.5
   },
   {
    "id": "CVE-2026-147652",
@@ -733,7 +1228,7 @@
    "score": 8.1,
    "desc": "Froxlor 2.2.0 before 2.3.17 contains a PHP code injection vulnerability in its installer, which writes the MySQL password unvalidated into a fixed EOT nowdoc in lib/userdata.inc.php. Unauthenticated attackers can submit a crafted password via install/install.php on an uninstalled",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147652",
-   "epss": null
+   "epss": 1.0
   },
   {
    "id": "CVE-2026-147657",
@@ -742,7 +1237,7 @@
    "score": 7.5,
    "desc": "The DNSSEC verifier in the hickory-net crate of Hickory DNS before 0.26.4 accepts negative responses for queries in signed zones when every authority-section record validates as insecure, without checking that those records relate to the query name. Attackers can include records ",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147657",
-   "epss": null
+   "epss": 0.2
   },
   {
    "id": "CVE-2026-147661",
@@ -751,7 +1246,7 @@
    "score": 7.5,
    "desc": "hickory-proto (Hickory DNS) before 0.26.4 pre-allocates the query vector during message decoding using the QDCOUNT value from the incoming message header as-is, without validating it against the actual message content. Remote attackers can send DNS messages with large QDCOUNT val",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147661",
-   "epss": null
+   "epss": 0.6
   },
   {
    "id": "CVE-2026-147671",
@@ -760,7 +1255,7 @@
    "score": 7.5,
    "desc": "Kerberos.io Agent before 3.14.4 contains a missing authentication vulnerability in the /ws WebSocket endpoint that allows unauthenticated attackers to access the live camera stream. Attackers can send a stream-sd message, directly or cross-origin since CheckOrigin always returns ",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147671",
-   "epss": null
+   "epss": 0.5
   },
   {
    "id": "CVE-2026-147680",
@@ -769,7 +1264,7 @@
    "score": 8.4,
    "desc": "LiteLLM proxy from 1.63.2 before 1.103.0 adds deployments built from client-supplied api_key, api_base, or base_url to the router's shared deployment list. Authenticated attackers can redirect other users' traffic to attacker-controlled servers, capturing prompts and the operator",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147680",
-   "epss": null
+   "epss": 0.3
   },
   {
    "id": "CVE-2026-147846",
@@ -778,7 +1273,16 @@
    "score": 8.3,
    "desc": "Wiredoor before 1.8.2 contains a mass assignment vulnerability that allows attackers holding any node personal access token to overwrite other nodes' services by supplying an id field to POST /api/cli/expose/http or /api/cli/expose/tcp. Attackers can reassign existing HTTP or TCP",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147846",
-   "epss": null
+   "epss": 0.6
+  },
+  {
+   "id": "CVE-2026-147994",
+   "published": "2026-12-09",
+   "severity": "high",
+   "score": 8.1,
+   "desc": "Incorrect authorization in Modularization in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to bypass system access restrictions via a crafted HTML page. (Chromium security severity: High)",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147994",
+   "epss": 0.3
   },
   {
    "id": "CVE-2026-148140",
@@ -787,7 +1291,7 @@
    "score": 8.8,
    "desc": "The HiPKI Local Sign Server of HiCOS PKI Smart Card developed by Chunghwa Telecom has an OS Command Injection vulnerability. Unauthenticated remote attackers can lure victims into visiting a malicious webpage to inject arbitrary OS commands and execute them on the victim's machin",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148140",
-   "epss": null
+   "epss": 2.1
   },
   {
    "id": "CVE-2026-147425",
@@ -796,7 +1300,7 @@
    "score": 7.5,
    "desc": "Netty's MQTT codec trusts the attacker-declared Remaining Length of an inbound `SUBACK` or `UNSUBACK` packet. `MqttDecoder.decodeSubackPayload()` and `MqttDecoder.decodeUnsubAckPayload()` pass the value derived from it (`bytesRemainingInVariablePart`) directly as the initial capa",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147425",
-   "epss": null
+   "epss": 0.6
   },
   {
    "id": "CVE-2026-128822",
@@ -805,7 +1309,7 @@
    "score": 8.8,
    "desc": "Improper neutralization of special elements used in an OS command ('OS command injection') vulnerability in Talentsoft Yazılım e-BAP allows OS Command Injection.\n\nThis issue affects e-BAP: before 49129.",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128822",
-   "epss": null
+   "epss": 2.2
   },
   {
    "id": "CVE-2026-128112",
@@ -814,7 +1318,7 @@
    "score": 8.1,
    "desc": "The Awesome Support – WordPress HelpDesk & Support Plugin plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 6.4.2 This is due to the plugin not properly verifying that a user is authorized to perform an action. This makes it possible",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128112",
-   "epss": null
+   "epss": 1.1
   },
   {
    "id": "CVE-2026-136678",
@@ -823,7 +1327,7 @@
    "score": 7.5,
    "desc": "A flaw was found in grub2's XFS filesystem driver. When parsing a single-extent XFS directory, grub2 uses an untrusted on-disk leaf_count to compute the end of directory entries without adequate bounds checks. A local attacker who can present a crafted XFS filesystem to GRUB can ",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136678",
-   "epss": null
+   "epss": 0.3
   },
   {
    "id": "CVE-2026-138620",
@@ -832,7 +1336,7 @@
    "score": 8.2,
    "desc": "A flaw was found in grub2. Negative width or height values from an unsigned theme file can be stored in unsigned viewport dimensions. Integer wrap in viewport clamping can leave an oversized viewport, allowing graphical menu drawing to write past the framebuffer and potentially e",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138620",
-   "epss": null
+   "epss": 0.3
   },
   {
    "id": "CVE-2026-147797",
@@ -841,7 +1345,7 @@
    "score": 8.2,
    "desc": "context-mode before 2.0.0 contains a server-side request forgery vulnerability in the classifyIp guard used by the ctx_fetch_and_index tool that allows remote attackers to reach loopback services and cloud instance metadata endpoints by supplying or redirecting to hex-form IPv4-m",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147797",
-   "epss": null
+   "epss": 0.9
   },
   {
    "id": "CVE-2026-148718",
@@ -850,16 +1354,7 @@
    "score": 7.5,
    "desc": "plist (npm) versions 5.0.1 through 5.1.1 contain a denial-of-service vulnerability in the binary property list parser where the offset table is validated for bounds but not for duplicate entries, allowing multiple distinct object indices to alias a single offset describing a larg",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148718",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-147801",
-   "published": "2026-12-09",
-   "severity": "high",
-   "score": 8.8,
-   "desc": "JumpServer from 3.0.0 before 5.1.0 contains a server-side template injection vulnerability in the Ansible automation inventory that allows authenticated users with database asset management permission to execute arbitrary operating system commands on the automation execution node",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147801",
-   "epss": null
+   "epss": 1.2
   },
   {
    "id": "CVE-2026-112196",
@@ -868,7 +1363,7 @@
    "score": 7.5,
    "desc": "The Stork REST API endpoint GET /sse?stream=message is exposed with no authentication required.\nThis issue affects Stork versions 0.1.0 through 2.6.0.",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-112196",
-   "epss": null
+   "epss": 0.8
   },
   {
    "id": "CVE-2026-123423",
@@ -877,7 +1372,7 @@
    "score": 8.1,
    "desc": "OpenEMR before 8.6.0 contains an authentication bypass vulnerability that allows attackers with a user's password to skip TOTP or U2F verification in the OAuth2 authorization-code flow. Attackers can ignore the TOTP form, post the consent form using the session user_id, and redee",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123423",
-   "epss": null
+   "epss": 1.3
   },
   {
    "id": "CVE-2026-123428",
@@ -886,43 +1381,7 @@
    "score": 7.6,
    "desc": "OpenEMR 8.2.0 before 8.6.0 contains a stored cross-site scripting vulnerability in portal/messaging/js/messages.js that renders entity-decoded message bodies via innerHTML without escaping. Authenticated portal patients can send entity-encoded payloads through portal/messaging/ha",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123428",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-147495",
-   "published": "2026-12-09",
-   "severity": "high",
-   "score": 7.5,
-   "desc": "Wazuh API from 4.9.0 before 4.14.10 contains a denial of service vulnerability in WazuhAccessLoggerMiddleware that allows unauthenticated attackers to stop wazuh-apid because request bodies are buffered without size limits before authentication. Attackers can send large or repeat",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147495",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-147499",
-   "published": "2026-12-09",
-   "severity": "high",
-   "score": 8.1,
-   "desc": "Wazuh Manager from 4.14.6 before 4.14.10 contains a path traversal vulnerability in delete_diff() that allows authenticated non-administrator API users to delete the /var/ossec/queue directory by registering an agent named '..'. Attackers with agent:create and agent:delete permis",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147499",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-147500",
-   "published": "2026-12-09",
-   "severity": "high",
-   "score": 7.5,
-   "desc": "Wazuh Manager from 4.2.0 before 4.14.10 contains a path traversal vulnerability in wazuh-analysisd doDiff() that allows remote unauthenticated attackers to write files outside the diff directory via crafted syslog hostnames. Attackers can send syslog messages matching check_diff ",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147500",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-147811",
-   "published": "2026-12-09",
-   "severity": "high",
-   "score": 8.3,
-   "desc": "CERN File Transfer Service (FTS3) REST API (fts-rest-flask) before 3.14.5 contains an argument injection vulnerability that allows authenticated attackers to add arbitrary command-line options to the fts_url_copy transfer agent by submitting transfer jobs whose source URL, destin",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147811",
-   "epss": null
+   "epss": 0.8
   },
   {
    "id": "CVE-2026-148854",
@@ -931,7 +1390,7 @@
    "score": 8.1,
    "desc": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in the patient portal OnsiteDocument API that lets staff with only the patientportal/portal ACL access any patient's portal documents. Attackers can pass an arbitrary patientId or document id to read, create, ove",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148854",
-   "epss": null
+   "epss": 0.8
   },
   {
    "id": "CVE-2026-148855",
@@ -940,7 +1399,7 @@
    "score": 6.5,
    "desc": "OpenEMR before 8.6.0 contains path traversal vulnerabilities in QrdaReportController::downloadQrdaIAsZip and the Dorn module's ReceiveHl7Results::receiveSingleResults, which concatenate the report_measures[] measure ID and lab orderNumber into filesystem paths unsanitized. Authen",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148855",
-   "epss": null
+   "epss": 1.2
   },
   {
    "id": "CVE-2026-148856",
@@ -949,34 +1408,7 @@
    "score": 5.9,
    "desc": "OpenEMR before 8.6.0 contains an authorization bypass vulnerability in record_disclosure.php and disclosure_full.php that allows staff with disclosure-write permission to bypass sports-squad restrictions by supplying another patient's global disclosure ID. Attackers can pass fore",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148856",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-148860",
-   "published": "2026-12-09",
-   "severity": "high",
-   "score": 8.1,
-   "desc": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in messages/save.php that allows authenticated staff users to bypass patient squad restrictions. Attackers can invoke the sms_search, new_recall, or delete_Recall actions directly to read restricted patient demog",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148860",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-148869",
-   "published": "2026-12-09",
-   "severity": "high",
-   "score": 8.8,
-   "desc": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in usergroup_admin.php that lets restricted administrators modify higher-privileged non-superuser accounts. Attackers with the admin/users ACL can send crafted update POST requests with a victim's id, their own a",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148869",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-148873",
-   "published": "2026-12-09",
-   "severity": "high",
-   "score": 8.1,
-   "desc": "OpenEMR before 8.6.0 contains a stored cross-site scripting vulnerability in labdata.php, which renders procedure result codes into an unquoted HTML attribute where whitespace is not escaped. Authenticated users with the patients/lab ACL can submit a result code containing autofo",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148873",
-   "epss": null
+   "epss": 0.9
   },
   {
    "id": "CVE-2026-148881",
@@ -985,25 +1417,7 @@
    "score": 8.1,
    "desc": "OpenEMR before 8.6.0 contains an insecure direct object reference in portal/lib/doc_lib.php whose audit_delete branch deletes portal documents and marks portal activity rows deleted using user-supplied delete_id and update_id values without ownership or ACL checks. Authenticated ",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148881",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-148888",
-   "published": "2026-12-09",
-   "severity": "high",
-   "score": 7.6,
-   "desc": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in library/ESign/Form/Controller.php that allows authenticated clinical users to bypass encounter sensitivity and patient squad checks. Attackers can POST to the esign_form_submit method to sign and lock high-sen",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148888",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-148897",
-   "published": "2026-12-09",
-   "severity": "high",
-   "score": 8.3,
-   "desc": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in the module ACL AclController ajaxAction that allows low-privileged users to modify module group ACLs without an admin check or CSRF token. Attackers can POST save_acl_advanced with crafted module_id and acl_da",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148897",
-   "epss": null
+   "epss": 1.0
   },
   {
    "id": "CVE-2026-148901",
@@ -1012,7 +1426,7 @@
    "score": 8.1,
    "desc": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in the Standard REST Document API that allows authenticated API clients to bypass patient squad restrictions. Attackers holding a bearer token with patients/docs access can list, upload, or download documents via",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148901",
-   "epss": null
+   "epss": 0.9
   },
   {
    "id": "CVE-2026-148905",
@@ -1021,16 +1435,7 @@
    "score": 7.1,
    "desc": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in the Prior Authorization Manager public/index.php that lets authenticated users bypass patient squad restrictions. Attackers with module access can read and alter authorization numbers, dates, CPT codes, and un",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148905",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-148907",
-   "published": "2026-12-09",
-   "severity": "high",
-   "score": 7.1,
-   "desc": "OpenEMR before 8.6.0 contains IDOR and missing authorization flaws in the Comlink Telehealth module, whose TeleconferenceRoomController trusts a user-supplied eid and whose moduleConfig.php lacks an ACL check. Authenticated low-privilege users can enumerate eid to read or tamper ",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148907",
-   "epss": null
+   "epss": 0.7
   },
   {
    "id": "CVE-2026-148909",
@@ -1039,7 +1444,7 @@
    "score": 7.1,
    "desc": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in library/ajax/upload.php that allows authenticated staff users to access other patients' DICOM viewer state by supplying a global doc_id. Attackers with patients/docs access can send fetch or save actions to re",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148909",
-   "epss": null
+   "epss": 0.7
   },
   {
    "id": "CVE-2026-148910",
@@ -1048,106 +1453,79 @@
    "score": 8.1,
    "desc": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in multiple Zend modules that allows any authenticated user to reach controllers lacking ACL checks by direct URL. Low-privilege attackers can inject fabricated clinical data via Ccr revandapprove, leak cross-pat",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148910",
-   "epss": null
+   "epss": 0.9
   },
   {
-   "id": "CVE-2026-148912",
+   "id": "CVE-2026-148923",
    "published": "2026-12-09",
    "severity": "high",
    "score": 8.8,
-   "desc": "OpenEMR before 8.6.0 contains an authorization bypass vulnerability in the patient portal GenericRouter that lets any authenticated staff user skip route-level ACL checks because bootstrap_pid is unset. Attackers can call portal API routes, including via _REWRITE_COMMAND and _met",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148912",
-   "epss": null
+   "desc": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in eight endpoints, including find_patient_popup.php, multi_patients_finder_ajax.php, document_helpers.php, rule_setting.php, addlistitem.php, and execute_pat_reminder.php, which require only session authenticati",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148923",
+   "epss": 1.5
   },
   {
-   "id": "CVE-2026-148921",
+   "id": "CVE-2026-148949",
    "published": "2026-12-09",
    "severity": "high",
-   "score": 7.1,
-   "desc": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in fee_sheet/new.php that allows authenticated users to save billing lines without patient squad checks. Attackers with fee-sheet write access can POST billing data for restricted patient encounters to insert or ",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148921",
-   "epss": null
+   "score": 8.1,
+   "desc": "C-COM Satellite Systems iNetVu 7715 Firmware before 9.11.1.1 contains a cross-site request forgery vulnerability because its web management interface lacks anti-CSRF tokens on state-changing requests. Attackers can induce an authenticated administrator to load attacker-controlled",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148949",
+   "epss": 0.3
   },
   {
-   "id": "CVE-2026-120172",
-   "published": "2026-12-08",
-   "severity": "critical",
-   "score": 9.1,
-   "desc": "SAP HANA allows an unauthenticated attacker with access to the SQL port(s) to leverage logical errors in memory management to cause a memory corruption. An unauthenticated attacker could exploit a crafted network request, resulting in an indexserver crash and could disclose up to",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120172",
-   "epss": 1.1
+   "id": "CVE-2026-149030",
+   "published": "2026-12-09",
+   "severity": "high",
+   "score": 8.1,
+   "desc": "D-Link DSL-224 firmware 2.5.0 through 3.0.10 contains a stack-based buffer overflow in the /sbin/tr069 Connection Request Digest authentication handler on TCP port 8999. Unauthenticated attackers can send oversized nonce, nc, cnonce, or qop Authorization header fields to overflow",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149030",
+   "epss": 1.2
   },
   {
-   "id": "CVE-2026-146462",
-   "published": "2026-12-08",
-   "severity": "critical",
-   "score": 9.8,
-   "desc": "The Electronic Bulletin Board System developed by Excellent Infotek has a SQL Injection vulnerability. Unauthenticated remote attackers can inject arbitrary SQL commands to read, modify, and delete database contents.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146462",
-   "epss": 0.6
+   "id": "CVE-2026-149068",
+   "published": "2026-12-09",
+   "severity": "high",
+   "score": 8.2,
+   "desc": "Algernon before 1.19.0 contains a permission bypass vulnerability in domain mode that allows unauthenticated attackers to escape per-site document roots by sending a dot-prefixed Host header. Attackers can send Host: . and request /<site>/admin/<file> to read protected files, run",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149068",
+   "epss": 0.7
   },
   {
-   "id": "CVE-2026-146730",
-   "published": "2026-12-08",
-   "severity": "critical",
-   "score": 9.9,
-   "desc": "A security vulnerability has been detected in D-Link DCS-931L 1.12.03. Affected by this vulnerability is the function WEPKeyLen of the component alphapd. The manipulation of the argument TxKey leads to stack-based buffer overflow. The attack is possible to be carried out remotely",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146730",
-   "epss": 0.6
-  },
-  {
-   "id": "CVE-2026-137830",
-   "published": "2026-12-08",
-   "severity": "critical",
-   "score": 9.8,
-   "desc": "HEOS (AIOS-6) firmware before 3.139.175 exposes a firmware update interface that does not require authentication. An unauthenticated attacker with network access to the device can upload a firmware package without any password, PIN, pairing step or other credential.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137830",
+   "id": "CVE-2026-149077",
+   "published": "2026-12-09",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "NASA JPL ION-DTN before 4.2.1-a.1 contains a heap-based buffer overflow in the bputa CFDP receive adapter that copies bundle data without checking length. Remote unauthenticated DTN peers can deliver a bundle ADU larger than 65535 bytes to the CFDP endpoint, corrupting allocator ",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149077",
    "epss": 0.9
   },
   {
-   "id": "CVE-2026-143944",
-   "published": "2026-12-08",
-   "severity": "critical",
-   "score": 9.8,
-   "desc": "HEOS (AIOS-6) firmware before 3.139.175 does not verify the authenticity of the root filesystem contained in firmware update packages. An unauthenticated attacker with network access to the device can install a modified firmware package and execute arbitrary code as root, persist",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143944",
+   "id": "CVE-2026-149095",
+   "published": "2026-12-09",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "YiShaAdmin through 3.1 contains an unauthenticated path traversal vulnerability in FileController.DeleteFile that allows remote attackers to delete arbitrary files by supplying '..' sequences in filePath. Attackers can send a POST request to DeleteFile without the AuthorizeFilter",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149095",
+   "epss": 1.3
+  },
+  {
+   "id": "CVE-2026-87049",
+   "published": "2026-12-09",
+   "severity": "high",
+   "score": 8.7,
+   "desc": "A flaw was found in operator-foundry. Untrusted external actors can exploit over-permissive GitHub access tokens and Google Cloud Platform (GCP) Workload Identity Federation credentials granted to a third-party reusable workflow. By invoking this workflow on untrusted-triggerable",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87049",
    "epss": 0.6
   },
   {
-   "id": "CVE-2026-76636",
-   "published": "2026-12-08",
-   "severity": "critical",
-   "score": 9.8,
-   "desc": "Diamond Key International Omega 5000 versions prior to 10.8.2, and versions prior to 10.11.0 on later release lines, contain an authentication bypass vulnerability in the API getConnection() function that allows unauthenticated remote attackers to perform any application action b",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76636",
-   "epss": 1.0
-  },
-  {
-   "id": "CVE-2026-145700",
-   "published": "2026-12-08",
-   "severity": "critical",
-   "score": 9.8,
-   "desc": "Heap-based buffer overflow in Microsoft Intune allows an unauthorized attacker to execute code over a network.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145700",
+   "id": "CVE-2026-0342",
+   "published": "2026-12-09",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS® software allows an unauthenticated user to cause a denial of service (DoS) by sending a specially crafted SAML response or to make unauthorized requests from the firewall to inte",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
    "epss": 1.6
-  },
-  {
-   "id": "CVE-2026-147579",
-   "published": "2026-12-08",
-   "severity": "critical",
-   "score": 9.8,
-   "desc": "AIO Sandbox through 1.11.0 contains an authentication bypass vulnerability that allows unauthenticated remote attackers to skip API-key checks because the nginx static-file exemption regex matches $request_uri including the query string. Attackers can append ?x=.json to protected",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147579",
-   "epss": 0.9
-  },
-  {
-   "id": "CVE-2026-147356",
-   "published": "2026-12-08",
-   "severity": "critical",
-   "score": 9.9,
-   "desc": "A security flaw has been discovered in Edimax BR-6478AC 1.23. This affects the function setWAN of the file /bin/webs of the component goform. Performing a manipulation of the argument pptpIPAddr/pptpIPMaskAddr/pptpDfGateway/L2TPIPAddr/L2TPMaskAddr/L2TPDefGateway/dns1/dns2 results",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147356",
-   "epss": 0.8
   },
   {
    "id": "CVE-2026-147360",
@@ -1159,517 +1537,13 @@
    "epss": 0.8
   },
   {
-   "id": "CVE-2026-132874",
-   "published": "2026-12-08",
-   "severity": "critical",
-   "score": 9.6,
-   "desc": "Adobe Experience Manager Forms JEE is affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in privilege escalation. A low-privileged attacker could exploit this vulnerability to gain unauthorized read and write access to internal resources. Exploitatio",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132874",
-   "epss": 1.0
-  },
-  {
-   "id": "CVE-2026-89109",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 8.1,
-   "desc": "SAP NetWeaver Application Server ABAP and ABAP Platform do not perform sufficient authorization checks within certain internal components. An attacker with low privileges and specific remote-enabled authorizations could invoke an insufficiently protected function to inject attack",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89109",
-   "epss": 0.5
-  },
-  {
-   "id": "CVE-2026-121005",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.8,
-   "desc": "A vulnerability has been identified in Tecnomatix Plant Simulation V2504 (All versions < V2504.0021), Tecnomatix Plant Simulation V2606 (All versions < V2606.0008). The affected application does not properly validate a signed value when parsing specially crafted SPP model files, ",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121005",
-   "epss": 0.3
-  },
-  {
-   "id": "CVE-2026-135681",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 8.1,
-   "desc": "The web server of the affected products does not implement sufficient request-origin verification for previous web pages AWP parameter-write operations. An attacker could exploit this by enticing a logged-in authorized user with AWP write permissions to visit a malicious website ",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135681",
-   "epss": 0.2
-  },
-  {
-   "id": "CVE-2026-136162",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.5,
-   "desc": "The BRCV SFB of the affected products does not properly validate incoming data. This could allow a remote unauthenticated attacker to disrupt device communication and cause a denial-of-service condition by sending specially crafted malicious data. Successful exploitation requires",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136162",
-   "epss": 1.0
-  },
-  {
-   "id": "CVE-2026-33859",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.5,
-   "desc": "A vulnerability has been identified in Polarion V2506 (All versions < V2506.2512). Affected application is vulnerable to denial of service attack. An unauthenticated attacker could cause the ZooKeeper coordination process to exceed it's maximum buffer limit, and consequently fail",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33859",
-   "epss": 0.5
-  },
-  {
-   "id": "CVE-2026-147268",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.5,
-   "desc": "InternLM LMDeploy 0.12.3 through 0.18.0 contains an uncontrolled resource consumption vulnerability that allows remote attackers to remove the video frame-sampling limit by supplying media_io_kwargs.video num_frames in chat completions requests. Unauthenticated attackers can subm",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147268",
-   "epss": 1.0
-  },
-  {
-   "id": "CVE-2026-147277",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.6,
-   "desc": "ProcessWire before 3.0.260 contains a stored cross-site scripting vulnerability in AdminThemeUikit main.js that lets authenticated page editors inject script via page titles. Labels longer than 30 characters are entity-decoded, truncated, and rewritten with jQuery html(), executi",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147277",
-   "epss": 0.5
-  },
-  {
-   "id": "CVE-2026-147291",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.8,
-   "desc": "RT-Thread through 5.3.0 contains a use-after-free vulnerability in the Serial V2 driver where rt_serial_rx_disable() and rt_serial_tx_disable() wake blocked threads then free RX/TX FIFOs. A local RT-Smart user process can block one thread in read() on a serial device and close it",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147291",
-   "epss": 0.3
-  },
-  {
-   "id": "CVE-2026-21377",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.8,
-   "desc": "Memory corruption while processing video decryption in a trusted app.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21377",
-   "epss": 0.3
-  },
-  {
-   "id": "CVE-2026-25296",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.3,
-   "desc": "Transient DOS while processing multiple concurrent client registration attempts in the trustzone.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-25296",
-   "epss": 0.3
-  },
-  {
-   "id": "CVE-2026-66120",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.8,
-   "desc": "Memory Corruption when processing AXI path data in camera driver due to insufficient validation of path data type leading to negative array index calculation.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-66120",
-   "epss": 0.3
-  },
-  {
-   "id": "CVE-2026-66121",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.8,
-   "desc": "Memory Corruption when destroying FastRPC contexts by client ID due to continued access of freed context entry during iteration.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-66121",
-   "epss": 0.3
-  },
-  {
-   "id": "CVE-2026-66123",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.5,
-   "desc": "Transient DOS when processing malformed transmit power envelope information elements in WiFi beacon frames due to insufficient bounds checking on power level count leading to heap out-of-bounds write.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-66123",
-   "epss": 0.6
-  },
-  {
-   "id": "CVE-2026-66124",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.5,
-   "desc": "Transient DOS when processing a malformed UHR Operation information element with an undersized payload in a crafted management frame from a proximate AP.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-66124",
-   "epss": 0.6
-  },
-  {
-   "id": "CVE-2026-66125",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.8,
-   "desc": "Memory Corruption when parsing XML configuration data with an unbounded number of configurations exceeding the maximum allowed limit.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-66125",
-   "epss": 0.3
-  },
-  {
-   "id": "CVE-2026-66126",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.8,
-   "desc": "Memory Corruption when retrieving DSP attributes on a DMA buffer handle due to uninitialized domain file context causing out-of-bounds read.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-66126",
-   "epss": 0.1
-  },
-  {
-   "id": "CVE-2026-66127",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.8,
-   "desc": "Memory Corruption when processing LTM configuration tables from an XML file with invalid table length values exceeding defined array bounds or set to zero.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-66127",
-   "epss": 0.1
-  },
-  {
-   "id": "CVE-2026-66128",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.5,
-   "desc": "Transient DOS when unencrypted spoofed management messages are accepted from a man-in-the-middle over powerline network causing station to leave the network or corrupting bridge tables.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-66128",
-   "epss": 0.6
-  },
-  {
-   "id": "CVE-2026-66129",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.5,
-   "desc": "Transient DOS when processing a malformed sub-IE with an invalid content length inside a Non-Transmitting BSSID Profile of an MBSSID Information Element in a crafted management frame.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-66129",
-   "epss": 0.6
-  },
-  {
-   "id": "CVE-2026-66130",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.5,
-   "desc": "Transient DOS when processing a malformed Transmit Power Envelope Information Element in beacon or probe response messages due to out-of-bounds read/write.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-66130",
-   "epss": 0.6
-  },
-  {
-   "id": "CVE-2026-66131",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.8,
-   "desc": "Memory Corruption when processing socket connection requests due to use-after-free of DNS resolved address during network connect operation.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-66131",
-   "epss": 0.3
-  },
-  {
-   "id": "CVE-2026-66136",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.8,
-   "desc": "Memory Corruption when processing a block read IOCTL request due to missing validation of user-controlled data size field leading to out-of-bounds memory read in PMIC driver.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-66136",
-   "epss": 0.3
-  },
-  {
-   "id": "CVE-2026-66137",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.8,
-   "desc": "Memory Corruption when processing command line input containing consecutive whitespace characters during display operations.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-66137",
-   "epss": 0.3
-  },
-  {
-   "id": "CVE-2026-79997",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.0,
-   "desc": "Memory Corruption when processing FastRPC requests due to incorrect handle type being passed during buffer address updates.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-79997",
-   "epss": 0.2
-  },
-  {
-   "id": "CVE-2026-79998",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.8,
-   "desc": "Memory Corruption when processing memory mapping requests with zero-size allocation during pool memory operations.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-79998",
-   "epss": 0.3
-  },
-  {
-   "id": "CVE-2026-80002",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.8,
-   "desc": "Memory Corruption when processing GPU memory entries during speculative page faults without holding the memory map lock.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80002",
-   "epss": 0.3
-  },
-  {
-   "id": "CVE-2026-80004",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.8,
-   "desc": "Memory corruption while processing operations in KGSL driver.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80004",
-   "epss": 0.1
-  },
-  {
-   "id": "CVE-2026-122185",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.4,
-   "desc": "Improper validation of certificate with host mismatch in Microsoft QUIC allows an unauthorized attacker to perform spoofing over a network.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122185",
-   "epss": 0.7
-  },
-  {
-   "id": "CVE-2026-122511",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.8,
-   "desc": "Protection mechanism failure in Windows Defender Application Control (WDAC) allows an authorized attacker to bypass a security feature locally.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122511",
-   "epss": 0.3
-  },
-  {
-   "id": "CVE-2026-122744",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 8.8,
-   "desc": "Improper access control in Windows AppX Deployment Service allows an unauthorized attacker to bypass a security feature over a network.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122744",
-   "epss": 0.8
-  },
-  {
-   "id": "CVE-2026-122756",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.0,
-   "desc": "Integer underflow (wrap or wraparound) in Windows Kernel allows an authorized attacker to elevate privileges locally.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122756",
-   "epss": 0.3
-  },
-  {
-   "id": "CVE-2026-122798",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.8,
-   "desc": "No cwe for this issue in Windows Biometric Service allows an authorized attacker to elevate privileges locally.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122798",
-   "epss": 0.3
-  },
-  {
-   "id": "CVE-2026-128160",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 8.0,
-   "desc": "Incorrect authorization in Windows Remote Assistance allows an authorized attacker to bypass a security feature over a network.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128160",
-   "epss": 0.7
-  },
-  {
-   "id": "CVE-2026-128164",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.1,
-   "desc": "Incorrect authorization in Windows Remote Assistance allows an authorized attacker to bypass a security feature over a network.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128164",
-   "epss": 0.5
-  },
-  {
-   "id": "CVE-2026-128171",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.8,
-   "desc": "Use after free in Windows Cloud Files Mini Filter Driver allows an authorized attacker to elevate privileges locally.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128171",
-   "epss": 0.3
-  },
-  {
-   "id": "CVE-2026-128183",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.5,
-   "desc": "Improper authorization in Windows IIS allows an authorized attacker to perform tampering over a network.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128183",
-   "epss": 0.7
-  },
-  {
-   "id": "CVE-2026-129197",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.5,
-   "desc": "No cwe for this issue in Windows Hyper-V allows an authorized attacker to execute code locally.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129197",
-   "epss": 0.3
-  },
-  {
-   "id": "CVE-2026-130141",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.3,
-   "desc": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Office SharePoint allows an authorized attacker to perform spoofing over a network.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130141",
-   "epss": 0.7
-  },
-  {
-   "id": "CVE-2026-130145",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 8.8,
-   "desc": "Double free in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130145",
-   "epss": 0.8
-  },
-  {
-   "id": "CVE-2026-130218",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.5,
-   "desc": "Out-of-bounds read in Microsoft Office Visio allows an unauthorized attacker to disclose information over a network.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130218",
-   "epss": 1.0
-  },
-  {
-   "id": "CVE-2026-133284",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.4,
-   "desc": "Improper check for certificate revocation in .NET allows an unauthorized attacker to bypass a security feature over a network.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133284",
-   "epss": 0.5
-  },
-  {
-   "id": "CVE-2026-134114",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.5,
-   "desc": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134114",
-   "epss": 1.2
-  },
-  {
-   "id": "CVE-2026-139930",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.0,
-   "desc": "Incorrect authorization in Visual Studio Code allows an unauthorized attacker to bypass a security feature locally.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139930",
-   "epss": 0.6
-  },
-  {
-   "id": "CVE-2026-139932",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 8.2,
-   "desc": "Incomplete comparison with missing factors in Visual Studio Code allows an unauthorized attacker to bypass a security feature over a network.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139932",
-   "epss": 1.1
-  },
-  {
-   "id": "CVE-2026-141674",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 8.8,
-   "desc": "Improper isolation or compartmentalization in Microsoft PowerShell allows an authorized attacker to bypass a security feature locally.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141674",
-   "epss": 0.6
-  },
-  {
-   "id": "CVE-2026-142657",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 8.8,
-   "desc": "Improper control of generation of code ('code injection') in Microsoft PowerShell allows an authorized attacker to bypass a security feature locally.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142657",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-145701",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.0,
-   "desc": "Double free in Windows Network Connectivity Assistant Service allows an authorized attacker to elevate privileges locally.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145701",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-145702",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.0,
-   "desc": "Time-of-check time-of-use (toctou) race condition in Windows Storage allows an authorized attacker to elevate privileges locally.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145702",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-145703",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.8,
-   "desc": "Improper link resolution before file access ('link following') in Content Delivery Manager allows an authorized attacker to elevate privileges locally.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145703",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-145704",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.8,
-   "desc": "Improper link resolution before file access ('link following') in Winlogon allows an authorized attacker to elevate privileges locally.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145704",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-145705",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.5,
-   "desc": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-145706",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 8.8,
-   "desc": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145706",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-145707",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.0,
-   "desc": "Use after free in Windows Push Notifications allows an authorized attacker to elevate privileges locally.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145707",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-147585",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.5,
-   "desc": "JaVers javers-persistence-redis 7.8.0 contains a deserialization of untrusted data vulnerability in JaversRedisRepository.getHeadId() that passes the raw jv_head_id Redis key value to SerializationUtils.deserialize() without a type allow-list. Attackers with write access to the R",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147585",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-147588",
-   "published": "2026-12-08",
-   "severity": "high",
-   "score": 7.2,
-   "desc": "Erugo before 0.4.0 contains a server-side template injection vulnerability in EmailTemplatesController::updateTemplate that allows authenticated administrators to inject Twig code into email template fields. Attackers can trigger rendering through the forgot-password endpoint to ",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147588",
-   "epss": null
-  },
-  {
    "id": "CVE-2026-122376",
    "published": "2026-12-08",
    "severity": "high",
    "score": 8.1,
    "desc": "Adobe Experience Manager Forms JEE is affected by a Cross-Site Request Forgery (CSRF) vulnerability that could lead to arbitrary file system read. An attacker could exploit this vulnerability to gain unauthorized read access to files and modify data. Exploitation of this issue re",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122376",
-   "epss": null
+   "epss": 0.9
   },
   {
    "id": "CVE-2026-132868",
@@ -1678,7 +1552,7 @@
    "score": 8.8,
    "desc": "Adobe Experience Manager Forms JEE is affected by a Deserialization of Untrusted Data vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132868",
-   "epss": null
+   "epss": 1.6
   },
   {
    "id": "CVE-2026-140210",
@@ -1687,373 +1561,329 @@
    "score": 7.3,
    "desc": "Acrobat Reader is affected by an Incorrect Authorization vulnerability that could result in privilege escalation. A low-privileged attacker could exploit this vulnerability to gain limited read access and modify data. Exploitation of this issue does not require user interaction. ",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140210",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-146755",
-   "published": "2026-12-07",
-   "severity": "high",
-   "score": 7.5,
-   "desc": "tgt through 1.0.99 contains an integer overflow in iscsi_scsi_cmd_rx_start() that stores Expected Data Transfer Length in a signed int, preventing buffer allocation. Attackers logged into a target with no CHAP account can send a single 48-byte INQUIRY with length 0x80000060 to cr",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146755",
-   "epss": 0.8
-  },
-  {
-   "id": "CVE-2026-146757",
-   "published": "2026-12-07",
-   "severity": "high",
-   "score": 8.0,
-   "desc": "BlueKitchen BTstack through 1.8.3 contains a heap-based buffer overflow in the AVRCP controller parser in src/classic/avrcp_controller.c because avrcp_parser_reset() does not clear attribute_value_offset. Paired Bluetooth Classic peers can send crafted GET_ELEMENT_ATTRIBUTES resp",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146757",
-   "epss": 0.7
+   "epss": 0.2
   }
  ],
  "advisories": [
   {
-   "id": "GHSA-c35g-x539-955v",
-   "cve": "CVE-2026-133298",
-   "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133298 - ASP.NET Core Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-c35g-x539-955v",
-   "ecosystem": "nuget",
-   "package": "Microsoft.AspNetCore.App.Runtime.win-arm64",
-   "vulnerable_range": ">= 10.0.0, <= 10.0.15",
-   "patched": "10.0.16",
+   "id": "GHSA-r7g8-78wq-m666",
+   "cve": "CVE-2026-63631",
+   "severity": "critical",
+   "summary": "Kubeflow Model Registry allows cross-tenant access through an overly broad Istio authorization policy",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-r7g8-78wq-m666",
+   "ecosystem": "go",
+   "package": "github.com/kubeflow/hub",
+   "vulnerable_range": "< 0.3.11",
+   "patched": "0.3.11",
    "epss": null
   },
   {
-   "id": "GHSA-c35g-x539-955v",
-   "cve": "CVE-2026-133298",
-   "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133298 - ASP.NET Core Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-c35g-x539-955v",
-   "ecosystem": "nuget",
-   "package": "Microsoft.AspNetCore.App.Runtime.win-x64",
-   "vulnerable_range": ">= 10.0.0, <= 10.0.15",
-   "patched": "10.0.16",
+   "id": "GHSA-c84m-p8px-4wpx",
+   "cve": "CVE-2026-77402",
+   "severity": "critical",
+   "summary": "Spiral Framework: Session id path traversal in spiral/session leading to arbitrary file write",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-c84m-p8px-4wpx",
+   "ecosystem": "composer",
+   "package": "spiral/framework",
+   "vulnerable_range": "< 3.13.1",
+   "patched": "3.13.1",
    "epss": null
   },
   {
-   "id": "GHSA-c35g-x539-955v",
-   "cve": "CVE-2026-133298",
-   "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133298 - ASP.NET Core Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-c35g-x539-955v",
-   "ecosystem": "nuget",
-   "package": "Microsoft.AspNetCore.App.Runtime.win-x86",
-   "vulnerable_range": ">= 10.0.0, <= 10.0.15",
-   "patched": "10.0.16",
+   "id": "GHSA-c84m-p8px-4wpx",
+   "cve": "CVE-2026-77402",
+   "severity": "critical",
+   "summary": "Spiral Framework: Session id path traversal in spiral/session leading to arbitrary file write",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-c84m-p8px-4wpx",
+   "ecosystem": "composer",
+   "package": "spiral/framework",
+   "vulnerable_range": ">= 3.14.0, < 3.17.1",
+   "patched": "3.17.1",
    "epss": null
   },
   {
-   "id": "GHSA-c35g-x539-955v",
-   "cve": "CVE-2026-133298",
-   "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133298 - ASP.NET Core Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-c35g-x539-955v",
-   "ecosystem": "nuget",
-   "package": "Microsoft.AspNetCore.App.Runtime.linux-arm",
-   "vulnerable_range": ">= 10.0.0, <= 10.0.15",
-   "patched": "10.0.16",
+   "id": "GHSA-c84m-p8px-4wpx",
+   "cve": "CVE-2026-77402",
+   "severity": "critical",
+   "summary": "Spiral Framework: Session id path traversal in spiral/session leading to arbitrary file write",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-c84m-p8px-4wpx",
+   "ecosystem": "composer",
+   "package": "spiral/session",
+   "vulnerable_range": "< 3.13.1",
+   "patched": "3.13.1",
    "epss": null
   },
   {
-   "id": "GHSA-c35g-x539-955v",
-   "cve": "CVE-2026-133298",
-   "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133298 - ASP.NET Core Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-c35g-x539-955v",
-   "ecosystem": "nuget",
-   "package": "Microsoft.AspNetCore.App.Runtime.linux-arm64",
-   "vulnerable_range": ">= 10.0.0, <= 10.0.15",
-   "patched": "10.0.16",
+   "id": "GHSA-c84m-p8px-4wpx",
+   "cve": "CVE-2026-77402",
+   "severity": "critical",
+   "summary": "Spiral Framework: Session id path traversal in spiral/session leading to arbitrary file write",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-c84m-p8px-4wpx",
+   "ecosystem": "composer",
+   "package": "spiral/session",
+   "vulnerable_range": ">= 3.14.0, < 3.17.1",
+   "patched": "3.17.1",
    "epss": null
   },
   {
-   "id": "GHSA-c35g-x539-955v",
-   "cve": "CVE-2026-133298",
-   "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133298 - ASP.NET Core Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-c35g-x539-955v",
-   "ecosystem": "nuget",
-   "package": "Microsoft.AspNetCore.App.Runtime.linux-musl-arm",
-   "vulnerable_range": ">= 10.0.0, <= 10.0.15",
-   "patched": "10.0.16",
+   "id": "GHSA-xx8h-gw9m-m95p",
+   "cve": "CVE-2026-77624",
+   "severity": "critical",
+   "summary": "Kargo: Privilege escalation via Generic Resource Creation API Endpoints",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-xx8h-gw9m-m95p",
+   "ecosystem": "go",
+   "package": "github.com/akuity/kargo",
+   "vulnerable_range": ">= 0.1.0, < 1.9.10",
+   "patched": "1.9.10",
    "epss": null
   },
   {
-   "id": "GHSA-c35g-x539-955v",
-   "cve": "CVE-2026-133298",
-   "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133298 - ASP.NET Core Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-c35g-x539-955v",
-   "ecosystem": "nuget",
-   "package": "Microsoft.AspNetCore.App.Runtime.linux-musl-arm64",
-   "vulnerable_range": ">= 10.0.0, <= 10.0.15",
-   "patched": "10.0.16",
+   "id": "GHSA-xx8h-gw9m-m95p",
+   "cve": "CVE-2026-77624",
+   "severity": "critical",
+   "summary": "Kargo: Privilege escalation via Generic Resource Creation API Endpoints",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-xx8h-gw9m-m95p",
+   "ecosystem": "go",
+   "package": "github.com/akuity/kargo",
+   "vulnerable_range": ">= 1.10.0, < 1.10.9",
+   "patched": "1.10.9",
    "epss": null
   },
   {
-   "id": "GHSA-c35g-x539-955v",
-   "cve": "CVE-2026-133298",
-   "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133298 - ASP.NET Core Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-c35g-x539-955v",
-   "ecosystem": "nuget",
-   "package": "Microsoft.AspNetCore.App.Runtime.linux-musl-x64",
-   "vulnerable_range": ">= 10.0.0, <= 10.0.15",
-   "patched": "10.0.16",
+   "id": "GHSA-xx8h-gw9m-m95p",
+   "cve": "CVE-2026-77624",
+   "severity": "critical",
+   "summary": "Kargo: Privilege escalation via Generic Resource Creation API Endpoints",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-xx8h-gw9m-m95p",
+   "ecosystem": "go",
+   "package": "github.com/akuity/kargo",
+   "vulnerable_range": ">= 1.11.0, < 1.11.12",
+   "patched": "1.11.12",
    "epss": null
   },
   {
-   "id": "GHSA-c35g-x539-955v",
-   "cve": "CVE-2026-133298",
+   "id": "GHSA-qh3v-q696-68m4",
+   "cve": "CVE-2026-85710",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133298 - ASP.NET Core Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-c35g-x539-955v",
-   "ecosystem": "nuget",
-   "package": "Microsoft.AspNetCore.App.Runtime.linux-x64",
-   "vulnerable_range": ">= 10.0.0, <= 10.0.15",
-   "patched": "10.0.16",
+   "summary": "middleware-if-unless: Route Cache Collision Enables Authentication Middleware Bypass",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-qh3v-q696-68m4",
+   "ecosystem": "npm",
+   "package": "middleware-if-unless",
+   "vulnerable_range": "= 1.6.0",
+   "patched": "1.6.1",
    "epss": null
   },
   {
-   "id": "GHSA-c35g-x539-955v",
-   "cve": "CVE-2026-133298",
+   "id": "GHSA-g5mh-6738-qgh9",
+   "cve": "CVE-2026-85998",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133298 - ASP.NET Core Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-c35g-x539-955v",
-   "ecosystem": "nuget",
-   "package": "Microsoft.AspNetCore.App.Runtime.osx-arm64",
-   "vulnerable_range": ">= 10.0.0, <= 10.0.15",
-   "patched": "10.0.16",
+   "summary": "sdns: CD-bit query poisons shared cache - Bogus records served to validating (CD=0) clients",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-g5mh-6738-qgh9",
+   "ecosystem": "go",
+   "package": "github.com/semihalev/sdns",
+   "vulnerable_range": "< 1.7.3",
+   "patched": "1.7.3",
    "epss": null
   },
   {
-   "id": "GHSA-c35g-x539-955v",
-   "cve": "CVE-2026-133298",
+   "id": "GHSA-mqfw-f48p-2vc8",
+   "cve": "CVE-2026-85997",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133298 - ASP.NET Core Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-c35g-x539-955v",
-   "ecosystem": "nuget",
-   "package": "Microsoft.AspNetCore.App.Runtime.osx-x64",
-   "vulnerable_range": ">= 10.0.0, <= 10.0.15",
-   "patched": "10.0.16",
+   "summary": "sdns: Ghost-domain attack with prefetch after parent delegation withdrawal",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-mqfw-f48p-2vc8",
+   "ecosystem": "go",
+   "package": "github.com/semihalev/sdns",
+   "vulnerable_range": "< 1.7.3",
+   "patched": "1.7.3",
    "epss": null
   },
   {
-   "id": "GHSA-c35g-x539-955v",
-   "cve": "CVE-2026-133298",
+   "id": "GHSA-hvvp-67p3-j379",
+   "cve": "CVE-2026-67532",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133298 - ASP.NET Core Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-c35g-x539-955v",
-   "ecosystem": "nuget",
-   "package": "Microsoft.AspNetCore.App.Runtime.win-arm64",
-   "vulnerable_range": "= 11.0.0",
-   "patched": "11.0.1",
+   "summary": "FrontMCP: Transparent JWT Issuer and Audience Validation Bypass in `@frontmcp/auth` and `@frontmcp/sdk`",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-hvvp-67p3-j379",
+   "ecosystem": "npm",
+   "package": "@frontmcp/auth",
+   "vulnerable_range": "< 1.5.4",
+   "patched": "1.5.4",
    "epss": null
   },
   {
-   "id": "GHSA-c35g-x539-955v",
-   "cve": "CVE-2026-133298",
+   "id": "GHSA-hvvp-67p3-j379",
+   "cve": "CVE-2026-67532",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133298 - ASP.NET Core Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-c35g-x539-955v",
-   "ecosystem": "nuget",
-   "package": "Microsoft.AspNetCore.App.Runtime.win-x64",
-   "vulnerable_range": "= 11.0.0",
-   "patched": "11.0.1",
+   "summary": "FrontMCP: Transparent JWT Issuer and Audience Validation Bypass in `@frontmcp/auth` and `@frontmcp/sdk`",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-hvvp-67p3-j379",
+   "ecosystem": "npm",
+   "package": "@frontmcp/sdk",
+   "vulnerable_range": "< 1.5.4",
+   "patched": "1.5.4",
    "epss": null
   },
   {
-   "id": "GHSA-c35g-x539-955v",
-   "cve": "CVE-2026-133298",
+   "id": "GHSA-xwg7-7579-vg67",
+   "cve": "CVE-2026-85276",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133298 - ASP.NET Core Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-c35g-x539-955v",
-   "ecosystem": "nuget",
-   "package": "Microsoft.AspNetCore.App.Runtime.win-x86",
-   "vulnerable_range": "= 11.0.0",
-   "patched": "11.0.1",
+   "summary": "Braintrust: LiteLLM instrumentation may record provider credentials in Braintrust trace metadata",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-xwg7-7579-vg67",
+   "ecosystem": "pip",
+   "package": "braintrust",
+   "vulnerable_range": ">= 0.2.0, < 0.28.0",
+   "patched": "0.28.0",
    "epss": null
   },
   {
-   "id": "GHSA-c35g-x539-955v",
-   "cve": "CVE-2026-133298",
+   "id": "GHSA-h8xp-g5cq-35xw",
+   "cve": "CVE-2026-85273",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133298 - ASP.NET Core Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-c35g-x539-955v",
-   "ecosystem": "nuget",
-   "package": "Microsoft.AspNetCore.App.Runtime.linux-arm",
-   "vulnerable_range": "= 11.0.0",
-   "patched": "11.0.1",
+   "summary": "Braintrust: Claude Agent SDK instrumentation may record API keys in Braintrust trace metadata",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-h8xp-g5cq-35xw",
+   "ecosystem": "npm",
+   "package": "braintrust",
+   "vulnerable_range": ">= 0.4.0, < 3.23.1",
+   "patched": "3.23.1",
    "epss": null
   },
   {
-   "id": "GHSA-c35g-x539-955v",
-   "cve": "CVE-2026-133298",
+   "id": "GHSA-f5rx-pv38-28f9",
+   "cve": "CVE-2026-63185",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133298 - ASP.NET Core Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-c35g-x539-955v",
-   "ecosystem": "nuget",
-   "package": "Microsoft.AspNetCore.App.Runtime.linux-arm64",
-   "vulnerable_range": "= 11.0.0",
-   "patched": "11.0.1",
+   "summary": "Bracex: Denial of Service via Exponential-Time Backtracking on Unbalanced Braces",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-f5rx-pv38-28f9",
+   "ecosystem": "pip",
+   "package": "bracex",
+   "vulnerable_range": "< 3.0",
+   "patched": "3.0",
    "epss": null
   },
   {
-   "id": "GHSA-c35g-x539-955v",
-   "cve": "CVE-2026-133298",
+   "id": "GHSA-m735-6r63-9h7q",
+   "cve": "CVE-2026-82400",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133298 - ASP.NET Core Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-c35g-x539-955v",
-   "ecosystem": "nuget",
-   "package": "Microsoft.AspNetCore.App.Runtime.linux-musl-arm",
-   "vulnerable_range": "= 11.0.0",
-   "patched": "11.0.1",
+   "summary": "OpenA2A AIM: Delegation verification does not enforce the signed expiry window (expired delegations verify as valid)",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-m735-6r63-9h7q",
+   "ecosystem": "npm",
+   "package": "@opena2a/aim-sdk",
+   "vulnerable_range": ">= 1.0.0, < 1.0.3",
+   "patched": "1.0.3",
    "epss": null
   },
   {
-   "id": "GHSA-c35g-x539-955v",
-   "cve": "CVE-2026-133298",
+   "id": "GHSA-q3p5-v4g2-85hm",
+   "cve": "CVE-2026-62981",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133298 - ASP.NET Core Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-c35g-x539-955v",
-   "ecosystem": "nuget",
-   "package": "Microsoft.AspNetCore.App.Runtime.linux-musl-arm64",
-   "vulnerable_range": "= 11.0.0",
-   "patched": "11.0.1",
+   "summary": "Bracex: Denial of Service via Omission of Empty Comma-Slot Counting",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-q3p5-v4g2-85hm",
+   "ecosystem": "pip",
+   "package": "bracex",
+   "vulnerable_range": "<= 2.6",
+   "patched": "2.7",
    "epss": null
   },
   {
-   "id": "GHSA-c35g-x539-955v",
-   "cve": "CVE-2026-133298",
+   "id": "GHSA-88pj-cgpg-492r",
+   "cve": "CVE-2026-62980",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133298 - ASP.NET Core Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-c35g-x539-955v",
-   "ecosystem": "nuget",
-   "package": "Microsoft.AspNetCore.App.Runtime.linux-musl-x64",
-   "vulnerable_range": "= 11.0.0",
-   "patched": "11.0.1",
+   "summary": "Bracex: Denial of Service via Uncontrolled Recursion When Gathering Literals",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-88pj-cgpg-492r",
+   "ecosystem": "pip",
+   "package": "bracex",
+   "vulnerable_range": "<= 2.6",
+   "patched": "2.7",
    "epss": null
   },
   {
-   "id": "GHSA-c35g-x539-955v",
-   "cve": "CVE-2026-133298",
+   "id": "GHSA-mq5m-fmj8-28hr",
+   "cve": "CVE-2026-81191",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133298 - ASP.NET Core Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-c35g-x539-955v",
-   "ecosystem": "nuget",
-   "package": "Microsoft.AspNetCore.App.Runtime.linux-x64",
-   "vulnerable_range": "= 11.0.0",
-   "patched": "11.0.1",
+   "summary": "Micronaut gRPC JSON proxy aggregates unbounded server-streaming responses into memory",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-mq5m-fmj8-28hr",
+   "ecosystem": "maven",
+   "package": "io.micronaut.grpc:micronaut-protobuff-json-support",
+   "vulnerable_range": ">= 4.11.0, < 4.13.0",
+   "patched": "4.13.0",
    "epss": null
   },
   {
-   "id": "GHSA-c35g-x539-955v",
-   "cve": "CVE-2026-133298",
+   "id": "GHSA-mq5m-fmj8-28hr",
+   "cve": "CVE-2026-81191",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133298 - ASP.NET Core Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-c35g-x539-955v",
-   "ecosystem": "nuget",
-   "package": "Microsoft.AspNetCore.App.Runtime.osx-arm64",
-   "vulnerable_range": "= 11.0.0",
-   "patched": "11.0.1",
+   "summary": "Micronaut gRPC JSON proxy aggregates unbounded server-streaming responses into memory",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-mq5m-fmj8-28hr",
+   "ecosystem": "maven",
+   "package": "io.micronaut.grpc:micronaut-protobuff-json-support",
+   "vulnerable_range": ">= 5.0.0-M1, < 5.0.1",
+   "patched": "5.0.1",
    "epss": null
   },
   {
-   "id": "GHSA-c35g-x539-955v",
-   "cve": "CVE-2026-133298",
+   "id": "GHSA-33x2-jv8j-4cxv",
+   "cve": "CVE-2026-62678",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133298 - ASP.NET Core Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-c35g-x539-955v",
-   "ecosystem": "nuget",
-   "package": "Microsoft.AspNetCore.App.Runtime.osx-x64",
-   "vulnerable_range": "= 11.0.0",
-   "patched": "11.0.1",
+   "summary": "Kanban: Command Execution via `runCommand` API is possible through DNS Rebinding",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-33x2-jv8j-4cxv",
+   "ecosystem": "npm",
+   "package": "kanban",
+   "vulnerable_range": "<= 0.1.65",
+   "patched": "0.1.66",
    "epss": null
   },
   {
-   "id": "GHSA-c35g-x539-955v",
-   "cve": "CVE-2026-133298",
+   "id": "GHSA-2c7x-4vwq-c58v",
+   "cve": "CVE-2026-62358",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133298 - ASP.NET Core Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-c35g-x539-955v",
-   "ecosystem": "nuget",
-   "package": "Microsoft.AspNetCore.Mvc.Core",
-   "vulnerable_range": ">= 2.3.0, <= 2.3.14",
-   "patched": "2.3.15",
+   "summary": "secon-tool: Signature Verification Bypass via Unsigned CMS Message",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-2c7x-4vwq-c58v",
+   "ecosystem": "maven",
+   "package": "de.tk.opensource:secon-tool",
+   "vulnerable_range": "< 1.2.2",
+   "patched": "1.2.2",
    "epss": null
   },
   {
-   "id": "GHSA-ffhp-5cmr-mj35",
-   "cve": "CVE-2026-133292",
+   "id": "GHSA-55x7-cxhh-m8j3",
+   "cve": "CVE-2026-63480",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133292 - ASP.NET Core Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-ffhp-5cmr-mj35",
-   "ecosystem": "nuget",
-   "package": "Microsoft.AspNetCore.Mvc.Formatters.Json",
-   "vulnerable_range": ">= 2.3.0, <= 2.3.14",
-   "patched": "2.3.15",
+   "summary": "DevGuard: Path traversal in in-toto supply-chain link upload allows authenticated project members to write arbitrary files on the DevGuard server",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-55x7-cxhh-m8j3",
+   "ecosystem": "go",
+   "package": "github.com/l3montree-dev/devguard",
+   "vulnerable_range": "<= 1.7.3",
+   "patched": "1.8.0",
    "epss": null
   },
   {
-   "id": "GHSA-ffhp-5cmr-mj35",
-   "cve": "CVE-2026-133292",
+   "id": "GHSA-mr7c-36pq-2g89",
+   "cve": "CVE-2026-136570",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133292 - ASP.NET Core Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-ffhp-5cmr-mj35",
-   "ecosystem": "nuget",
-   "package": "Microsoft.AspNetCore.Mvc.NewtonsoftJson",
-   "vulnerable_range": ">= 10.0.0, <= 10.0.15",
-   "patched": "10.0.16",
-   "epss": null
-  },
-  {
-   "id": "GHSA-ffhp-5cmr-mj35",
-   "cve": "CVE-2026-133292",
-   "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133292 - ASP.NET Core Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-ffhp-5cmr-mj35",
-   "ecosystem": "nuget",
-   "package": "Microsoft.AspNetCore.Mvc.NewtonsoftJson",
-   "vulnerable_range": "= 11.0.0",
-   "patched": "11.0.1",
-   "epss": null
-  },
-  {
-   "id": "GHSA-v6gj-8rrw-2vg5",
-   "cve": "CVE-2026-133285",
-   "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133285 - .NET Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-v6gj-8rrw-2vg5",
+   "summary": "Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-mr7c-36pq-2g89",
    "ecosystem": "nuget",
    "package": "Microsoft.NETCore.App.Runtime.win-arm64",
    "vulnerable_range": ">= 10.0.0, < 10.0.16",
@@ -2061,12 +1891,12 @@
    "epss": null
   },
   {
-   "id": "GHSA-v6gj-8rrw-2vg5",
-   "cve": "CVE-2026-133285",
+   "id": "GHSA-mr7c-36pq-2g89",
+   "cve": "CVE-2026-136570",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133285 - .NET Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-v6gj-8rrw-2vg5",
+   "summary": "Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-mr7c-36pq-2g89",
    "ecosystem": "nuget",
    "package": "Microsoft.NETCore.App.Runtime.win-x64",
    "vulnerable_range": ">= 10.0.0, < 10.0.16",
@@ -2074,12 +1904,12 @@
    "epss": null
   },
   {
-   "id": "GHSA-v6gj-8rrw-2vg5",
-   "cve": "CVE-2026-133285",
+   "id": "GHSA-mr7c-36pq-2g89",
+   "cve": "CVE-2026-136570",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133285 - .NET Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-v6gj-8rrw-2vg5",
+   "summary": "Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-mr7c-36pq-2g89",
    "ecosystem": "nuget",
    "package": "Microsoft.NETCore.App.Runtime.win-x86",
    "vulnerable_range": ">= 10.0.0, < 10.0.16",
@@ -2087,12 +1917,12 @@
    "epss": null
   },
   {
-   "id": "GHSA-v6gj-8rrw-2vg5",
-   "cve": "CVE-2026-133285",
+   "id": "GHSA-mr7c-36pq-2g89",
+   "cve": "CVE-2026-136570",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133285 - .NET Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-v6gj-8rrw-2vg5",
+   "summary": "Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-mr7c-36pq-2g89",
    "ecosystem": "nuget",
    "package": "Microsoft.NETCore.App.Runtime.linux-arm",
    "vulnerable_range": ">= 10.0.0, < 10.0.16",
@@ -2100,12 +1930,12 @@
    "epss": null
   },
   {
-   "id": "GHSA-v6gj-8rrw-2vg5",
-   "cve": "CVE-2026-133285",
+   "id": "GHSA-mr7c-36pq-2g89",
+   "cve": "CVE-2026-136570",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133285 - .NET Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-v6gj-8rrw-2vg5",
+   "summary": "Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-mr7c-36pq-2g89",
    "ecosystem": "nuget",
    "package": "Microsoft.NETCore.App.Runtime.linux-arm64",
    "vulnerable_range": ">= 10.0.0, < 10.0.16",
@@ -2113,12 +1943,12 @@
    "epss": null
   },
   {
-   "id": "GHSA-v6gj-8rrw-2vg5",
-   "cve": "CVE-2026-133285",
+   "id": "GHSA-mr7c-36pq-2g89",
+   "cve": "CVE-2026-136570",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133285 - .NET Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-v6gj-8rrw-2vg5",
+   "summary": "Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-mr7c-36pq-2g89",
    "ecosystem": "nuget",
    "package": "Microsoft.NETCore.App.Runtime.linux-musl-arm",
    "vulnerable_range": ">= 10.0.0, < 10.0.16",
@@ -2126,12 +1956,12 @@
    "epss": null
   },
   {
-   "id": "GHSA-v6gj-8rrw-2vg5",
-   "cve": "CVE-2026-133285",
+   "id": "GHSA-mr7c-36pq-2g89",
+   "cve": "CVE-2026-136570",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133285 - .NET Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-v6gj-8rrw-2vg5",
+   "summary": "Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-mr7c-36pq-2g89",
    "ecosystem": "nuget",
    "package": "Microsoft.NETCore.App.Runtime.linux-musl-arm64",
    "vulnerable_range": ">= 10.0.0, < 10.0.16",
@@ -2139,12 +1969,12 @@
    "epss": null
   },
   {
-   "id": "GHSA-v6gj-8rrw-2vg5",
-   "cve": "CVE-2026-133285",
+   "id": "GHSA-mr7c-36pq-2g89",
+   "cve": "CVE-2026-136570",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133285 - .NET Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-v6gj-8rrw-2vg5",
+   "summary": "Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-mr7c-36pq-2g89",
    "ecosystem": "nuget",
    "package": "Microsoft.NETCore.App.Runtime.linux-musl-x64",
    "vulnerable_range": ">= 10.0.0, < 10.0.16",
@@ -2152,12 +1982,12 @@
    "epss": null
   },
   {
-   "id": "GHSA-v6gj-8rrw-2vg5",
-   "cve": "CVE-2026-133285",
+   "id": "GHSA-mr7c-36pq-2g89",
+   "cve": "CVE-2026-136570",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133285 - .NET Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-v6gj-8rrw-2vg5",
+   "summary": "Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-mr7c-36pq-2g89",
    "ecosystem": "nuget",
    "package": "Microsoft.NETCore.App.Runtime.linux-x64",
    "vulnerable_range": ">= 10.0.0, < 10.0.16",
@@ -2165,12 +1995,12 @@
    "epss": null
   },
   {
-   "id": "GHSA-v6gj-8rrw-2vg5",
-   "cve": "CVE-2026-133285",
+   "id": "GHSA-mr7c-36pq-2g89",
+   "cve": "CVE-2026-136570",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133285 - .NET Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-v6gj-8rrw-2vg5",
+   "summary": "Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-mr7c-36pq-2g89",
    "ecosystem": "nuget",
    "package": "Microsoft.NETCore.App.Runtime.osx-arm64",
    "vulnerable_range": ">= 10.0.0, < 10.0.16",
@@ -2178,12 +2008,12 @@
    "epss": null
   },
   {
-   "id": "GHSA-v6gj-8rrw-2vg5",
-   "cve": "CVE-2026-133285",
+   "id": "GHSA-mr7c-36pq-2g89",
+   "cve": "CVE-2026-136570",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133285 - .NET Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-v6gj-8rrw-2vg5",
+   "summary": "Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-mr7c-36pq-2g89",
    "ecosystem": "nuget",
    "package": "Microsoft.NETCore.App.Runtime.osx-x64",
    "vulnerable_range": ">= 10.0.0, < 10.0.16",
@@ -2191,12 +2021,12 @@
    "epss": null
   },
   {
-   "id": "GHSA-v6gj-8rrw-2vg5",
-   "cve": "CVE-2026-133285",
+   "id": "GHSA-mr7c-36pq-2g89",
+   "cve": "CVE-2026-136570",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133285 - .NET Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-v6gj-8rrw-2vg5",
+   "summary": "Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-mr7c-36pq-2g89",
    "ecosystem": "nuget",
    "package": "Microsoft.NETCore.App.Runtime.win-arm64",
    "vulnerable_range": "= 11.0.0",
@@ -2204,12 +2034,12 @@
    "epss": null
   },
   {
-   "id": "GHSA-v6gj-8rrw-2vg5",
-   "cve": "CVE-2026-133285",
+   "id": "GHSA-mr7c-36pq-2g89",
+   "cve": "CVE-2026-136570",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133285 - .NET Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-v6gj-8rrw-2vg5",
+   "summary": "Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-mr7c-36pq-2g89",
    "ecosystem": "nuget",
    "package": "Microsoft.NETCore.App.Runtime.win-x64",
    "vulnerable_range": "= 11.0.0",
@@ -2217,12 +2047,12 @@
    "epss": null
   },
   {
-   "id": "GHSA-v6gj-8rrw-2vg5",
-   "cve": "CVE-2026-133285",
+   "id": "GHSA-mr7c-36pq-2g89",
+   "cve": "CVE-2026-136570",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133285 - .NET Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-v6gj-8rrw-2vg5",
+   "summary": "Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-mr7c-36pq-2g89",
    "ecosystem": "nuget",
    "package": "Microsoft.NETCore.App.Runtime.win-x86",
    "vulnerable_range": "= 11.0.0",
@@ -2230,12 +2060,12 @@
    "epss": null
   },
   {
-   "id": "GHSA-v6gj-8rrw-2vg5",
-   "cve": "CVE-2026-133285",
+   "id": "GHSA-mr7c-36pq-2g89",
+   "cve": "CVE-2026-136570",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133285 - .NET Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-v6gj-8rrw-2vg5",
+   "summary": "Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-mr7c-36pq-2g89",
    "ecosystem": "nuget",
    "package": "Microsoft.NETCore.App.Runtime.linux-arm",
    "vulnerable_range": "= 11.0.0",
@@ -2243,12 +2073,12 @@
    "epss": null
   },
   {
-   "id": "GHSA-v6gj-8rrw-2vg5",
-   "cve": "CVE-2026-133285",
+   "id": "GHSA-mr7c-36pq-2g89",
+   "cve": "CVE-2026-136570",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133285 - .NET Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-v6gj-8rrw-2vg5",
+   "summary": "Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-mr7c-36pq-2g89",
    "ecosystem": "nuget",
    "package": "Microsoft.NETCore.App.Runtime.linux-arm64",
    "vulnerable_range": "= 11.0.0",
@@ -2256,12 +2086,12 @@
    "epss": null
   },
   {
-   "id": "GHSA-v6gj-8rrw-2vg5",
-   "cve": "CVE-2026-133285",
+   "id": "GHSA-mr7c-36pq-2g89",
+   "cve": "CVE-2026-136570",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133285 - .NET Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-v6gj-8rrw-2vg5",
+   "summary": "Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-mr7c-36pq-2g89",
    "ecosystem": "nuget",
    "package": "Microsoft.NETCore.App.Runtime.linux-musl-arm",
    "vulnerable_range": "= 11.0.0",
@@ -2269,12 +2099,12 @@
    "epss": null
   },
   {
-   "id": "GHSA-v6gj-8rrw-2vg5",
-   "cve": "CVE-2026-133285",
+   "id": "GHSA-mr7c-36pq-2g89",
+   "cve": "CVE-2026-136570",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133285 - .NET Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-v6gj-8rrw-2vg5",
+   "summary": "Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-mr7c-36pq-2g89",
    "ecosystem": "nuget",
    "package": "Microsoft.NETCore.App.Runtime.linux-musl-arm64",
    "vulnerable_range": "= 11.0.0",
@@ -2282,12 +2112,12 @@
    "epss": null
   },
   {
-   "id": "GHSA-v6gj-8rrw-2vg5",
-   "cve": "CVE-2026-133285",
+   "id": "GHSA-mr7c-36pq-2g89",
+   "cve": "CVE-2026-136570",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133285 - .NET Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-v6gj-8rrw-2vg5",
+   "summary": "Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-mr7c-36pq-2g89",
    "ecosystem": "nuget",
    "package": "Microsoft.NETCore.App.Runtime.linux-musl-x64",
    "vulnerable_range": "= 11.0.0",
@@ -2295,12 +2125,12 @@
    "epss": null
   },
   {
-   "id": "GHSA-v6gj-8rrw-2vg5",
-   "cve": "CVE-2026-133285",
+   "id": "GHSA-mr7c-36pq-2g89",
+   "cve": "CVE-2026-136570",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133285 - .NET Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-v6gj-8rrw-2vg5",
+   "summary": "Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-mr7c-36pq-2g89",
    "ecosystem": "nuget",
    "package": "Microsoft.NETCore.App.Runtime.linux-x64",
    "vulnerable_range": "= 11.0.0",
@@ -2308,12 +2138,12 @@
    "epss": null
   },
   {
-   "id": "GHSA-v6gj-8rrw-2vg5",
-   "cve": "CVE-2026-133285",
+   "id": "GHSA-mr7c-36pq-2g89",
+   "cve": "CVE-2026-136570",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133285 - .NET Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-v6gj-8rrw-2vg5",
+   "summary": "Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-mr7c-36pq-2g89",
    "ecosystem": "nuget",
    "package": "Microsoft.NETCore.App.Runtime.osx-arm64",
    "vulnerable_range": "= 11.0.0",
@@ -2321,12 +2151,12 @@
    "epss": null
   },
   {
-   "id": "GHSA-v6gj-8rrw-2vg5",
-   "cve": "CVE-2026-133285",
+   "id": "GHSA-mr7c-36pq-2g89",
+   "cve": "CVE-2026-136570",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-133285 - .NET Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-v6gj-8rrw-2vg5",
+   "summary": "Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-mr7c-36pq-2g89",
    "ecosystem": "nuget",
    "package": "Microsoft.NETCore.App.Runtime.osx-x64",
    "vulnerable_range": "= 11.0.0",
@@ -2334,51 +2164,38 @@
    "epss": null
   },
   {
-   "id": "GHSA-jhxf-6qff-p2jg",
-   "cve": "CVE-2026-128145",
+   "id": "GHSA-mr7c-36pq-2g89",
+   "cve": "CVE-2026-136570",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-128145 - .NET Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-jhxf-6qff-p2jg",
+   "summary": "Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-mr7c-36pq-2g89",
    "ecosystem": "nuget",
-   "package": "Microsoft.NETCore.App.Runtime.win-arm64",
+   "package": "System.Text.Json",
    "vulnerable_range": ">= 10.0.0, <= 10.0.15",
    "patched": "10.0.16",
    "epss": null
   },
   {
-   "id": "GHSA-jhxf-6qff-p2jg",
-   "cve": "CVE-2026-128145",
+   "id": "GHSA-mr7c-36pq-2g89",
+   "cve": "CVE-2026-136570",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-128145 - .NET Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-jhxf-6qff-p2jg",
+   "summary": "Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-mr7c-36pq-2g89",
    "ecosystem": "nuget",
-   "package": "Microsoft.NETCore.App.Runtime.win-x64",
-   "vulnerable_range": ">= 10.0.0, <= 10.0.15",
-   "patched": "10.0.16",
+   "package": "System.Text.Json",
+   "vulnerable_range": "= 11.0.0",
+   "patched": "11.0.1",
    "epss": null
   },
   {
-   "id": "GHSA-jhxf-6qff-p2jg",
-   "cve": "CVE-2026-128145",
+   "id": "GHSA-qq45-j3hf-6c4j",
+   "cve": "CVE-2026-133284",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-128145 - .NET Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-jhxf-6qff-p2jg",
-   "ecosystem": "nuget",
-   "package": "Microsoft.NETCore.App.Runtime.win-x86",
-   "vulnerable_range": ">= 10.0.0, <= 10.0.15",
-   "patched": "10.0.16",
-   "epss": null
-  },
-  {
-   "id": "GHSA-jhxf-6qff-p2jg",
-   "cve": "CVE-2026-128145",
-   "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-128145 - .NET Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-jhxf-6qff-p2jg",
+   "summary": "Microsoft Security Advisory CVE-2026-133284 - .NET Security Feature Bypass Vulnerability",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-qq45-j3hf-6c4j",
    "ecosystem": "nuget",
    "package": "Microsoft.NETCore.App.Runtime.linux-arm",
    "vulnerable_range": ">= 10.0.0, <= 10.0.15",
@@ -2386,12 +2203,12 @@
    "epss": null
   },
   {
-   "id": "GHSA-jhxf-6qff-p2jg",
-   "cve": "CVE-2026-128145",
+   "id": "GHSA-qq45-j3hf-6c4j",
+   "cve": "CVE-2026-133284",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-128145 - .NET Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-jhxf-6qff-p2jg",
+   "summary": "Microsoft Security Advisory CVE-2026-133284 - .NET Security Feature Bypass Vulnerability",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-qq45-j3hf-6c4j",
    "ecosystem": "nuget",
    "package": "Microsoft.NETCore.App.Runtime.linux-arm64",
    "vulnerable_range": ">= 10.0.0, <= 10.0.15",
@@ -2399,12 +2216,12 @@
    "epss": null
   },
   {
-   "id": "GHSA-jhxf-6qff-p2jg",
-   "cve": "CVE-2026-128145",
+   "id": "GHSA-qq45-j3hf-6c4j",
+   "cve": "CVE-2026-133284",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-128145 - .NET Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-jhxf-6qff-p2jg",
+   "summary": "Microsoft Security Advisory CVE-2026-133284 - .NET Security Feature Bypass Vulnerability",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-qq45-j3hf-6c4j",
    "ecosystem": "nuget",
    "package": "Microsoft.NETCore.App.Runtime.linux-musl-arm",
    "vulnerable_range": ">= 10.0.0, <= 10.0.15",
@@ -2412,12 +2229,12 @@
    "epss": null
   },
   {
-   "id": "GHSA-jhxf-6qff-p2jg",
-   "cve": "CVE-2026-128145",
+   "id": "GHSA-qq45-j3hf-6c4j",
+   "cve": "CVE-2026-133284",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-128145 - .NET Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-jhxf-6qff-p2jg",
+   "summary": "Microsoft Security Advisory CVE-2026-133284 - .NET Security Feature Bypass Vulnerability",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-qq45-j3hf-6c4j",
    "ecosystem": "nuget",
    "package": "Microsoft.NETCore.App.Runtime.linux-musl-arm64",
    "vulnerable_range": ">= 10.0.0, <= 10.0.15",
@@ -2425,12 +2242,12 @@
    "epss": null
   },
   {
-   "id": "GHSA-jhxf-6qff-p2jg",
-   "cve": "CVE-2026-128145",
+   "id": "GHSA-qq45-j3hf-6c4j",
+   "cve": "CVE-2026-133284",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-128145 - .NET Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-jhxf-6qff-p2jg",
+   "summary": "Microsoft Security Advisory CVE-2026-133284 - .NET Security Feature Bypass Vulnerability",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-qq45-j3hf-6c4j",
    "ecosystem": "nuget",
    "package": "Microsoft.NETCore.App.Runtime.linux-musl-x64",
    "vulnerable_range": ">= 10.0.0, <= 10.0.15",
@@ -2438,12 +2255,12 @@
    "epss": null
   },
   {
-   "id": "GHSA-jhxf-6qff-p2jg",
-   "cve": "CVE-2026-128145",
+   "id": "GHSA-qq45-j3hf-6c4j",
+   "cve": "CVE-2026-133284",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-128145 - .NET Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-jhxf-6qff-p2jg",
+   "summary": "Microsoft Security Advisory CVE-2026-133284 - .NET Security Feature Bypass Vulnerability",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-qq45-j3hf-6c4j",
    "ecosystem": "nuget",
    "package": "Microsoft.NETCore.App.Runtime.linux-x64",
    "vulnerable_range": ">= 10.0.0, <= 10.0.15",
@@ -2451,40 +2268,79 @@
    "epss": null
   },
   {
-   "id": "GHSA-jhxf-6qff-p2jg",
-   "cve": "CVE-2026-128145",
+   "id": "GHSA-qq45-j3hf-6c4j",
+   "cve": "CVE-2026-133284",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-128145 - .NET Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-jhxf-6qff-p2jg",
+   "summary": "Microsoft Security Advisory CVE-2026-133284 - .NET Security Feature Bypass Vulnerability",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-qq45-j3hf-6c4j",
    "ecosystem": "nuget",
-   "package": "Microsoft.NETCore.App.Runtime.osx-arm64",
-   "vulnerable_range": ">= 10.0.0, <= 10.0.15",
-   "patched": "10.0.16",
+   "package": "Microsoft.NETCore.App.Runtime.linux-arm",
+   "vulnerable_range": "= 11.0.0",
+   "patched": "11.0.1",
    "epss": null
   },
   {
-   "id": "GHSA-jhxf-6qff-p2jg",
-   "cve": "CVE-2026-128145",
+   "id": "GHSA-qq45-j3hf-6c4j",
+   "cve": "CVE-2026-133284",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-128145 - .NET Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-jhxf-6qff-p2jg",
+   "summary": "Microsoft Security Advisory CVE-2026-133284 - .NET Security Feature Bypass Vulnerability",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-qq45-j3hf-6c4j",
    "ecosystem": "nuget",
-   "package": "Microsoft.NETCore.App.Runtime.osx-x64",
-   "vulnerable_range": ">= 10.0.0, <= 10.0.15",
-   "patched": "10.0.16",
+   "package": "Microsoft.NETCore.App.Runtime.linux-arm64",
+   "vulnerable_range": "= 11.0.0",
+   "patched": "11.0.1",
    "epss": null
   },
   {
-   "id": "GHSA-jhxf-6qff-p2jg",
-   "cve": "CVE-2026-128145",
+   "id": "GHSA-qq45-j3hf-6c4j",
+   "cve": "CVE-2026-133284",
    "severity": "high",
-   "summary": "Microsoft Security Advisory CVE-2026-128145 - .NET Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "url": "https://github.com/advisories/GHSA-jhxf-6qff-p2jg",
+   "summary": "Microsoft Security Advisory CVE-2026-133284 - .NET Security Feature Bypass Vulnerability",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-qq45-j3hf-6c4j",
    "ecosystem": "nuget",
-   "package": "Microsoft.NETCore.App.Runtime.win-arm64",
+   "package": "Microsoft.NETCore.App.Runtime.linux-musl-arm",
+   "vulnerable_range": "= 11.0.0",
+   "patched": "11.0.1",
+   "epss": null
+  },
+  {
+   "id": "GHSA-qq45-j3hf-6c4j",
+   "cve": "CVE-2026-133284",
+   "severity": "high",
+   "summary": "Microsoft Security Advisory CVE-2026-133284 - .NET Security Feature Bypass Vulnerability",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-qq45-j3hf-6c4j",
+   "ecosystem": "nuget",
+   "package": "Microsoft.NETCore.App.Runtime.linux-musl-arm64",
+   "vulnerable_range": "= 11.0.0",
+   "patched": "11.0.1",
+   "epss": null
+  },
+  {
+   "id": "GHSA-qq45-j3hf-6c4j",
+   "cve": "CVE-2026-133284",
+   "severity": "high",
+   "summary": "Microsoft Security Advisory CVE-2026-133284 - .NET Security Feature Bypass Vulnerability",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-qq45-j3hf-6c4j",
+   "ecosystem": "nuget",
+   "package": "Microsoft.NETCore.App.Runtime.linux-musl-x64",
+   "vulnerable_range": "= 11.0.0",
+   "patched": "11.0.1",
+   "epss": null
+  },
+  {
+   "id": "GHSA-qq45-j3hf-6c4j",
+   "cve": "CVE-2026-133284",
+   "severity": "high",
+   "summary": "Microsoft Security Advisory CVE-2026-133284 - .NET Security Feature Bypass Vulnerability",
+   "published": "2026-12-11",
+   "url": "https://github.com/advisories/GHSA-qq45-j3hf-6c4j",
+   "ecosystem": "nuget",
+   "package": "Microsoft.NETCore.App.Runtime.linux-x64",
    "vulnerable_range": "= 11.0.0",
    "patched": "11.0.1",
    "epss": null
@@ -2492,37 +2348,29 @@
  ],
  "counts_by_day": [
   {
-   "date": "2026-12-07",
-   "n": 2
-  },
-  {
    "date": "2026-12-08",
-   "n": 69
+   "n": 4
   },
   {
    "date": "2026-12-09",
-   "n": 44
+   "n": 40
   },
   {
    "date": "2026-12-10",
-   "n": 78
+   "n": 58
+  },
+  {
+   "date": "2026-12-11",
+   "n": 75
   }
  ],
  "counts_by_severity": {
-  "critical": 33,
-  "high": 158
+  "critical": 25,
+  "high": 150
  },
  "today": {
   "new_kev": [
-   "CVE-2026-136858",
-   "CVE-2026-147577",
-   "CVE-2026-0342",
-   "CVE-2026-23871",
-   "CVE-2026-52910",
-   "CVE-2026-142748",
-   "CVE-2026-145717",
-   "CVE-2026-144435",
-   "CVE-2026-131530"
+   "CVE-2026-105519"
   ],
   "is_first_run": false
  }

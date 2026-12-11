@@ -1,0 +1,118 @@
+{
+ "desk": "github",
+ "date": "2026-12-11",
+ "band": {
+  "new_trending": [
+   "cloudflare/security-audit-skill",
+   "KKKKhazix/khazix-skills",
+   "MervinPraison/PraisonAI",
+   "DietrichGebert/ponytail",
+   "weave-os/router",
+   "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+   "xtool-org/xtool"
+  ],
+  "new_releases": [
+   {
+    "repo": "NousResearch/hermes-agent",
+    "tag": "waived-rc.3-v1.0.2-2",
+    "url": "https://github.com/NousResearch/hermes-agent/releases/tag/waived-rc.3-v1.0.2-2"
+   },
+   {
+    "repo": "firecrawl/firecrawl",
+    "tag": "v2.11.947",
+    "url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.947"
+   },
+   {
+    "repo": "ollama/ollama",
+    "tag": "v0.40.22",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22"
+   },
+   {
+    "repo": "deepseek-ai/deepseek-harness",
+    "tag": "dsh-v0.3.0-alpha.1",
+    "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-alpha.1"
+   },
+   {
+    "repo": "langgenius/dify",
+    "tag": "1.21.0",
+    "url": "https://github.com/langgenius/dify/releases/tag/1.21.0"
+   },
+   {
+    "repo": "huggingface/transformers",
+    "tag": "v5.27.1",
+    "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1"
+   },
+   {
+    "repo": "pytorch/pytorch",
+    "tag": "viable/strict/1797011440",
+    "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797011440"
+   },
+   {
+    "repo": "moby/moby",
+    "tag": "docker-v29.10.2",
+    "url": "https://github.com/moby/moby/releases/tag/docker-v29.10.2"
+   },
+   {
+    "repo": "elunez/eladmin",
+    "tag": "v3.0",
+    "url": "https://github.com/elunez/eladmin/releases/tag/v3.0"
+   },
+   {
+    "repo": "traefik/traefik",
+    "tag": "v3.8.2",
+    "url": "https://github.com/traefik/traefik/releases/tag/v3.8.2"
+   },
+   {
+    "repo": "ToolJet/ToolJet",
+    "tag": "v3.21.103-lts",
+    "url": "https://github.com/ToolJet/ToolJet/releases/tag/v3.21.103-lts"
+   },
+   {
+    "repo": "getsentry/sentry",
+    "tag": "api@3.30.0",
+    "url": "https://github.com/getsentry/sentry/releases/tag/api%403.30.0"
+   },
+   {
+    "repo": "Ebony-Vinyl/dsh-our-free-model",
+    "tag": "v3.0.5",
+    "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/tag/v3.0.5"
+   },
+   {
+    "repo": "mksglu/context-mode",
+    "tag": "v2.2.13",
+    "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.13"
+   },
+   {
+    "repo": "forcedotcom/sf-skills",
+    "tag": "1.75.0",
+    "url": "https://github.com/forcedotcom/sf-skills/releases/tag/1.75.0"
+   },
+   {
+    "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "tag": "v0.25.0",
+    "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases/tag/v0.25.0"
+   },
+   {
+    "repo": "larpcity/larp",
+    "tag": "v1.3.1-rc.4",
+    "url": "https://github.com/larpcity/larp/releases/tag/v1.3.1-rc.4"
+   },
+   {
+    "repo": "tiann/iDroid",
+    "tag": "v0.5",
+    "url": "https://github.com/tiann/iDroid/releases/tag/v0.5"
+   },
+   {
+    "repo": "pithings/unkernel",
+    "tag": "v0.3.0-261211-8c60aa6",
+    "url": "https://github.com/pithings/unkernel/releases/tag/v0.3.0-261211-8c60aa6"
+   },
+   {
+    "repo": "krisgfx9/Wireless-Device-Battery-Monitor",
+    "tag": "v1.1.4",
+    "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor/releases/tag/v1.1.4"
+   }
+  ],
+  "is_first_run": false
+ }
+}
