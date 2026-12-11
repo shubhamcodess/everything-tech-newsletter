@@ -1,8 +1,15 @@
 {
- "count": 79,
- "latest": "2026-12-10",
+ "count": 80,
+ "latest": "2026-12-11",
  "archive_days": 120,
  "editions": [
+  {
+   "date": "2026-12-11",
+   "edition": 80,
+   "stories": 30,
+   "must_read": 6,
+   "lead": "GitHub Sponsors paid a $1,000 donation as $60 and never paid out personal gifts"
+  },
   {
    "date": "2026-12-10",
    "edition": 79,
