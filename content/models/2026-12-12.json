@@ -1,0 +1,217 @@
+{
+ "desk": "models",
+ "date": "2026-12-12",
+ "band": {
+  "new_releases": [
+   {
+    "key": "gpt6p3astra",
+    "name": "GPT-6.3 Astra",
+    "lab": "OpenAI",
+    "released": "2026-12-11"
+   },
+   {
+    "key": "inkling2minibase",
+    "name": "Inkling 2 Mini Base",
+    "lab": "Thinking Machines",
+    "released": "2026-12-11"
+   },
+   {
+    "key": "minimaxh3nvfp4",
+    "name": "MiniMax-H3-NVFP4",
+    "lab": "NVIDIA",
+    "released": "2026-11-25"
+   }
+  ],
+  "moves": [
+   {
+    "model": "Gemini 4 Carbon (High)",
+    "board": "Text",
+    "rank": 1,
+    "kind": "entered"
+   },
+   {
+    "model": "Gemini 4 Argon (High)",
+    "board": "Text",
+    "rank": 2,
+    "kind": "entered"
+   },
+   {
+    "model": "Gemini 4 Neon (High)",
+    "board": "Text",
+    "rank": 3,
+    "kind": "entered"
+   },
+   {
+    "model": "Claude Opus 5.5 (High)",
+    "board": "Text",
+    "rank": 4,
+    "kind": "entered"
+   },
+   {
+    "model": "Claude Fable 5.1 (Max)",
+    "board": "Text",
+    "rank": 5,
+    "kind": "entered"
+   },
+   {
+    "model": "Claude Opus 5 (Max)",
+    "board": "Text",
+    "rank": 6,
+    "kind": "entered"
+   },
+   {
+    "model": "Muse Wonder (Max)",
+    "board": "Text",
+    "rank": 7,
+    "kind": "entered"
+   },
+   {
+    "model": "Claude Opus 5 (High)",
+    "board": "Text",
+    "rank": 8,
+    "kind": "entered"
+   },
+   {
+    "model": "Gemini 4 Hydrogen (High)",
+    "board": "Text",
+    "rank": 9,
+    "kind": "entered"
+   },
+   {
+    "model": "Claude Opus 4.6 (High)",
+    "board": "Text",
+    "rank": 10,
+    "kind": "entered"
+   },
+   {
+    "model": "Claude Opus 5.5 (Max)",
+    "board": "WebDev",
+    "rank": 1,
+    "kind": "entered"
+   },
+   {
+    "model": "Claude Fable 5.2 (xHigh)",
+    "board": "WebDev",
+    "rank": 2,
+    "kind": "entered"
+   },
+   {
+    "model": "GPT-6.2 Astra (Max)",
+    "board": "WebDev",
+    "rank": 3,
+    "kind": "entered"
+   },
+   {
+    "model": "Claude Sonnet 5.5 (xHigh)",
+    "board": "WebDev",
+    "rank": 4,
+    "kind": "entered"
+   },
+   {
+    "model": "GPT-6 Astra (Max)",
+    "board": "WebDev",
+    "rank": 5,
+    "kind": "entered"
+   },
+   {
+    "model": "Gemini 4 Neon (xHigh)",
+    "board": "WebDev",
+    "rank": 6,
+    "kind": "entered"
+   },
+   {
+    "model": "Gemini 4 Carbon (High)",
+    "board": "WebDev",
+    "rank": 7,
+    "kind": "entered"
+   },
+   {
+    "model": "GPT-6.2 Sol (Max)",
+    "board": "WebDev",
+    "rank": 8,
+    "kind": "entered"
+   },
+   {
+    "model": "GPT-6.1 Sol (Max)",
+    "board": "WebDev",
+    "rank": 9,
+    "kind": "entered"
+   },
+   {
+    "model": "Claude Fable 5.1 (Max)",
+    "board": "WebDev",
+    "rank": 10,
+    "kind": "entered"
+   }
+  ],
+  "price_changes": [
+   {
+    "key": "inkling2small",
+    "name": "Inkling 2 Small",
+    "was_in": 0.15,
+    "now_in": 0.3
+   },
+   {
+    "key": "deepseekv4p1flash1017",
+    "name": "DeepSeek V4.1 Flash 1017",
+    "was_in": 0.045,
+    "now_in": 0.15
+   },
+   {
+    "key": "deepseekv4p1flash",
+    "name": "DeepSeek V4.1 Flash",
+    "was_in": 0.05,
+    "now_in": 0.14
+   },
+   {
+    "key": "qwen3p8flash",
+    "name": "Qwen3.8 Flash",
+    "was_in": 0.113,
+    "now_in": 0.15
+   },
+   {
+    "key": "glm5p3flash",
+    "name": "GLM-5.3-Flash",
+    "was_in": 0.105,
+    "now_in": 0.074
+   },
+   {
+    "key": "qwen3p827b",
+    "name": "Qwen3.8 27B",
+    "was_in": 0.06,
+    "now_in": 0.04
+   },
+   {
+    "key": "nemotron3p5lightning",
+    "name": "Nemotron 3.5 Lightning",
+    "was_in": 0.025,
+    "now_in": 0.05
+   },
+   {
+    "key": "inkling",
+    "name": "Inkling",
+    "was_in": 1.25,
+    "now_in": 1.2
+   },
+   {
+    "key": "kimik3",
+    "name": "Kimi K3",
+    "was_in": 0.192,
+    "now_in": 1.5
+   },
+   {
+    "key": "deepseekv4pro",
+    "name": "DeepSeek V4 Pro 0423",
+    "was_in": 0.614,
+    "now_in": 0.89
+   },
+   {
+    "key": "gemma426ba4bit",
+    "name": "Gemma 4 26B A4B ",
+    "was_in": 0.09,
+    "now_in": 0.068
+   }
+  ],
+  "is_first_run": false
+ }
+}
