@@ -1,8 +1,15 @@
 {
- "count": 80,
- "latest": "2026-12-11",
+ "count": 81,
+ "latest": "2026-12-12",
  "archive_days": 120,
  "editions": [
+  {
+   "date": "2026-12-12",
+   "edition": 81,
+   "stories": 24,
+   "must_read": 6,
+   "lead": "OpenAI's GPT-6.3 Astra reads audio and video directly, and runs tasks for days in persistent mode"
+  },
   {
    "date": "2026-12-11",
    "edition": 80,
