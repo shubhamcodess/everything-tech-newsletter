@@ -1,0 +1,115 @@
+{
+ "desk": "github",
+ "date": "2026-12-12",
+ "band": {
+  "new_trending": [
+   "BaaRai/ARTEX",
+   "CopilotKit/OpenBot",
+   "NousResearch/hermes-agent",
+   "twobirdsfly/Hentai-Park"
+  ],
+  "new_releases": [
+   {
+    "repo": "DietrichGebert/ponytail",
+    "tag": "v5.4.0",
+    "url": "https://github.com/DietrichGebert/ponytail/releases/tag/v5.4.0"
+   },
+   {
+    "repo": "deepseek-ai/deepseek-harness",
+    "tag": "dsh-v0.3.0-rc.1",
+    "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1"
+   },
+   {
+    "repo": "pytorch/pytorch",
+    "tag": "viable/strict/1797083433",
+    "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797083433"
+   },
+   {
+    "repo": "vercel/next.js",
+    "tag": "v16.6.0-canary.16",
+    "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.16"
+   },
+   {
+    "repo": "expo/expo",
+    "tag": "jest-expo@59.0.1",
+    "url": "https://github.com/expo/expo/releases/tag/jest-expo%4059.0.1"
+   },
+   {
+    "repo": "farion1231/cc-switch",
+    "tag": "v4.0.53",
+    "url": "https://github.com/farion1231/cc-switch/releases/tag/v4.0.53"
+   },
+   {
+    "repo": "conductor-oss/conductor",
+    "tag": "v3.35.0-rc6",
+    "url": "https://github.com/conductor-oss/conductor/releases/tag/v3.35.0-rc6"
+   },
+   {
+    "repo": "elunez/eladmin",
+    "tag": "v3.1",
+    "url": "https://github.com/elunez/eladmin/releases/tag/v3.1"
+   },
+   {
+    "repo": "ToolJet/ToolJet",
+    "tag": "v4.0.13-lts",
+    "url": "https://github.com/ToolJet/ToolJet/releases/tag/v4.0.13-lts"
+   },
+   {
+    "repo": "getsentry/sentry",
+    "tag": "api@3.35.0",
+    "url": "https://github.com/getsentry/sentry/releases/tag/api%403.35.0"
+   },
+   {
+    "repo": "Dokploy/dokploy",
+    "tag": "v0.31.12",
+    "url": "https://github.com/Dokploy/dokploy/releases/tag/v0.31.12"
+   },
+   {
+    "repo": "Stirling-Tools/Stirling-PDF",
+    "tag": "v3.6.0",
+    "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.6.0"
+   },
+   {
+    "repo": "Panniantong/Agent-Reach",
+    "tag": "v1.6.2",
+    "url": "https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.2"
+   },
+   {
+    "repo": "mksglu/context-mode",
+    "tag": "v2.2.15",
+    "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.15"
+   },
+   {
+    "repo": "langbot-app/LangBot",
+    "tag": "v4.12.2",
+    "url": "https://github.com/langbot-app/LangBot/releases/tag/v4.12.2"
+   },
+   {
+    "repo": "tiann/iDroid",
+    "tag": "v0.6",
+    "url": "https://github.com/tiann/iDroid/releases/tag/v0.6"
+   },
+   {
+    "repo": "firecrawl/firecrawl",
+    "tag": "v2.11.948",
+    "url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.948"
+   },
+   {
+    "repo": "usestrix/strix",
+    "tag": "v1.8.1",
+    "url": "https://github.com/usestrix/strix/releases/tag/v1.8.1"
+   },
+   {
+    "repo": "CopilotKit/OpenBot",
+    "tag": "v1.2.18",
+    "url": "https://github.com/CopilotKit/OpenBot/releases/tag/v1.2.18"
+   },
+   {
+    "repo": "larpcity/larp",
+    "tag": "v1.3.1",
+    "url": "https://github.com/larpcity/larp/releases/tag/v1.3.1"
+   }
+  ],
+  "is_first_run": false
+ }
+}

@@ -372,9 +372,35 @@
   "qwenaudio3p1understanding": "2026-12-10",
   "deepseekv4p1flash1017spot": "2026-12-11",
   "wemmembeddingomni0p9b": "2026-12-11",
-  "chronos3large": "2026-12-11"
+  "chronos3large": "2026-12-11",
+  "gpt6p3astra": "2026-12-12",
+  "inkling2minibase": "2026-12-12",
+  "minimaxh3nvfp4": "2026-12-12"
  },
  "board_ranks": {
+  "arena-text": {
+   "gemini4carbon": 1,
+   "gemini4argon": 2,
+   "gemini4neon": 3,
+   "claudeopus5p5": 4,
+   "claudefable5p1": 5,
+   "claudeopus5": 8,
+   "musewonder": 7,
+   "gemini4hydrogen": 9,
+   "claudeopus4p6": 10
+  },
+  "arena-webdev": {
+   "claudeopus5p5": 1,
+   "claudefable5p2": 2,
+   "gpt6p2astra": 3,
+   "claudesonnet5p5": 4,
+   "gpt6astra": 5,
+   "gemini4neon": 6,
+   "gemini4carbon": 7,
+   "gpt6p2sol": 8,
+   "gpt6p1sol": 9,
+   "claudefable5p1": 10
+  },
   "arena-vision": {
    "claudefable5": 1,
    "claudefable5p1": 2,
@@ -384,6 +410,18 @@
    "gemini3p8flash": 6,
    "claudeopus4p6": 10,
    "gemini3p7flash": 8
+  },
+  "arena-search": {
+   "amazonwebsearchagent": 1,
+   "qwen3p8": 2,
+   "gpt5p6sol": 3,
+   "claudeopus4p6": 4,
+   "gpt5p5": 5,
+   "claudeopus5": 6,
+   "claudefable5p1": 7,
+   "gpt6astra": 8,
+   "claudeopus4p7": 9,
+   "gpt6p1sol": 10
   },
   "arena-text_to_image": {
    "gptimage2p5sunburst": 1,
@@ -396,6 +434,17 @@
    "maiimage2p6": 8,
    "grokimagineimage2p0": 9,
    "gemininanobanana2p1": 10
+  },
+  "arena-image_edit": {
+   "gptimage2p5sunburst": 1,
+   "gptimage2p5flare": 2,
+   "gptimage2p6sunburst": 3,
+   "gemininanobanana3": 4,
+   "maiimage2p7": 5,
+   "gptimage2": 6,
+   "gptimage2p6flare": 7,
+   "grokimagineimage2p0": 10,
+   "maiimage2p6": 9
   },
   "arena-text_to_video": {
    "geminiomni1p2flash": 1,
@@ -495,6 +544,12 @@
   }
  },
  "prices": {
+  "gpt6p3astra": {
+   "in": 8.0,
+   "out": 40.0,
+   "id": "openai/gpt-6.3-astra",
+   "name": "GPT-6.3 Astra"
+  },
   "gemininanobanana3": {
    "in": 1.5,
    "out": 7.5,
@@ -676,8 +731,8 @@
    "name": "Gemini 4 Carbon"
   },
   "inkling2small": {
-   "in": 0.15,
-   "out": 0.5,
+   "in": 0.3,
+   "out": 1.0,
    "id": "thinkingmachines/inkling-2-small",
    "name": "Inkling 2 Small"
   },
@@ -796,8 +851,8 @@
    "name": "MiniMax M3.1 Flash"
   },
   "deepseekv4p1flash1017": {
-   "in": 0.045,
-   "out": 0.25,
+   "in": 0.15,
+   "out": 0.6,
    "id": "deepseek/deepseek-v4.1-flash-1017",
    "name": "DeepSeek V4.1 Flash 1017"
   },
@@ -1090,8 +1145,8 @@
    "name": "Ling 3.0 Flash VL"
   },
   "deepseekv4p1flash": {
-   "in": 0.05,
-   "out": 0.48,
+   "in": 0.14,
+   "out": 0.42,
    "id": "deepseek/deepseek-v4.1-flash",
    "name": "DeepSeek V4.1 Flash"
   },
@@ -1150,14 +1205,14 @@
    "name": "GLM Flash Latest"
   },
   "qwen3p8flash": {
-   "in": 0.113,
-   "out": 0.382,
+   "in": 0.15,
+   "out": 0.47,
    "id": "qwen/qwen3.8-flash",
    "name": "Qwen3.8 Flash"
   },
   "glm5p3flash": {
-   "in": 0.105,
-   "out": 0.34,
+   "in": 0.074,
+   "out": 0.24,
    "id": "z-ai/glm-5.3-flash",
    "name": "GLM 5.3 Flash"
   },
@@ -1204,8 +1259,8 @@
    "name": "GLM 5.3"
   },
   "qwen3p827b": {
-   "in": 0.06,
-   "out": 1.96,
+   "in": 0.04,
+   "out": 1.35,
    "id": "qwen/qwen3.8-27b",
    "name": "Qwen3.8 27B"
   },
@@ -1240,8 +1295,8 @@
    "name": "Grok 4.6"
   },
   "nemotron3p5lightning": {
-   "in": 0.025,
-   "out": 0.1,
+   "in": 0.05,
+   "out": 0.16,
    "id": "nvidia/nemotron-3.5-lightning",
    "name": "Nemotron 3.5 Lightning"
   },
@@ -1318,14 +1373,14 @@
    "name": "Gemini 3.5 Flash Lite"
   },
   "inkling": {
-   "in": 1.25,
-   "out": 5.062,
+   "in": 1.2,
+   "out": 5.0,
    "id": "thinkingmachines/inkling",
    "name": "Inkling"
   },
   "kimik3": {
-   "in": 0.192,
-   "out": 15.9,
+   "in": 1.5,
+   "out": 7.5,
    "id": "moonshotai/kimi-k3",
    "name": "Kimi K3"
   },
@@ -1594,8 +1649,8 @@
    "name": "GPT-5.5"
   },
   "deepseekv4pro": {
-   "in": 0.614,
-   "out": 1.502,
+   "in": 0.89,
+   "out": 1.507,
    "id": "deepseek/deepseek-v4-pro",
    "name": "DeepSeek V4 Pro 0423"
   },
@@ -1630,8 +1685,8 @@
    "name": "GLM 5.1"
   },
   "gemma426ba4bit": {
-   "in": 0.09,
-   "out": 0.27,
+   "in": 0.068,
+   "out": 0.202,
    "id": "google/gemma-4-26b-a4b-it",
    "name": "Gemma 4 26B A4B "
   },
@@ -2494,5 +2549,5 @@
    "name": "Switchyard"
   }
  },
- "updated": "2026-12-11"
+ "updated": "2026-12-12"
 }
