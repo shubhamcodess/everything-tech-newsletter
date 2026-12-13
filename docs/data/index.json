@@ -1,8 +1,15 @@
 {
- "count": 81,
- "latest": "2026-12-12",
+ "count": 82,
+ "latest": "2026-12-13",
  "archive_days": 120,
  "editions": [
+  {
+   "date": "2026-12-13",
+   "edition": 82,
+   "stories": 30,
+   "must_read": 6,
+   "lead": "Ledger says older Bitcoin app left Taproot wallets exposed, with about 1,200 BTC at risk"
+  },
   {
    "date": "2026-12-12",
    "edition": 81,
