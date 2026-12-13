@@ -1,0 +1,92 @@
+{
+ "desk": "github",
+ "date": "2026-12-13",
+ "band": {
+  "new_trending": [
+   "KeygraphHQ/shannon",
+   "AlexsJones/llmfit",
+   "shiyu-coder/Kronos",
+   "MervinPraison/PraisonAI",
+   "antoniaci/blackbird",
+   "abhinavxd/libredesk"
+  ],
+  "new_releases": [
+   {
+    "repo": "NousResearch/hermes-agent",
+    "tag": "rc.2-v1.0.4",
+    "url": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.2-v1.0.4"
+   },
+   {
+    "repo": "Significant-Gravitas/AutoGPT",
+    "tag": "preview-seed-fixture",
+    "url": "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/preview-seed-fixture"
+   },
+   {
+    "repo": "pytorch/pytorch",
+    "tag": "viable/strict/1797159130",
+    "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797159130"
+   },
+   {
+    "repo": "farion1231/cc-switch",
+    "tag": "v4.0.54",
+    "url": "https://github.com/farion1231/cc-switch/releases/tag/v4.0.54"
+   },
+   {
+    "repo": "tauri-apps/tauri",
+    "tag": "tauri-v3.0.0-alpha.7",
+    "url": "https://github.com/tauri-apps/tauri/releases/tag/tauri-v3.0.0-alpha.7"
+   },
+   {
+    "repo": "yt-dlp/yt-dlp",
+    "tag": "2026.12.12",
+    "url": "https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.12"
+   },
+   {
+    "repo": "Ebony-Vinyl/dsh-our-free-model",
+    "tag": "v3.1.0",
+    "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/tag/v3.1.0"
+   },
+   {
+    "repo": "mksglu/context-mode",
+    "tag": "v2.2.18",
+    "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.18"
+   },
+   {
+    "repo": "AlexsJones/llmfit",
+    "tag": "v1.1.24",
+    "url": "https://github.com/AlexsJones/llmfit/releases/tag/v1.1.24"
+   },
+   {
+    "repo": "tiann/iDroid",
+    "tag": "v0.7.1",
+    "url": "https://github.com/tiann/iDroid/releases/tag/v0.7.1"
+   },
+   {
+    "repo": "EL4CTEO/fast-anything",
+    "tag": "v3.0.0",
+    "url": "https://github.com/EL4CTEO/fast-anything/releases/tag/v3.0.0"
+   },
+   {
+    "repo": "vercel/next.js",
+    "tag": "v16.6.0-canary.17",
+    "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.17"
+   },
+   {
+    "repo": "skuza-oss/vodka",
+    "tag": "v0.7.0",
+    "url": "https://github.com/skuza-oss/vodka/releases/tag/v0.7.0"
+   },
+   {
+    "repo": "MervinPraison/PraisonAI",
+    "tag": "v4.9.0",
+    "url": "https://github.com/MervinPraison/PraisonAI/releases/tag/v4.9.0"
+   },
+   {
+    "repo": "ionic-team/ionic-framework",
+    "tag": "v9.1.0",
+    "url": "https://github.com/ionic-team/ionic-framework/releases/tag/v9.1.0"
+   }
+  ],
+  "is_first_run": false
+ }
+}

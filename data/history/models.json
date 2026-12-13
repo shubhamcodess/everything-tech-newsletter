@@ -599,8 +599,8 @@
    "name": "Gemini Neon Latest"
   },
   "kimipro": {
-   "in": 0.24,
-   "out": 8.152,
+   "in": 0.253,
+   "out": 8.1,
    "id": "~moonshotai/kimi-pro-latest",
    "name": "Kimi Pro Latest"
   },
@@ -1200,7 +1200,7 @@
   },
   "glmflash": {
    "in": 0.036,
-   "out": 0.078,
+   "out": 0.081,
    "id": "~z-ai/glm-flash-latest",
    "name": "GLM Flash Latest"
   },
@@ -1481,8 +1481,8 @@
    "name": "Nano Banana Pro (Gemini 3 Pro Image)"
   },
   "glm5p2": {
-   "in": 0.007,
-   "out": 5.8,
+   "in": 0.62,
+   "out": 2.42,
    "id": "z-ai/glm-5.2",
    "name": "GLM 5.2"
   },
@@ -1625,8 +1625,8 @@
    "name": "Qwen3.6 Flash"
   },
   "qwen3p635ba3b": {
-   "in": 0.12,
-   "out": 0.9,
+   "in": 0.117,
+   "out": 0.878,
    "id": "qwen/qwen3.6-35b-a3b",
    "name": "Qwen3.6 35B A3B"
   },
@@ -1853,8 +1853,8 @@
    "name": "Qwen3.5 Plus 2026-02-15"
   },
   "qwen3p5397ba17b": {
-   "in": 0.45,
-   "out": 3.0,
+   "in": 0.6,
+   "out": 3.6,
    "id": "qwen/qwen3.5-397b-a17b",
    "name": "Qwen3.5 397B A17B"
   },
@@ -2087,8 +2087,8 @@
    "name": "Relace Apply 3"
   },
   "qwen3vl235ba22b": {
-   "in": 0.21,
-   "out": 1.9,
+   "in": 0.2,
+   "out": 0.88,
    "id": "qwen/qwen3-vl-235b-a22b-instruct",
    "name": "Qwen3 VL 235B A22B Instruct"
   },
@@ -2549,5 +2549,5 @@
    "name": "Switchyard"
   }
  },
- "updated": "2026-12-12"
+ "updated": "2026-12-13"
 }
