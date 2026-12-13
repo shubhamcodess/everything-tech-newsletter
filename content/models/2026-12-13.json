@@ -1,0 +1,76 @@
+{
+ "desk": "models",
+ "date": "2026-12-13",
+ "band": {
+  "new_releases": [],
+  "moves": [
+   {
+    "model": "Claude Opus 5 (Max)",
+    "board": "Text",
+    "rank": 6,
+    "delta": 2,
+    "kind": "up"
+   },
+   {
+    "model": "Claude Opus 4.7",
+    "board": "Vision",
+    "rank": 4,
+    "delta": 5,
+    "kind": "up"
+   },
+   {
+    "model": "Claude Opus 4.6 (High)",
+    "board": "Vision",
+    "rank": 7,
+    "delta": 3,
+    "kind": "up"
+   },
+   {
+    "model": "Grok Imagine Image 2.0",
+    "board": "Image editing",
+    "rank": 8,
+    "delta": 2,
+    "kind": "up"
+   }
+  ],
+  "price_changes": [
+   {
+    "key": "kimipro",
+    "name": "MoonshotAI: Kimi Pro Latest",
+    "was_in": 0.24,
+    "now_in": 0.253
+   },
+   {
+    "key": "glmflash",
+    "name": "Z.ai: GLM Flash Latest",
+    "was_in": 0.036,
+    "now_in": 0.036
+   },
+   {
+    "key": "glm5p2",
+    "name": "GLM 5.2",
+    "was_in": 0.007,
+    "now_in": 0.62
+   },
+   {
+    "key": "qwen3p635ba3b",
+    "name": "Qwen3.6 35B A3B",
+    "was_in": 0.12,
+    "now_in": 0.117
+   },
+   {
+    "key": "qwen3p5397ba17b",
+    "name": "Qwen3.5 397B A17B",
+    "was_in": 0.45,
+    "now_in": 0.6
+   },
+   {
+    "key": "qwen3vl235ba22b",
+    "name": "Qwen3 VL 235B A22B Instruct",
+    "was_in": 0.21,
+    "now_in": 0.2
+   }
+  ],
+  "is_first_run": false
+ }
+}
