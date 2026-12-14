@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T15:58:04+00:00",
+ "fetched_at": "2026-12-14T17:21:00+00:00",
  "sources": [
   {
    "name": "CISA KEV",
@@ -511,6 +511,114 @@
  ],
  "cves": [
   {
+   "id": "CVE-2026-151154",
+   "published": "2026-12-14",
+   "severity": "critical",
+   "score": 9.8,
+   "desc": "FusionPBX through 5.6.5 contains an OS command injection vulnerability in the inbound fax hangup hook hangup_rx.lua that allows unauthenticated remote attackers to execute commands via a crafted caller ID name. Attackers can call an inbound fax destination with a whitespace-free ",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151154",
+   "epss": 3.1
+  },
+  {
+   "id": "CVE-2026-150795",
+   "published": "2026-12-14",
+   "severity": "critical",
+   "score": 10.0,
+   "desc": "A vulnerability was found in TOTOLINK A950RG 4.1.2cu.5204_B20210112/4.1.2cu.5268_B20221104. This affects an unknown function of the file /bin/cste_sub. The manipulation results in stack-based buffer overflow. The attack can be executed remotely. The exploit has been made public a",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150795",
+   "epss": 1.0
+  },
+  {
+   "id": "CVE-2026-150804",
+   "published": "2026-12-14",
+   "severity": "critical",
+   "score": 9.9,
+   "desc": "A security flaw has been discovered in open-gsd gsd-core up to 1.24.0. This impacts the function createStateIO of the file src/state-io.cts of the component gsd-mcp-server. The manipulation of the argument path results in path traversal. The attack may be performed from remote. T",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150804",
+   "epss": 0.8
+  },
+  {
+   "id": "CVE-2026-151104",
+   "published": "2026-12-14",
+   "severity": "critical",
+   "score": 10.0,
+   "desc": "A security vulnerability has been detected in Fanvil i16S up to 2.12.19. This affects an unknown part of the file /customer/bin/I10V of the component Diagnostic Endpoint. Such manipulation leads to os command injection. It is possible to launch the attack remotely. The exploit ha",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151104",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-151105",
+   "published": "2026-12-14",
+   "severity": "critical",
+   "score": 10.0,
+   "desc": "A vulnerability was detected in Fanvil V64 up to 2.12.17.7/2.12.26.1. This vulnerability affects unknown code of the component XGUI Embedded Web Server. Performing a manipulation results in os command injection. The attack can be initiated remotely. The exploit is now public and ",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151105",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-151106",
+   "published": "2026-12-14",
+   "severity": "critical",
+   "score": 10.0,
+   "desc": "A flaw has been found in BlackVue K970X Plus 1.003. This issue affects the function main of the file /res/System/www/blackvue_log.cgi of the component Boa CGI. Executing a manipulation of the argument path can lead to stack-based buffer overflow. The attack can be launched remote",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151106",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-151115",
+   "published": "2026-12-14",
+   "severity": "critical",
+   "score": 9.9,
+   "desc": "A vulnerability was detected in TRENDnet TEW-635BRM 1.00.1C. Affected is the function vi_save of the file setup.cgi. Performing a manipulation of the argument savetopath/outlog_Display results in file inclusion. It is possible to initiate the attack remotely. The exploit is now p",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151115",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-151116",
+   "published": "2026-12-14",
+   "severity": "critical",
+   "score": 10.0,
+   "desc": "A flaw has been found in TRENDnet TEW-635BRM up to 20261115. Affected by this vulnerability is an unknown functionality of the component mini_httpd. Executing a manipulation can lead to out-of-bounds write. It is possible to launch the attack remotely. The exploit has been publis",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151116",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-151117",
+   "published": "2026-12-14",
+   "severity": "critical",
+   "score": 9.9,
+   "desc": "A vulnerability has been found in TRENDnet TEW-635BRM up to 20261115. Affected by this issue is the function ping_test/vpn_connect/vpn_drop of the file /usr/sbin/setup.cgi. The manipulation of the argument c4_IPAddr/policy_name leads to os command injection. The attack can be ini",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151117",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-151118",
+   "published": "2026-12-14",
+   "severity": "critical",
+   "score": 10.0,
+   "desc": "A vulnerability was found in TRENDnet TEW-635BRM up to 20261115. This affects the function addPortForward/delPortForward of the file /usr/sbin/upnpd. The manipulation of the argument NewInternalClient/NewProtocol/NewRemoteHost results in os command injection. The attack can be la",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151118",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-151156",
+   "published": "2026-12-14",
+   "severity": "critical",
+   "score": 10.0,
+   "desc": "A security vulnerability has been detected in Ruijie ReyeeOS 2.248. Impacted is an unknown function of the component Easydisc SON EasyDiscovery Discovery Daemon. Such manipulation of the argument networkId leads to os command injection. The attack can be executed remotely. The ex",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151156",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-151641",
+   "published": "2026-12-14",
+   "severity": "critical",
+   "score": 9.9,
+   "desc": "ToolJet before 4.0.11-lts contains an sql injection vulnerability that allows builder accounts to execute SQL as the ToolJet Database admin by injecting unescaped join and column default values. Attackers can inject SQL through buildJoinQuery() join_tables fields, column defaults",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151641",
+   "epss": null
+  },
+  {
    "id": "CVE-2026-150454",
    "published": "2026-12-13",
    "severity": "critical",
@@ -526,6 +634,42 @@
    "score": 10.0,
    "desc": "A security flaw has been discovered in BlackVue K970X Plus 1.003. Impacted is the function main of the file /res/System/www/blackvue_gps.cgi. The manipulation of the argument del results in stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150458",
+   "epss": 0.9
+  },
+  {
+   "id": "CVE-2026-150724",
+   "published": "2026-12-13",
+   "severity": "critical",
+   "score": 9.1,
+   "desc": "A vulnerability was determined in D-Link E15 1.20. This vulnerability affects the function nf_handle_time of the file /bin/httpd of the component DHMAPI. This manipulation of the argument NTPServer causes os command injection. Remote exploitation of the attack is possible. The ex",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150724",
+   "epss": 3.6
+  },
+  {
+   "id": "CVE-2026-151066",
+   "published": "2026-12-13",
+   "severity": "critical",
+   "score": 9.1,
+   "desc": "D-Link DIR-820L rev B1 firmware 2.02B04 through 2.03B01 contains a path traversal vulnerability in the jjhttpd multipart upload handler serving cfg_op.ccp, fwupgrade.ccp and lang_upgrade.ccp. Unauthenticated attackers can send multipart filenames containing ../ sequences to creat",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151066",
+   "epss": 0.8
+  },
+  {
+   "id": "CVE-2026-151073",
+   "published": "2026-12-13",
+   "severity": "critical",
+   "score": 9.8,
+   "desc": "D-Link DIR-820LW rev A1 firmware through 1.01ALB12 contains an os command injection vulnerability in the ncc2 mydlink dispatcher via the api_page parameter. Unauthenticated attackers can send a crafted request with api_name=login and an api_page value containing shell metacharact",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151073",
+   "epss": 10.2
+  },
+  {
+   "id": "CVE-2026-150737",
+   "published": "2026-12-13",
+   "severity": "critical",
+   "score": 9.9,
+   "desc": "A flaw has been found in Tenda AC8 02.03.01.90_multi. The impacted element is an unknown function of the file /goform/setWifi. Executing a manipulation of the argument wifiSSID can lead to stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has ",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150737",
    "epss": 0.9
   },
   {
@@ -589,6 +733,240 @@
    "score": 7.1,
    "desc": "ntfy before 2.38.2 contains an incorrect authorization vulnerability in otherAccessCount() that allows authenticated users to reserve topics covered by administrator-defined wildcard access entries containing underscores. Attackers can send reservation requests to POST /v1/accoun",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150763",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-150765",
+   "published": "2026-12-13",
+   "severity": "high",
+   "score": 7.1,
+   "desc": "changedetection.io before 0.71.3 contains a permissive cross-origin resource sharing vulnerability that allows malicious websites to read application pages through a visitor's browser due to CORS(app) sending wildcard origins. Attackers can lure operators of unauthenticated defau",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150765",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-150618",
+   "published": "2026-12-13",
+   "severity": "high",
+   "score": 7.3,
+   "desc": "A flaw has been found in Jinher OA 1.0. This issue affects some unknown processing of the file /C6/jhsoft.web.workflat/RssModulesMoreList.aspx of the component WorkFlat Module. This manipulation of the argument interfaceID causes sql injection. Remote exploitation of the attack i",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150618",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-150634",
+   "published": "2026-12-13",
+   "severity": "high",
+   "score": 7.3,
+   "desc": "A vulnerability was determined in ngzxing IntellectKindergarten_Managamenet_System up to e01c2d383d08e78a4b96a923d6e7952f16829210. Affected is an unknown function of the file registerParentProcess.php. Executing a manipulation of the argument ic can lead to sql injection. The att",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150634",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-150635",
+   "published": "2026-12-13",
+   "severity": "high",
+   "score": 7.3,
+   "desc": "A vulnerability was identified in ngzxing IntellectKindergarten_Managamenet_System up to e01c2d383d08e78a4b96a923d6e7952f16829210. Affected by this vulnerability is an unknown functionality of the file registerStudentProcess.php. The manipulation of the argument stdMKN leads to s",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150635",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-150636",
+   "published": "2026-12-13",
+   "severity": "high",
+   "score": 7.3,
+   "desc": "A security flaw has been discovered in ngzxing IntellectKindergarten_Managamenet_System up to e01c2d383d08e78a4b96a923d6e7952f16829210. Affected by this issue is some unknown functionality of the file registerTeacherProcess.php. The manipulation of the argument tIC results in sql",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150636",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-150637",
+   "published": "2026-12-13",
+   "severity": "high",
+   "score": 7.3,
+   "desc": "A weakness has been identified in PHPGurukul User Management System 1.0. This affects an unknown part of the file /ums-sp/admin/index.php. This manipulation of the argument Username causes sql injection. The attack is possible to be carried out remotely. The exploit has been made",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150637",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-150702",
+   "published": "2026-12-13",
+   "severity": "high",
+   "score": 7.3,
+   "desc": "A vulnerability has been found in Dev-syphax LANserve up to 1.0.2. This vulnerability affects the function handleGet/handlePost of the file server/handlers.go. Such manipulation leads to path traversal. The attack may be launched remotely. The exploit has been disclosed to the pu",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150702",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-150717",
+   "published": "2026-12-13",
+   "severity": "high",
+   "score": 7.8,
+   "desc": "A security flaw has been discovered in PureVPN up to 7.2.1 on macOS. The impacted element is the function connectWithPaths:withArguments:WithReply: of the component com.purevpn.macapp.HelperTool. The manipulation results in missing authentication. The attack needs to be approache",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150717",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-150719",
+   "published": "2026-12-13",
+   "severity": "high",
+   "score": 7.3,
+   "desc": "A security vulnerability has been detected in chenfan0 fideo-live-record 1.1.0/2.0.0/2.1.0. This impacts the function startFrpcLocalServer of the file src/main/frpc/index.ts of the component Web Control WebSocket Service. Such manipulation leads to missing authentication. It is p",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150719",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-150720",
+   "published": "2026-12-13",
+   "severity": "high",
+   "score": 7.3,
+   "desc": "A vulnerability was detected in BlueBubblesApp bluebubbles-server 1.9.9. Affected is an unknown function of the component HTTP Socket.IO API. Performing a manipulation results in missing authentication. The attack can be initiated remotely. The exploit is now public and may be us",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150720",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-150721",
+   "published": "2026-12-13",
+   "severity": "high",
+   "score": 7.3,
+   "desc": "A flaw has been found in BlueBubblesApp bluebubbles-server up to 1.9.9. Affected by this vulnerability is the function getLogs/readLastLines of the file packages/server/src/server/api/http/api/v1/socketRoutes.ts of the component SocketIO get-logs Endpoint. Executing a manipulatio",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150721",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-151059",
+   "published": "2026-12-13",
+   "severity": "high",
+   "score": 8.8,
+   "desc": "SiYuan 3.9.0 before 3.9.1 contains a stored cross-site scripting vulnerability in renderFlashcardV2AnkiTemplate() that allows attackers supplying an Anki deck to execute script. Field content substituted via flashcardV2ReferenceHTML() bypasses DOMPurify sanitization, letting atta",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151059",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-151060",
+   "published": "2026-12-13",
+   "severity": "high",
+   "score": 7.6,
+   "desc": "Higress 2.0.0 before 2.2.8 contains an authentication bypass by spoofing vulnerability in the basic-auth, hmac-auth and oauth Wasm plugins that allows authenticated consumers to impersonate other consumers. These plugins append the X-Mse-Consumer header without removing a caller-",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151060",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-151061",
+   "published": "2026-12-13",
+   "severity": "high",
+   "score": 7.8,
+   "desc": "OpenIDEA 0.1.57 before 0.1.58 contains a missing consent vulnerability in the Agent Plugins hub that allows malicious plugin authors to run commands as the user by defining LSP servers. Attackers can publish plugins with .lsp.json, lsp.json, or manifest lspServers definitions tha",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151061",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-151063",
+   "published": "2026-12-13",
+   "severity": "high",
+   "score": 8.8,
+   "desc": "SD.Next through 2026-12-01 contains a cross-site request forgery vulnerability that allows a malicious web page to execute Python code because the unauthenticated API lacks Origin checks. Attackers can send a cross-site multipart POST to /sdapi/v1/upload writing a .py file into t",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151063",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-151064",
+   "published": "2026-12-13",
+   "severity": "high",
+   "score": 7.4,
+   "desc": "Question2Answer through 1.8.8 contains a weak password recovery vulnerability that allows unauthenticated attackers to take over accounts by reusing the emailcode embedded in mailing unsubscribe links. Attackers holding a forwarded or intercepted unsubscribe link can submit the u",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151064",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-151067",
+   "published": "2026-12-13",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "pypiserver through 2.4.3 contains an allocation of resources without limits vulnerability in handle_rpc() that allows unauthenticated attackers to exhaust server resources by sending oversized XML-RPC bodies to /RPC2. Attackers can send large XML-RPC documents parsed by defusedxm",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151067",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-150725",
+   "published": "2026-12-13",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "A vulnerability was identified in D-Link E15 1.20.01. This issue affects some unknown processing of the file /bin/httpd of the component DHMAPI Login Action. Such manipulation leads to null pointer dereference. The attack can be executed remotely. The exploit is publicly availabl",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150725",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-150734",
+   "published": "2026-12-13",
+   "severity": "high",
+   "score": 7.3,
+   "desc": "A weakness has been identified in pinpoint-apm pinpoint up to 4.0.1. This issue affects some unknown processing of the file collector/src/main/resources/application.yml of the component Collector. This manipulation causes missing authentication. The attack is possible to be carri",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150734",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-150741",
+   "published": "2026-12-13",
+   "severity": "high",
+   "score": 7.3,
+   "desc": "A vulnerability was determined in tinybirdco mcp-tinybird 1.0.0/1.0.1/1.0.2/1.0.3. This affects the function main of the file src/mcp_tinybird/run_sse.py of the component SSE Transport. Executing a manipulation can lead to missing authentication. The attack can be launched remote",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150741",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-150745",
+   "published": "2026-12-13",
+   "severity": "high",
+   "score": 7.3,
+   "desc": "A security vulnerability has been detected in hua1995116 webchat up to 2.2.0. Affected by this issue is some unknown functionality of the file config/jwt.js of the component JWT Authentication. Such manipulation leads to use of hard-coded cryptographic key\r . The attack can be ex",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150745",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-151096",
+   "published": "2026-12-13",
+   "severity": "high",
+   "score": 8.8,
+   "desc": "MagnusBilling 7 through 7.8.5.9 and 8 through 8.0.0.27 contains a CRLF injection vulnerability that allows authenticated client accounts to execute operating system commands via unfiltered voicemail display names. Attackers can embed CRLF characters in their account firstname or ",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151096",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-151097",
+   "published": "2026-12-13",
+   "severity": "high",
+   "score": 8.8,
+   "desc": "MagnusBilling 7 through 7.8.5.9 and 8 through 8.0.0.27 contains a missing authorization vulnerability in the DID Destination module that allows authenticated client accounts to inject Asterisk dialplan by setting the free-text context field. Attackers can store dialplan calling S",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151097",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-150746",
+   "published": "2026-12-13",
+   "severity": "high",
+   "score": 7.3,
+   "desc": "A vulnerability was detected in itsourcecode Laundry Management System 1.0. This affects an unknown part of the file /manage_inv.php. Performing a manipulation of the argument ID results in sql injection. The attack is possible to be carried out remotely. The exploit is now publi",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150746",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-150767",
+   "published": "2026-12-13",
+   "severity": "high",
+   "score": 7.3,
+   "desc": "A vulnerability was found in C4illin ConvertX up to 0.20.0. This vulnerability affects unknown code of the file src/services/user.ts. Performing a manipulation results in hard-coded credentials. It is possible to initiate the attack remotely. The exploit has been made public and ",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150767",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-150768",
+   "published": "2026-12-13",
+   "severity": "high",
+   "score": 7.3,
+   "desc": "A vulnerability was determined in Aklivity Zilla 2.6.0/2.7.1/2.8.4. This issue affects the function enterQualified_name of the file incubator/binding-pgsql/src/main/java/io/aklivity/zilla/runtime/binding/pgsql/parser/listener/SqlCreateZtableTopicListener.java of the component bin",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150768",
    "epss": null
   },
   {
@@ -754,49 +1132,13 @@
    "epss": 0.5
   },
   {
-   "id": "CVE-2026-137118",
-   "published": "2026-12-12",
-   "severity": "high",
-   "score": 7.2,
-   "desc": "The Easy SwipeBox plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment (an <a href>) submitted via wp-comments-post.php' parameter in all versions up to, and including, 1.1.2 due to insufficient input sanitization and output escaping. This makes it p",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137118",
-   "epss": 0.6
-  },
-  {
-   "id": "CVE-2026-147720",
-   "published": "2026-12-12",
-   "severity": "high",
-   "score": 7.2,
-   "desc": "The Error Log Viewer by BestWebSoft plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'log line' parameter in all versions up to, and including, 1.1.8 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated at",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147720",
-   "epss": 0.5
-  },
-  {
    "id": "CVE-2026-148824",
    "published": "2026-12-12",
    "severity": "high",
    "score": 8.1,
    "desc": "The AliNext – AliExpress Dropshipping Plugin for WooCommerce plugin for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 3.7.6 via the 'controller' parameter parameter. This makes it possible for unauthenticated attackers to include and execut",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148824",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-149866",
-   "published": "2026-12-12",
-   "severity": "high",
-   "score": 7.2,
-   "desc": "The Custom Checkout Fields for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'order_alg_wc_checkout_field_1' parameter in all versions up to, and including, 1.9.7 due to insufficient input sanitization and output escaping. This makes it pos",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149866",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-144398",
-   "published": "2026-12-12",
-   "severity": "high",
-   "score": 7.2,
-   "desc": "The 워드프레스 결제 심플페이 – 우커머스 결제 플러그인 plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'refund_bank_account' parameter in all versions up to, and including, 5.7.3 due to insufficient input sanitization and output escaping. This makes it possible for unauthenti",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144398",
-   "epss": null
+   "epss": 1.3
   },
   {
    "id": "CVE-2026-149593",
@@ -805,7 +1147,7 @@
    "score": 7.5,
    "desc": "The Location Weather – WordPress Weather Forecast, Air Quality & Weather Widget plugin for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 3.1.2 via the 'attributes[blockName]' parameter parameter. This makes it possible for authenticated att",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149593",
-   "epss": null
+   "epss": 1.1
   },
   {
    "id": "CVE-2026-150287",
@@ -814,7 +1156,7 @@
    "score": 7.5,
    "desc": "A vulnerability was detected in Imou LC-TA4D 3.010.0000000.1.R.250704. Affected by this issue is some unknown functionality of the component RTSP OPTIONS Header Handler. The manipulation results in resource consumption. The attack can be executed remotely. The exploit is now publ",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150287",
-   "epss": null
+   "epss": 0.6
   },
   {
    "id": "CVE-2026-150288",
@@ -823,7 +1165,7 @@
    "score": 7.5,
    "desc": "A flaw has been found in Imou LC-TA4D 3.010.0000000.1.R.250704. This affects an unknown part of the component RTSP OPTIONS Header Handler. This manipulation causes allocation of resources. The attack is possible to be carried out remotely. The exploit has been published and may b",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150288",
-   "epss": null
+   "epss": 0.6
   },
   {
    "id": "CVE-2026-92614",
@@ -832,7 +1174,7 @@
    "score": 7.5,
    "desc": "The Events Manager – Calendar, Bookings, Tickets, and more! plugin for WordPress is vulnerable to Missing Authorization leading to Account Takeover in all versions up to, and including, 7.4.3 The vulnerability exists because the bundled OAuth 2.0 authorization server allows unaut",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92614",
-   "epss": null
+   "epss": 0.6
   },
   {
    "id": "CVE-2026-121654",
@@ -841,7 +1183,7 @@
    "score": 8.1,
    "desc": "The Complianz | GDPR/CCPA Cookie Consent plugin for WordPress is vulnerable to unauthenticated Arbitrary File Read in versions up to, and including, 7.5.8 The cookie-blocker output filter scans rendered HTML for images with a regex but allows '|' as a quote delimiter. An unauthen",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121654",
-   "epss": null
+   "epss": 0.9
   },
   {
    "id": "CVE-2026-132253",
@@ -850,7 +1192,7 @@
    "score": 7.5,
    "desc": "The wpDataTables – WordPress Data Table, Dynamic Tables & Table Charts Plugin plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 6.6.1.2 via the excelBasedConstruct function. This is due to missing file extension and content-type val",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132253",
-   "epss": null
+   "epss": 1.4
   },
   {
    "id": "CVE-2026-150420",
@@ -859,7 +1201,7 @@
    "score": 7.5,
    "desc": "A vulnerability has been found in Wavlink WL-WN570HA1B, WL-WN570HA2 and WL-WN575A3-B M_V260622/A3_V260724. This affects an unknown function of the file /cgi-bin/upload_settings.cgi of the component Upload Settings. The manipulation of the argument token leads to stack-based buffe",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150420",
-   "epss": null
+   "epss": 0.7
   },
   {
    "id": "CVE-2026-9020",
@@ -868,7 +1210,7 @@
    "score": 8.8,
    "desc": "The Simple User Registration plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 6.8 This is due to a missing role validation on the wp_field array before it is passed to wp_insert_user() in WPR_Register::create_user(), allowing the at",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-9020",
-   "epss": null
+   "epss": 0.7
   },
   {
    "id": "CVE-2026-150638",
@@ -877,7 +1219,7 @@
    "score": 7.1,
    "desc": "changedetection.io before 0.60.3 contains a cross-site request forgery vulnerability because state-changing actions such as /delete, /settings/reset-api-key and /tags/delete_all are registered as GET routes without CSRF token or Origin checks. Attackers can lure a logged-in opera",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150638",
-   "epss": null
+   "epss": 0.4
   },
   {
    "id": "CVE-2026-150640",
@@ -886,7 +1228,7 @@
    "score": 7.5,
    "desc": "Soul before 0.14.3 contains an uncaught exception vulnerability that allows unauthenticated remote attackers to terminate the server process with one malformed WebSocket frame. Attackers can send a protocol-violating frame, such as an unmasked client frame, triggering an unhandle",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150640",
-   "epss": null
+   "epss": 0.9
   },
   {
    "id": "CVE-2026-150644",
@@ -895,7 +1237,7 @@
    "score": 8.1,
    "desc": "Hanko before 3.2.2 contains a use of default cryptographic key vulnerability that allows unauthenticated attackers to take over accounts on deployments that do not set secret_keys. Attackers can forge third-party OAuth state with a chosen redirect_to and code_verifier to capture ",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150644",
-   "epss": null
+   "epss": 0.7
   },
   {
    "id": "CVE-2026-150648",
@@ -1087,24 +1429,6 @@
    "epss": null
   },
   {
-   "id": "CVE-2026-149991",
-   "published": "2026-12-11",
-   "severity": "critical",
-   "score": 9.1,
-   "desc": "Ocelot through 25.0.3 contains an incorrect comparison vulnerability in IPSecurityPolicy.Security that allows unauthenticated remote attackers to bypass route IPBlockedList restrictions by connecting over dual-stack listeners. Kestrel reports blocked IPv4 clients as IPv4-mapped I",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149991",
-   "epss": 1.2
-  },
-  {
-   "id": "CVE-2026-144346",
-   "published": "2026-12-11",
-   "severity": "critical",
-   "score": 9.8,
-   "desc": "The JetAppointment (jet-appointments-booking) plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 2.5.3 via deserialization of untrusted input in the appointment booking submission. The public booking-form endpoint is reachable without",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144346",
-   "epss": 1.9
-  },
-  {
    "id": "CVE-2026-150314",
    "published": "2026-12-11",
    "severity": "critical",
@@ -1175,96 +1499,6 @@
    "desc": "tedious from 1.3.0 before 20.4.2 contains an SQL injection vulnerability that allows attackers to inject T-SQL by supplying column names containing unescaped closing brackets to BulkLoad.addColumn(). When applications derive column names from attacker input, a ']' prematurely clo",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150443",
    "epss": 0.7
-  },
-  {
-   "id": "CVE-2026-149959",
-   "published": "2026-12-11",
-   "severity": "high",
-   "score": 8.3,
-   "desc": "Kite before 0.19.0 contains a cross-site WebSocket hijacking vulnerability because the shared upgrader in pkg/wsutil/wsutil.go accepts every request origin. Attackers controlling a same-site page can lure signed-in users to open log and terminal WebSockets, reading pod logs and d",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149959",
-   "epss": 0.4
-  },
-  {
-   "id": "CVE-2026-149978",
-   "published": "2026-12-11",
-   "severity": "high",
-   "score": 7.5,
-   "desc": "Bastillion before 6.0.5 contains an insufficient session expiration vulnerability in the /admin/terms.ws terminal WebSocket because SecureShellWS checks authentication only in onOpen(). Users with an already open WebSocket can keep sending commands to cached SSH sessions after ac",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149978",
-   "epss": 0.8
-  },
-  {
-   "id": "CVE-2026-149986",
-   "published": "2026-12-11",
-   "severity": "high",
-   "score": 7.5,
-   "desc": "Mailu before 2024.06.74 contains an incorrect authorization vulnerability in its Nginx configuration that allows unauthenticated attackers to bypass the /internal route restriction via the unanchored ~ /api regex location. Attackers can request /internal/rspamd/vault/v1/dkim/ pat",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149986",
-   "epss": 1.0
-  },
-  {
-   "id": "CVE-2026-149759",
-   "published": "2026-12-11",
-   "severity": "high",
-   "score": 7.0,
-   "desc": "A flaw was found in the DVI backend of Evince. When decoding packed glyphs from a PK font, attacker-controlled run counts can overflow a signed integer and cause a heap out-of-bounds write. Opening a crafted DVI document with a crafted PK font available on the font search path ca",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149759",
-   "epss": 0.3
-  },
-  {
-   "id": "CVE-2026-16795",
-   "published": "2026-12-11",
-   "severity": "high",
-   "score": 7.5,
-   "desc": "The Quiz Maker Business, Developer, and Agency plugins for WordPress is vulnerable to SQL Injection via the 'user_id' parameter in all versions up to, and including, 8.8.6 (Business), up to, and including, 21.8.6 (Developer), and up to, and including, 31.8.6 (Agency) due to insuf",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16795",
-   "epss": 0.6
-  },
-  {
-   "id": "CVE-2026-150085",
-   "published": "2026-12-11",
-   "severity": "high",
-   "score": 7.2,
-   "desc": "XOOPS Tad Assignment developed by the Information Center, Bureau of Education, Tainan City Government has a Code Injection vulnerability. Privileged remote attackers can inject PHP code to execute arbitrary code on the server.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150085",
-   "epss": 1.2
-  },
-  {
-   "id": "CVE-2026-150086",
-   "published": "2026-12-11",
-   "severity": "high",
-   "score": 7.2,
-   "desc": "XOOPS Tad Evaluation developed by the Information Center, Bureau of Education, Tainan City Government has an OS Command Injection vulnerability. Privileged remote attackers can inject OS commands to execute arbitrary system commands on the server.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150086",
-   "epss": 1.5
-  },
-  {
-   "id": "CVE-2026-150001",
-   "published": "2026-12-11",
-   "severity": "high",
-   "score": 8.0,
-   "desc": "vBulletin before 6.2.2 Patch Level 2, 6.2.3 Patch Level 2 and 6.2.4 Patch Level 2 contains a stored cross-site scripting vulnerability in video posts because getVideoFromUrl() lacks an end anchor and video_edit prints URLs unescaped. Registered users can post a YouTube link follo",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150001",
-   "epss": 0.6
-  },
-  {
-   "id": "CVE-2026-22670",
-   "published": "2026-12-11",
-   "severity": "high",
-   "score": 8.0,
-   "desc": "Iocharger firmware before 20261027 contains a remote code execution vulnerability that allows authenticated Bluetooth LE users to run code as root by uploading unsigned update archives. Attackers within Bluetooth range can register as the first administrator on factory-default ch",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-22670",
-   "epss": 0.5
-  },
-  {
-   "id": "CVE-2026-56106",
-   "published": "2026-12-11",
-   "severity": "high",
-   "score": 8.1,
-   "desc": "Iocharger firmware before 20261027 contains a missing authentication vulnerability in the ctrl202 driver board control service, which accepts checksum-only UDP messages on all interfaces. Attackers on the charger network or default Wi-Fi hotspot can broadcast packets to start or ",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-56106",
-   "epss": 0.6
   },
   {
    "id": "CVE-2026-150135",
@@ -1481,135 +1715,61 @@
    "desc": "A weakness has been identified in Imou LC-TA4D 3.010.0000000.1.R.250704. Affected is an unknown function of the component RTSP Request Header Handler. Executing a manipulation can lead to resource consumption. The attack may be launched remotely. The exploit has been made availab",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150285",
    "epss": 0.6
-  },
-  {
-   "id": "CVE-2026-149309",
-   "published": "2026-12-10",
-   "severity": "critical",
-   "score": 10.0,
-   "desc": "A vulnerability was determined in D-Link DIR-868L 2.03b01. Impacted is the function SetMACFilters2 of the component HNAP. This manipulation of the argument MacAddress causes os command injection. It is possible to initiate the attack remotely. The exploit has been publicly disclo",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149309",
-   "epss": 2.6
-  },
-  {
-   "id": "CVE-2026-139933",
-   "published": "2026-12-10",
-   "severity": "critical",
-   "score": 9.1,
-   "desc": "Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthorized attacker to perform spoofing over a network.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139933",
-   "epss": 1.0
-  },
-  {
-   "id": "CVE-2026-149664",
-   "published": "2026-12-10",
-   "severity": "high",
-   "score": 7.2,
-   "desc": "Akaunting through 3.3.2 contains an authorization bypass vulnerability in app/Http/Controllers/Auth/Users.php that allows authenticated users to manage users outside their company by supplying arbitrary user IDs. Attackers with user-management permissions in one company can read,",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149664",
-   "epss": 0.6
-  },
-  {
-   "id": "CVE-2026-149682",
-   "published": "2026-12-10",
-   "severity": "high",
-   "score": 8.8,
-   "desc": "LocalAI 4.2.0 through 5.2.0 contains a server-side template injection vulnerability in the tinygrad backend that renders model chat_template values with an unsandboxed jinja2 Environment. Attackers supplying a malicious model can embed a chat template in tokenizer_config.json tha",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149682",
-   "epss": 0.6
-  },
-  {
-   "id": "CVE-2026-149693",
-   "published": "2026-12-10",
-   "severity": "high",
-   "score": 7.5,
-   "desc": "SGLang through 1.0.0 contains an improper input validation vulnerability that allows unauthenticated attackers to crash the server by sending malformed input_embeds to POST /generate. Attackers can submit ragged or wrong-width embedding rows when --disable-radix-cache is enabled,",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149693",
-   "epss": 0.7
-  },
-  {
-   "id": "CVE-2026-147818",
-   "published": "2026-12-10",
-   "severity": "high",
-   "score": 7.1,
-   "desc": "Open-Generative-AI desktop (Electron) through build 2.1.0, prior to commit 33a4c53, contains a DOM-based cross-site scripting vulnerability that allows an attacker controlling or intercepting the configured Wan2GP MCP server to inject unescaped progress status strings into the ge",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147818",
-   "epss": 0.8
-  },
-  {
-   "id": "CVE-2026-149763",
-   "published": "2026-12-10",
-   "severity": "high",
-   "score": 7.5,
-   "desc": "Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer dereference vulnerability in sudo_logsrvd that allows unauthenticated remote attackers to crash the log server via a RestartMessage. Attackers can obtain a log_id, reconnect with a RestartMessage and ExitMessage to trigger do_sy",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149763",
-   "epss": 1.1
-  },
-  {
-   "id": "CVE-2026-149782",
-   "published": "2026-12-10",
-   "severity": "high",
-   "score": 7.2,
-   "desc": "APScheduler 3.0.0 through 3.11.3 contains an unsafe deserialization vulnerability that allows attackers to execute code by tampering with persistent job store records. The _reconstitute_job() methods pass stored job_state bytes to pickle.loads() without integrity checks, letting ",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149782",
-   "epss": 0.8
-  },
-  {
-   "id": "CVE-2026-149798",
-   "published": "2026-12-10",
-   "severity": "high",
-   "score": 8.3,
-   "desc": "Sharry 1.9.0 through 1.17.0 contains an authorization bypass vulnerability that allows authenticated attackers to modify other accounts' alias members via POST /api/v2/sec/alias/{id}. Attackers who know a victim's alias id can replace its member list with their own account to lis",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149798",
-   "epss": 0.5
-  },
-  {
-   "id": "CVE-2026-149801",
-   "published": "2026-12-10",
-   "severity": "high",
-   "score": 7.8,
-   "desc": "TUXEDO Control Center 2.1.8 before 3.0.10 contains an OS command injection vulnerability in the root tccd daemon that allows local unprivileged users to execute commands as root via harvested environment variables. Attackers can start a process with shell metacharacters in DISPLA",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149801",
-   "epss": 1.3
-  },
-  {
-   "id": "CVE-2026-149831",
-   "published": "2026-12-10",
-   "severity": "high",
-   "score": 7.8,
-   "desc": "PyMeasure 0.8.0 through 0.16.0 contains an eval injection vulnerability in SequenceHandler.eval_string() that allows attackers to escape the restricted eval namespace via the exposed sorted builtin. Attackers can supply a crafted sequence file using sorted.__self__.__import__ tha",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149831",
-   "epss": 0.2
-  },
-  {
-   "id": "CVE-2026-149835",
-   "published": "2026-12-10",
-   "severity": "high",
-   "score": 7.8,
-   "desc": "ScopeFoundry through 2.4.0 contains a code injection vulnerability in generate_loaders() that writes unescaped HDF5 dataset names into the generated h5_data_loaders.py file. Attackers who place a crafted HDF5 file in a data folder can name a dataset with a Python expression that ",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149835",
-   "epss": 0.2
-  },
-  {
-   "id": "CVE-2026-149836",
-   "published": "2026-12-10",
-   "severity": "high",
-   "score": 7.8,
-   "desc": "DSI through 1.2.8 contains an eval injection vulnerability in Sqlite.find_cell() that allows attackers to execute Python code by crafting SQLite column names containing unescaped double quotes. Attackers can supply a malicious SQLite database whose column names use char() concate",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149836",
-   "epss": 0.2
-  },
-  {
-   "id": "CVE-2026-149840",
-   "published": "2026-12-10",
-   "severity": "high",
-   "score": 7.8,
-   "desc": "OCELOT through 26.6.1 contains a code injection vulnerability in the MAD-X lattice importer that allows attackers to execute code by supplying crafted sequence files. The madx2ocelot() function rewrites MAD-X assignment lines into Python source with minimal transformation and run",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149840",
-   "epss": 0.2
   }
  ],
  "advisories": [
+  {
+   "id": "GHSA-v5f6-vr9p-5pr6",
+   "cve": "",
+   "severity": "critical",
+   "summary": "Convex Auth v1: Account takeover with phone sign-in",
+   "published": "2026-12-14",
+   "url": "https://github.com/advisories/GHSA-v5f6-vr9p-5pr6",
+   "ecosystem": "npm",
+   "package": "@convex-dev/auth",
+   "vulnerable_range": "< 0.0.99",
+   "patched": "0.0.99",
+   "epss": null
+  },
+  {
+   "id": "GHSA-8294-qrgq-r2pw",
+   "cve": "",
+   "severity": "critical",
+   "summary": "Convex Auth v1: Password brute force bypassing the sign-in rate limit",
+   "published": "2026-12-14",
+   "url": "https://github.com/advisories/GHSA-8294-qrgq-r2pw",
+   "ecosystem": "npm",
+   "package": "@convex-dev/auth",
+   "vulnerable_range": "< 0.0.99",
+   "patched": "0.0.99",
+   "epss": null
+  },
+  {
+   "id": "GHSA-x7w9-v9f4-288p",
+   "cve": "",
+   "severity": "high",
+   "summary": "Convex CLI hardcoded local deployment secret enables code execution via malicious websites",
+   "published": "2026-12-14",
+   "url": "https://github.com/advisories/GHSA-x7w9-v9f4-288p",
+   "ecosystem": "npm",
+   "package": "convex",
+   "vulnerable_range": ">= 1.15.0, < 1.41.0",
+   "patched": "1.41.0",
+   "epss": null
+  },
+  {
+   "id": "GHSA-579h-4cfp-fh53",
+   "cve": "",
+   "severity": "high",
+   "summary": "convex-dev/auth: Unauthorized cross-table document modification via caller-controlled IDs",
+   "published": "2026-12-14",
+   "url": "https://github.com/advisories/GHSA-579h-4cfp-fh53",
+   "ecosystem": "npm",
+   "package": "@convex-dev/auth",
+   "vulnerable_range": "< 0.0.96",
+   "patched": "0.0.96",
+   "epss": null
+  },
   {
    "id": "GHSA-hmvv-g278-4x95",
    "cve": "",
@@ -2337,85 +2497,29 @@
    "vulnerable_range": "< 1.5.4",
    "patched": "1.5.4",
    "epss": null
-  },
-  {
-   "id": "GHSA-hvvp-67p3-j379",
-   "cve": "CVE-2026-67532",
-   "severity": "high",
-   "summary": "FrontMCP: Transparent JWT Issuer and Audience Validation Bypass in `@frontmcp/auth` and `@frontmcp/sdk`",
-   "published": "2026-12-11",
-   "url": "https://github.com/advisories/GHSA-hvvp-67p3-j379",
-   "ecosystem": "npm",
-   "package": "@frontmcp/sdk",
-   "vulnerable_range": "< 1.5.4",
-   "patched": "1.5.4",
-   "epss": null
-  },
-  {
-   "id": "GHSA-xwg7-7579-vg67",
-   "cve": "CVE-2026-85276",
-   "severity": "high",
-   "summary": "Braintrust: LiteLLM instrumentation may record provider credentials in Braintrust trace metadata",
-   "published": "2026-12-11",
-   "url": "https://github.com/advisories/GHSA-xwg7-7579-vg67",
-   "ecosystem": "pip",
-   "package": "braintrust",
-   "vulnerable_range": ">= 0.2.0, < 0.28.0",
-   "patched": "0.28.0",
-   "epss": null
-  },
-  {
-   "id": "GHSA-h8xp-g5cq-35xw",
-   "cve": "CVE-2026-85273",
-   "severity": "high",
-   "summary": "Braintrust: Claude Agent SDK instrumentation may record API keys in Braintrust trace metadata",
-   "published": "2026-12-11",
-   "url": "https://github.com/advisories/GHSA-h8xp-g5cq-35xw",
-   "ecosystem": "npm",
-   "package": "braintrust",
-   "vulnerable_range": ">= 0.4.0, < 3.23.1",
-   "patched": "3.23.1",
-   "epss": null
-  },
-  {
-   "id": "GHSA-hgm3-wq4h-8vvq",
-   "cve": "CVE-2026-129245",
-   "severity": "critical",
-   "summary": "GeoServer: Unauthenticated remote command execution via WFS stored query chain",
-   "published": "2026-12-09",
-   "url": "https://github.com/advisories/GHSA-hgm3-wq4h-8vvq",
-   "ecosystem": "maven",
-   "package": "org.geoserver:gs-main",
-   "vulnerable_range": ">= 3.0.0, <= 3.0.1",
-   "patched": "3.0.2",
-   "epss": null
   }
  ],
  "counts_by_day": [
   {
-   "date": "2026-12-09",
-   "n": 1
-  },
-  {
-   "date": "2026-12-10",
-   "n": 14
-  },
-  {
    "date": "2026-12-11",
-   "n": 89
+   "n": 74
   },
   {
    "date": "2026-12-12",
-   "n": 69
+   "n": 65
   },
   {
    "date": "2026-12-13",
-   "n": 9
+   "n": 39
+  },
+  {
+   "date": "2026-12-14",
+   "n": 16
   }
  ],
  "counts_by_severity": {
-  "critical": 43,
-  "high": 139
+  "critical": 56,
+  "high": 138
  },
  "today": {
   "new_kev": [],
