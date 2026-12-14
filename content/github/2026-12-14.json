@@ -1,0 +1,118 @@
+{
+ "desk": "github",
+ "date": "2026-12-14",
+ "band": {
+  "new_trending": [
+   "heygen-com/hyperframes",
+   "horizon-rust/horizon",
+   "openai/skills",
+   "Alishahryar1/free-claude-code",
+   "qbittorrent/qBittorrent",
+   "openai/openai-cookbook",
+   "Genymobile/scrcpy"
+  ],
+  "new_releases": [
+   {
+    "repo": "NousResearch/hermes-agent",
+    "tag": "v1.0.4",
+    "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.4"
+   },
+   {
+    "repo": "firecrawl/firecrawl",
+    "tag": "v2.11.950",
+    "url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.950"
+   },
+   {
+    "repo": "deepseek-ai/deepseek-harness",
+    "tag": "dsh-v0.3.0-rc.2",
+    "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.2"
+   },
+   {
+    "repo": "farion1231/cc-switch",
+    "tag": "v4.0.55",
+    "url": "https://github.com/farion1231/cc-switch/releases/tag/v4.0.55"
+   },
+   {
+    "repo": "pytorch/pytorch",
+    "tag": "viable/strict/1797267011",
+    "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797267011"
+   },
+   {
+    "repo": "coollabsio/coolify",
+    "tag": "v4.7.11",
+    "url": "https://github.com/coollabsio/coolify/releases/tag/v4.7.11"
+   },
+   {
+    "repo": "vitejs/vite",
+    "tag": "v8.4.3",
+    "url": "https://github.com/vitejs/vite/releases/tag/v8.4.3"
+   },
+   {
+    "repo": "getsentry/sentry",
+    "tag": "api@3.36.0",
+    "url": "https://github.com/getsentry/sentry/releases/tag/api%403.36.0"
+   },
+   {
+    "repo": "heygen-com/hyperframes",
+    "tag": "v0.10.44",
+    "url": "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.44"
+   },
+   {
+    "repo": "horizon-rust/horizon",
+    "tag": "sdk-7ec3f5b46c2cd06bff377e8080bffef3e7edff19",
+    "url": "https://github.com/horizon-rust/horizon/releases/tag/sdk-7ec3f5b46c2cd06bff377e8080bffef3e7edff19"
+   },
+   {
+    "repo": "Alishahryar1/free-claude-code",
+    "tag": "v6.19.80",
+    "url": "https://github.com/Alishahryar1/free-claude-code/releases/tag/v6.19.80"
+   },
+   {
+    "repo": "twobirdsfly/Hentai-Park",
+    "tag": "v0.17.0",
+    "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.17.0"
+   },
+   {
+    "repo": "AlexsJones/llmfit",
+    "tag": "v1.1.26",
+    "url": "https://github.com/AlexsJones/llmfit/releases/tag/v1.1.26"
+   },
+   {
+    "repo": "wrong-nebula/sculta",
+    "tag": "v0.4.7",
+    "url": "https://github.com/wrong-nebula/sculta/releases/tag/v0.4.7"
+   },
+   {
+    "repo": "larpcity/larp",
+    "tag": "v1.4-rc.1",
+    "url": "https://github.com/larpcity/larp/releases/tag/v1.4-rc.1"
+   },
+   {
+    "repo": "tiann/iDroid",
+    "tag": "v0.8",
+    "url": "https://github.com/tiann/iDroid/releases/tag/v0.8"
+   },
+   {
+    "repo": "skuza-oss/vodka",
+    "tag": "v0.7.2",
+    "url": "https://github.com/skuza-oss/vodka/releases/tag/v0.7.2"
+   },
+   {
+    "repo": "vercel/next.js",
+    "tag": "v16.6.0-canary.18",
+    "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.18"
+   },
+   {
+    "repo": "Stirling-Tools/Stirling-PDF",
+    "tag": "v3.6.1",
+    "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.6.1"
+   },
+   {
+    "repo": "Graphify-Labs/graphify",
+    "tag": "v0.9.130",
+    "url": "https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.130"
+   }
+  ],
+  "is_first_run": false
+ }
+}
