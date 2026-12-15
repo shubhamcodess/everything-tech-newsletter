@@ -1,8 +1,15 @@
 {
- "count": 83,
- "latest": "2026-12-14",
+ "count": 84,
+ "latest": "2026-12-15",
  "archive_days": 120,
  "editions": [
+  {
+   "date": "2026-12-15",
+   "edition": 84,
+   "stories": 30,
+   "must_read": 5,
+   "lead": "DeepSeek's 1214 Flash update adds stronger computer control under an open MIT license"
+  },
   {
    "date": "2026-12-14",
    "edition": 83,
