@@ -1,0 +1,161 @@
+{
+ "desk": "models",
+ "date": "2026-12-15",
+ "band": {
+  "new_releases": [
+   {
+    "key": "qwen435bnvfp4",
+    "name": "Qwen4-35B-NVFP4",
+    "lab": "NVIDIA",
+    "released": "2026-12-14"
+   },
+   {
+    "key": "skillvenusembedding0p6b",
+    "name": "Skill-Venus-Embedding-0.6B",
+    "lab": "Ant Group",
+    "released": "2026-11-26"
+   }
+  ],
+  "moves": [
+   {
+    "model": "Claude Opus 5 (Max)",
+    "board": "Text",
+    "rank": 6,
+    "delta": 2,
+    "kind": "up"
+   },
+   {
+    "model": "Claude Opus 4.7",
+    "board": "Vision",
+    "rank": 4,
+    "delta": 5,
+    "kind": "up"
+   },
+   {
+    "model": "Claude Opus 4.6 (High)",
+    "board": "Vision",
+    "rank": 7,
+    "delta": 3,
+    "kind": "up"
+   },
+   {
+    "model": "Grok Imagine Image 2.0",
+    "board": "Image editing",
+    "rank": 8,
+    "delta": 2,
+    "kind": "up"
+   },
+   {
+    "model": "gpt-6.3-astra_max",
+    "board": "GPQA Diamond",
+    "rank": 3,
+    "kind": "entered"
+   }
+  ],
+  "price_changes": [
+   {
+    "key": "kimipro",
+    "name": "Kimi Pro Latest",
+    "was_in": 0.199,
+    "now_in": 0.21
+   },
+   {
+    "key": "kimik3p1pro",
+    "name": "Kimi K3.1 Pro",
+    "was_in": 0.199,
+    "now_in": 0.21
+   },
+   {
+    "key": "deepseekv4p1flash1017",
+    "name": "DeepSeek V4.1 Flash 1017",
+    "was_in": 0.026,
+    "now_in": 0.036
+   },
+   {
+    "key": "beam1p0501ba23b",
+    "name": "Beam 1.0 501B A23B",
+    "was_in": 0.25,
+    "now_in": 0.3
+   },
+   {
+    "key": "ling3p1flash",
+    "name": "Ling 3.1 Flash",
+    "was_in": 0.3,
+    "now_in": 0.075
+   },
+   {
+    "key": "deepseekpro",
+    "name": "DeepSeek Pro Latest",
+    "was_in": 0.549,
+    "now_in": 0.55
+   },
+   {
+    "key": "deepseekflash",
+    "name": "DeepSeek Flash Latest",
+    "was_in": 0.018,
+    "now_in": 0.15
+   },
+   {
+    "key": "glmflash",
+    "name": "GLM Flash Latest",
+    "was_in": 0.036,
+    "now_in": 0.074
+   },
+   {
+    "key": "glm",
+    "name": "GLM Latest",
+    "was_in": 1.2,
+    "now_in": 1.4
+   },
+   {
+    "key": "deepseekv4flash",
+    "name": "DeepSeek V4 Flash Latest",
+    "was_in": 0.046,
+    "now_in": 0.06
+   },
+   {
+    "key": "nemotron3ultra550ba55b",
+    "name": "Nemotron 3 Ultra",
+    "was_in": 0.3,
+    "now_in": 0.5
+   },
+   {
+    "key": "qwen3p635ba3b",
+    "name": "Qwen3.6 35B A3B",
+    "was_in": 0.12,
+    "now_in": 0.111
+   },
+   {
+    "key": "deepseekv4pro",
+    "name": "DeepSeek V4 Pro 0423",
+    "was_in": 0.762,
+    "now_in": 0.693
+   },
+   {
+    "key": "glm5p1",
+    "name": "GLM 5.1",
+    "was_in": 1.4,
+    "now_in": 0.939
+   },
+   {
+    "key": "gemma426ba4bit",
+    "name": "Gemma 4 26B A4B ",
+    "was_in": 0.09,
+    "now_in": 0.076
+   },
+   {
+    "key": "qwen3p59b",
+    "name": "Qwen3.5-9B",
+    "was_in": 0.079,
+    "now_in": 0.085
+   },
+   {
+    "key": "glm4p7",
+    "name": "GLM 4.7",
+    "was_in": 0.6,
+    "now_in": 0.4
+   }
+  ],
+  "is_first_run": false
+ }
+}
