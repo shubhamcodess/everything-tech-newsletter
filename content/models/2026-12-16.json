@@ -1,0 +1,143 @@
+{
+ "desk": "models",
+ "date": "2026-12-16",
+ "band": {
+  "new_releases": [
+   {
+    "key": "mistrallarge",
+    "name": "Mistral Large (latest)",
+    "lab": "Mistral",
+    "released": "2026-10-05"
+   },
+   {
+    "key": "lyria4",
+    "name": "Google: Lyria 4",
+    "lab": "Google",
+    "released": "2026-12-15"
+   },
+   {
+    "key": "qwen435ba3bnvfp4",
+    "name": "Qwen4-35B-A3B-NVFP4",
+    "lab": "NVIDIA",
+    "released": "2026-12-14"
+   },
+   {
+    "key": "flito",
+    "name": "FLiTo",
+    "lab": "Apple",
+    "released": "2026-12-14"
+   }
+  ],
+  "moves": [
+   {
+    "model": "GPT-6.3 Astra (Max)",
+    "board": "Text",
+    "rank": 1,
+    "kind": "entered"
+   },
+   {
+    "model": "Gemini 4 Hydrogen (xHigh)",
+    "board": "Text",
+    "rank": 7,
+    "delta": 2,
+    "kind": "up"
+   },
+   {
+    "model": "Claude Opus 4.7",
+    "board": "Vision",
+    "rank": 4,
+    "delta": 5,
+    "kind": "up"
+   },
+   {
+    "model": "Claude Opus 4.6 (High)",
+    "board": "Vision",
+    "rank": 7,
+    "delta": 3,
+    "kind": "up"
+   },
+   {
+    "model": "Grok Imagine Image 2.0",
+    "board": "Image editing",
+    "rank": 8,
+    "delta": 2,
+    "kind": "up"
+   }
+  ],
+  "price_changes": [
+   {
+    "key": "solarmini45",
+    "name": "Solar Mini 4.5",
+    "was_in": 0.01,
+    "now_in": 0.03
+   },
+   {
+    "key": "inkling2small",
+    "name": "Thinking Machines: Inkling 2 Small",
+    "was_in": 0.3,
+    "now_in": 0.15
+   },
+   {
+    "key": "minimaxm3p1flash",
+    "name": "MiniMax-M3.1-Flash",
+    "was_in": 0.075,
+    "now_in": 0.15
+   },
+   {
+    "key": "deepseekv4p1flash1017",
+    "name": "DeepSeek V4.1 Flash 1017",
+    "was_in": 0.036,
+    "now_in": 0.045
+   },
+   {
+    "key": "deepseekpro",
+    "name": "DeepSeek: DeepSeek Pro Latest",
+    "was_in": 0.55,
+    "now_in": 0.66
+   },
+   {
+    "key": "deepseekv4pro0813",
+    "name": "DeepSeek V4 Pro 0813",
+    "was_in": 0.55,
+    "now_in": 0.66
+   },
+   {
+    "key": "qwen3p635ba3b",
+    "name": "Qwen3.6 35B A3B",
+    "was_in": 0.111,
+    "now_in": 0.117
+   },
+   {
+    "key": "deepseekv4pro",
+    "name": "DeepSeek V4 Pro 0423",
+    "was_in": 0.693,
+    "now_in": 0.888
+   },
+   {
+    "key": "glm5p1",
+    "name": "GLM 5.1",
+    "was_in": 0.939,
+    "now_in": 1.4
+   },
+   {
+    "key": "gemma426ba4bit",
+    "name": "Gemma 4 26B A4B ",
+    "was_in": 0.076,
+    "now_in": 0.09
+   },
+   {
+    "key": "qwen3p535ba3b",
+    "name": "Qwen3.5-35B-A3B",
+    "was_in": 0.14,
+    "now_in": 0.065
+   },
+   {
+    "key": "deepseek",
+    "name": "DeepSeek V3",
+    "was_in": 0.32,
+    "now_in": 0.257
+   }
+  ],
+  "is_first_run": false
+ }
+}

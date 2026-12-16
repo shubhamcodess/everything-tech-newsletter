@@ -380,19 +380,23 @@
   "minimaxm4highspeed": "2026-12-14",
   "solarmini45free": "2026-12-14",
   "qwen435bnvfp4": "2026-12-15",
-  "skillvenusembedding0p6b": "2026-12-15"
+  "skillvenusembedding0p6b": "2026-12-15",
+  "mistrallarge": "2026-12-16",
+  "lyria4": "2026-12-16",
+  "qwen435ba3bnvfp4": "2026-12-16",
+  "flito": "2026-12-16"
  },
  "board_ranks": {
   "arena-text": {
-   "gemini4carbon": 1,
-   "gemini4argon": 2,
-   "gemini4neon": 3,
-   "claudeopus5p5": 4,
-   "claudefable5p1": 5,
-   "claudeopus5": 8,
-   "musewonder": 7,
-   "gemini4hydrogen": 9,
-   "claudeopus4p6": 10
+   "gpt6p3astra": 1,
+   "gemini4carbon": 2,
+   "gemini4argon": 3,
+   "gemini4neon": 4,
+   "claudeopus5p5": 5,
+   "claudefable5p1": 6,
+   "gemini4hydrogen": 7,
+   "claudeopus5": 10,
+   "musewonder": 9
   },
   "arena-webdev": {
    "gpt6p3astra": 1,
@@ -579,6 +583,12 @@
    "id": "google/gemini-nano-banana-3",
    "name": "Nano Banana 3"
   },
+  "museember1p1": {
+   "in": 0.07,
+   "out": 0.35,
+   "id": "meta/muse-ember-1.1",
+   "name": "Muse Ember 1.1"
+  },
   "qwen435ba3b": {
    "in": 0.024,
    "out": 0.144,
@@ -646,8 +656,8 @@
    "name": "Ling 3.2 Air"
   },
   "solarmini45": {
-   "in": 0.01,
-   "out": 0.04,
+   "in": 0.03,
+   "out": 0.12,
    "id": "upstage/solar-mini-4-5",
    "name": "Solar Mini 4.5"
   },
@@ -754,8 +764,8 @@
    "name": "Gemini 4 Carbon"
   },
   "inkling2small": {
-   "in": 0.3,
-   "out": 1.0,
+   "in": 0.15,
+   "out": 0.5,
    "id": "thinkingmachines/inkling-2-small",
    "name": "Inkling 2 Small"
   },
@@ -868,14 +878,14 @@
    "name": "Kimi K3.1 Pro"
   },
   "minimaxm3p1flash": {
-   "in": 0.075,
-   "out": 0.3,
+   "in": 0.15,
+   "out": 0.6,
    "id": "minimax/minimax-m3.1-flash",
    "name": "MiniMax M3.1 Flash"
   },
   "deepseekv4p1flash1017": {
-   "in": 0.036,
-   "out": 0.5,
+   "in": 0.045,
+   "out": 0.25,
    "id": "deepseek/deepseek-v4.1-flash-1017",
    "name": "DeepSeek V4.1 Flash 1017"
   },
@@ -1102,8 +1112,8 @@
    "name": "GLM 5.3 FlashX"
   },
   "deepseekpro": {
-   "in": 0.55,
-   "out": 2.0,
+   "in": 0.66,
+   "out": 1.98,
    "id": "~deepseek/deepseek-pro-latest",
    "name": "DeepSeek Pro Latest"
   },
@@ -1300,8 +1310,8 @@
    "name": "Qwen3.8 2.4T A95B"
   },
   "deepseekv4pro0813": {
-   "in": 0.55,
-   "out": 2.0,
+   "in": 0.66,
+   "out": 1.98,
    "id": "deepseek/deepseek-v4-pro-0813",
    "name": "DeepSeek V4 Pro 0813"
   },
@@ -1642,8 +1652,8 @@
    "name": "Qwen3.6 Flash"
   },
   "qwen3p635ba3b": {
-   "in": 0.111,
-   "out": 0.835,
+   "in": 0.117,
+   "out": 0.878,
    "id": "qwen/qwen3.6-35b-a3b",
    "name": "Qwen3.6 35B A3B"
   },
@@ -1666,8 +1676,8 @@
    "name": "GPT-5.5"
   },
   "deepseekv4pro": {
-   "in": 0.693,
-   "out": 1.537,
+   "in": 0.888,
+   "out": 1.508,
    "id": "deepseek/deepseek-v4-pro",
    "name": "DeepSeek V4 Pro 0423"
   },
@@ -1696,14 +1706,14 @@
    "name": "Claude Opus 4.7"
   },
   "glm5p1": {
-   "in": 0.939,
-   "out": 2.952,
+   "in": 1.4,
+   "out": 4.4,
    "id": "z-ai/glm-5.1",
    "name": "GLM 5.1"
   },
   "gemma426ba4bit": {
-   "in": 0.076,
-   "out": 0.23,
+   "in": 0.09,
+   "out": 0.27,
    "id": "google/gemma-4-26b-a4b-it",
    "name": "Gemma 4 26B A4B "
   },
@@ -1810,8 +1820,8 @@
    "name": "Seed-2.0-Mini"
   },
   "qwen3p535ba3b": {
-   "in": 0.14,
-   "out": 1.0,
+   "in": 0.065,
+   "out": 0.75,
    "id": "qwen/qwen3.5-35b-a3b",
    "name": "Qwen3.5-35B-A3B"
   },
@@ -2434,8 +2444,8 @@
    "name": "Phi 4"
   },
   "deepseek": {
-   "in": 0.32,
-   "out": 0.89,
+   "in": 0.257,
+   "out": 1.029,
    "id": "deepseek/deepseek-chat",
    "name": "DeepSeek V3"
   },
@@ -2566,5 +2576,5 @@
    "name": "Switchyard"
   }
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-16"
 }
