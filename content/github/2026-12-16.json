@@ -1,0 +1,102 @@
+{
+ "desk": "github",
+ "date": "2026-12-16",
+ "band": {
+  "new_trending": [
+   "shanraisshan/claude-code-best-practice",
+   "Zaneris/passenger",
+   "jamwithai/production-agentic-rag-course",
+   "vllm-project/vllm-ascend",
+   "aquasecurity/trivy",
+   "gofiber/fiber"
+  ],
+  "new_releases": [
+   {
+    "repo": "NousResearch/hermes-agent",
+    "tag": "rc.1-v1.0.5",
+    "url": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v1.0.5"
+   },
+   {
+    "repo": "firecrawl/firecrawl",
+    "tag": "v2.11.966",
+    "url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.966"
+   },
+   {
+    "repo": "ollama/ollama",
+    "tag": "v0.40.23-rc2",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2"
+   },
+   {
+    "repo": "deepseek-ai/deepseek-harness",
+    "tag": "dsh-v0.3.0-rc.3",
+    "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.3"
+   },
+   {
+    "repo": "pytorch/pytorch",
+    "tag": "viable/strict/1797425382",
+    "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797425382"
+   },
+   {
+    "repo": "expo/expo",
+    "tag": "patch-project@59.0.1",
+    "url": "https://github.com/expo/expo/releases/tag/patch-project%4059.0.1"
+   },
+   {
+    "repo": "etcd-io/etcd",
+    "tag": "v3.7.5",
+    "url": "https://github.com/etcd-io/etcd/releases/tag/v3.7.5"
+   },
+   {
+    "repo": "Ebony-Vinyl/dsh-our-free-model",
+    "tag": "v3.1.2",
+    "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/tag/v3.1.2"
+   },
+   {
+    "repo": "danieldaeschle/rusty-teams",
+    "tag": "v0.10.1",
+    "url": "https://github.com/danieldaeschle/rusty-teams/releases/tag/v0.10.1"
+   },
+   {
+    "repo": "Zaneris/passenger",
+    "tag": "v0.5.7",
+    "url": "https://github.com/Zaneris/passenger/releases/tag/v0.5.7"
+   },
+   {
+    "repo": "tiann/iDroid",
+    "tag": "beta",
+    "url": "https://github.com/tiann/iDroid/releases/tag/beta"
+   },
+   {
+    "repo": "skuza-oss/vodka",
+    "tag": "v0.7.6",
+    "url": "https://github.com/skuza-oss/vodka/releases/tag/v0.7.6"
+   },
+   {
+    "repo": "rokartur/rscode",
+    "tag": "v1.151.0.1",
+    "url": "https://github.com/rokartur/rscode/releases/tag/v1.151.0.1"
+   },
+   {
+    "repo": "mitmproxy/mitmproxy",
+    "tag": "v12.3.2",
+    "url": "https://github.com/mitmproxy/mitmproxy/releases/tag/v12.3.2"
+   },
+   {
+    "repo": "walidboulanouar/freefall",
+    "tag": "v0.2.0",
+    "url": "https://github.com/walidboulanouar/freefall/releases/tag/v0.2.0"
+   },
+   {
+    "repo": "gofiber/fiber",
+    "tag": "v3.8.0",
+    "url": "https://github.com/gofiber/fiber/releases/tag/v3.8.0"
+   },
+   {
+    "repo": "LewisOrton/tailremote",
+    "tag": "v2.1.0",
+    "url": "https://github.com/LewisOrton/tailremote/releases/tag/v2.1.0"
+   }
+  ],
+  "is_first_run": false
+ }
+}
