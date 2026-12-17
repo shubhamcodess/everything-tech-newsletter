@@ -1,8 +1,15 @@
 {
- "count": 85,
- "latest": "2026-12-16",
+ "count": 86,
+ "latest": "2026-12-17",
  "archive_days": 120,
  "editions": [
+  {
+   "date": "2026-12-17",
+   "edition": 86,
+   "stories": 18,
+   "must_read": 4,
+   "lead": "Google's Gemini Titanium finds 140 unknown Chromium bugs, and goes to vetted partners first"
+  },
   {
    "date": "2026-12-16",
    "edition": 85,
