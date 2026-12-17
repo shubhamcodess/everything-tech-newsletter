@@ -1,0 +1,156 @@
+{
+ "desk": "models",
+ "date": "2026-12-17",
+ "band": {
+  "new_releases": [
+   {
+    "key": "sicogui9b",
+    "name": "Sico-GUI-9B",
+    "lab": "Microsoft",
+    "released": "2026-12-04"
+   }
+  ],
+  "moves": [
+   {
+    "model": "Claude Opus 5 (Max)",
+    "board": "Text",
+    "rank": 8,
+    "delta": 2,
+    "kind": "up"
+   },
+   {
+    "model": "Claude Opus 4.7",
+    "board": "Vision",
+    "rank": 4,
+    "delta": 5,
+    "kind": "up"
+   },
+   {
+    "model": "Claude Opus 4.6 (High)",
+    "board": "Vision",
+    "rank": 7,
+    "delta": 3,
+    "kind": "up"
+   },
+   {
+    "model": "Muse Image 2",
+    "board": "Image generation",
+    "rank": 7,
+    "kind": "entered"
+   },
+   {
+    "model": "MAI-Image-2.7",
+    "board": "Image editing",
+    "rank": 4,
+    "delta": 1,
+    "kind": "up"
+   },
+   {
+    "model": "Muse Image 2",
+    "board": "Image editing",
+    "rank": 7,
+    "kind": "entered"
+   },
+   {
+    "model": "Grok Imagine Image 2.0",
+    "board": "Image editing",
+    "rank": 9,
+    "delta": 1,
+    "kind": "up"
+   },
+   {
+    "model": "Muse Video 2",
+    "board": "Video generation",
+    "rank": 1,
+    "kind": "entered"
+   }
+  ],
+  "price_changes": [
+   {
+    "key": "juice1",
+    "name": "Juice 1",
+    "was_in": 4.0,
+    "now_in": 3.2
+   },
+   {
+    "key": "deepseekv4p1flash1214",
+    "name": "DeepSeek V4.1 Flash 1214",
+    "was_in": 0.15,
+    "now_in": 0.034
+   },
+   {
+    "key": "qwen435ba3b",
+    "name": "Qwen4 35B A3B (Alibaba Cloud)",
+    "was_in": 0.024,
+    "now_in": 0.02
+   },
+   {
+    "key": "kimipro",
+    "name": "MoonshotAI: Kimi Pro Latest",
+    "was_in": 0.21,
+    "now_in": 0.207
+   },
+   {
+    "key": "kimik3p1pro",
+    "name": "Kimi K3.1 Pro",
+    "was_in": 0.21,
+    "now_in": 0.207
+   },
+   {
+    "key": "beam1p0501ba23b",
+    "name": "Beam 1.0 501B A23B",
+    "was_in": 0.3,
+    "now_in": 0.125
+   },
+   {
+    "key": "deepseekpro",
+    "name": "DeepSeek: DeepSeek Pro Latest",
+    "was_in": 0.66,
+    "now_in": 1.32
+   },
+   {
+    "key": "deepseekflash",
+    "name": "DeepSeek V4.1 Flash",
+    "was_in": 0.15,
+    "now_in": 0.034
+   },
+   {
+    "key": "deepseekv4pro0813",
+    "name": "DeepSeek V4 Pro 0813",
+    "was_in": 0.66,
+    "now_in": 1.32
+   },
+   {
+    "key": "nemotron3ultra550ba55b",
+    "name": "Nemotron 3 Ultra",
+    "was_in": 0.5,
+    "now_in": 0.3
+   },
+   {
+    "key": "qwen3p59b",
+    "name": "Qwen3.5-9B",
+    "was_in": 0.085,
+    "now_in": 0.071
+   },
+   {
+    "key": "qwen3p5397ba17b",
+    "name": "Qwen3.5 397B A17B",
+    "was_in": 0.6,
+    "now_in": 0.45
+   },
+   {
+    "key": "qwen3vl235ba22b",
+    "name": "Qwen3 VL 235B A22B Instruct",
+    "was_in": 0.2,
+    "now_in": 0.21
+   },
+   {
+    "key": "qwen3next80ba3b",
+    "name": "Qwen3 Next 80B A3B Instruct",
+    "was_in": 0.09,
+    "now_in": 0.1
+   }
+  ],
+  "is_first_run": false
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "desk": "github",
+ "date": "2026-12-17",
+ "band": {
+  "new_trending": [],
+  "new_releases": [
+   {
+    "repo": "ollama/ollama",
+    "tag": "v0.40.23",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23"
+   },
+   {
+    "repo": "pytorch/pytorch",
+    "tag": "viable/strict/1797490185",
+    "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797490185"
+   },
+   {
+    "repo": "elunez/eladmin",
+    "tag": "v3.2",
+    "url": "https://github.com/elunez/eladmin/releases/tag/v3.2"
+   },
+   {
+    "repo": "walidboulanouar/freefall",
+    "tag": "v0.3.0",
+    "url": "https://github.com/walidboulanouar/freefall/releases/tag/v0.3.0"
+   },
+   {
+    "repo": "skuza-oss/vodka",
+    "tag": "v0.7.7",
+    "url": "https://github.com/skuza-oss/vodka/releases/tag/v0.7.7"
+   },
+   {
+    "repo": "rokartur/rscode",
+    "tag": "v1.151.0.3",
+    "url": "https://github.com/rokartur/rscode/releases/tag/v1.151.0.3"
+   },
+   {
+    "repo": "nvdriver/nvdriver",
+    "tag": "v0.4.0",
+    "url": "https://github.com/nvdriver/nvdriver/releases/tag/v0.4.0"
+   },
+   {
+    "repo": "NousResearch/hermes-agent",
+    "tag": "v1.0.6",
+    "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.6"
+   },
+   {
+    "repo": "firecrawl/firecrawl",
+    "tag": "v2.11.971",
+    "url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.971"
+   },
+   {
+    "repo": "Significant-Gravitas/AutoGPT",
+    "tag": "autogpt-platform-beta-v0.12.4",
+    "url": "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.4"
+   },
+   {
+    "repo": "stablyai/orca",
+    "tag": "v1.4.312",
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.312"
+   },
+   {
+    "repo": "morluto/rea",
+    "tag": "rea-release-attempt/b945c9c83362fc49e12082378d09f77b2a386544",
+    "url": "https://github.com/morluto/rea/releases/tag/rea-release-attempt%2Fb945c9c83362fc49e12082378d09f77b2a386544"
+   },
+   {
+    "repo": "vercel/next.js",
+    "tag": "v16.5.3",
+    "url": "https://github.com/vercel/next.js/releases/tag/v16.5.3"
+   },
+   {
+    "repo": "typicode/json-server",
+    "tag": "v2.0.0-rc.1",
+    "url": "https://github.com/typicode/json-server/releases/tag/v2.0.0-rc.1"
+   },
+   {
+    "repo": "expo/expo",
+    "tag": "patch-project@59.0.2",
+    "url": "https://github.com/expo/expo/releases/tag/patch-project%4059.0.2"
+   },
+   {
+    "repo": "ionic-team/ionic-framework",
+    "tag": "v9.1.1",
+    "url": "https://github.com/ionic-team/ionic-framework/releases/tag/v9.1.1"
+   },
+   {
+    "repo": "kubernetes/kubernetes",
+    "tag": "v1.38.0",
+    "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0"
+   },
+   {
+    "repo": "getsentry/sentry",
+    "tag": "api@4.0.0",
+    "url": "https://github.com/getsentry/sentry/releases/tag/api%404.0.0"
+   },
+   {
+    "repo": "LewisOrton/tailremote",
+    "tag": "v2.2.0",
+    "url": "https://github.com/LewisOrton/tailremote/releases/tag/v2.2.0"
+   },
+   {
+    "repo": "BaaRai/ARTEX",
+    "tag": "v0.7.2",
+    "url": "https://github.com/BaaRai/ARTEX/releases/tag/v0.7.2"
+   }
+  ],
+  "is_first_run": false
+ }
+}

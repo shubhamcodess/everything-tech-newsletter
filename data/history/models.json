@@ -384,7 +384,8 @@
   "mistrallarge": "2026-12-16",
   "lyria4": "2026-12-16",
   "qwen435ba3bnvfp4": "2026-12-16",
-  "flito": "2026-12-16"
+  "flito": "2026-12-16",
+  "sicogui9b": "2026-12-17"
  },
  "board_ranks": {
   "arena-text": {
@@ -439,32 +440,33 @@
    "gptimage2": 4,
    "maiimage2p7": 5,
    "gptimage2p6flare": 6,
-   "gemininanobanana3": 7,
-   "maiimage2p6": 8,
-   "grokimagineimage2p0": 9,
-   "gemininanobanana2p1": 10
+   "museimage2": 7,
+   "gemininanobanana3": 8,
+   "maiimage2p6": 9,
+   "grokimagineimage2p0": 10
   },
   "arena-image_edit": {
    "gptimage2p5sunburst": 1,
    "gptimage2p5flare": 2,
    "gptimage2p6sunburst": 3,
-   "gemininanobanana3": 4,
-   "maiimage2p7": 5,
+   "maiimage2p7": 4,
+   "gemininanobanana3": 5,
    "gptimage2": 6,
-   "gptimage2p6flare": 7,
-   "grokimagineimage2p0": 10,
-   "maiimage2p6": 9
+   "museimage2": 7,
+   "gptimage2p6flare": 8,
+   "grokimagineimage2p0": 9,
+   "maiimage2p6": 10
   },
   "arena-text_to_video": {
-   "geminiomni1p2flash": 1,
-   "geminiomni1p1flash": 2,
-   "geminiomniflash": 3,
-   "kling4p0": 4,
-   "grokimaginevideo1p5": 5,
-   "dreaminaseedance2p5": 6,
-   "dreaminaseedance2p0": 7,
-   "wan3p0": 8,
-   "musevideo": 9,
+   "musevideo2": 1,
+   "geminiomni1p2flash": 2,
+   "geminiomni1p1flash": 3,
+   "geminiomniflash": 4,
+   "kling4p0": 5,
+   "grokimaginevideo1p5": 6,
+   "dreaminaseedance2p5": 7,
+   "dreaminaseedance2p0": 8,
+   "wan3p0": 9,
    "skyreelsv4": 10
   },
   "epoch-gpqa_diamond": {
@@ -554,20 +556,14 @@
  },
  "prices": {
   "juice1": {
-   "in": 4.0,
-   "out": 22.0,
+   "in": 3.2,
+   "out": 17.6,
    "id": "juice/juice-1",
    "name": "Juice 1"
   },
-  "qwen3p8flashnext": {
-   "in": 0.15,
-   "out": 0.5,
-   "id": "qwen/qwen3.8-flash-next",
-   "name": "Qwen3.8 Flash Next"
-  },
   "deepseekv4p1flash1214": {
-   "in": 0.15,
-   "out": 0.6,
+   "in": 0.034,
+   "out": 0.46,
    "id": "deepseek/deepseek-v4.1-flash-1214",
    "name": "DeepSeek V4.1 Flash 1214"
   },
@@ -590,8 +586,8 @@
    "name": "Muse Ember 1.1"
   },
   "qwen435ba3b": {
-   "in": 0.024,
-   "out": 0.144,
+   "in": 0.02,
+   "out": 0.15,
    "id": "qwen/qwen4-35b-a3b",
    "name": "Qwen4 35B A3B"
   },
@@ -632,7 +628,7 @@
    "name": "Gemini Neon Latest"
   },
   "kimipro": {
-   "in": 0.21,
+   "in": 0.207,
    "out": 8.1,
    "id": "~moonshotai/kimi-pro-latest",
    "name": "Kimi Pro Latest"
@@ -872,7 +868,7 @@
    "name": "GPT-6.1 Terra"
   },
   "kimik3p1pro": {
-   "in": 0.21,
+   "in": 0.207,
    "out": 8.1,
    "id": "moonshotai/kimi-k3.1-pro",
    "name": "Kimi K3.1 Pro"
@@ -896,8 +892,8 @@
    "name": "Glimpse"
   },
   "beam1p0501ba23b": {
-   "in": 0.3,
-   "out": 1.0,
+   "in": 0.125,
+   "out": 0.4,
    "id": "reflection/beam-1.0-501b-a23b",
    "name": "Beam 1.0 501B A23B"
   },
@@ -1112,14 +1108,14 @@
    "name": "GLM 5.3 FlashX"
   },
   "deepseekpro": {
-   "in": 0.66,
-   "out": 1.98,
+   "in": 1.32,
+   "out": 3.96,
    "id": "~deepseek/deepseek-pro-latest",
    "name": "DeepSeek Pro Latest"
   },
   "deepseekflash": {
-   "in": 0.15,
-   "out": 0.6,
+   "in": 0.034,
+   "out": 0.46,
    "id": "~deepseek/deepseek-flash-latest",
    "name": "DeepSeek Flash Latest"
   },
@@ -1310,8 +1306,8 @@
    "name": "Qwen3.8 2.4T A95B"
   },
   "deepseekv4pro0813": {
-   "in": 0.66,
-   "out": 1.98,
+   "in": 1.32,
+   "out": 3.96,
    "id": "deepseek/deepseek-v4-pro-0813",
    "name": "DeepSeek V4 Pro 0813"
   },
@@ -1532,8 +1528,8 @@
    "name": "Claude Fable 5"
   },
   "nemotron3ultra550ba55b": {
-   "in": 0.5,
-   "out": 2.2,
+   "in": 0.3,
+   "out": 1.2,
    "id": "nvidia/nemotron-3-ultra-550b-a55b",
    "name": "Nemotron 3 Ultra"
   },
@@ -1796,8 +1792,8 @@
    "name": "Seed-2.0-Lite"
   },
   "qwen3p59b": {
-   "in": 0.085,
-   "out": 0.125,
+   "in": 0.071,
+   "out": 0.105,
    "id": "qwen/qwen3.5-9b",
    "name": "Qwen3.5-9B"
   },
@@ -1880,8 +1876,8 @@
    "name": "Qwen3.5 Plus 2026-02-15"
   },
   "qwen3p5397ba17b": {
-   "in": 0.6,
-   "out": 3.6,
+   "in": 0.45,
+   "out": 3.0,
    "id": "qwen/qwen3.5-397b-a17b",
    "name": "Qwen3.5 397B A17B"
   },
@@ -2114,8 +2110,8 @@
    "name": "Relace Apply 3"
   },
   "qwen3vl235ba22b": {
-   "in": 0.2,
-   "out": 0.88,
+   "in": 0.21,
+   "out": 1.9,
    "id": "qwen/qwen3-vl-235b-a22b-instruct",
    "name": "Qwen3 VL 235B A22B Instruct"
   },
@@ -2132,7 +2128,7 @@
    "name": "Qwen3 Coder Flash"
   },
   "qwen3next80ba3b": {
-   "in": 0.09,
+   "in": 0.1,
    "out": 1.1,
    "id": "qwen/qwen3-next-80b-a3b-instruct",
    "name": "Qwen3 Next 80B A3B Instruct"
@@ -2576,5 +2572,5 @@
    "name": "Switchyard"
   }
  },
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }
