@@ -1,0 +1,12 @@
+{
+ "desk": "security",
+ "date": "2026-12-18",
+ "band": {
+  "new_kev": [
+   "CVE-2026-151754",
+   "CVE-2026-154269",
+   "CVE-2026-133146"
+  ],
+  "is_first_run": false
+ }
+}
