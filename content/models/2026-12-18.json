@@ -1,0 +1,178 @@
+{
+ "desk": "models",
+ "date": "2026-12-18",
+ "band": {
+  "new_releases": [
+   {
+    "key": "mistral5flash",
+    "name": "Mistral: Mistral 5 Flash",
+    "lab": "Mistral",
+    "released": "2026-12-17"
+   },
+   {
+    "key": "mistral5nano",
+    "name": "Mistral: Mistral 5 Nano",
+    "lab": "Mistral",
+    "released": "2026-12-17"
+   },
+   {
+    "key": "hydra1flash",
+    "name": "Hydra 1 Flash",
+    "lab": "Perplexity",
+    "released": "2026-12-17"
+   },
+   {
+    "key": "deepseekv4p1flash1214free",
+    "name": "DeepSeek V4.1 Flash 1214 (free)",
+    "lab": "DeepSeek",
+    "released": "2026-12-14"
+   },
+   {
+    "key": "deepseekv4p1flash1214spot",
+    "name": "DeepSeek V4.1 Flash 1214 Spot",
+    "lab": "DeepSeek",
+    "released": "2026-12-14"
+   },
+   {
+    "key": "nemochonknano95ba7b",
+    "name": "NemoChonk-Nano-95B-A7B-Preview",
+    "lab": "Mistral",
+    "released": "2026-12-16"
+   },
+   {
+    "key": "nemochonkflash422ba24b",
+    "name": "NemoChonk-Flash-422B-A24B-Preview",
+    "lab": "Mistral",
+    "released": "2026-12-16"
+   },
+   {
+    "key": "gmrv4",
+    "name": "gmr-v4",
+    "lab": "Google",
+    "released": "2026-12-16"
+   },
+   {
+    "key": "glrv4",
+    "name": "glr-v4",
+    "lab": "Google",
+    "released": "2026-12-16"
+   },
+   {
+    "key": "embeddinggemmabiomed",
+    "name": "embeddinggemma-biomed",
+    "lab": "Google",
+    "released": "2026-11-20"
+   },
+   {
+    "key": "lingsantepulse1p0",
+    "name": "LingSante-Pulse-1.0",
+    "lab": "Ant Group",
+    "released": "2026-11-20"
+   }
+  ],
+  "moves": [
+   {
+    "model": "Claude Opus 5 (Max)",
+    "board": "Text",
+    "rank": 8,
+    "delta": 2,
+    "kind": "up"
+   },
+   {
+    "model": "Claude Opus 4.7",
+    "board": "Vision",
+    "rank": 4,
+    "delta": 5,
+    "kind": "up"
+   },
+   {
+    "model": "Claude Opus 4.6 (High)",
+    "board": "Vision",
+    "rank": 7,
+    "delta": 3,
+    "kind": "up"
+   },
+   {
+    "model": "gpt-6.3-astra_unknown",
+    "board": "SimpleBench",
+    "rank": 8,
+    "kind": "entered"
+   }
+  ],
+  "price_changes": [
+   {
+    "key": "qwen435ba3b",
+    "name": "Qwen4 35B-A3B",
+    "was_in": 0.02,
+    "now_in": 0.06
+   },
+   {
+    "key": "ergo1p0",
+    "name": "Ergo 1.0 (Global)",
+    "was_in": 1.0,
+    "now_in": 0.78
+   },
+   {
+    "key": "inkling2mini",
+    "name": "Inkling 2 Mini",
+    "was_in": 0.075,
+    "now_in": 0.025
+   },
+   {
+    "key": "daisyrose27b",
+    "name": "DaisyRose 27B",
+    "was_in": 0.15,
+    "now_in": 0.2
+   },
+   {
+    "key": "deepseekv4p1flash1017",
+    "name": "DeepSeek V4.1 Flash 1017",
+    "was_in": 0.045,
+    "now_in": 0.1
+   },
+   {
+    "key": "qwen3p827b",
+    "name": "Qwen3.8 27B",
+    "was_in": 0.035,
+    "now_in": 0.04
+   },
+   {
+    "key": "qwen3p635ba3b",
+    "name": "Qwen3.6 35B A3B",
+    "was_in": 0.117,
+    "now_in": 0.12
+   },
+   {
+    "key": "gemma426ba4bit",
+    "name": "Gemma 4 26B A4B ",
+    "was_in": 0.09,
+    "now_in": 0.033
+   },
+   {
+    "key": "qwen3p59b",
+    "name": "Qwen3.5-9B",
+    "was_in": 0.071,
+    "now_in": 0.085
+   },
+   {
+    "key": "glm4p7",
+    "name": "GLM 4.7",
+    "was_in": 0.4,
+    "now_in": 0.6
+   },
+   {
+    "key": "deepseekv3p2",
+    "name": "DeepSeek V3.2",
+    "was_in": 0.27,
+    "now_in": 0.26
+   },
+   {
+    "key": "deepseek",
+    "name": "DeepSeek V3",
+    "was_in": 0.257,
+    "now_in": 0.32
+   }
+  ],
+  "is_first_run": false
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "desk": "github",
+ "date": "2026-12-18",
+ "band": {
+  "new_trending": [
+   "google-gemini/gemini-skills",
+   "commaai/openpilot",
+   "obra/superpowers"
+  ],
+  "new_releases": [
+   {
+    "repo": "NousResearch/hermes-agent",
+    "tag": "v1.0.7",
+    "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.7"
+   },
+   {
+    "repo": "ollama/ollama",
+    "tag": "v0.40.24",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24"
+   },
+   {
+    "repo": "pytorch/pytorch",
+    "tag": "viable/strict/1797580230",
+    "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797580230"
+   },
+   {
+    "repo": "expo/expo",
+    "tag": "patch-project@59.0.3",
+    "url": "https://github.com/expo/expo/releases/tag/patch-project%4059.0.3"
+   },
+   {
+    "repo": "Stirling-Tools/Stirling-PDF",
+    "tag": "v3.6.2",
+    "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.6.2"
+   },
+   {
+    "repo": "rokartur/rscode",
+    "tag": "v1.151.0.4",
+    "url": "https://github.com/rokartur/rscode/releases/tag/v1.151.0.4"
+   },
+   {
+    "repo": "EL4CTEO/fast-anything",
+    "tag": "v3.1.0",
+    "url": "https://github.com/EL4CTEO/fast-anything/releases/tag/v3.1.0"
+   },
+   {
+    "repo": "firecrawl/firecrawl",
+    "tag": "v2.11.977",
+    "url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.977"
+   },
+   {
+    "repo": "Significant-Gravitas/AutoGPT",
+    "tag": "preview-seed-fixture",
+    "url": "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/preview-seed-fixture"
+   },
+   {
+    "repo": "deepseek-ai/deepseek-harness",
+    "tag": "dsh-v0.3.0-rc.4",
+    "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.4"
+   },
+   {
+    "repo": "stablyai/orca",
+    "tag": "v1.4.313",
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.313"
+   },
+   {
+    "repo": "farion1231/cc-switch",
+    "tag": "v4.0.57",
+    "url": "https://github.com/farion1231/cc-switch/releases/tag/v4.0.57"
+   },
+   {
+    "repo": "coollabsio/coolify",
+    "tag": "v4.8.0-rc.2",
+    "url": "https://github.com/coollabsio/coolify/releases/tag/v4.8.0-rc.2"
+   },
+   {
+    "repo": "Leonxlnx/taste-skill",
+    "tag": "v2.6.0",
+    "url": "https://github.com/Leonxlnx/taste-skill/releases/tag/v2.6.0"
+   },
+   {
+    "repo": "typicode/json-server",
+    "tag": "v2.0.0-rc.2",
+    "url": "https://github.com/typicode/json-server/releases/tag/v2.0.0-rc.2"
+   },
+   {
+    "repo": "golang/go",
+    "tag": "go1.28rc1",
+    "url": "https://github.com/golang/go/releases/tag/go1.28rc1"
+   },
+   {
+    "repo": "spring-projects/spring-boot",
+    "tag": "v4.2.1",
+    "url": "https://github.com/spring-projects/spring-boot/releases/tag/v4.2.1"
+   },
+   {
+    "repo": "netdata/netdata",
+    "tag": "v2.13.1",
+    "url": "https://github.com/netdata/netdata/releases/tag/v2.13.1"
+   },
+   {
+    "repo": "traefik/traefik",
+    "tag": "v3.8.3",
+    "url": "https://github.com/traefik/traefik/releases/tag/v3.8.3"
+   },
+   {
+    "repo": "go-gitea/gitea",
+    "tag": "v28.5.0",
+    "url": "https://github.com/go-gitea/gitea/releases/tag/v28.5.0"
+   }
+  ],
+  "is_first_run": false
+ }
+}

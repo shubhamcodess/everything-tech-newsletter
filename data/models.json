@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T08:21:19+00:00",
+ "fetched_at": "2026-12-18T08:06:53+00:00",
  "sources": [
   {
    "name": "models.dev",
@@ -34,6 +34,112 @@
  ],
  "releases": [
   {
+   "key": "mistral5flash",
+   "name": "Mistral: Mistral 5 Flash",
+   "lab": "Mistral",
+   "released": "2026-12-17",
+   "open_weights": true,
+   "context": 1048576,
+   "max_output": 262144,
+   "price_in": 0.21,
+   "price_out": 0.6,
+   "input": [
+    "text",
+    "image"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window...",
+   "source": "https://models.dev/?search=mistralai/mistral-5-flash"
+  },
+  {
+   "key": "mistral5nano",
+   "name": "Mistral: Mistral 5 Nano",
+   "lab": "Mistral",
+   "released": "2026-12-17",
+   "open_weights": true,
+   "context": 1048576,
+   "max_output": 262144,
+   "price_in": 0.105,
+   "price_out": 0.3,
+   "input": [
+    "text",
+    "image"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios. It offers a...",
+   "source": "https://models.dev/?search=mistralai/mistral-5-nano"
+  },
+  {
+   "key": "hydra1flash",
+   "name": "Hydra 1 Flash",
+   "lab": "Perplexity",
+   "released": "2026-12-17",
+   "open_weights": true,
+   "context": 1048576,
+   "max_output": 32768,
+   "price_in": 0.15,
+   "price_out": 0.5,
+   "input": [
+    "text"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "Perplexity trained Hydra 1 Flash from GLM-5.3-Flash and released the 321B mixture-of-experts weights under the MIT license. It handles text, reasoning and function calls in a 1,048,576-token context window, with up to 32,768 output tokens. Repeated prompt prefixes may qualify for automatic cache discounts.",
+   "source": "https://models.dev/?search=perplexity/hydra-1-flash"
+  },
+  {
+   "key": "nemochonknano95ba7b",
+   "name": "NemoChonk-Nano-95B-A7B-Preview",
+   "lab": "Mistral",
+   "released": "2026-12-16",
+   "open_weights": true,
+   "likes": 1044,
+   "downloads": 0,
+   "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "pipeline": null
+  },
+  {
+   "key": "nemochonkflash422ba24b",
+   "name": "NemoChonk-Flash-422B-A24B-Preview",
+   "lab": "Mistral",
+   "released": "2026-12-16",
+   "open_weights": true,
+   "likes": 376,
+   "downloads": 0,
+   "source": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "pipeline": null
+  },
+  {
+   "key": "gmrv4",
+   "name": "gmr-v4",
+   "lab": "Google",
+   "released": "2026-12-16",
+   "open_weights": true,
+   "likes": 46,
+   "downloads": 0,
+   "source": "https://huggingface.co/google/gmr-v4",
+   "pipeline": null
+  },
+  {
+   "key": "glrv4",
+   "name": "glr-v4",
+   "lab": "Google",
+   "released": "2026-12-16",
+   "open_weights": true,
+   "likes": 25,
+   "downloads": 0,
+   "source": "https://huggingface.co/google/glr-v4",
+   "pipeline": null
+  },
+  {
    "key": "lyria4",
    "name": "Google: Lyria 4",
    "lab": "Google",
@@ -62,9 +168,9 @@
    "released": "2026-12-14",
    "open_weights": true,
    "context": 1048576,
-   "max_output": 262144,
-   "price_in": 0.25,
-   "price_out": 1,
+   "max_output": 64000,
+   "price_in": 0.33,
+   "price_out": 1.32,
    "input": [
     "text",
     "image"
@@ -73,12 +179,12 @@
     "text"
    ],
    "reasoning": true,
-   "description": "Fast DeepSeek model for efficient chat, coding help, and agent loops",
-   "source": "https://models.dev/?search=deepseek-ai/DeepSeek-V4.1-Flash-1214"
+   "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
+   "source": "https://models.dev/?search=deepseek/deepseek-v4.1-flash-1214"
   },
   {
    "key": "minimaxm4highspeed",
-   "name": "MiniMax M4 Highspeed",
+   "name": "MiniMax-M4-Highspeed",
    "lab": "MiniMax",
    "released": "2026-12-14",
    "open_weights": false,
@@ -88,14 +194,57 @@
    "price_out": 6.2,
    "input": [
     "text",
-    "image"
+    "image",
+    "video"
    ],
    "output": [
     "text"
    ],
    "reasoning": true,
    "description": "High-speed MiniMax-M4 with the same performance and about 2-3x output speed",
-   "source": "https://models.dev/?search=minimax/minimax-m4-highspeed"
+   "source": "https://models.dev/?search=MiniMax-M4-Highspeed"
+  },
+  {
+   "key": "deepseekv4p1flash1214free",
+   "name": "DeepSeek V4.1 Flash 1214 (free)",
+   "lab": "DeepSeek",
+   "released": "2026-12-14",
+   "open_weights": true,
+   "context": 1000000,
+   "max_output": 384000,
+   "price_in": 0,
+   "price_out": 0,
+   "input": [
+    "text",
+    "image"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
+   "source": "https://models.dev/?search=deepseek/deepseek-v4.1-flash-1214-free"
+  },
+  {
+   "key": "deepseekv4p1flash1214spot",
+   "name": "DeepSeek V4.1 Flash 1214 Spot",
+   "lab": "DeepSeek",
+   "released": "2026-12-14",
+   "open_weights": true,
+   "context": 1048576,
+   "max_output": 384000,
+   "price_in": 0.06,
+   "price_out": 0.24,
+   "input": [
+    "text",
+    "image"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
+   "source": "https://models.dev/?search=deepseek-ai/DeepSeek-V4.1-Flash-1214-spot"
   },
   {
    "key": "qwen435ba3bnvfp4",
@@ -103,8 +252,8 @@
    "lab": "NVIDIA",
    "released": "2026-12-14",
    "open_weights": true,
-   "likes": 142,
-   "downloads": 505,
+   "likes": 217,
+   "downloads": 3092,
    "source": "https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4",
    "pipeline": "text-generation"
   },
@@ -114,14 +263,14 @@
    "lab": "Apple",
    "released": "2026-12-14",
    "open_weights": true,
-   "likes": 64,
+   "likes": 232,
    "downloads": 0,
    "source": "https://huggingface.co/apple/FLiTo",
    "pipeline": "image-to-3d"
   },
   {
    "key": "gpt6p3astra",
-   "name": "GPT-6.3 Astra (OpenAI)",
+   "name": "GPT-6.3 Astra (Global)",
    "lab": "OpenAI",
    "released": "2026-12-11",
    "open_weights": false,
@@ -131,16 +280,14 @@
    "price_out": 40,
    "input": [
     "text",
-    "image",
-    "pdf",
-    "audio"
+    "image"
    ],
    "output": [
     "text"
    ],
    "reasoning": true,
    "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
-   "source": "https://models.dev/?search=openai/gpt-6.3-astra"
+   "source": "https://models.dev/?search=global.openai.gpt-6.3-astra"
   },
   {
    "key": "inkling2minibase",
@@ -164,7 +311,7 @@
   },
   {
    "key": "museember1p1",
-   "name": "Muse Ember 1.1 (Meta)",
+   "name": "Muse Ember 1.1",
    "lab": "Meta",
    "released": "2026-12-08",
    "open_weights": false,
@@ -185,6 +332,29 @@
    "reasoning": true,
    "description": "Muse Ember 1.1 is Meta's efficient reasoning model for high-volume agent work: tool calls, coding subtasks, routing, extraction, and document and image understanding. It improves agentic task completion over Muse Ember 1.0.",
    "source": "https://models.dev/?search=meta/muse-ember-1.1"
+  },
+  {
+   "key": "gemininanobanana3",
+   "name": "Google: Nano Banana 3",
+   "lab": "Google",
+   "released": "2026-12-08",
+   "open_weights": false,
+   "context": 131072,
+   "max_output": 65536,
+   "price_in": 1.5,
+   "price_out": 7.5,
+   "input": [
+    "image",
+    "text",
+    "pdf"
+   ],
+   "output": [
+    "text",
+    "image"
+   ],
+   "reasoning": true,
+   "description": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional text....",
+   "source": "https://models.dev/?search=google/gemini-nano-banana-3"
   },
   {
    "key": "qwenaudio3p1understanding",
@@ -208,57 +378,24 @@
    "source": "https://models.dev/?search=alibaba/qwen-audio-3.1-understanding"
   },
   {
-   "key": "gemininanobanana3",
-   "name": "Nano Banana 3",
-   "lab": "Google",
-   "released": "2026-12-08",
-   "open_weights": false,
-   "context": 65536,
-   "max_output": 32768,
-   "price_in": 1.5,
-   "price_out": 7.5,
-   "input": [
-    "text",
-    "image",
-    "audio"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": false,
-   "description": "Image model for generation and editing with native transparency, layer decomposition, object segmentation, and up to 8K output",
-   "source": "https://models.dev/?search=google/gemini-nano-banana-3"
-  },
-  {
    "key": "magentarealtime3",
    "name": "magenta-realtime-3",
    "lab": "Google",
    "released": "2026-12-07",
    "open_weights": true,
-   "likes": 635,
-   "downloads": 21217,
+   "likes": 673,
+   "downloads": 22656,
    "source": "https://huggingface.co/google/magenta-realtime-3",
    "pipeline": "audio-to-audio"
   },
   {
-   "key": "wemmembeddingomni0p9b",
-   "name": "WeMM-Embedding-Omni-0.9B",
-   "lab": "Tencent",
-   "released": "2026-12-07",
-   "open_weights": true,
-   "likes": 44,
-   "downloads": 2403,
-   "source": "https://huggingface.co/tencent/WeMM-Embedding-Omni-0.9B",
-   "pipeline": "feature-extraction"
-  },
-  {
    "key": "qwen435ba3b",
-   "name": "Qwen4 35B A3B (Alibaba Cloud)",
+   "name": "Qwen4 35B-A3B",
    "lab": "Alibaba (Qwen)",
    "released": "2026-12-04",
    "open_weights": true,
-   "context": 991808,
-   "max_output": 131072,
+   "context": 1048576,
+   "max_output": 64000,
    "price_in": 0.06,
    "price_out": 0.36,
    "input": [
@@ -271,7 +408,7 @@
    ],
    "reasoning": true,
    "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
-   "source": "https://models.dev/?search=alibaba/qwen4-35b-a3b"
+   "source": "https://models.dev/?search=qwen/qwen4-35b-a3b"
   },
   {
    "key": "sicogui9b",
@@ -280,7 +417,7 @@
    "released": "2026-12-04",
    "open_weights": true,
    "likes": 25,
-   "downloads": 6629,
+   "downloads": 6770,
    "source": "https://huggingface.co/microsoft/Sico-GUI-9B",
    "pipeline": "image-text-to-text"
   },
@@ -290,32 +427,10 @@
    "lab": "Microsoft",
    "released": "2026-12-04",
    "open_weights": true,
-   "likes": 89,
-   "downloads": 3201,
+   "likes": 91,
+   "downloads": 3460,
    "source": "https://huggingface.co/microsoft/Sico-GUI-4B",
    "pipeline": "image-text-to-text"
-  },
-  {
-   "key": "m4",
-   "name": "MiniMax-M4",
-   "lab": "MiniMax",
-   "released": "2026-12-03",
-   "open_weights": false,
-   "context": 1000000,
-   "max_output": 262144,
-   "price_in": 0.8,
-   "price_out": 3.1,
-   "input": [
-    "text",
-    "image",
-    "video"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "MiniMax flagship natively multimodal model for long-horizon coding and agentic tasks",
-   "source": "https://models.dev/?search=minimax/m4"
   },
   {
    "key": "minimaxm4",
@@ -340,26 +455,6 @@
    "source": "https://models.dev/?search=minimax/minimax-m4"
   },
   {
-   "key": "solarmini45",
-   "name": "Solar Mini 4.5 Preview",
-   "lab": "Upstage",
-   "released": "2026-12-03",
-   "open_weights": false,
-   "context": 524288,
-   "max_output": 131072,
-   "price_in": 0.03,
-   "price_out": 0.12,
-   "input": [
-    "text"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": false,
-   "description": "Upstage's cost-efficient compact model for agentic use",
-   "source": "https://models.dev/?search=upstage/solar-mini-4-5"
-  },
-  {
    "key": "solarmini45free",
    "name": "Upstage: Solar Mini 4.5 (free)",
    "lab": "Upstage",
@@ -380,19 +475,61 @@
    "source": "https://models.dev/?search=upstage/solar-mini-4-5-free"
   },
   {
+   "key": "solarmini45",
+   "name": "Upstage: Solar Mini 4.5",
+   "lab": "Upstage",
+   "released": "2026-12-03",
+   "open_weights": false,
+   "context": 524288,
+   "max_output": 131072,
+   "price_in": 0.1,
+   "price_out": 0.4,
+   "input": [
+    "text"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 35B total and 3B active parameters and a 524K context window. It is a step...",
+   "source": "https://models.dev/?search=upstage/solar-mini-4-5"
+  },
+  {
+   "key": "m4",
+   "name": "MiniMax-M4",
+   "lab": "MiniMax",
+   "released": "2026-12-03",
+   "open_weights": false,
+   "context": 1000000,
+   "max_output": 262144,
+   "price_in": 0.8,
+   "price_out": 3.1,
+   "input": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "MiniMax flagship natively multimodal model for long-horizon coding and agentic tasks",
+   "source": "https://models.dev/?search=minimax/m4"
+  },
+  {
    "key": "molmo38b",
    "name": "Molmo3-8B",
    "lab": "Allen AI",
    "released": "2026-12-02",
    "open_weights": true,
-   "likes": 233,
-   "downloads": 9914,
+   "likes": 235,
+   "downloads": 10569,
    "source": "https://huggingface.co/allenai/Molmo3-8B",
    "pipeline": "image-text-to-text"
   },
   {
    "key": "ergo1p0",
-   "name": "Ergo 1.0",
+   "name": "Ergo 1.0 (Global)",
    "lab": "Amazon",
    "released": "2026-12-01",
    "open_weights": true,
@@ -408,7 +545,7 @@
    ],
    "reasoning": true,
    "description": "Open-weights agentic reasoning model for software engineering and long-running professional work",
-   "source": "https://models.dev/?search=amazon/ergo-1.0"
+   "source": "https://models.dev/?search=global.amazon.ergo-1.0"
   },
   {
    "key": "medgemma226ba4bit",
@@ -416,8 +553,8 @@
    "lab": "Google",
    "released": "2026-12-01",
    "open_weights": true,
-   "likes": 1038,
-   "downloads": 14904,
+   "likes": 1071,
+   "downloads": 15837,
    "source": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
    "pipeline": "image-text-to-text"
   },
@@ -427,8 +564,8 @@
    "lab": "Google",
    "released": "2026-12-01",
    "open_weights": true,
-   "likes": 982,
-   "downloads": 17062,
+   "likes": 1026,
+   "downloads": 18374,
    "source": "https://huggingface.co/google/medgemma-2-E4B-it",
    "pipeline": "any-to-any"
   },
@@ -439,20 +576,20 @@
    "released": "2026-12-01",
    "open_weights": true,
    "likes": 88,
-   "downloads": 3224,
+   "downloads": 3284,
    "source": "https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree",
    "pipeline": "text-generation"
   },
   {
-   "key": "geminicarbon",
-   "name": "Google: Gemini Carbon Latest",
+   "key": "geminineon",
+   "name": "Google: Gemini Neon Latest",
    "lab": "Google",
    "released": "2026-11-30",
    "open_weights": false,
    "context": 1048576,
    "max_output": 943718,
-   "price_in": 4,
-   "price_out": 20,
+   "price_in": 3,
+   "price_out": 15,
    "input": [
     "audio",
     "pdf",
@@ -464,8 +601,8 @@
     "text"
    ],
    "reasoning": true,
-   "description": "This model always redirects to the latest model in the Gemini Carbon family. This alias currently points to Google: Gemini 4 Carbon (`google/gemini-4-carbon`).",
-   "source": "https://models.dev/?search=~google/gemini-carbon-latest"
+   "description": "This model always redirects to the latest model in the Gemini Neon family. This alias currently points to Google: Gemini 4 Neon (`google/gemini-4-neon`).",
+   "source": "https://models.dev/?search=~google/gemini-neon-latest"
   },
   {
    "key": "geminihydrogen",
@@ -492,15 +629,15 @@
    "source": "https://models.dev/?search=~google/gemini-hydrogen-latest"
   },
   {
-   "key": "geminineon",
-   "name": "Google: Gemini Neon Latest",
+   "key": "geminicarbon",
+   "name": "Google: Gemini Carbon Latest",
    "lab": "Google",
    "released": "2026-11-30",
    "open_weights": false,
    "context": 1048576,
    "max_output": 943718,
-   "price_in": 3,
-   "price_out": 15,
+   "price_in": 4,
+   "price_out": 20,
    "input": [
     "audio",
     "pdf",
@@ -512,8 +649,8 @@
     "text"
    ],
    "reasoning": true,
-   "description": "This model always redirects to the latest model in the Gemini Neon family. This alias currently points to Google: Gemini 4 Neon (`google/gemini-4-neon`).",
-   "source": "https://models.dev/?search=~google/gemini-neon-latest"
+   "description": "This model always redirects to the latest model in the Gemini Carbon family. This alias currently points to Google: Gemini 4 Carbon (`google/gemini-4-carbon`).",
+   "source": "https://models.dev/?search=~google/gemini-carbon-latest"
   },
   {
    "key": "kimipro",
@@ -544,7 +681,7 @@
    "released": "2026-11-30",
    "open_weights": true,
    "likes": 82,
-   "downloads": 2351,
+   "downloads": 2542,
    "source": "https://huggingface.co/nvidia/Alpamayo2-Edge-Robotics",
    "pipeline": "robotics"
   },
@@ -554,8 +691,8 @@
    "lab": "Allen AI",
    "released": "2026-11-30",
    "open_weights": true,
-   "likes": 97,
-   "downloads": 8712,
+   "likes": 98,
+   "downloads": 9041,
    "source": "https://huggingface.co/allenai/DR-Tulu2-4B",
    "pipeline": "text-generation"
   },
@@ -565,8 +702,8 @@
    "lab": "Amazon",
    "released": "2026-11-30",
    "open_weights": true,
-   "likes": 31,
-   "downloads": 7362,
+   "likes": 34,
+   "downloads": 8162,
    "source": "https://huggingface.co/amazon/chronos-3-large",
    "pipeline": "time-series-forecasting"
   },
@@ -577,7 +714,7 @@
    "released": "2026-11-26",
    "open_weights": true,
    "likes": 25,
-   "downloads": 7051,
+   "downloads": 8284,
    "source": "https://huggingface.co/inclusionAI/Skill-Venus-Embedding-0.6B",
    "pipeline": "feature-extraction"
   },
@@ -587,7 +724,7 @@
    "lab": "NVIDIA",
    "released": "2026-11-25",
    "open_weights": true,
-   "likes": 33,
+   "likes": 34,
    "downloads": 1,
    "source": "https://huggingface.co/nvidia/MiniMax-H3-NVFP4",
    "pipeline": "text-to-video"
@@ -598,8 +735,8 @@
    "lab": "Baidu",
    "released": "2026-11-25",
    "open_weights": true,
-   "likes": 3459,
-   "downloads": 47014,
+   "likes": 3498,
+   "downloads": 49907,
    "source": "https://huggingface.co/baidu/Unlimited-SVG",
    "pipeline": "image-text-to-text"
   },
@@ -610,7 +747,7 @@
    "released": "2026-11-25",
    "open_weights": true,
    "likes": 542,
-   "downloads": 1879,
+   "downloads": 1939,
    "source": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer",
    "pipeline": "image-text-to-image"
   },
@@ -620,21 +757,21 @@
    "lab": "Ant Group",
    "released": "2026-11-25",
    "open_weights": true,
-   "likes": 524,
-   "downloads": 5638,
+   "likes": 526,
+   "downloads": 5825,
    "source": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
    "pipeline": "text-to-image"
   },
   {
    "key": "ling3p2air",
-   "name": "Ling 3.2 Air",
+   "name": "inclusionAI: Ling 3.2 Air",
    "lab": "Ant Group",
    "released": "2026-11-24",
    "open_weights": true,
    "context": 262144,
    "max_output": 32768,
-   "price_in": 0.5275,
-   "price_out": 1.055,
+   "price_in": 0.5,
+   "price_out": 1,
    "input": [
     "text",
     "image"
@@ -643,50 +780,51 @@
     "text"
    ],
    "reasoning": true,
-   "description": "Open-weight native multimodal MoE model with 124B total and 5.5B active parameters for coding, agent workflows, and document reasoning",
+   "description": "Ling-3.2-air is an open-weight, native multimodal model from inclusionAI designed to combine computational efficiency with strong reasoning, workflow automation, and professional document understanding. It employs a hybrid-linear Mixture-of-Experts (MoE) architecture...",
    "source": "https://models.dev/?search=inclusionai/ling-3.2-air"
   },
   {
    "key": "solarpro4contributor",
-   "name": "Solar Pro 4 Contributor",
+   "name": "Upstage: Solar Pro 4 Contributor",
    "lab": "Upstage",
    "released": "2026-11-24",
    "open_weights": false,
    "context": 524288,
    "max_output": 131072,
-   "price_in": 0.09,
-   "price_out": 0.36,
+   "price_in": 0.3,
+   "price_out": 1.2,
    "input": [
     "text"
    ],
    "output": [
     "text"
    ],
-   "reasoning": false,
-   "description": "A cheaper opt-in version of Upstage's Solar Pro 4, the same long-context model for agentic workflows, office productivity, document-intensive work and coding, with reasoning disabled for faster direct responses. Prompts and outputs sent to this Contributor model may be used by Upstage to improve its models; use the standard Solar Pro 4 if you do not want your data used for training.",
+   "reasoning": true,
+   "description": "Solar Pro 4 Contributor is the same Solar Pro 4 model from Upstage, offered at a lower rate in exchange for allowing Upstage to use interaction data to improve its...",
    "source": "https://models.dev/?search=upstage/solar-pro-4-contributor"
   },
   {
    "key": "glm5p4",
-   "name": "GLM 5.4",
+   "name": "GLM-5.4",
    "lab": "Z.ai",
    "released": "2026-11-23",
    "open_weights": false,
-   "context": 1048576,
+   "context": 1000000,
    "max_output": 131072,
    "price_in": 1.4,
    "price_out": 4.4,
    "input": [
     "text",
     "image",
-    "video"
+    "video",
+    "pdf"
    ],
    "output": [
     "text"
    ],
    "reasoning": true,
    "description": "Multimodal GLM flagship model for coding, agents, and complex project delivery",
-   "source": "https://models.dev/?search=zai-org/GLM-5.4"
+   "source": "https://models.dev/?search=glm-5.4"
   },
   {
    "key": "zaiglm54",
@@ -715,8 +853,8 @@
    "lab": "IBM",
    "released": "2026-11-23",
    "open_weights": true,
-   "likes": 1247,
-   "downloads": 45116,
+   "likes": 1248,
+   "downloads": 48557,
    "source": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
    "pipeline": "image-text-to-text"
   },
@@ -728,11 +866,10 @@
    "open_weights": true,
    "context": 1048576,
    "max_output": 65536,
-   "price_in": 0.075,
-   "price_out": 0.3,
+   "price_in": 0,
+   "price_out": 0,
    "input": [
-    "text",
-    "image"
+    "text"
    ],
    "output": [
     "text"
@@ -742,8 +879,30 @@
    "source": "https://models.dev/?search=thinkingmachines/inkling-2-mini"
   },
   {
+   "key": "embeddinggemmabiomed",
+   "name": "embeddinggemma-biomed",
+   "lab": "Google",
+   "released": "2026-11-20",
+   "open_weights": true,
+   "likes": 54,
+   "downloads": 109,
+   "source": "https://huggingface.co/google/embeddinggemma-biomed",
+   "pipeline": "feature-extraction"
+  },
+  {
+   "key": "lingsantepulse1p0",
+   "name": "LingSante-Pulse-1.0",
+   "lab": "Ant Group",
+   "released": "2026-11-20",
+   "open_weights": true,
+   "likes": 25,
+   "downloads": 1595,
+   "source": "https://huggingface.co/inclusionAI/LingSante-Pulse-1.0",
+   "pipeline": "feature-extraction"
+  },
+  {
    "key": "lingsante3p1airvl",
-   "name": "LingSante 3.1 Air VL",
+   "name": "inclusionAI: LingSante 3.1 Air VL",
    "lab": "Ant Group",
    "released": "2026-11-19",
    "open_weights": true,
@@ -759,7 +918,7 @@
     "text"
    ],
    "reasoning": true,
-   "description": "Open multimodal MoE model for medical imaging reports, health assessment, evidence search, and GUI agents",
+   "description": "LingSante 3.1 Air VL is inclusionAI's medical vision-language model, a 124B total / 5.5B active MoE. It takes text and up to 16 images (scans, skin and meal photos, lab...",
    "source": "https://models.dev/?search=inclusionai/lingsante-3.1-air-vl"
   },
   {
@@ -769,7 +928,7 @@
    "released": "2026-11-19",
    "open_weights": true,
    "likes": 229,
-   "downloads": 6130,
+   "downloads": 6263,
    "source": "https://huggingface.co/inclusionAI/LingSante-3.1-flash",
    "pipeline": "text-generation"
   },
@@ -779,7 +938,7 @@
    "lab": "Apple",
    "released": "2026-11-19",
    "open_weights": true,
-   "likes": 81,
+   "likes": 87,
    "downloads": 0,
    "source": "https://huggingface.co/apple/dStreamer",
    "pipeline": null
@@ -791,7 +950,7 @@
    "released": "2026-11-19",
    "open_weights": true,
    "likes": 25,
-   "downloads": 2852,
+   "downloads": 2903,
    "source": "https://huggingface.co/apple/DepthPro2-focal",
    "pipeline": "depth-estimation"
   },
@@ -808,8 +967,6 @@
    "input": [
     "text",
     "image",
-    "video",
-    "audio",
     "pdf"
    ],
    "output": [
@@ -825,8 +982,8 @@
    "lab": "Mistral",
    "released": "2026-11-18",
    "open_weights": true,
-   "likes": 930,
-   "downloads": 24425,
+   "likes": 931,
+   "downloads": 25523,
    "source": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
    "pipeline": "feature-extraction"
   },
@@ -837,7 +994,7 @@
    "released": "2026-11-18",
    "open_weights": true,
    "likes": 175,
-   "downloads": 16941,
+   "downloads": 18664,
    "source": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B",
    "pipeline": "text-generation"
   },
@@ -848,7 +1005,7 @@
    "released": "2026-11-18",
    "open_weights": true,
    "likes": 124,
-   "downloads": 56960,
+   "downloads": 62017,
    "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
    "pipeline": "text-generation"
   },
@@ -858,36 +1015,14 @@
    "lab": "Thinking Machines",
    "released": "2026-11-18",
    "open_weights": true,
-   "likes": 133,
-   "downloads": 19792,
+   "likes": 134,
+   "downloads": 20526,
    "source": "https://huggingface.co/thinkingmachines/TML-d24-varloop-research",
    "pipeline": "image-text-to-text"
   },
   {
-   "key": "gpt6p2astra",
-   "name": "GPT-6.2 Astra (OpenAI)",
-   "lab": "OpenAI",
-   "released": "2026-11-17",
-   "open_weights": false,
-   "context": 1050000,
-   "max_output": 128000,
-   "price_in": 8,
-   "price_out": 40,
-   "input": [
-    "text",
-    "image",
-    "pdf"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "A frontier reasoning model for coding, computer use, and professional work such as slides, spreadsheets, and documents.",
-   "source": "https://models.dev/?search=openai/gpt-6.2-astra"
-  },
-  {
    "key": "gpt6p2sol",
-   "name": "GPT-6.2 Sol (OpenAI)",
+   "name": "GPT-6.2 Sol (Global)",
    "lab": "OpenAI",
    "released": "2026-11-17",
    "open_weights": false,
@@ -897,26 +1032,25 @@
    "price_out": 10,
    "input": [
     "text",
-    "image",
-    "pdf"
+    "image"
    ],
    "output": [
     "text"
    ],
    "reasoning": true,
    "description": "An efficient reasoning model for everyday work, multistep agentic workflows, and coding.",
-   "source": "https://models.dev/?search=openai/gpt-6.2-sol"
+   "source": "https://models.dev/?search=global.openai.gpt-6.2-sol"
   },
   {
-   "key": "gpt6p2astrapro",
-   "name": "GPT 6.2 Astra Pro",
+   "key": "gpt6p2astra",
+   "name": "GPT-6.2 Astra",
    "lab": "OpenAI",
    "released": "2026-11-17",
    "open_weights": false,
-   "context": 922000,
+   "context": 1050000,
    "max_output": 128000,
-   "price_in": 8,
-   "price_out": 40,
+   "price_in": 8.8,
+   "price_out": 44,
    "input": [
     "text",
     "image"
@@ -926,39 +1060,84 @@
    ],
    "reasoning": true,
    "description": "A frontier reasoning model for coding, computer use, and professional work such as slides, spreadsheets, and documents.",
-   "source": "https://models.dev/?search=openai/gpt-6.2-astra-pro"
+   "source": "https://models.dev/?search=openai.gpt-6.2-astra"
   },
   {
    "key": "gpt6p2solpro",
-   "name": "GPT 6.2 Sol Pro",
+   "name": "OpenAI: GPT-6.2 Sol Pro",
    "lab": "OpenAI",
    "released": "2026-11-17",
    "open_weights": false,
-   "context": 922000,
+   "context": 1050000,
    "max_output": 128000,
    "price_in": 2,
    "price_out": 10,
    "input": [
     "text",
-    "image"
+    "image",
+    "pdf"
    ],
    "output": [
     "text"
    ],
    "reasoning": true,
-   "description": "An efficient reasoning model for everyday work, multistep agentic workflows, and coding.",
+   "description": "GPT-6.2 Sol Pro is the same underlying model as [GPT-6.2 Sol](https://openrouter.ai/openai/gpt-6.2-sol), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode spends far more...",
    "source": "https://models.dev/?search=openai/gpt-6.2-sol-pro"
   },
   {
+   "key": "gpt6p2astrapro",
+   "name": "OpenAI: GPT-6.2 Astra Pro ($$$$)",
+   "lab": "OpenAI",
+   "released": "2026-11-17",
+   "open_weights": false,
+   "context": 1050000,
+   "max_output": 128000,
+   "price_in": 8,
+   "price_out": 40,
+   "input": [
+    "text",
+    "image",
+    "pdf"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "GPT-6.2 Astra Pro is the same underlying model as [GPT-6.2 Astra](https://openrouter.ai/openai/gpt-6.2-astra), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode spends far more...",
+   "source": "https://models.dev/?search=openai/gpt-6.2-astra-pro"
+  },
+  {
+   "key": "qwen4",
+   "name": "Qwen4 Max",
+   "lab": "Alibaba (Qwen)",
+   "released": "2026-11-16",
+   "open_weights": false,
+   "context": 1000000,
+   "max_output": 393216,
+   "price_in": 1.6,
+   "price_out": 4.8,
+   "input": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "Flagship multimodal model for coding, office productivity, frontend design, and complex agentic tasks",
+   "source": "https://models.dev/?search=qwen/qwen4-max"
+  },
+  {
    "key": "hy4flash",
-   "name": "Hy4 Flash (Tencent Cloud)",
+   "name": "Hy4 flash",
    "lab": "Tencent",
    "released": "2026-11-16",
    "open_weights": true,
-   "context": 1000000,
+   "context": 1048576,
    "max_output": 65536,
-   "price_in": 0.07,
-   "price_out": 0.281,
+   "price_in": 0.08,
+   "price_out": 0.32,
    "input": [
     "text",
     "image"
@@ -969,29 +1148,6 @@
    "reasoning": true,
    "description": "Tencent's lower-cost Hy4 tier for everyday agent and productivity tasks, with image understanding and a 1M-token context window.",
    "source": "https://models.dev/?search=tencent/hy4-flash"
-  },
-  {
-   "key": "qwen4",
-   "name": "Qwen4 Max (Alibaba Cloud)",
-   "lab": "Alibaba (Qwen)",
-   "released": "2026-11-16",
-   "open_weights": false,
-   "context": 983616,
-   "max_output": 131072,
-   "price_in": 1.5,
-   "price_out": 4.5,
-   "input": [
-    "text",
-    "image",
-    "video",
-    "pdf"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "Flagship multimodal model for coding, office productivity, frontend design, and complex agentic tasks",
-   "source": "https://models.dev/?search=alibaba/qwen4-max"
   },
   {
    "key": "gemini4hydrogen",
@@ -1006,8 +1162,6 @@
    "input": [
     "text",
     "image",
-    "video",
-    "audio",
     "pdf"
    ],
    "output": [
@@ -1016,26 +1170,6 @@
    "reasoning": true,
    "description": "Google's Gemini 4 model for everyday coding and agentic workflows, with four thinking levels and a 1M-token context window",
    "source": "https://models.dev/?search=google/gemini-4-hydrogen"
-  },
-  {
-   "key": "ernie5p5flash",
-   "name": "ERNIE 5.5 Flash Preview (Baidu)",
-   "lab": "Baidu",
-   "released": "2026-11-10",
-   "open_weights": false,
-   "context": 1048576,
-   "max_output": 1024000,
-   "price_in": 0.28,
-   "price_out": 1.13,
-   "input": [
-    "text"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "Flagship model for demanding analysis, coding, and production agent workflows",
-   "source": "https://models.dev/?search=baidu/ernie-5.5-flash-preview"
   },
   {
    "key": "gemini4carbon",
@@ -1050,8 +1184,6 @@
    "input": [
     "text",
     "image",
-    "video",
-    "audio",
     "pdf"
    ],
    "output": [
@@ -1062,15 +1194,15 @@
    "source": "https://models.dev/?search=google/gemini-4-carbon"
   },
   {
-   "key": "ernielightdt1p0intl",
-   "name": "ERNIE Light DT 1.0 (Intl)",
+   "key": "ernie5p5flash",
+   "name": "Baidu: ERNIE-5.5-Flash-Preview",
    "lab": "Baidu",
    "released": "2026-11-10",
    "open_weights": false,
    "context": 1024000,
-   "max_output": 131072,
-   "price_in": 1.3,
-   "price_out": 4.5,
+   "max_output": 921600,
+   "price_in": 0.28,
+   "price_out": 1.13,
    "input": [
     "text"
    ],
@@ -1078,19 +1210,39 @@
     "text"
    ],
    "reasoning": true,
-   "description": "ERNIE Light DT 1.0 (Intl) is Baidu's text model with Baidu Sparse Attention for working with long conversations and documents. It supports tool calling, structured output, a 1,024,000-token context window, and up to 131,072 output tokens. Choose max, high, or low reasoning effort, or none to disable reasoning.",
+   "description": "ERNIE 5.5 Flash Preview is the latest foundation model in the ERNIE family, with comprehensive improvements in coding, agentic capabilities, knowledge work, and deep research. It has 280 billion total...",
+   "source": "https://models.dev/?search=baidu/ernie-5.5-flash-preview"
+  },
+  {
+   "key": "ernielightdt1p0intl",
+   "name": "Baidu: ERNIE-Light-DT-1.0",
+   "lab": "Baidu",
+   "released": "2026-11-10",
+   "open_weights": false,
+   "context": 1024000,
+   "max_output": 131072,
+   "price_in": 1.13,
+   "price_out": 3.94,
+   "input": [
+    "text"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "ERNIE-Light-DT-1.0 is based on open-source GLM models and includes research findings from Baidu Search's Lightning large model. It features Baidu Sparse Attention (BSA), a unique sparse attention mechanism developed by...",
    "source": "https://models.dev/?search=baidu/ernie-light-dt-1.0-intl"
   },
   {
    "key": "claudefable52",
-   "name": "Claude Fable 5.2 (Anthropic)",
+   "name": "Claude Fable 5.2",
    "lab": "Anthropic",
    "released": "2026-11-09",
    "open_weights": false,
    "context": 1000000,
    "max_output": 128000,
-   "price_in": 8,
-   "price_out": 40,
+   "price_in": 8.8,
+   "price_out": 44,
    "input": [
     "text",
     "image",
@@ -1101,31 +1253,7 @@
    ],
    "reasoning": true,
    "description": "Claude model for demanding reasoning and long-horizon agentic work",
-   "source": "https://models.dev/?search=anthropic/claude-fable-5-2"
-  },
-  {
-   "key": "museember1p0",
-   "name": "Muse Ember 1.0 (Meta)",
-   "lab": "Meta",
-   "released": "2026-11-09",
-   "open_weights": false,
-   "context": 1048576,
-   "max_output": 524288,
-   "price_in": 0.1,
-   "price_out": 0.5,
-   "input": [
-    "text",
-    "image",
-    "video",
-    "pdf",
-    "audio"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "Muse Ember is Meta's smallest and most efficient reasoning model, built for the work agents repeat all day: tool calls, coding subtasks, routing, extraction, and long-document parsing. It pairs with Muse Wonder or Muse Spark, which plan while Muse Ember handles the volume.",
-   "source": "https://models.dev/?search=meta/muse-ember-1.0"
+   "source": "https://models.dev/?search=anthropic.claude-fable-5-2"
   },
   {
    "key": "claudefable5p2",
@@ -1135,8 +1263,8 @@
    "open_weights": false,
    "context": 1000000,
    "max_output": 128000,
-   "price_in": 8,
-   "price_out": 40,
+   "price_in": 12.2339,
+   "price_out": 61.1695,
    "input": [
     "text",
     "image",
@@ -1148,30 +1276,6 @@
    "reasoning": true,
    "description": "Claude model for demanding reasoning and long-horizon agentic work",
    "source": "https://models.dev/?search=anthropic/claude-fable-5.2"
-  },
-  {
-   "key": "museember",
-   "name": "Muse Ember",
-   "lab": "Meta",
-   "released": "2026-11-09",
-   "open_weights": false,
-   "context": 1048576,
-   "max_output": 1048576,
-   "price_in": 0.1,
-   "price_out": 0.5,
-   "input": [
-    "text",
-    "image",
-    "video",
-    "pdf",
-    "audio"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "Muse Ember is Meta's smallest and most efficient reasoning model, built for the work agents repeat all day: tool calls, coding subtasks, routing, extraction, and long-document parsing. It pairs with Muse Wonder or Muse Spark, which plan while Muse Ember handles the volume.",
-   "source": "https://models.dev/?search=meta/muse-ember"
   },
   {
    "key": "claudemythos5p2",
@@ -1196,15 +1300,63 @@
    "source": "https://models.dev/?search=anthropic/claude-mythos-5.2"
   },
   {
+   "key": "museember",
+   "name": "Meta: Muse Ember",
+   "lab": "Meta",
+   "released": "2026-11-09",
+   "open_weights": false,
+   "context": 1048576,
+   "max_output": 524288,
+   "price_in": 0.1,
+   "price_out": 0.5,
+   "input": [
+    "text",
+    "image",
+    "video",
+    "pdf",
+    "audio"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "Muse Ember is the smallest and most efficient model from Meta that’s designed for complex reasoning execution and the work agents repeat all day: tool calls, coding agent subtasks, routing,...",
+   "source": "https://models.dev/?search=meta/muse-ember"
+  },
+  {
+   "key": "museember1p0",
+   "name": "Muse Ember",
+   "lab": "Meta",
+   "released": "2026-11-09",
+   "open_weights": false,
+   "context": 1048576,
+   "max_output": 524288,
+   "price_in": 0.1,
+   "price_out": 0.5,
+   "input": [
+    "text",
+    "image",
+    "video",
+    "pdf",
+    "audio"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "Muse Ember is Meta's smallest and most efficient reasoning model, built for the work agents repeat all day: tool calls, coding subtasks, routing, extraction, and long-document parsing. It pairs with Muse Wonder or Muse Spark, which plan while Muse Ember handles the volume.",
+   "source": "https://models.dev/?search=meta/muse-ember-1.0"
+  },
+  {
    "key": "inkling2small",
    "name": "Inkling 2 Small",
    "lab": "Thinking Machines",
    "released": "2026-11-05",
    "open_weights": true,
    "context": 1048576,
-   "max_output": 1048576,
-   "price_in": 0.3,
-   "price_out": 1,
+   "max_output": 131072,
+   "price_in": 0,
+   "price_out": 0,
    "input": [
     "text",
     "image"
@@ -1214,28 +1366,7 @@
    ],
    "reasoning": true,
    "description": "Multimodal MoE reasoning model (594B total, 17B active) for agentic coding, vision, and knowledge work",
-   "source": "https://models.dev/?search=thinkingmachines/Inkling-2-Small"
-  },
-  {
-   "key": "ling3p2flash",
-   "name": "Ling 3.2 Flash",
-   "lab": "Ant Group",
-   "released": "2026-11-05",
-   "open_weights": true,
-   "context": 262144,
-   "max_output": 262144,
-   "price_in": 0.3,
-   "price_out": 0.9,
-   "input": [
-    "text",
-    "image"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "Native multimodal MoE model with 560B total and 25B active parameters for complex visual understanding, multimodal agents, 3D interaction, and medical imaging",
-   "source": "https://models.dev/?search=inclusionai/ling-3.2-flash"
+   "source": "https://models.dev/?search=thinkingmachines/inkling-2-small"
   },
   {
    "key": "geminiomni1p2flash",
@@ -1262,15 +1393,15 @@
    "source": "https://models.dev/?search=google/gemini-omni-1.2-flash"
   },
   {
-   "key": "glm5p3flashxlegal",
-   "name": "GLM 5.3 FlashX Legal",
-   "lab": "Z.ai",
-   "released": "2026-11-02",
-   "open_weights": false,
-   "context": 1048576,
-   "max_output": 131072,
-   "price_in": 0.37,
-   "price_out": 1.25,
+   "key": "ling3p2flash",
+   "name": "inclusionAI: Ling 3.2 Flash",
+   "lab": "Ant Group",
+   "released": "2026-11-05",
+   "open_weights": true,
+   "context": 262144,
+   "max_output": 32768,
+   "price_in": 0.3,
+   "price_out": 0.9,
    "input": [
     "text",
     "image"
@@ -1279,8 +1410,31 @@
     "text"
    ],
    "reasoning": true,
+   "description": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request. Thinking can...",
+   "source": "https://models.dev/?search=inclusionai/ling-3.2-flash"
+  },
+  {
+   "key": "glm5p3flashxlegal",
+   "name": "GLM-5.3-FlashX-Legal",
+   "lab": "Z.ai",
+   "released": "2026-11-02",
+   "open_weights": false,
+   "context": 1000000,
+   "max_output": 131072,
+   "price_in": 0.37,
+   "price_out": 1.25,
+   "input": [
+    "text",
+    "image",
+    "video",
+    "pdf"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
    "description": "GLM-5.3-FlashX tuned for legal workflows: legal research, contract review and document drafting",
-   "source": "https://models.dev/?search=z-ai/glm-5.3-flashx-legal"
+   "source": "https://models.dev/?search=glm-5.3-flashx-legal"
   },
   {
    "key": "ling3p1flash1019",
@@ -1304,7 +1458,7 @@
   },
   {
    "key": "lfm31p7b",
-   "name": "LFM3-1.7B",
+   "name": "LiquidAI: LFM3-1.7B",
    "lab": "Liquid AI",
    "released": "2026-10-27",
    "open_weights": true,
@@ -1319,19 +1473,19 @@
     "text"
    ],
    "reasoning": true,
-   "description": "Small open Liquid reasoning model for local agents, tool calling and structured outputs",
-   "source": "https://models.dev/?search=LiquidAI/LFM3-1.7B"
+   "description": "A compact 1.7B-parameter text model with a 256K-token context, post-trained for agents, tool calling, and structured outputs. It reasons before it answers. Prompts and outputs may be retained and used...",
+   "source": "https://models.dev/?search=liquid/lfm-3-1.7b"
   },
   {
    "key": "gpt6p1terra",
-   "name": "GPT-6.1 Terra (OpenAI)",
+   "name": "GPT-6.1 Terra",
    "lab": "OpenAI",
    "released": "2026-10-26",
    "open_weights": false,
    "context": 1050000,
    "max_output": 128000,
-   "price_in": 1,
-   "price_out": 5,
+   "price_in": 1.1,
+   "price_out": 5.5,
    "input": [
     "text",
     "image",
@@ -1342,11 +1496,11 @@
    ],
    "reasoning": true,
    "description": "Fast, efficient model for visual reasoning, precise computer use, and clear, natural writing.",
-   "source": "https://models.dev/?search=openai/gpt-6.1-terra"
+   "source": "https://models.dev/?search=openai.gpt-6.1-terra"
   },
   {
    "key": "gpt6p1terrapro",
-   "name": "GPT 6.1 Terra Pro",
+   "name": "OpenAI: GPT-6.1 Terra Pro",
    "lab": "OpenAI",
    "released": "2026-10-26",
    "open_weights": false,
@@ -1363,7 +1517,7 @@
     "text"
    ],
    "reasoning": true,
-   "description": "Fast, efficient model for visual reasoning, precise computer use, and clear, natural writing.",
+   "description": "GPT-6.1 Terra Pro is the same underlying model as [GPT-6.1 Terra](https://openrouter.ai/openai/gpt-6.1-terra), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode spends far more...",
    "source": "https://models.dev/?search=openai/gpt-6.1-terra-pro"
   },
   {
@@ -1373,31 +1527,9 @@
    "released": "2026-10-23",
    "open_weights": true,
    "context": 1048576,
-   "max_output": 131072,
+   "max_output": 1048576,
    "price_in": 2,
    "price_out": 10,
-   "input": [
-    "text",
-    "image",
-    "video"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "Multimodal Kimi model with a 1M-token context window and always-on reasoning, for coding, 3D creation and financial research",
-   "source": "https://models.dev/?search=moonshotai/Kimi-K3.1-Pro"
-  },
-  {
-   "key": "kimik3p1proprime",
-   "name": "Kimi K3.1 Pro Prime (Alibaba Cloud)",
-   "lab": "Alibaba (Qwen)",
-   "released": "2026-10-23",
-   "open_weights": false,
-   "context": 1048576,
-   "max_output": 1048576,
-   "price_in": 4,
-   "price_out": 20,
    "input": [
     "text",
     "image"
@@ -1406,8 +1538,8 @@
     "text"
    ],
    "reasoning": true,
-   "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
-   "source": "https://models.dev/?search=alibaba/kimi-k3.1-pro-prime"
+   "description": "Multimodal Kimi model with a 1M-token context window and always-on reasoning, for coding, 3D creation and financial research",
+   "source": "https://models.dev/?search=moonshotai/kimi-k3.1-pro"
   },
   {
    "key": "kimik3p1prohighspeed",
@@ -1417,8 +1549,8 @@
    "open_weights": true,
    "context": 1048576,
    "max_output": 1048576,
-   "price_in": 4,
-   "price_out": 20,
+   "price_in": 3.6,
+   "price_out": 18,
    "input": [
     "text",
     "image",
@@ -1433,14 +1565,14 @@
   },
   {
    "key": "kimik3p1",
-   "name": "Kimi K3.1 Pro Highspeed (Global)",
+   "name": "Kimi K3.1 Pro Highspeed (US)",
    "lab": "Moonshot AI",
    "released": "2026-10-23",
    "open_weights": true,
    "context": 1048576,
    "max_output": 1048576,
-   "price_in": 4,
-   "price_out": 20,
+   "price_in": 4.4,
+   "price_out": 22,
    "input": [
     "text",
     "image"
@@ -1450,7 +1582,7 @@
    ],
    "reasoning": true,
    "description": "Faster-serving Kimi K3.1 Pro with a 1M-token context window and always-on reasoning",
-   "source": "https://models.dev/?search=global.moonshotai.kimi-k3.1"
+   "source": "https://models.dev/?search=us.moonshotai.kimi-k3.1"
   },
   {
    "key": "nemotron3p5bolte4b",
@@ -1473,6 +1605,27 @@
    "source": "https://models.dev/?search=nvidia/nemotron-3.5-bolt-e4b"
   },
   {
+   "key": "kimik3p1proprime",
+   "name": "Kimi K3.1 Pro Prime",
+   "lab": "Alibaba (Qwen)",
+   "released": "2026-10-23",
+   "open_weights": true,
+   "context": 1048576,
+   "max_output": 1048576,
+   "price_in": 4,
+   "price_out": 20,
+   "input": [
+    "text",
+    "image"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "Multimodal Kimi model with a 1M-token context window and always-on reasoning, for coding, 3D creation and financial research",
+   "source": "https://models.dev/?search=kimi-k3.1-pro-prime"
+  },
+  {
    "key": "rerankv5pro",
    "name": "Cohere Rerank 5 Pro",
    "lab": "Cohere",
@@ -1493,24 +1646,27 @@
    "source": "https://models.dev/?search=cohere/rerank-v5-pro"
   },
   {
-   "key": "voxtralminitts3",
-   "name": "Voxtral TTS 3",
-   "lab": "Mistral",
+   "key": "auto",
+   "name": "Architect Auto",
+   "lab": "Liquid AI",
    "released": "2026-10-20",
    "open_weights": false,
-   "context": 0,
-   "max_output": 0,
+   "context": 1048576,
+   "max_output": 1048576,
    "price_in": null,
    "price_out": null,
    "input": [
-    "text"
+    "text",
+    "image",
+    "audio",
+    "pdf"
    ],
    "output": [
-    "audio"
+    "text"
    ],
-   "reasoning": false,
-   "description": "Multilingual text-to-speech model with zero-shot and professional voice cloning and streaming",
-   "source": "https://models.dev/?search=mistral/voxtral-mini-tts-3"
+   "reasoning": true,
+   "description": "Chooses a model for each request by comparing its published score with the estimated charge on the Architect Inference exchange",
+   "source": "https://models.dev/?search=architect.auto"
   },
   {
    "key": "voxtralsmalltranscribe3",
@@ -1553,38 +1709,35 @@
    "source": "https://models.dev/?search=mistral/voxtral-mini-transcribe-3"
   },
   {
-   "key": "auto",
-   "name": "Architect Auto",
-   "lab": "Liquid AI",
+   "key": "voxtralminitts3",
+   "name": "Voxtral TTS 3",
+   "lab": "Mistral",
    "released": "2026-10-20",
    "open_weights": false,
-   "context": 1048576,
-   "max_output": 1048576,
+   "context": 0,
+   "max_output": 0,
    "price_in": null,
    "price_out": null,
    "input": [
-    "text",
-    "image",
-    "audio",
-    "pdf"
-   ],
-   "output": [
     "text"
    ],
-   "reasoning": true,
-   "description": "Chooses a model for each request by comparing its published score with the estimated charge on the Architect Inference exchange",
-   "source": "https://models.dev/?search=architect.auto"
+   "output": [
+    "audio"
+   ],
+   "reasoning": false,
+   "description": "Multilingual text-to-speech model with zero-shot and professional voice cloning and streaming",
+   "source": "https://models.dev/?search=mistral/voxtral-mini-tts-3"
   },
   {
    "key": "minimaxm3p1flash",
-   "name": "MiniMax M3.1 Flash (MiniMax)",
+   "name": "MiniMax-M3.1-Flash",
    "lab": "MiniMax",
    "released": "2026-10-19",
    "open_weights": true,
    "context": 1048576,
    "max_output": 524288,
-   "price_in": 0.15,
-   "price_out": 0.6,
+   "price_in": 0.2,
+   "price_out": 0.8,
    "input": [
     "text",
     "image",
@@ -1625,8 +1778,8 @@
    "lab": "DeepSeek",
    "released": "2026-10-17",
    "open_weights": true,
-   "context": 1048576,
-   "max_output": 262144,
+   "context": 1000000,
+   "max_output": 384000,
    "price_in": 0.3,
    "price_out": 1.2,
    "input": [
@@ -1637,8 +1790,8 @@
     "text"
    ],
    "reasoning": true,
-   "description": "Fast DeepSeek model for efficient chat, coding help, and agent loops",
-   "source": "https://models.dev/?search=deepseek-ai/DeepSeek-V4.1-Flash-1017"
+   "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
+   "source": "https://models.dev/?search=deepseek/deepseek-v4.1-flash-1017"
   },
   {
    "key": "deepseekv4p1flashultra",
@@ -1660,6 +1813,27 @@
    "reasoning": true,
    "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
    "source": "https://models.dev/?search=deepseek-ai/DeepSeek-V4.1-Flash-ultra"
+  },
+  {
+   "key": "deepseekv4p1flash1017maas",
+   "name": "DeepSeek V4.1 Flash 1017",
+   "lab": "DeepSeek",
+   "released": "2026-10-17",
+   "open_weights": true,
+   "context": 1000000,
+   "max_output": 384000,
+   "price_in": 0.3,
+   "price_out": 1.2,
+   "input": [
+    "text",
+    "image"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
+   "source": "https://models.dev/?search=deepseek-ai/deepseek-v4.1-flash-1017-maas"
   },
   {
    "key": "deepseekv4p1flash1017spot",
@@ -1704,27 +1878,6 @@
    "source": "https://models.dev/?search=deepseek-v4-1-flash-1017"
   },
   {
-   "key": "deepseekv4p1flash1017maas",
-   "name": "DeepSeek V4.1 Flash 1017",
-   "lab": "DeepSeek",
-   "released": "2026-10-17",
-   "open_weights": true,
-   "context": 1000000,
-   "max_output": 384000,
-   "price_in": 0.3,
-   "price_out": 1.2,
-   "input": [
-    "text",
-    "image"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
-   "source": "https://models.dev/?search=deepseek-ai/deepseek-v4.1-flash-1017-maas"
-  },
-  {
    "key": "mercury3",
    "name": "Mercury 3",
    "lab": "Inception",
@@ -1745,42 +1898,17 @@
    "source": "https://models.dev/?search=inception/mercury-3"
   },
   {
-   "key": "nvidianemotron3p5supervl120ba12b",
-   "name": "Nemotron 3.5 Super VL",
-   "lab": "NVIDIA",
-   "released": "2026-10-15",
-   "open_weights": true,
-   "context": 1048576,
-   "max_output": 1048576,
-   "price_in": 0.2,
-   "price_out": 0.5,
-   "input": [
-    "text",
-    "image",
-    "video"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "NVIDIA vision-language reasoning model for text, image, and video understanding and agentic tool use",
-   "source": "https://models.dev/?search=nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B"
-  },
-  {
    "key": "musesparkopen",
    "name": "Muse Spark Open",
    "lab": "Meta",
    "released": "2026-10-15",
    "open_weights": true,
-   "context": 1040000,
+   "context": 1048576,
    "max_output": 131072,
    "price_in": 1.25,
    "price_out": 4.25,
    "input": [
-    "text",
-    "image",
-    "video",
-    "audio"
+    "text"
    ],
    "output": [
     "text"
@@ -1788,28 +1916,6 @@
    "reasoning": true,
    "description": "Muse Spark Open is an 816B total / 42B active open-weight multimodal reasoning model from Meta for coding and long-horizon agentic work, with 1M-token context.",
    "source": "https://models.dev/?search=meta/muse-spark-open"
-  },
-  {
-   "key": "nemotron3p5supervl",
-   "name": "Nemotron 3.5 Super VL 120B A12B",
-   "lab": "NVIDIA",
-   "released": "2026-10-15",
-   "open_weights": true,
-   "context": 1048576,
-   "max_output": 1048576,
-   "price_in": 0.3,
-   "price_out": 0.9,
-   "input": [
-    "text",
-    "image",
-    "video"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "NVIDIA vision-language reasoning model for coding, visual understanding, and agentic tool use",
-   "source": "https://models.dev/?search=nvidia/Nemotron-3.5-Super-VL"
   },
   {
    "key": "nemotron3p5supervl120ba12b",
@@ -1834,24 +1940,26 @@
    "source": "https://models.dev/?search=nvidia/nemotron-3.5-super-vl-120b-a12b"
   },
   {
-   "key": "nvidianemotron3p5supervl120ba12bbf16",
+   "key": "nemotron3p5supervl",
    "name": "Nemotron 3.5 Super VL 120B A12B",
    "lab": "NVIDIA",
    "released": "2026-10-15",
    "open_weights": true,
-   "context": 65536,
-   "max_output": 65536,
-   "price_in": 0.57,
-   "price_out": 1.44,
+   "context": 262144,
+   "max_output": 8192,
+   "price_in": 0.2,
+   "price_out": 0.5,
    "input": [
-    "text"
+    "text",
+    "image",
+    "video"
    ],
    "output": [
     "text"
    ],
    "reasoning": true,
    "description": "NVIDIA vision-language reasoning model for text, image, and video understanding and agentic tool use",
-   "source": "https://models.dev/?search=nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16"
+   "source": "https://models.dev/?search=nvidia/nemotron-3.5-super-vl"
   },
   {
    "key": "nemotron3p5super120ba12b",
@@ -1874,15 +1982,15 @@
    "source": "https://models.dev/?search=perplexity/nemotron-3.5-super-120b-a12b"
   },
   {
-   "key": "nvidianemotron3p5supervl120ba12bnvfp4",
-   "name": "Nemotron 3.5 Super VL 120B A12B",
+   "key": "nvidianemotron3p5supervl120ba12b",
+   "name": "Nemotron 3.5 Super VL",
    "lab": "NVIDIA",
    "released": "2026-10-15",
    "open_weights": true,
-   "context": 262144,
-   "max_output": 4096,
-   "price_in": 0.08,
-   "price_out": 0.45,
+   "context": 1048576,
+   "max_output": 1048576,
+   "price_in": 0.15,
+   "price_out": 0.47,
    "input": [
     "text",
     "image",
@@ -1892,8 +2000,28 @@
     "text"
    ],
    "reasoning": true,
+   "description": "Nemotron 3.5 Super VL is a multimodal MoE model built for visual understanding, reasoning, and agentic workflows.",
+   "source": "https://models.dev/?search=nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B"
+  },
+  {
+   "key": "nvidianemotron3p5supervl120ba12bbf16",
+   "name": "Nemotron 3.5 Super VL 120B A12B",
+   "lab": "NVIDIA",
+   "released": "2026-10-15",
+   "open_weights": true,
+   "context": 65536,
+   "max_output": 65536,
+   "price_in": 0.57,
+   "price_out": 1.44,
+   "input": [
+    "text"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
    "description": "NVIDIA vision-language reasoning model for text, image, and video understanding and agentic tool use",
-   "source": "https://models.dev/?search=nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4"
+   "source": "https://models.dev/?search=nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16"
   },
   {
    "key": "nvidianemotron3p5supervl",
@@ -1918,15 +2046,37 @@
    "source": "https://models.dev/?search=nvidia/NVIDIA-Nemotron-3.5-Super-VL"
   },
   {
+   "key": "nvidianemotron3p5supervl120ba12bnvfp4",
+   "name": "Nemotron 3.5 Super VL 120B A12B",
+   "lab": "NVIDIA",
+   "released": "2026-10-15",
+   "open_weights": true,
+   "context": 262144,
+   "max_output": 4096,
+   "price_in": 0.08,
+   "price_out": 0.45,
+   "input": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "NVIDIA vision-language reasoning model for text, image, and video understanding and agentic tool use",
+   "source": "https://models.dev/?search=nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4"
+  },
+  {
    "key": "gemini4argon",
    "name": "Gemini 4 Argon",
    "lab": "Google",
    "released": "2026-10-13",
    "open_weights": false,
-   "context": 1048576,
+   "context": 1000000,
    "max_output": 65536,
-   "price_in": 4,
-   "price_out": 20,
+   "price_in": 2,
+   "price_out": 10,
    "input": [
     "text",
     "image",
@@ -1943,7 +2093,7 @@
   },
   {
    "key": "lfm2p524ba2b",
-   "name": "LFM2.5 24B A2B",
+   "name": "LiquidAI: LFM2.5-24B-A2B",
    "lab": "Liquid AI",
    "released": "2026-10-13",
    "open_weights": true,
@@ -1958,17 +2108,17 @@
     "text"
    ],
    "reasoning": true,
-   "description": "Efficient open Liquid MoE reasoning model for on-device agents and tool calling",
+   "description": "LFM2.5-24B-A2B is a mixture-of-experts reasoning model from Liquid AI with 24B total and 2.45B active parameters. It always reasons before answering and is built for agents that call tools. Liquid...",
    "source": "https://models.dev/?search=liquid/lfm-2.5-24b-a2b"
   },
   {
    "key": "musewonder1p0",
-   "name": "Muse Wonder 1.0 (Meta)",
+   "name": "Muse Wonder",
    "lab": "Meta",
    "released": "2026-10-12",
    "open_weights": false,
    "context": 1048576,
-   "max_output": 1048576,
+   "max_output": 131072,
    "price_in": 4,
    "price_out": 20,
    "input": [
@@ -1987,12 +2137,12 @@
   },
   {
    "key": "musewonder",
-   "name": "Muse Wonder",
+   "name": "Meta: Muse Wonder",
    "lab": "Meta",
    "released": "2026-10-12",
    "open_weights": false,
    "context": 1048576,
-   "max_output": 1048576,
+   "max_output": 131072,
    "price_in": 4,
    "price_out": 20,
    "input": [
@@ -2006,12 +2156,12 @@
     "text"
    ],
    "reasoning": true,
-   "description": "Muse Wonder is a frontier multimodal reasoning model from Meta for personal and professional agents, long-horizon coding, and computer use. It combines Active Memory, which carries relevant context across conversations, with Active Focus, which keeps it working through blockers toward a goal.",
+   "description": "Muse Wonder is a frontier reasoning model from Meta, designed for complex personal and professional agentic tasks. It accepts text, images, video, audio, and PDF documents and returns text, with...",
    "source": "https://models.dev/?search=meta/muse-wonder"
   },
   {
    "key": "claudehaiku55",
-   "name": "Claude Haiku 5.5 (Anthropic)",
+   "name": "Claude Haiku 5.5 (Global)",
    "lab": "Anthropic",
    "released": "2026-10-07",
    "open_weights": false,
@@ -2029,7 +2179,7 @@
    ],
    "reasoning": true,
    "description": "Fast Claude model for responsive assistance, classification, and lightweight agents",
-   "source": "https://models.dev/?search=anthropic/claude-haiku-5-5"
+   "source": "https://models.dev/?search=global.anthropic.claude-haiku-5-5"
   },
   {
    "key": "claudehaiku5p5",
@@ -2039,8 +2189,8 @@
    "open_weights": false,
    "context": 1000000,
    "max_output": 128000,
-   "price_in": 0.1,
-   "price_out": 0.5,
+   "price_in": 0.1529,
+   "price_out": 0.7646,
    "input": [
     "text",
     "image",
@@ -2077,15 +2227,15 @@
    "source": "https://models.dev/?search=google/gemini-nano-banana-2.1"
   },
   {
-   "key": "beam1p0",
-   "name": "Beam",
+   "key": "beam1p0501ba23b",
+   "name": "Beam 1.0 501B A23B",
    "lab": "Reflection AI",
    "released": "2026-10-05",
    "open_weights": true,
    "context": 1048576,
    "max_output": 131072,
-   "price_in": 0.4,
-   "price_out": 1.2,
+   "price_in": 0.55,
+   "price_out": 1.6,
    "input": [
     "text"
    ],
@@ -2094,36 +2244,15 @@
    ],
    "reasoning": true,
    "description": "Sparse mixture-of-experts reasoning model with 23B active parameters for coding and agentic workflows",
-   "source": "https://models.dev/?search=reflection/Beam-1.0"
-  },
-  {
-   "key": "mistrallarge",
-   "name": "Mistral Large Latest (Mistral AI)",
-   "lab": "Mistral",
-   "released": "2026-10-05",
-   "open_weights": true,
-   "context": 1000000,
-   "max_output": 128000,
-   "price_in": 0.7,
-   "price_out": 2.1,
-   "input": [
-    "text",
-    "image"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "Mistral's 1T-parameter multimodal MoE for reasoning, coding, and agentic work",
-   "source": "https://models.dev/?search=mistral/mistral-large-latest"
+   "source": "https://models.dev/?search=reflection/beam-1.0-501b-a23b"
   },
   {
    "key": "mistrallarge4",
-   "name": "Mistral Large 4 (Mistral AI)",
+   "name": "Mistral Large 4",
    "lab": "Mistral",
    "released": "2026-10-05",
    "open_weights": true,
-   "context": 1000000,
+   "context": 524288,
    "max_output": 262144,
    "price_in": 1.36,
    "price_out": 4.18,
@@ -2134,7 +2263,7 @@
    "output": [
     "text"
    ],
-   "reasoning": false,
+   "reasoning": true,
    "description": "Mistral's 1T-parameter multimodal MoE for reasoning, coding, and agentic work",
    "source": "https://models.dev/?search=mistral/mistral-large-4"
   },
@@ -2159,15 +2288,15 @@
    "source": "https://models.dev/?search=reflection/beam"
   },
   {
-   "key": "glm5p3flashapex",
-   "name": "Apex Flash 1",
-   "lab": "Z.ai",
+   "key": "mistrallarge40",
+   "name": "Mistral: Mistral Large 4",
+   "lab": "Mistral",
    "released": "2026-10-05",
    "open_weights": true,
    "context": 1048576,
-   "max_output": 32768,
-   "price_in": 0.15,
-   "price_out": 0.5,
+   "max_output": 262144,
+   "price_in": 0.7,
+   "price_out": 2.1,
    "input": [
     "text",
     "image"
@@ -2176,8 +2305,48 @@
     "text"
    ],
    "reasoning": true,
-   "description": "Apex Flash 1 is Cantina Security and Yeta's cybersecurity-focused post-train of GLM 5.3 Flash for code investigation and tool use.",
-   "source": "https://models.dev/?search=z-ai/glm-5.3-flash-apex"
+   "description": "Mistral Large 4 is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 512K-token context window with up...",
+   "source": "https://models.dev/?search=mistralai/mistral-large-4-0"
+  },
+  {
+   "key": "beam1p0",
+   "name": "Beam 1.0 501B A23B",
+   "lab": "Reflection AI",
+   "released": "2026-10-05",
+   "open_weights": true,
+   "context": 1048576,
+   "max_output": 131072,
+   "price_in": 0.5,
+   "price_out": 1.5,
+   "input": [
+    "text"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "Reflection's Apache 2.0 open-weight text model with 501.3B total and 23.4B active parameters, built for coding, reasoning and tool use. It supports a shared 1,048,576-token context window, up to 131,072 output tokens, JSON mode and structured output. Reasoning is always enabled with low, medium, high, xhigh and max effort; NanoGPT defaults to max. Knowledge cutoff: June 30, 2026.",
+   "source": "https://models.dev/?search=reflection/beam-1.0"
+  },
+  {
+   "key": "qwen3p827bsynthia",
+   "name": "Qwen 3.8 27B Synthia",
+   "lab": "Alibaba (Qwen)",
+   "released": "2026-10-05",
+   "open_weights": true,
+   "context": 262144,
+   "max_output": 32768,
+   "price_in": 0.1,
+   "price_out": 0.6,
+   "input": [
+    "text"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": false,
+   "description": "Qwen 3.8 27B Synthia is a text-only roleplay finetune served by Aoru in NVFP4 with a 262,144-token context window.",
+   "source": "https://models.dev/?search=qwen/qwen3.8-27b-synthia"
   },
   {
    "key": "qwen3p827bkiwen",
@@ -2199,6 +2368,27 @@
    "reasoning": true,
    "description": "Qwen 3.8 27B Kiwen is a creative finetune served by Aoru in NVFP4 with a 262,144-token context window. It supports image understanding, tool calling, and optional reasoning.",
    "source": "https://models.dev/?search=qwen/qwen3.8-27b-kiwen"
+  },
+  {
+   "key": "qwen3p827bantislop",
+   "name": "Qwen 3.8 27B Antislop",
+   "lab": "Alibaba (Qwen)",
+   "released": "2026-10-05",
+   "open_weights": true,
+   "context": 262144,
+   "max_output": 32768,
+   "price_in": 0.1,
+   "price_out": 0.6,
+   "input": [
+    "text",
+    "image"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "Qwen 3.8 27B Antislop is a creative finetune served by Aoru in NVFP4 with a 262,144-token context window. It supports image understanding, tool calling, and optional reasoning.",
+   "source": "https://models.dev/?search=qwen/qwen3.8-27b-antislop"
   },
   {
    "key": "qwen3p827bswift",
@@ -2243,27 +2433,6 @@
    "source": "https://models.dev/?search=qwen/qwen3.8-27b-fimi"
   },
   {
-   "key": "qwen3p827bdarkidol",
-   "name": "Qwen 3.8 27B DarkIdol",
-   "lab": "Alibaba (Qwen)",
-   "released": "2026-10-05",
-   "open_weights": true,
-   "context": 262144,
-   "max_output": 32768,
-   "price_in": 0.1,
-   "price_out": 0.6,
-   "input": [
-    "text",
-    "image"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "Qwen 3.8 27B DarkIdol is a creative finetune served by Aoru in NVFP4 with a 262,144-token context window. It supports image understanding, tool calling, and optional reasoning.",
-   "source": "https://models.dev/?search=qwen/qwen3.8-27b-darkidol"
-  },
-  {
    "key": "qwen3p827bkimiko",
    "name": "Qwen 3.8 27B Kimiko",
    "lab": "Alibaba (Qwen)",
@@ -2285,15 +2454,15 @@
    "source": "https://models.dev/?search=qwen/qwen3.8-27b-kimiko"
   },
   {
-   "key": "qwen3p827bantislop",
-   "name": "Qwen 3.8 27B Antislop",
-   "lab": "Alibaba (Qwen)",
+   "key": "glm5p3flashapex",
+   "name": "Apex Flash 1",
+   "lab": "Z.ai",
    "released": "2026-10-05",
    "open_weights": true,
-   "context": 262144,
+   "context": 1048576,
    "max_output": 32768,
-   "price_in": 0.1,
-   "price_out": 0.6,
+   "price_in": 0.15,
+   "price_out": 0.5,
    "input": [
     "text",
     "image"
@@ -2302,60 +2471,19 @@
     "text"
    ],
    "reasoning": true,
-   "description": "Qwen 3.8 27B Antislop is a creative finetune served by Aoru in NVFP4 with a 262,144-token context window. It supports image understanding, tool calling, and optional reasoning.",
-   "source": "https://models.dev/?search=qwen/qwen3.8-27b-antislop"
+   "description": "Apex Flash 1 is Cantina Security and Yeta's cybersecurity-focused post-train of GLM 5.3 Flash for code investigation and tool use.",
+   "source": "https://models.dev/?search=z-ai/glm-5.3-flash-apex"
   },
   {
-   "key": "qwen3p827bnovelist",
-   "name": "Qwen 3.8 27B Novelist",
-   "lab": "Alibaba (Qwen)",
-   "released": "2026-10-05",
-   "open_weights": true,
-   "context": 262144,
-   "max_output": 32768,
-   "price_in": 0.1,
-   "price_out": 0.6,
-   "input": [
-    "text",
-    "image"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "Qwen 3.8 27B Novelist is a creative finetune served by Aoru in NVFP4 with a 262,144-token context window. It supports image understanding, tool calling, and optional reasoning.",
-   "source": "https://models.dev/?search=qwen/qwen3.8-27b-novelist"
-  },
-  {
-   "key": "qwen3p827bsynthia",
-   "name": "Qwen 3.8 27B Synthia",
-   "lab": "Alibaba (Qwen)",
-   "released": "2026-10-05",
-   "open_weights": true,
-   "context": 262144,
-   "max_output": 32768,
-   "price_in": 0.1,
-   "price_out": 0.6,
-   "input": [
-    "text"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": false,
-   "description": "Qwen 3.8 27B Synthia is a text-only roleplay finetune served by Aoru in NVFP4 with a 262,144-token context window.",
-   "source": "https://models.dev/?search=qwen/qwen3.8-27b-synthia"
-  },
-  {
-   "key": "beam1p0501ba23b",
-   "name": "Beam 1.0 501B A23B",
+   "key": "beamcontributor",
+   "name": "Beam 1.0 Contributor",
    "lab": "Reflection AI",
    "released": "2026-10-05",
    "open_weights": true,
    "context": 1048576,
-   "max_output": 1048576,
-   "price_in": 0.26,
-   "price_out": 1,
+   "max_output": 131072,
+   "price_in": 0,
+   "price_out": 0,
    "input": [
     "text"
    ],
@@ -2363,8 +2491,29 @@
     "text"
    ],
    "reasoning": true,
-   "description": "Beam is a 501B-parameter MoE model with 23B active parameters built for coding, reasoning, and agentic workflows.",
-   "source": "https://models.dev/?search=reflection/Beam-1.0-501B-A23B"
+   "description": "Reasoning model for deliberate analysis, multi-step problem solving, and tool use",
+   "source": "https://models.dev/?search=reflection/beam-contributor"
+  },
+  {
+   "key": "mistrallarge",
+   "name": "Mistral Large Latest (Mistral AI)",
+   "lab": "Mistral",
+   "released": "2026-10-05",
+   "open_weights": true,
+   "context": 1000000,
+   "max_output": 128000,
+   "price_in": 0.7,
+   "price_out": 2.1,
+   "input": [
+    "text",
+    "image"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "Mistral's 1T-parameter multimodal MoE for reasoning, coding, and agentic work",
+   "source": "https://models.dev/?search=mistral/mistral-large-latest"
   },
   {
    "key": "mistrallarge41ta52b",
@@ -2388,45 +2537,25 @@
    "source": "https://models.dev/?search=mistralai/Mistral-Large-4-1T-A52B"
   },
   {
-   "key": "mistrallarge40",
-   "name": "Mistral: Mistral Large 4",
-   "lab": "Mistral",
-   "released": "2026-10-05",
-   "open_weights": true,
-   "context": 1048576,
-   "max_output": 262144,
-   "price_in": 0.7,
-   "price_out": 2.1,
+   "key": "grokimaginevideo1p5lite",
+   "name": "Grok Imagine Video 1.5 Lite",
+   "lab": "xAI",
+   "released": "2026-10-01",
+   "open_weights": false,
+   "context": 1024,
+   "max_output": 0,
+   "price_in": null,
+   "price_out": null,
    "input": [
     "text",
     "image"
    ],
    "output": [
-    "text"
+    "video"
    ],
-   "reasoning": true,
-   "description": "Mistral Large 4 is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 512K-token context window with up...",
-   "source": "https://models.dev/?search=mistralai/mistral-large-4-0"
-  },
-  {
-   "key": "beamcontributor",
-   "name": "Beam 1.0 Contributor",
-   "lab": "Reflection AI",
-   "released": "2026-10-05",
-   "open_weights": true,
-   "context": 1048576,
-   "max_output": 131072,
-   "price_in": 0,
-   "price_out": 0,
-   "input": [
-    "text"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "Reasoning model for deliberate analysis, multi-step problem solving, and tool use",
-   "source": "https://models.dev/?search=reflection/beam-contributor"
+   "reasoning": false,
+   "description": "Cost-efficient video model for text-to-video and image-to-video generation",
+   "source": "https://models.dev/?search=grok-imagine-video-1.5-lite"
   },
   {
    "key": "maivoice2p1flash",
@@ -2449,26 +2578,6 @@
    "source": "https://models.dev/?search=microsoft/mai-voice-2.1-flash"
   },
   {
-   "key": "maitranscribe2streaming",
-   "name": "MAI-Transcribe-2-Streaming",
-   "lab": "Microsoft",
-   "released": "2026-10-01",
-   "open_weights": false,
-   "context": 0,
-   "max_output": 0,
-   "price_in": null,
-   "price_out": null,
-   "input": [
-    "audio"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": false,
-   "description": "Speech transcription model for accurate audio-to-text and captioning workflows",
-   "source": "https://models.dev/?search=microsoft/mai-transcribe-2-streaming"
-  },
-  {
    "key": "maivoice2p1",
    "name": "MAI-Voice-2.1",
    "lab": "Microsoft",
@@ -2489,25 +2598,24 @@
    "source": "https://models.dev/?search=microsoft/mai-voice-2.1"
   },
   {
-   "key": "grokimaginevideo1p5lite",
-   "name": "Grok Imagine Video 1.5 Lite",
-   "lab": "xAI",
+   "key": "maitranscribe2streaming",
+   "name": "MAI-Transcribe-2-Streaming",
+   "lab": "Microsoft",
    "released": "2026-10-01",
    "open_weights": false,
-   "context": 1024,
+   "context": 0,
    "max_output": 0,
    "price_in": null,
    "price_out": null,
    "input": [
-    "text",
-    "image"
+    "audio"
    ],
    "output": [
-    "video"
+    "text"
    ],
    "reasoning": false,
-   "description": "Cost-efficient video model for text-to-video and image-to-video generation",
-   "source": "https://models.dev/?search=grok-imagine-video-1.5-lite"
+   "description": "Speech transcription model for accurate audio-to-text and captioning workflows",
+   "source": "https://models.dev/?search=microsoft/mai-transcribe-2-streaming"
   },
   {
    "key": "embedv5p0pro",
@@ -2531,14 +2639,14 @@
   },
   {
    "key": "gpt6p1sol",
-   "name": "GPT-6.1 Sol (OpenAI)",
+   "name": "GPT-6.1 Sol",
    "lab": "OpenAI",
    "released": "2026-09-29",
    "open_weights": false,
    "context": 1050000,
    "max_output": 128000,
-   "price_in": 2,
-   "price_out": 10,
+   "price_in": 2.2,
+   "price_out": 11,
    "input": [
     "text",
     "image",
@@ -2549,29 +2657,7 @@
    ],
    "reasoning": true,
    "description": "Near-Astra performance for complex coding, computer use, and professional work at a lower cost.",
-   "source": "https://models.dev/?search=openai/gpt-6.1-sol"
-  },
-  {
-   "key": "gpt6p1solpro",
-   "name": "GPT 6.1 Sol Pro",
-   "lab": "OpenAI",
-   "released": "2026-09-29",
-   "open_weights": false,
-   "context": 1050000,
-   "max_output": 128000,
-   "price_in": 2,
-   "price_out": 10,
-   "input": [
-    "text",
-    "image",
-    "pdf"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "Near-Astra performance for complex coding, computer use, and professional work at a lower cost.",
-   "source": "https://models.dev/?search=openai/gpt-6.1-sol-pro"
+   "source": "https://models.dev/?search=openai.gpt-6.1-sol"
   },
   {
    "key": "ling3p1flash",
@@ -2581,8 +2667,8 @@
    "open_weights": true,
    "context": 262144,
    "max_output": 32768,
-   "price_in": 0.33,
-   "price_out": 0.99,
+   "price_in": 0.3,
+   "price_out": 0.9,
    "input": [
     "text"
    ],
@@ -2594,12 +2680,12 @@
    "source": "https://models.dev/?search=inclusionai/ling-3.1-flash"
   },
   {
-   "key": "claudesonnet55",
-   "name": "Claude Sonnet 5.5 (Anthropic)",
-   "lab": "Anthropic",
-   "released": "2026-09-28",
+   "key": "gpt6p1solpro",
+   "name": "OpenAI: GPT-6.1 Sol Pro",
+   "lab": "OpenAI",
+   "released": "2026-09-29",
    "open_weights": false,
-   "context": 1000000,
+   "context": 1050000,
    "max_output": 128000,
    "price_in": 2,
    "price_out": 10,
@@ -2612,8 +2698,30 @@
     "text"
    ],
    "reasoning": true,
+   "description": "GPT-6.1 Sol Pro is the same underlying model as [GPT-6.1 Sol](https://openrouter.ai/openai/gpt-6.1-sol), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode spends far more...",
+   "source": "https://models.dev/?search=openai/gpt-6.1-sol-pro"
+  },
+  {
+   "key": "claudesonnet55",
+   "name": "Claude Sonnet 5.5 (US)",
+   "lab": "Anthropic",
+   "released": "2026-09-28",
+   "open_weights": false,
+   "context": 1000000,
+   "max_output": 128000,
+   "price_in": 2.2,
+   "price_out": 11,
+   "input": [
+    "text",
+    "image",
+    "pdf"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
    "description": "Fast Claude model for everyday coding, agents, and knowledge work",
-   "source": "https://models.dev/?search=anthropic/claude-sonnet-5-5"
+   "source": "https://models.dev/?search=us.anthropic.claude-sonnet-5-5"
   },
   {
    "key": "claudesonnet5p5",
@@ -2623,8 +2731,8 @@
    "open_weights": false,
    "context": 1000000,
    "max_output": 128000,
-   "price_in": 2,
-   "price_out": 10,
+   "price_in": 3.0584,
+   "price_out": 15.2923,
    "input": [
     "text",
     "image",
@@ -2639,27 +2747,30 @@
   },
   {
    "key": "mimov2p6flashmopd",
-   "name": "MiMo-V2.6-Flash-MOPD",
+   "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
    "lab": "Xiaomi",
    "released": "2026-09-27",
    "open_weights": true,
    "context": 1048576,
-   "max_output": 131072,
+   "max_output": 32768,
    "price_in": 0.5,
    "price_out": 1,
    "input": [
-    "text"
+    "text",
+    "image",
+    "audio",
+    "video"
    ],
    "output": [
     "text"
    ],
    "reasoning": true,
-   "description": "MiMo Flash checkpoint distilled from domain teachers to cut repeated tool calls in agent workflows",
-   "source": "https://models.dev/?search=XiaomiMiMo/MiMo-V2.6-Flash-MOPD"
+   "description": "MiMo-V2.6-Flash-MOPD is an updated checkpoint of Xiaomi's MiMo-V2.6-Flash, a Mixture-of-Experts model with 309B total and 15B active parameters, a 1M-token context window, and native multimodal input. It adds a multi-teacher...",
+   "source": "https://models.dev/?search=xiaomi/mimo-v2.6-flash-mopd"
   },
   {
    "key": "qwen3p8maxprime",
-   "name": "Qwen3.8 Max Prime",
+   "name": "Qwen 3.8 Max Prime",
    "lab": "Alibaba (Qwen)",
    "released": "2026-09-23",
    "open_weights": false,
@@ -2677,45 +2788,21 @@
    ],
    "reasoning": true,
    "description": "High-throughput edition of Qwen3.8 Max for coding, professional work, multimodal understanding, and long-running agent workflows",
-   "source": "https://models.dev/?search=qwen/qwen3.8-max-prime"
-  },
-  {
-   "key": "mimov2p6pro",
-   "name": "MiMo V2.6 Pro (Tencent Cloud)",
-   "lab": "Tencent",
-   "released": "2026-09-22",
-   "open_weights": true,
-   "context": 1000000,
-   "max_output": 131072,
-   "price_in": 0.435,
-   "price_out": 0.87,
-   "input": [
-    "text",
-    "image",
-    "audio",
-    "video"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "Stronger MiMo Pro tier for multimodal reasoning and coding-agent execution",
-   "source": "https://models.dev/?search=tencent/mimo-v2.6-pro"
+   "source": "https://models.dev/?search=Qwen/Qwen3.8-Max-Prime"
   },
   {
    "key": "mimov2p6flash",
-   "name": "MiMo V2.6 Flash (Tencent Cloud)",
-   "lab": "Tencent",
+   "name": "MiMo-V2.6-Flash",
+   "lab": "Xiaomi",
    "released": "2026-09-22",
    "open_weights": true,
-   "context": 1000000,
+   "context": 1048320,
    "max_output": 131072,
-   "price_in": 0.14,
-   "price_out": 0.28,
+   "price_in": 0.2,
+   "price_out": 0.4,
    "input": [
     "text",
     "image",
-    "audio",
     "video"
    ],
    "output": [
@@ -2723,18 +2810,40 @@
    ],
    "reasoning": true,
    "description": "MiMo Flash model for multimodal coding agents and long-context automation",
-   "source": "https://models.dev/?search=tencent/mimo-v2.6-flash"
+   "source": "https://models.dev/?search=xiaomi/mimo-v2.6-flash"
+  },
+  {
+   "key": "mimov2p6pro",
+   "name": "MiMo-V2.6-Pro",
+   "lab": "Xiaomi",
+   "released": "2026-09-22",
+   "open_weights": true,
+   "context": 1048576,
+   "max_output": 131072,
+   "price_in": 0.6,
+   "price_out": 1.2,
+   "input": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "Stronger MiMo Pro tier for multimodal reasoning and coding-agent execution",
+   "source": "https://models.dev/?search=xiaomi/mimo-v2.6-pro"
   },
   {
    "key": "claudeopus55",
-   "name": "Claude Opus 5.5 (Anthropic)",
+   "name": "Claude Opus 5.5 (AU)",
    "lab": "Anthropic",
    "released": "2026-09-22",
    "open_weights": false,
    "context": 1000000,
    "max_output": 128000,
-   "price_in": 4,
-   "price_out": 20,
+   "price_in": 4.4,
+   "price_out": 22,
    "input": [
     "text",
     "image",
@@ -2745,15 +2854,58 @@
    ],
    "reasoning": true,
    "description": "Claude model for long-running agentic coding and knowledge work",
-   "source": "https://models.dev/?search=anthropic/claude-opus-5-5"
+   "source": "https://models.dev/?search=au.anthropic.claude-opus-5-5"
+  },
+  {
+   "key": "gpt6luna",
+   "name": "GPT-6 Luna (Global)",
+   "lab": "OpenAI",
+   "released": "2026-09-22",
+   "open_weights": false,
+   "context": 1050000,
+   "max_output": 128000,
+   "price_in": 0.1,
+   "price_out": 0.5,
+   "input": [
+    "text",
+    "image"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "OpenAI's most efficient model for focused, high-volume tasks",
+   "source": "https://models.dev/?search=global.openai.gpt-6-luna"
+  },
+  {
+   "key": "gpt6sol",
+   "name": "GPT-6 Sol",
+   "lab": "OpenAI",
+   "released": "2026-09-22",
+   "open_weights": false,
+   "context": 1050000,
+   "max_output": 128000,
+   "price_in": 2.2,
+   "price_out": 11,
+   "input": [
+    "text",
+    "image",
+    "pdf"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "OpenAI model for complex coding and agentic workflows",
+   "source": "https://models.dev/?search=openai.gpt-6-sol"
   },
   {
    "key": "mimov2p6proultraspeed",
-   "name": "MiMo V2.6 Pro UltraSpeed (Xiaomi)",
+   "name": "MiMo-V2.6-Pro-UltraSpeed",
    "lab": "Xiaomi",
    "released": "2026-09-22",
    "open_weights": true,
-   "context": 1000000,
+   "context": 1048576,
    "max_output": 131072,
    "price_in": 4.35,
    "price_out": 8.7,
@@ -2771,50 +2923,6 @@
    "source": "https://models.dev/?search=xiaomi/mimo-v2.6-pro-ultraspeed"
   },
   {
-   "key": "gpt6sol",
-   "name": "GPT-6 Sol (OpenAI)",
-   "lab": "OpenAI",
-   "released": "2026-09-22",
-   "open_weights": false,
-   "context": 1050000,
-   "max_output": 128000,
-   "price_in": 2,
-   "price_out": 10,
-   "input": [
-    "text",
-    "image",
-    "pdf"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "OpenAI model for complex coding and agentic workflows",
-   "source": "https://models.dev/?search=openai/gpt-6-sol"
-  },
-  {
-   "key": "gpt6luna",
-   "name": "GPT-6 Luna (OpenAI)",
-   "lab": "OpenAI",
-   "released": "2026-09-22",
-   "open_weights": false,
-   "context": 1050000,
-   "max_output": 128000,
-   "price_in": 0.1,
-   "price_out": 0.5,
-   "input": [
-    "text",
-    "image",
-    "pdf"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "OpenAI's most efficient model for focused, high-volume tasks",
-   "source": "https://models.dev/?search=openai/gpt-6-luna"
-  },
-  {
    "key": "claudeopus5p5",
    "name": "Claude Opus 5.5",
    "lab": "Anthropic",
@@ -2822,8 +2930,8 @@
    "open_weights": false,
    "context": 1000000,
    "max_output": 128000,
-   "price_in": 4,
-   "price_out": 20,
+   "price_in": 6.117,
+   "price_out": 30.5848,
    "input": [
     "text",
     "image",
@@ -2838,7 +2946,7 @@
   },
   {
    "key": "gpt6solpro",
-   "name": "GPT 6 Sol Pro",
+   "name": "OpenAI: GPT-6 Sol Pro",
    "lab": "OpenAI",
    "released": "2026-09-22",
    "open_weights": false,
@@ -2855,12 +2963,12 @@
     "text"
    ],
    "reasoning": true,
-   "description": "OpenAI model for complex coding and agentic workflows",
+   "description": "GPT-6 Sol Pro is the same underlying model as [GPT-6 Sol](https://openrouter.ai/openai/gpt-6-sol), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. Learn more in OpenAI's docs: https://developers.openai.com/api/docs/guides/reasoning#reasoning-mode",
    "source": "https://models.dev/?search=openai/gpt-6-sol-pro"
   },
   {
    "key": "gpt6lunapro",
-   "name": "GPT 6 Luna Pro",
+   "name": "OpenAI: GPT-6 Luna Pro",
    "lab": "OpenAI",
    "released": "2026-09-22",
    "open_weights": false,
@@ -2877,71 +2985,8 @@
     "text"
    ],
    "reasoning": true,
-   "description": "OpenAI's most efficient model for focused, high-volume tasks",
+   "description": "GPT-6 Luna Pro is the same underlying model as [GPT-6 Luna](https://openrouter.ai/openai/gpt-6-luna), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. Learn more in OpenAI's docs: https://developers.openai.com/api/docs/guides/reasoning#reasoning-mode",
    "source": "https://models.dev/?search=openai/gpt-6-luna-pro"
-  },
-  {
-   "key": "mimov2p6prorl",
-   "name": "MiMo-V2.6-Pro",
-   "lab": "Xiaomi",
-   "released": "2026-09-22",
-   "open_weights": true,
-   "context": 1048576,
-   "max_output": 131072,
-   "price_in": 0.387,
-   "price_out": 0.783,
-   "input": [
-    "text",
-    "image"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "Stronger MiMo Pro tier for multimodal reasoning and coding-agent execution",
-   "source": "https://models.dev/?search=XiaomiMiMo/MiMo-V2.6-Pro-RL"
-  },
-  {
-   "key": "mimov2p6flashrl",
-   "name": "MiMo-V2.6-Flash",
-   "lab": "Xiaomi",
-   "released": "2026-09-22",
-   "open_weights": true,
-   "context": 1048576,
-   "max_output": 131072,
-   "price_in": 0.35,
-   "price_out": 0.28,
-   "input": [
-    "text",
-    "image"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "MiMo Flash model for multimodal coding agents and long-context automation",
-   "source": "https://models.dev/?search=XiaomiMiMo/MiMo-V2.6-Flash-RL"
-  },
-  {
-   "key": "macaronv1p1ventipro",
-   "name": "Macaron V1.1 Venti Pro",
-   "lab": "Alibaba (Qwen)",
-   "released": "2026-09-22",
-   "open_weights": true,
-   "context": 1048576,
-   "max_output": 131072,
-   "price_in": 2,
-   "price_out": 10,
-   "input": [
-    "text",
-    "image"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "GLM-5.3-based Mixture-of-LoRA model with specialists for chat, personal agents, coding, and generative UI",
-   "source": "https://models.dev/?search=mindlab/macaron-v1.1-venti-pro"
   },
   {
    "key": "macaronv1p1venti",
@@ -2983,6 +3028,27 @@
    "reasoning": true,
    "description": "GLM-5.3-based Mixture-of-LoRA model with specialists for chat, personal agents, coding, and generative UI",
    "source": "https://models.dev/?search=mindlab/macaron-v1.1-coding-venti"
+  },
+  {
+   "key": "macaronv1p1ventipro",
+   "name": "Macaron V1.1 Venti Pro",
+   "lab": "Alibaba (Qwen)",
+   "released": "2026-09-22",
+   "open_weights": true,
+   "context": 1048576,
+   "max_output": 131072,
+   "price_in": 2,
+   "price_out": 10,
+   "input": [
+    "text",
+    "image"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "GLM-5.3-based Mixture-of-LoRA model with specialists for chat, personal agents, coding, and generative UI",
+   "source": "https://models.dev/?search=mindlab/macaron-v1.1-venti-pro"
   },
   {
    "key": "gemini3p8flashlitetts",
@@ -3045,6 +3111,69 @@
    "source": "https://models.dev/?search=solar-mini4"
   },
   {
+   "key": "mimov2p6flashrl",
+   "name": "MiMo-V2.6-Flash",
+   "lab": "Xiaomi",
+   "released": "2026-09-22",
+   "open_weights": true,
+   "context": 1048576,
+   "max_output": 131072,
+   "price_in": 0.35,
+   "price_out": 0.28,
+   "input": [
+    "text",
+    "image"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "MiMo Flash model for multimodal coding agents and long-context automation",
+   "source": "https://models.dev/?search=XiaomiMiMo/MiMo-V2.6-Flash-RL"
+  },
+  {
+   "key": "mimov2p6prorl",
+   "name": "MiMo-V2.6-Pro",
+   "lab": "Xiaomi",
+   "released": "2026-09-22",
+   "open_weights": true,
+   "context": 1048576,
+   "max_output": 131072,
+   "price_in": 0.387,
+   "price_out": 0.783,
+   "input": [
+    "text",
+    "image"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "Stronger MiMo Pro tier for multimodal reasoning and coding-agent execution",
+   "source": "https://models.dev/?search=XiaomiMiMo/MiMo-V2.6-Pro-RL"
+  },
+  {
+   "key": "grok4p7",
+   "name": "Grok 4.7 (US)",
+   "lab": "xAI",
+   "released": "2026-09-21",
+   "open_weights": false,
+   "context": 524288,
+   "max_output": 524288,
+   "price_in": 2.2,
+   "price_out": 6.6,
+   "input": [
+    "text",
+    "image"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "xAI's frontier model for long-running agents, coding, knowledge work, and visual projects",
+   "source": "https://models.dev/?search=us.xai.grok-4.7"
+  },
+  {
    "key": "grok47",
    "name": "Grok 4.7 (xAI)",
    "lab": "xAI",
@@ -3066,57 +3195,38 @@
    "source": "https://models.dev/?search=xai/grok-4-7"
   },
   {
-   "key": "grok4p7",
-   "name": "Grok 4.7",
-   "lab": "xAI",
-   "released": "2026-09-21",
-   "open_weights": false,
-   "context": 500000,
-   "max_output": 500000,
-   "price_in": 2,
-   "price_out": 6,
-   "input": [
-    "text",
-    "image"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "xAI's frontier model for long-running agents, coding, knowledge work, and visual projects",
-   "source": "https://models.dev/?search=xai/grok-4.7"
-  },
-  {
    "key": "glm5p3flashx",
-   "name": "GLM-5.3 FlashX (Tencent Cloud)",
-   "lab": "Tencent",
+   "name": "GLM-5.3-FlashX",
+   "lab": "Z.ai",
    "released": "2026-09-18",
-   "open_weights": false,
+   "open_weights": true,
    "context": 1000000,
    "max_output": 131072,
    "price_in": 0.37,
    "price_out": 1.25,
    "input": [
     "text",
-    "image"
+    "image",
+    "video",
+    "pdf"
    ],
    "output": [
     "text"
    ],
    "reasoning": true,
-   "description": "GLM vision model for visual reasoning, documents, and multimodal agents",
-   "source": "https://models.dev/?search=tencent/glm-5.3-flashx"
+   "description": "High-speed GLM-5.3-Flash serving option for coding and agent workflows",
+   "source": "https://models.dev/?search=glm-5.3-flashx"
   },
   {
    "key": "qwen3p8omniflash",
-   "name": "Qwen3.8 Omni Flash (Alibaba Cloud)",
+   "name": "Qwen3.8 Omni Flash",
    "lab": "Alibaba (Qwen)",
    "released": "2026-09-17",
    "open_weights": false,
-   "context": 983616,
+   "context": 1000000,
    "max_output": 131072,
-   "price_in": 0.15,
-   "price_out": 0.47,
+   "price_in": 0.13,
+   "price_out": 0.43,
    "input": [
     "text",
     "image",
@@ -3128,27 +3238,7 @@
    ],
    "reasoning": true,
    "description": "Qwen omni model for text, vision, audio, and multimodal agent tasks",
-   "source": "https://models.dev/?search=alibaba/qwen3.8-omni-flash"
-  },
-  {
-   "key": "gemma431bsplituntied",
-   "name": "Gemma 4 31B Split-Untied",
-   "lab": "Google",
-   "released": "2026-09-17",
-   "open_weights": true,
-   "context": 32768,
-   "max_output": 32768,
-   "price_in": 0.1,
-   "price_out": 0.3,
-   "input": [
-    "text"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": false,
-   "description": "Blazed-Forge's Split-Untied is a text-only Gemma 4 31B community finetune with an untied BF16 output head, built for creative writing, roleplay, expressive dialogue, and tool use.",
-   "source": "https://models.dev/?search=google/gemma4-31b-splituntied"
+   "source": "https://models.dev/?search=qwen/qwen3.8-omni-flash"
   },
   {
    "key": "grokvoicestt1p0",
@@ -3195,25 +3285,24 @@
   },
   {
    "key": "step5",
-   "name": "Step 5 Preview (Tencent Cloud)",
-   "lab": "Tencent",
+   "name": "Step 5 Preview",
+   "lab": "StepFun",
    "released": "2026-09-16",
    "open_weights": true,
-   "context": 1000000,
-   "max_output": 65536,
-   "price_in": 1,
-   "price_out": 2.7,
+   "context": 1048576,
+   "max_output": 1048576,
+   "price_in": 0,
+   "price_out": 0,
    "input": [
     "text",
-    "image",
-    "video"
+    "image"
    ],
    "output": [
     "text"
    ],
    "reasoning": true,
    "description": "StepFun's next-generation flagship base model for coding and professional knowledge work, with native text, image, and video input and a 1M-token context window",
-   "source": "https://models.dev/?search=tencent/step-5-preview"
+   "source": "https://models.dev/?search=stepfun-ai/step-5-preview"
   },
   {
    "key": "gemini3p8liveextended",
@@ -3233,7 +3322,7 @@
     "text",
     "audio"
    ],
-   "reasoning": false,
+   "reasoning": true,
    "description": "Live API voice model with configurable background reasoning for multi-step real-time agents",
    "source": "https://models.dev/?search=google/gemini-3.8-live-extended-thinking"
   },
@@ -3255,17 +3344,17 @@
     "text",
     "audio"
    ],
-   "reasoning": false,
+   "reasoning": true,
    "description": "Low-latency Live API model for real-time voice agents with interleaved reasoning and async tools",
    "source": "https://models.dev/?search=google/gemini-3.8-live"
   },
   {
    "key": "deepseekflash",
-   "name": "DeepSeek V4.1 Flash",
-   "lab": "DeepSeek",
+   "name": "DeepSeek V4.1 Flash 1214",
+   "lab": "MiniMax",
    "released": "2026-09-14",
    "open_weights": true,
-   "context": 1048576,
+   "context": 1000000,
    "max_output": 393216,
    "price_in": 0.15,
    "price_out": 0.6,
@@ -3277,8 +3366,8 @@
     "text"
    ],
    "reasoning": true,
-   "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
-   "source": "https://models.dev/?search=deepseek/deepseek-flash"
+   "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
+   "source": "https://models.dev/?search=DeepSeek-Flash"
   },
   {
    "key": "deepseekpro",
@@ -3301,57 +3390,13 @@
    "source": "https://models.dev/?search=~deepseek/deepseek-pro-latest"
   },
   {
-   "key": "kimik2p8",
-   "name": "Kimi K2.8 Preview (Tencent Cloud)",
-   "lab": "Tencent",
-   "released": "2026-09-11",
-   "open_weights": false,
-   "context": 1000000,
-   "max_output": 1000000,
-   "price_in": 1,
-   "price_out": 4,
-   "input": [
-    "text",
-    "image",
-    "video"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "Kimi coding model with more efficient thinking and up to 1M context, available through Kimi Code",
-   "source": "https://models.dev/?search=tencent/kimi-k2.8-preview"
-  },
-  {
-   "key": "fuguultrav2p0",
-   "name": "Fugu Ultra v2.0 (Sakana AI)",
-   "lab": "Sakana AI",
-   "released": "2026-09-11",
-   "open_weights": false,
-   "context": 1000000,
-   "max_output": 1000000,
-   "price_in": 5,
-   "price_out": 30,
-   "input": [
-    "text",
-    "image",
-    "pdf"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "Quality-first multi-agent model for hard research, analysis, and competitions",
-   "source": "https://models.dev/?search=sakana/fugu-ultra-v2.0"
-  },
-  {
    "key": "fugu",
-   "name": "Fugu Max (Sakana AI)",
+   "name": "Fugu Max",
    "lab": "Sakana AI",
    "released": "2026-09-11",
    "open_weights": false,
    "context": 1000000,
-   "max_output": 1000000,
+   "max_output": 128000,
    "price_in": 2,
    "price_out": 6,
    "input": [
@@ -3363,95 +3408,8 @@
     "text"
    ],
    "reasoning": true,
-   "description": "Multi-agent model for routing expert agents across complex analytical tasks",
+   "description": "Fugu Max is the cost-performance model in Sakana AI's Fugu family. Rather than a single monolithic model, Fugu is a learned multi-agent orchestration system: a language model trained to route...",
    "source": "https://models.dev/?search=sakana/fugu-max"
-  },
-  {
-   "key": "gptsol",
-   "name": "GPT Sol Latest",
-   "lab": "OpenAI",
-   "released": "2026-09-11",
-   "open_weights": false,
-   "context": 922000,
-   "max_output": 128000,
-   "price_in": 2,
-   "price_out": 10,
-   "input": [
-    "text",
-    "image"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "Compatibility alias that routes to GPT 5.6 Sol, the latest supported GPT Sol model.",
-   "source": "https://models.dev/?search=openai/gpt-sol-latest"
-  },
-  {
-   "key": "gptastra",
-   "name": "GPT Astra Latest",
-   "lab": "OpenAI",
-   "released": "2026-09-11",
-   "open_weights": false,
-   "context": 922000,
-   "max_output": 128000,
-   "price_in": 8,
-   "price_out": 40,
-   "input": [
-    "text",
-    "image",
-    "pdf"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "Compatibility alias that routes to GPT 6 Astra, the latest supported GPT Astra model.",
-   "source": "https://models.dev/?search=openai/gpt-astra-latest"
-  },
-  {
-   "key": "gptluna",
-   "name": "GPT Luna Latest",
-   "lab": "OpenAI",
-   "released": "2026-09-11",
-   "open_weights": false,
-   "context": 1050000,
-   "max_output": 128000,
-   "price_in": 0.1,
-   "price_out": 0.5,
-   "input": [
-    "text",
-    "image",
-    "pdf"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "Compatibility alias that routes to GPT 5.6 Luna, the latest supported GPT Luna model.",
-   "source": "https://models.dev/?search=openai/gpt-luna-latest"
-  },
-  {
-   "key": "gptterra",
-   "name": "GPT Terra Latest",
-   "lab": "OpenAI",
-   "released": "2026-09-11",
-   "open_weights": false,
-   "context": 1050000,
-   "max_output": 128000,
-   "price_in": 1,
-   "price_out": 5,
-   "input": [
-    "text",
-    "image",
-    "pdf"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "Compatibility alias that routes to GPT 5.6 Terra, the latest supported GPT Terra model.",
-   "source": "https://models.dev/?search=openai/gpt-terra-latest"
   },
   {
    "key": "fuguultrav2",
@@ -3476,36 +3434,126 @@
    "source": "https://models.dev/?search=sakana/fugu-ultra-v2"
   },
   {
-   "key": "deepseekv4p1flash",
-   "name": "DeepSeek V4.1 Flash",
-   "lab": "DeepSeek",
-   "released": "2026-09-10",
-   "open_weights": true,
-   "context": 1048576,
-   "max_output": 262144,
-   "price_in": 0.3,
-   "price_out": 1.2,
+   "key": "gptsol",
+   "name": "OpenAI: GPT Sol Latest",
+   "lab": "OpenAI",
+   "released": "2026-09-11",
+   "open_weights": false,
+   "context": 1050000,
+   "max_output": 128000,
+   "price_in": 2,
+   "price_out": 10,
    "input": [
-    "text",
-    "image"
+    "pdf",
+    "image",
+    "text"
    ],
    "output": [
     "text"
    ],
    "reasoning": true,
-   "description": "DeepSeek V4.1 Flash model for reasoning and agentic coding",
-   "source": "https://models.dev/?search=deepseek-ai/DeepSeek-V4.1-Flash"
+   "description": "This model always redirects to the latest model in the OpenAI GPT Sol family.",
+   "source": "https://models.dev/?search=~openai/gpt-sol-latest"
   },
   {
-   "key": "ling3p0flashvl",
-   "name": "Ling 3.0 Flash VL",
-   "lab": "Ant Group",
-   "released": "2026-09-10",
-   "open_weights": true,
-   "context": 262144,
-   "max_output": 32768,
-   "price_in": 0.06,
-   "price_out": 0.18,
+   "key": "gptterra",
+   "name": "OpenAI: GPT Terra Latest",
+   "lab": "OpenAI",
+   "released": "2026-09-11",
+   "open_weights": false,
+   "context": 1050000,
+   "max_output": 128000,
+   "price_in": 1,
+   "price_out": 5,
+   "input": [
+    "pdf",
+    "image",
+    "text"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "This model always redirects to the latest model in the OpenAI GPT Terra family.",
+   "source": "https://models.dev/?search=~openai/gpt-terra-latest"
+  },
+  {
+   "key": "gptastra",
+   "name": "OpenAI: GPT Astra Latest",
+   "lab": "OpenAI",
+   "released": "2026-09-11",
+   "open_weights": false,
+   "context": 1050000,
+   "max_output": 128000,
+   "price_in": 8,
+   "price_out": 40,
+   "input": [
+    "pdf",
+    "image",
+    "text",
+    "audio"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "This model always redirects to the latest model in the OpenAI GPT Astra family.",
+   "source": "https://models.dev/?search=~openai/gpt-astra-latest"
+  },
+  {
+   "key": "gptluna",
+   "name": "OpenAI: GPT Luna Latest",
+   "lab": "OpenAI",
+   "released": "2026-09-11",
+   "open_weights": false,
+   "context": 1050000,
+   "max_output": 128000,
+   "price_in": 0.1,
+   "price_out": 0.5,
+   "input": [
+    "pdf",
+    "image",
+    "text"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "This model always redirects to the latest model in the OpenAI GPT Luna family.",
+   "source": "https://models.dev/?search=~openai/gpt-luna-latest"
+  },
+  {
+   "key": "fuguultrav2p0",
+   "name": "Fugu Ultra v2.0 (Sakana AI)",
+   "lab": "Sakana AI",
+   "released": "2026-09-11",
+   "open_weights": false,
+   "context": 1000000,
+   "max_output": 1000000,
+   "price_in": 5,
+   "price_out": 30,
+   "input": [
+    "text",
+    "image",
+    "pdf"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "Quality-first multi-agent model for hard research, analysis, and competitions",
+   "source": "https://models.dev/?search=sakana/fugu-ultra-v2.0"
+  },
+  {
+   "key": "kimik2p8",
+   "name": "Kimi K2.8 Preview (Tencent Cloud)",
+   "lab": "Tencent",
+   "released": "2026-09-11",
+   "open_weights": false,
+   "context": 1000000,
+   "max_output": 1000000,
+   "price_in": 1,
+   "price_out": 4,
    "input": [
     "text",
     "image",
@@ -3515,7 +3563,50 @@
     "text"
    ],
    "reasoning": true,
-   "description": "Native multimodal hybrid MoE model for image and video understanding, reasoning, and visual agents",
+   "description": "Kimi coding model with more efficient thinking and up to 1M context, available through Kimi Code",
+   "source": "https://models.dev/?search=tencent/kimi-k2.8-preview"
+  },
+  {
+   "key": "deepseekv4p1flash",
+   "name": "DeepSeek V4.1 Flash",
+   "lab": "DeepSeek",
+   "released": "2026-09-10",
+   "open_weights": true,
+   "context": 1048576,
+   "max_output": 393216,
+   "price_in": 0.15,
+   "price_out": 0.6,
+   "input": [
+    "text",
+    "image"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "DeepSeek V4.1 Flash model for reasoning and agentic coding",
+   "source": "https://models.dev/?search=deepseek/deepseek-v4.1-flash"
+  },
+  {
+   "key": "ling3p0flashvl",
+   "name": "inclusionAI: Ling 3.0 Flash VL",
+   "lab": "Ant Group",
+   "released": "2026-09-10",
+   "open_weights": true,
+   "context": 256000,
+   "max_output": 32000,
+   "price_in": 0.075,
+   "price_out": 0.22,
+   "input": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "Ling 3.0 Flash VL builds on Ling 3.0 Flash (124B total / 5.5B active MoE from InclusionAI), further strengthening its language capabilities while adding native visual perception and advanced visual...",
    "source": "https://models.dev/?search=inclusionai/ling-3.0-flash-vl"
   },
   {
@@ -3562,24 +3653,25 @@
    "source": "https://models.dev/?search=deepseek-ai/deepseek-v4.1-flash-maas"
   },
   {
-   "key": "northsmalltranslate1p0",
-   "name": "North Small Translate",
-   "lab": "Cohere",
+   "key": "qwen3p827bqueen",
+   "name": "Qwen 3.8 27B Queen",
+   "lab": "Alibaba (Qwen)",
    "released": "2026-09-09",
    "open_weights": true,
-   "context": 32768,
-   "max_output": 16000,
-   "price_in": 0,
-   "price_out": 0,
+   "context": 1048576,
+   "max_output": 32768,
+   "price_in": 0.25,
+   "price_out": 1.5,
    "input": [
-    "text"
+    "text",
+    "image"
    ],
    "output": [
     "text"
    ],
-   "reasoning": false,
-   "description": "Open-weight translation model for more than 50 languages and locale variants",
-   "source": "https://models.dev/?search=north-small-translate-1.0"
+   "reasoning": true,
+   "description": "Qwen 3.8 27B Queen is an open-weight roleplay finetune with image understanding, tool calling, optional reasoning, and a 262,144-token context window.",
+   "source": "https://models.dev/?search=qwen/qwen3.8-27b-queen"
   },
   {
    "key": "northsmalltranslate092026",
@@ -3602,25 +3694,24 @@
    "source": "https://models.dev/?search=north-small-translate-09-2026"
   },
   {
-   "key": "qwen3p827bqueen",
-   "name": "Qwen 3.8 27B Queen",
-   "lab": "Alibaba (Qwen)",
+   "key": "northsmalltranslate1p0",
+   "name": "North Small Translate",
+   "lab": "Cohere",
    "released": "2026-09-09",
    "open_weights": true,
-   "context": 1048576,
-   "max_output": 32768,
-   "price_in": 0.25,
-   "price_out": 1.5,
+   "context": 32768,
+   "max_output": 16000,
+   "price_in": 0,
+   "price_out": 0,
    "input": [
-    "text",
-    "image"
+    "text"
    ],
    "output": [
     "text"
    ],
-   "reasoning": true,
-   "description": "Qwen 3.8 27B Queen is an open-weight roleplay finetune with image understanding, tool calling, optional reasoning, and a 262,144-token context window.",
-   "source": "https://models.dev/?search=qwen/qwen3.8-27b-queen"
+   "reasoning": false,
+   "description": "Open-weight translation model for more than 50 languages and locale variants",
+   "source": "https://models.dev/?search=north-small-translate-1.0"
   },
   {
    "key": "gptimage2p5sunburst",
@@ -3666,29 +3757,28 @@
   },
   {
    "key": "gpt6astra",
-   "name": "GPT-6 Astra (OpenAI)",
+   "name": "GPT-6 Astra (US)",
    "lab": "OpenAI",
    "released": "2026-09-04",
    "open_weights": false,
    "context": 1050000,
    "max_output": 128000,
-   "price_in": 10,
-   "price_out": 50,
+   "price_in": 11,
+   "price_out": 55,
    "input": [
     "text",
-    "image",
-    "pdf"
+    "image"
    ],
    "output": [
     "text"
    ],
    "reasoning": true,
    "description": "GPT-6 Astra is OpenAI's most capable model for complex reasoning, coding, computer use, research, and document creation.",
-   "source": "https://models.dev/?search=openai/gpt-6-astra"
+   "source": "https://models.dev/?search=us.openai.gpt-6-astra"
   },
   {
    "key": "gpt6astrapro",
-   "name": "GPT 6 Astra Pro",
+   "name": "OpenAI: GPT-6 Astra Pro ($$$$)",
    "lab": "OpenAI",
    "released": "2026-09-04",
    "open_weights": false,
@@ -3705,17 +3795,17 @@
     "text"
    ],
    "reasoning": true,
-   "description": "GPT-6 Astra is OpenAI's most capable model for complex reasoning, coding, computer use, research, and document creation.",
+   "description": "GPT-6 Astra Pro is the same underlying model as [GPT-6 Astra](https://openrouter.ai/openai/gpt-6-astra), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. Learn more in OpenAI's docs: https://developers.openai.com/api/docs/guides/reasoning#reasoning-mode",
    "source": "https://models.dev/?search=openai/gpt-6-astra-pro"
   },
   {
    "key": "ling3p0flashsante",
-   "name": "Ling-3.0-flash-Sante",
+   "name": "inclusionAI: Ling 3.0 Flash Sante",
    "lab": "Ant Group",
    "released": "2026-09-04",
    "open_weights": false,
-   "context": 262144,
-   "max_output": 32768,
+   "context": 256000,
+   "max_output": 32000,
    "price_in": 0.075,
    "price_out": 0.22,
    "input": [
@@ -3725,7 +3815,7 @@
     "text"
    ],
    "reasoning": true,
-   "description": "Health and medicine specialization of Ling 3.0 Flash for medical reasoning and evidence-based retrieval",
+   "description": "Ling-3.0-Flash-Sante is inclusionAI’s language model specialized for health and medicine, built on a Mixture-of-Experts architecture with 124 billion total parameters and approximately 5.1 billion active per token. With a 256K context window and function calling, it supports medical knowledge reasoning, evidence-based retrieval, and complex medical workflows while retaining general reasoning, coding, and agentic capabilities.",
    "source": "https://models.dev/?search=inclusionai/ling-3.0-flash-sante"
   },
   {
@@ -3770,13 +3860,36 @@
    "source": "https://models.dev/?search=microsoft/mai-transcribe-2"
   },
   {
+   "key": "gemini3p8flash",
+   "name": "Gemini-3.8-Flash",
+   "lab": "Google",
+   "released": "2026-09-02",
+   "open_weights": false,
+   "context": 1048576,
+   "max_output": 65536,
+   "price_in": 0.7576,
+   "price_out": 3.7879,
+   "input": [
+    "text",
+    "image",
+    "video",
+    "audio"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "Google's most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows",
+   "source": "https://models.dev/?search=google/gemini-3.8-flash"
+  },
+  {
    "key": "musespark1p3",
-   "name": "Muse Spark 1.3 (Meta)",
+   "name": "Muse Spark 1.3",
    "lab": "Meta",
    "released": "2026-09-02",
    "open_weights": false,
    "context": 1048576,
-   "max_output": 1048576,
+   "max_output": 131072,
    "price_in": 1.25,
    "price_out": 4.25,
    "input": [
@@ -3792,30 +3905,6 @@
    "reasoning": true,
    "description": "Muse Spark 1.3 is a multimodal reasoning model from Meta for long-running agentic, multi-agent, and coding workflows. It improves long-horizon agent collaboration, instruction following, and coding efficiency relative to Muse Spark 1.2.",
    "source": "https://models.dev/?search=meta/muse-spark-1.3"
-  },
-  {
-   "key": "gemini3p8flash",
-   "name": "Gemini 3.8 Flash",
-   "lab": "Google",
-   "released": "2026-09-02",
-   "open_weights": false,
-   "context": 1048576,
-   "max_output": 65536,
-   "price_in": 0.75,
-   "price_out": 3.75,
-   "input": [
-    "text",
-    "image",
-    "video",
-    "audio",
-    "pdf"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "Google's most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows",
-   "source": "https://models.dev/?search=google/gemini-3.8-flash"
   },
   {
    "key": "qwen3p8max0902",
@@ -3838,31 +3927,7 @@
    ],
    "reasoning": true,
    "description": "2026-09-02 upgraded snapshot of Qwen3.8 Max with stronger coding, collaborative agents, and multimodal document understanding",
-   "source": "https://models.dev/?search=qwen/qwen3.8-max-0902"
-  },
-  {
-   "key": "musespark1p3contributor",
-   "name": "Muse Spark 1.3 Contributor",
-   "lab": "Meta",
-   "released": "2026-09-02",
-   "open_weights": false,
-   "context": 1048576,
-   "max_output": 131072,
-   "price_in": 0.1,
-   "price_out": 0.2,
-   "input": [
-    "text",
-    "image",
-    "video",
-    "pdf",
-    "audio"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "Muse Spark 1.3 is a multimodal reasoning model from Meta for long-running agentic, multi-agent, and coding workflows. It improves long-horizon agent collaboration, instruction following, and coding efficiency relative to Muse Spark 1.2.",
-   "source": "https://models.dev/?search=muse-spark-1.3-contributor"
+   "source": "https://models.dev/?search=Qwen/Qwen3.8-Max-0902"
   },
   {
    "key": "gemini38flash",
@@ -3890,14 +3955,14 @@
   },
   {
    "key": "claudefable51",
-   "name": "Claude Fable 5.1 (Anthropic)",
+   "name": "Claude Fable 5.1",
    "lab": "Anthropic",
    "released": "2026-09-01",
    "open_weights": false,
    "context": 1000000,
    "max_output": 128000,
-   "price_in": 10,
-   "price_out": 50,
+   "price_in": 11,
+   "price_out": 55,
    "input": [
     "text",
     "image",
@@ -3908,7 +3973,7 @@
    ],
    "reasoning": true,
    "description": "Claude model for demanding reasoning and long-horizon agentic work",
-   "source": "https://models.dev/?search=anthropic/claude-fable-5-1"
+   "source": "https://models.dev/?search=anthropic.claude-fable-5-1"
   },
   {
    "key": "claudefable5p1",
@@ -3918,8 +3983,8 @@
    "open_weights": false,
    "context": 1000000,
    "max_output": 128000,
-   "price_in": 10,
-   "price_out": 50,
+   "price_in": 15.2923,
+   "price_out": 76.4619,
    "input": [
     "text",
     "image",
@@ -3931,26 +3996,6 @@
    "reasoning": true,
    "description": "Claude model for demanding reasoning and long-horizon agentic work",
    "source": "https://models.dev/?search=anthropic/claude-fable-5.1"
-  },
-  {
-   "key": "mercury2p5",
-   "name": "Mercury 2.5 Preview",
-   "lab": "Inception",
-   "released": "2026-09-01",
-   "open_weights": false,
-   "context": 260000,
-   "max_output": 65536,
-   "price_in": 0.04,
-   "price_out": 0.15,
-   "input": [
-    "text"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "Mercury 2.5 Preview is Inception's latest and most intelligent diffusion language model. Instead of generating tokens strictly one at a time, it produces and refines multiple tokens in parallel, reaching up to 1,107 tokens per second on standard GPUs. It delivers a 10+ point intelligence gain over Mercury 2, with tunable reasoning, parallel tool calls, schema-aligned JSON output, and a 260K context window. It is built for latency-sensitive production work such as search agents, voice pipelines, customer support, rapid coding iteration, and coding subagents.",
-   "source": "https://models.dev/?search=inception/mercury-2.5-preview"
   },
   {
    "key": "claudemythos5p1",
@@ -3975,15 +4020,35 @@
    "source": "https://models.dev/?search=anthropic/claude-mythos-5.1"
   },
   {
+   "key": "mercury2p5",
+   "name": "Mercury 2.5 Preview",
+   "lab": "Inception",
+   "released": "2026-09-01",
+   "open_weights": false,
+   "context": 260000,
+   "max_output": 65536,
+   "price_in": 0.04,
+   "price_out": 0.15,
+   "input": [
+    "text"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "Mercury 2.5 Preview is Inception's latest and most intelligent diffusion language model. Instead of generating tokens strictly one at a time, it produces and refines multiple tokens in parallel, reaching up to 1,107 tokens per second on standard GPUs. It delivers a 10+ point intelligence gain over Mercury 2, with tunable reasoning, parallel tool calls, schema-aligned JSON output, and a 260K context window. It is built for latency-sensitive production work such as search agents, voice pipelines, customer support, rapid coding iteration, and coding subagents.",
+   "source": "https://models.dev/?search=inception/mercury-2.5-preview"
+  },
+  {
    "key": "hy4",
-   "name": "Hy4 Preview (Tencent Cloud)",
+   "name": "Hy4 preview",
    "lab": "Tencent",
    "released": "2026-08-28",
    "open_weights": true,
-   "context": 1000000,
-   "max_output": 65536,
-   "price_in": 0.834,
-   "price_out": 2.501,
+   "context": 1048576,
+   "max_output": 131072,
+   "price_in": 1.1,
+   "price_out": 3.3,
    "input": [
     "text"
    ],
@@ -4040,47 +4105,25 @@
    "source": "https://models.dev/?search=qwen/qwen3.8-flash-next"
   },
   {
-   "key": "ling3p0flashfin",
-   "name": "Ling 3.0 Flash Fin",
-   "lab": "Ant Group",
-   "released": "2026-08-27",
-   "open_weights": true,
-   "context": 262144,
-   "max_output": 32768,
-   "price_in": 0.075,
-   "price_out": 0.22,
-   "input": [
-    "text"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "Finance-enhanced model for financial research, multi-step investment workflows, and long-horizon planning and execution",
-   "source": "https://models.dev/?search=inclusionai/ling-3.0-flash-fin"
-  },
-  {
    "key": "geminiomni1p1flash",
-   "name": "Google: Gemini Omni 1.1 Flash",
+   "name": "Gemini-Omni-1.1-Flash",
    "lab": "Google",
    "released": "2026-08-27",
    "open_weights": false,
    "context": 131072,
-   "max_output": 65536,
-   "price_in": 1.5,
-   "price_out": 9,
+   "max_output": 57920,
+   "price_in": 1.5152,
+   "price_out": 9.0909,
    "input": [
     "text",
     "image",
-    "video",
-    "pdf"
+    "video"
    ],
    "output": [
-    "text",
     "video"
    ],
    "reasoning": true,
-   "description": "Gemini Omni 1.1 Flash is Google's native multimodal video generation and editing model, the generally available successor to Gemini Omni Flash Preview. It is suited for text-to-video, image-to-video, first and...",
+   "description": "Video generation and editing model for scene extension, frame interpolation, and reference-guided multimodal control",
    "source": "https://models.dev/?search=google/gemini-omni-1.1-flash"
   },
   {
@@ -4106,59 +4149,35 @@
    "source": "https://models.dev/?search=~z-ai/glm-flash-latest"
   },
   {
-   "key": "glm5p3flash",
-   "name": "GLM 5.3 Flash",
-   "lab": "Z.ai",
-   "released": "2026-08-26",
+   "key": "ling3p0flashfin",
+   "name": "inclusionAI: Ling 3.0 Flash Fin",
+   "lab": "Ant Group",
+   "released": "2026-08-27",
    "open_weights": true,
-   "context": 1048576,
-   "max_output": 524288,
-   "price_in": 0.15,
-   "price_out": 0.5,
+   "context": 256000,
+   "max_output": 32000,
+   "price_in": 0.075,
+   "price_out": 0.22,
    "input": [
-    "text",
-    "image",
-    "video"
+    "text"
    ],
    "output": [
     "text"
    ],
    "reasoning": true,
-   "description": "GLM vision model for visual reasoning, documents, and multimodal agents",
-   "source": "https://models.dev/?search=zai-org/GLM-5.3-Flash"
+   "description": "Ling 3.0 Flash Fin is InclusionAI’s finance-enhanced MoE language model, combining 124 billion total parameters with approximately 5.1 billion active parameters for efficient financial reasoning. Its 256K context window, function calling, and support for complex, multi-step investment workflows make it ideal for financial research, analysis, long-horizon planning, and execution, while retaining strong capabilities in coding and mathematics.",
+   "source": "https://models.dev/?search=inclusionai/ling-3.0-flash-fin"
   },
   {
-   "key": "qwen3p8flash",
-   "name": "Qwen3.8 Flash (Alibaba Cloud)",
-   "lab": "Alibaba (Qwen)",
-   "released": "2026-08-26",
-   "open_weights": false,
-   "context": 983616,
-   "max_output": 131072,
-   "price_in": 0.15,
-   "price_out": 0.47,
-   "input": [
-    "text",
-    "image",
-    "video"
-   ],
-   "output": [
-    "text"
-   ],
-   "reasoning": true,
-   "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
-   "source": "https://models.dev/?search=alibaba/qwen3.8-flash"
-  },
-  {
-   "key": "glm5p3flashfree",
-   "name": "GLM-5.3-Flash (free)",
+   "key": "glm5p3flash",
+   "name": "GLM-5.3-Flash",
    "lab": "Z.ai",
    "released": "2026-08-26",
    "open_weights": true,
    "context": 1000000,
-   "max_output": 128000,
-   "price_in": 0,
-   "price_out": 0,
+   "max_output": 131072,
+   "price_in": 0.15,
+   "price_out": 0.5,
    "input": [
     "text",
     "image",
@@ -4170,28 +4189,51 @@
    ],
    "reasoning": true,
    "description": "Native multimodal GLM model for efficient coding and long-horizon agent tasks",
-   "source": "https://models.dev/?search=z-ai/glm-5.3-flash-free"
+   "source": "https://models.dev/?search=zai-org/glm-5.3-flash"
   },
   {
-   "key": "glm5p3flashultra",
-   "name": "GLM-5.3-Flash Ultra",
-   "lab": "Z.ai",
+   "key": "qwen3p8flash",
+   "name": "Qwen3.8 Flash",
+   "lab": "Alibaba (Qwen)",
    "released": "2026-08-26",
-   "open_weights": true,
-   "context": 1048576,
+   "open_weights": false,
+   "context": 1000000,
    "max_output": 131072,
-   "price_in": 0.3,
-   "price_out": 1,
+   "price_in": 0.13,
+   "price_out": 0.43,
    "input": [
     "text",
-    "image"
+    "image",
+    "video"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
+   "source": "https://models.dev/?search=qwen/qwen3.8-flash"
+  },
+  {
+   "key": "glm5p3flashnvfp4",
+   "name": "GLM-5.3-Flash",
+   "lab": "NVIDIA",
+   "released": "2026-08-26",
+   "open_weights": true,
+   "context": 1000000,
+   "max_output": 131072,
+   "price_in": 0.15,
+   "price_out": 0.5,
+   "input": [
+    "text",
+    "image",
+    "video"
    ],
    "output": [
     "text"
    ],
    "reasoning": true,
    "description": "Native multimodal GLM model for efficient coding and long-horizon agent tasks",
-   "source": "https://models.dev/?search=zai-org/GLM-5.3-Flash-ultra"
+   "source": "https://models.dev/?search=nvidia/GLM-5.3-Flash-NVFP4"
   },
   {
    "key": "8flash",
@@ -4216,26 +4258,25 @@
    "source": "https://models.dev/?search=qwen3.8-flash"
   },
   {
-   "key": "zaiglm53flash",
-   "name": "GLM-5.3-Flash",
-   "lab": "Mistral",
+   "key": "glm5p3flashultra",
+   "name": "GLM-5.3-Flash Ultra",
+   "lab": "Z.ai",
    "released": "2026-08-26",
    "open_weights": true,
    "context": 1048576,
    "max_output": 131072,
-   "price_in": 0.15,
-   "price_out": 0.5,
+   "price_in": 0.3,
+   "price_out": 1,
    "input": [
     "text",
-    "image",
-    "pdf"
+    "image"
    ],
    "output": [
     "text"
    ],
    "reasoning": true,
    "description": "Native multimodal GLM model for efficient coding and long-horizon agent tasks",
-   "source": "https://models.dev/?search=zai-glm-5-3-flash"
+   "source": "https://models.dev/?search=zai-org/GLM-5.3-Flash-ultra"
   },
   {
    "key": "gemini3p5transcribe",
@@ -4278,26 +4319,49 @@
    "source": "https://models.dev/?search=google/gemini-3.5-transcribe-live"
   },
   {
-   "key": "glm5p3flashnvfp4",
-   "name": "GLM-5.3-Flash",
-   "lab": "NVIDIA",
+   "key": "glm5p3flashfree",
+   "name": "GLM-5.3-Flash (free)",
+   "lab": "Z.ai",
    "released": "2026-08-26",
    "open_weights": true,
    "context": 1000000,
-   "max_output": 131072,
-   "price_in": 0.15,
-   "price_out": 0.5,
+   "max_output": 128000,
+   "price_in": 0,
+   "price_out": 0,
    "input": [
     "text",
     "image",
-    "video"
+    "video",
+    "pdf"
    ],
    "output": [
     "text"
    ],
    "reasoning": true,
    "description": "Native multimodal GLM model for efficient coding and long-horizon agent tasks",
-   "source": "https://models.dev/?search=nvidia/GLM-5.3-Flash-NVFP4"
+   "source": "https://models.dev/?search=z-ai/glm-5.3-flash-free"
+  },
+  {
+   "key": "zaiglm53flash",
+   "name": "GLM-5.3-Flash",
+   "lab": "Mistral",
+   "released": "2026-08-26",
+   "open_weights": true,
+   "context": 1048576,
+   "max_output": 131072,
+   "price_in": 0.15,
+   "price_out": 0.5,
+   "input": [
+    "text",
+    "image",
+    "pdf"
+   ],
+   "output": [
+    "text"
+   ],
+   "reasoning": true,
+   "description": "Native multimodal GLM model for efficient coding and long-horizon agent tasks",
+   "source": "https://models.dev/?search=zai-glm-5-3-flash"
   },
   {
    "key": "granite4p28b",
@@ -4306,7 +4370,7 @@
    "released": "2026-08-25",
    "open_weights": true,
    "context": 131072,
-   "max_output": 117964,
+   "max_output": 131072,
    "price_in": 0.06,
    "price_out": 0.15,
    "input": [
@@ -4316,7 +4380,7 @@
     "text"
    ],
    "reasoning": true,
-   "description": "IBM Granite 4.2 8B is an Apache 2.0-licensed dense model with native step-by-step reasoning and specialized training for agentic work. It can plan before acting, sequence tools, navigate codebases, work in terminals, and verify results across coding, search, mathematics, science, and complex instruction-following tasks.",
+   "description": "Granite 4.2 8B is an instruct model capable of enhanced tool calling, instruction following, and chat capabilities.",
    "source": "https://models.dev/?search=ibm-granite/granite-4.2-8b"
   },
   {
@@ -4350,8 +4414,8 @@
    "open_weights": true,
    "context": 1000000,
    "max_output": 384000,
-   "price_in": 0.22,
-   "price_out": 0.66,
+   "price_in": 0.15,
+   "price_out": 0.6,
    "input": [
     "text",
     "image"
@@ -5936,7 +6000,7 @@
    "what": "Everyday reasoning that trips models up",
    "unit": "%",
    "higher": true,
-   "updated": "2026-11-18",
+   "updated": "2026-12-11",
    "source": "https://epoch.ai/benchmarks",
    "rows": [
     {
@@ -6003,13 +6067,22 @@
      "rank": 7
     },
     {
+     "key": "gpt6p3astra",
+     "model": "gpt-6.3-astra_unknown",
+     "org": "OpenAI",
+     "score": 86.6,
+     "released": "2026-12-11",
+     "agent": "",
+     "rank": 8
+    },
+    {
      "key": "gpt6astra",
      "model": "gpt-6-astra_promax",
      "org": "OpenAI",
      "score": 86.5,
      "released": "2026-09-03",
      "agent": "",
-     "rank": 8
+     "rank": 9
     },
     {
      "key": "gpt6p1sol",
@@ -6018,7 +6091,7 @@
      "score": 82.9,
      "released": "2026-09-29",
      "agent": "",
-     "rank": 9
+     "rank": 10
     },
     {
      "key": "gemini3p8flash",
@@ -6027,7 +6100,7 @@
      "score": 82.4,
      "released": "2026-09-02",
      "agent": "",
-     "rank": 10
+     "rank": 11
     },
     {
      "key": "claudefable5",
@@ -6036,7 +6109,7 @@
      "score": 81.9,
      "released": "2026-06-09",
      "agent": "",
-     "rank": 11
+     "rank": 12
     },
     {
      "key": "musespark1p3",
@@ -6045,7 +6118,7 @@
      "score": 81.8,
      "released": "2026-09-02",
      "agent": "",
-     "rank": 12
+     "rank": 13
     },
     {
      "key": "claudeopus5",
@@ -6054,7 +6127,7 @@
      "score": 80.6,
      "released": "2026-07-24",
      "agent": "",
-     "rank": 13
+     "rank": 14
     },
     {
      "key": "gemini3p1pro",
@@ -6062,15 +6135,6 @@
      "org": "Google DeepMind",
      "score": 79.6,
      "released": "2026-02-19",
-     "agent": "",
-     "rank": 14
-    },
-    {
-     "key": "gpt6p2astra",
-     "model": "gpt-6.2-astra_promax",
-     "org": "OpenAI",
-     "score": 79.2,
-     "released": "2026-11-17",
      "agent": "",
      "rank": 15
     }
@@ -6531,6 +6595,18 @@
   }
  },
  "market_prices": {
+  "mistral5flash": {
+   "in": 0.084,
+   "out": 0.24,
+   "id": "mistralai/mistral-5-flash",
+   "name": "Mistral 5 Flash"
+  },
+  "mistral5nano": {
+   "in": 0.042,
+   "out": 0.12,
+   "id": "mistralai/mistral-5-nano",
+   "name": "Mistral 5 Nano"
+  },
   "juice1": {
    "in": 3.2,
    "out": 17.6,
@@ -6562,8 +6638,8 @@
    "name": "Muse Ember 1.1"
   },
   "qwen435ba3b": {
-   "in": 0.02,
-   "out": 0.15,
+   "in": 0.06,
+   "out": 0.36,
    "id": "qwen/qwen4-35b-a3b",
    "name": "Qwen4 35B A3B"
   },
@@ -6580,8 +6656,8 @@
    "name": "GLM 5.4"
   },
   "ergo1p0": {
-   "in": 1.0,
-   "out": 3.0,
+   "in": 0.78,
+   "out": 2.34,
    "id": "amazon/ergo-1.0",
    "name": "Amazon Ergo"
   },
@@ -6646,14 +6722,14 @@
    "name": "MiMo-V2.6-Flash-MOPD"
   },
   "inkling2mini": {
-   "in": 0.075,
-   "out": 0.3,
+   "in": 0.025,
+   "out": 0.099,
    "id": "thinkingmachines/inkling-2-mini",
    "name": "Inkling 2 Mini"
   },
   "daisyrose27b": {
-   "in": 0.15,
-   "out": 1.875,
+   "in": 0.2,
+   "out": 2.5,
    "id": "radixark/daisyrose-27b",
    "name": "DaisyRose 27B"
   },
@@ -6856,8 +6932,8 @@
    "name": "MiniMax M3.1 Flash"
   },
   "deepseekv4p1flash1017": {
-   "in": 0.045,
-   "out": 0.25,
+   "in": 0.1,
+   "out": 0.4,
    "id": "deepseek/deepseek-v4.1-flash-1017",
    "name": "DeepSeek V4.1 Flash 1017"
   },
@@ -7167,12 +7243,6 @@
    "id": "qwen/qwen3.8-max-0902",
    "name": "Qwen3.8 Max (0902)"
   },
-  "musespark1p3contributor": {
-   "in": 0.1,
-   "out": 0.2,
-   "id": "meta/muse-spark-1.3-contributor",
-   "name": "Muse Spark 1.3 Contributor"
-  },
   "musespark1p3": {
    "in": 1.25,
    "out": 4.25,
@@ -7215,12 +7285,6 @@
    "id": "z-ai/glm-5.3-flash",
    "name": "GLM 5.3 Flash"
   },
-  "musespark1p2contributor": {
-   "in": 0.1,
-   "out": 0.2,
-   "id": "meta/muse-spark-1.2-contributor",
-   "name": "Muse Spark 1.2 Contributor"
-  },
   "deepseekv4flashvision": {
    "in": 0.216,
    "out": 0.647,
@@ -7258,8 +7322,8 @@
    "name": "GLM 5.3"
   },
   "qwen3p827b": {
-   "in": 0.035,
-   "out": 1.5,
+   "in": 0.04,
+   "out": 1.35,
    "id": "qwen/qwen3.8-27b",
    "name": "Qwen3.8 27B"
   },
@@ -7624,8 +7688,8 @@
    "name": "Qwen3.6 Flash"
   },
   "qwen3p635ba3b": {
-   "in": 0.117,
-   "out": 0.878,
+   "in": 0.12,
+   "out": 0.9,
    "id": "qwen/qwen3.6-35b-a3b",
    "name": "Qwen3.6 35B A3B"
   },
@@ -7684,8 +7748,8 @@
    "name": "GLM 5.1"
   },
   "gemma426ba4bit": {
-   "in": 0.09,
-   "out": 0.27,
+   "in": 0.033,
+   "out": 0.121,
    "id": "google/gemma-4-26b-a4b-it",
    "name": "Gemma 4 26B A4B "
   },
@@ -7768,8 +7832,8 @@
    "name": "Seed-2.0-Lite"
   },
   "qwen3p59b": {
-   "in": 0.071,
-   "out": 0.105,
+   "in": 0.085,
+   "out": 0.125,
    "id": "qwen/qwen3.5-9b",
    "name": "Qwen3.5-9B"
   },
@@ -7918,8 +7982,8 @@
    "name": "GPT-5.2-Codex"
   },
   "glm4p7": {
-   "in": 0.4,
-   "out": 1.75,
+   "in": 0.6,
+   "out": 2.2,
    "id": "z-ai/glm-4.7",
    "name": "GLM 4.7"
   },
@@ -7996,10 +8060,10 @@
    "name": "Mistral Large 3 2512"
   },
   "deepseekv3p2": {
-   "in": 0.27,
-   "out": 0.41,
-   "id": "deepseek/deepseek-v3.2-exp",
-   "name": "DeepSeek V3.2 Exp"
+   "in": 0.26,
+   "out": 0.38,
+   "id": "deepseek/deepseek-v3.2",
+   "name": "DeepSeek V3.2"
   },
   "claudeopus4p5": {
    "in": 5.0,
@@ -8416,8 +8480,8 @@
    "name": "Phi 4"
   },
   "deepseek": {
-   "in": 0.257,
-   "out": 1.029,
+   "in": 0.32,
+   "out": 0.89,
    "id": "deepseek/deepseek-chat",
    "name": "DeepSeek V3"
   },
@@ -8551,10 +8615,70 @@
  "today": {
   "new_releases": [
    {
-    "key": "sicogui9b",
-    "name": "Sico-GUI-9B",
-    "lab": "Microsoft",
-    "released": "2026-12-04"
+    "key": "mistral5flash",
+    "name": "Mistral: Mistral 5 Flash",
+    "lab": "Mistral",
+    "released": "2026-12-17"
+   },
+   {
+    "key": "mistral5nano",
+    "name": "Mistral: Mistral 5 Nano",
+    "lab": "Mistral",
+    "released": "2026-12-17"
+   },
+   {
+    "key": "hydra1flash",
+    "name": "Hydra 1 Flash",
+    "lab": "Perplexity",
+    "released": "2026-12-17"
+   },
+   {
+    "key": "deepseekv4p1flash1214free",
+    "name": "DeepSeek V4.1 Flash 1214 (free)",
+    "lab": "DeepSeek",
+    "released": "2026-12-14"
+   },
+   {
+    "key": "deepseekv4p1flash1214spot",
+    "name": "DeepSeek V4.1 Flash 1214 Spot",
+    "lab": "DeepSeek",
+    "released": "2026-12-14"
+   },
+   {
+    "key": "nemochonknano95ba7b",
+    "name": "NemoChonk-Nano-95B-A7B-Preview",
+    "lab": "Mistral",
+    "released": "2026-12-16"
+   },
+   {
+    "key": "nemochonkflash422ba24b",
+    "name": "NemoChonk-Flash-422B-A24B-Preview",
+    "lab": "Mistral",
+    "released": "2026-12-16"
+   },
+   {
+    "key": "gmrv4",
+    "name": "gmr-v4",
+    "lab": "Google",
+    "released": "2026-12-16"
+   },
+   {
+    "key": "glrv4",
+    "name": "glr-v4",
+    "lab": "Google",
+    "released": "2026-12-16"
+   },
+   {
+    "key": "embeddinggemmabiomed",
+    "name": "embeddinggemma-biomed",
+    "lab": "Google",
+    "released": "2026-11-20"
+   },
+   {
+    "key": "lingsantepulse1p0",
+    "name": "LingSante-Pulse-1.0",
+    "lab": "Ant Group",
+    "released": "2026-11-20"
    }
   ],
   "moves": [
@@ -8580,122 +8704,84 @@
     "kind": "up"
    },
    {
-    "model": "Muse Image 2",
-    "board": "Image generation",
-    "rank": 7,
-    "kind": "entered"
-   },
-   {
-    "model": "MAI-Image-2.7",
-    "board": "Image editing",
-    "rank": 4,
-    "delta": 1,
-    "kind": "up"
-   },
-   {
-    "model": "Muse Image 2",
-    "board": "Image editing",
-    "rank": 7,
-    "kind": "entered"
-   },
-   {
-    "model": "Grok Imagine Image 2.0",
-    "board": "Image editing",
-    "rank": 9,
-    "delta": 1,
-    "kind": "up"
-   },
-   {
-    "model": "Muse Video 2",
-    "board": "Video generation",
-    "rank": 1,
+    "model": "gpt-6.3-astra_unknown",
+    "board": "SimpleBench",
+    "rank": 8,
     "kind": "entered"
    }
   ],
   "price_changes": [
    {
-    "key": "juice1",
-    "name": "Juice 1",
-    "was_in": 4.0,
-    "now_in": 3.2
-   },
-   {
-    "key": "deepseekv4p1flash1214",
-    "name": "DeepSeek V4.1 Flash 1214",
-    "was_in": 0.15,
-    "now_in": 0.034
-   },
-   {
     "key": "qwen435ba3b",
-    "name": "Qwen4 35B A3B (Alibaba Cloud)",
-    "was_in": 0.024,
-    "now_in": 0.02
+    "name": "Qwen4 35B-A3B",
+    "was_in": 0.02,
+    "now_in": 0.06
    },
    {
-    "key": "kimipro",
-    "name": "MoonshotAI: Kimi Pro Latest",
-    "was_in": 0.21,
-    "now_in": 0.207
+    "key": "ergo1p0",
+    "name": "Ergo 1.0 (Global)",
+    "was_in": 1.0,
+    "now_in": 0.78
    },
    {
-    "key": "kimik3p1pro",
-    "name": "Kimi K3.1 Pro",
-    "was_in": 0.21,
-    "now_in": 0.207
+    "key": "inkling2mini",
+    "name": "Inkling 2 Mini",
+    "was_in": 0.075,
+    "now_in": 0.025
    },
    {
-    "key": "beam1p0501ba23b",
-    "name": "Beam 1.0 501B A23B",
-    "was_in": 0.3,
-    "now_in": 0.125
-   },
-   {
-    "key": "deepseekpro",
-    "name": "DeepSeek: DeepSeek Pro Latest",
-    "was_in": 0.66,
-    "now_in": 1.32
-   },
-   {
-    "key": "deepseekflash",
-    "name": "DeepSeek V4.1 Flash",
+    "key": "daisyrose27b",
+    "name": "DaisyRose 27B",
     "was_in": 0.15,
-    "now_in": 0.034
+    "now_in": 0.2
    },
    {
-    "key": "deepseekv4pro0813",
-    "name": "DeepSeek V4 Pro 0813",
-    "was_in": 0.66,
-    "now_in": 1.32
+    "key": "deepseekv4p1flash1017",
+    "name": "DeepSeek V4.1 Flash 1017",
+    "was_in": 0.045,
+    "now_in": 0.1
    },
    {
-    "key": "nemotron3ultra550ba55b",
-    "name": "Nemotron 3 Ultra",
-    "was_in": 0.5,
-    "now_in": 0.3
+    "key": "qwen3p827b",
+    "name": "Qwen3.8 27B",
+    "was_in": 0.035,
+    "now_in": 0.04
+   },
+   {
+    "key": "qwen3p635ba3b",
+    "name": "Qwen3.6 35B A3B",
+    "was_in": 0.117,
+    "now_in": 0.12
+   },
+   {
+    "key": "gemma426ba4bit",
+    "name": "Gemma 4 26B A4B ",
+    "was_in": 0.09,
+    "now_in": 0.033
    },
    {
     "key": "qwen3p59b",
     "name": "Qwen3.5-9B",
-    "was_in": 0.085,
-    "now_in": 0.071
+    "was_in": 0.071,
+    "now_in": 0.085
    },
    {
-    "key": "qwen3p5397ba17b",
-    "name": "Qwen3.5 397B A17B",
-    "was_in": 0.6,
-    "now_in": 0.45
+    "key": "glm4p7",
+    "name": "GLM 4.7",
+    "was_in": 0.4,
+    "now_in": 0.6
    },
    {
-    "key": "qwen3vl235ba22b",
-    "name": "Qwen3 VL 235B A22B Instruct",
-    "was_in": 0.2,
-    "now_in": 0.21
+    "key": "deepseekv3p2",
+    "name": "DeepSeek V3.2",
+    "was_in": 0.27,
+    "now_in": 0.26
    },
    {
-    "key": "qwen3next80ba3b",
-    "name": "Qwen3 Next 80B A3B Instruct",
-    "was_in": 0.09,
-    "now_in": 0.1
+    "key": "deepseek",
+    "name": "DeepSeek V3",
+    "was_in": 0.257,
+    "now_in": 0.32
    }
   ],
   "is_first_run": false
