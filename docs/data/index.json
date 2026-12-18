@@ -1,8 +1,15 @@
 {
- "count": 86,
- "latest": "2026-12-17",
+ "count": 87,
+ "latest": "2026-12-18",
  "archive_days": 120,
  "editions": [
+  {
+   "date": "2026-12-18",
+   "edition": 87,
+   "stories": 28,
+   "must_read": 5,
+   "lead": "Google's Gemini Titanium finds five times as many verified Chromium bugs as rival models"
+  },
   {
    "date": "2026-12-17",
    "edition": 86,
