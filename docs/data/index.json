@@ -1,8 +1,15 @@
 {
- "count": 88,
- "latest": "2026-12-19",
+ "count": 89,
+ "latest": "2026-12-20",
  "archive_days": 120,
  "editions": [
+  {
+   "date": "2026-12-20",
+   "edition": 89,
+   "stories": 23,
+   "must_read": 6,
+   "lead": "Anthropic will block pretraining research in its next Opus model, drawing competitor accusations"
+  },
   {
    "date": "2026-12-19",
    "edition": 88,
