@@ -1,0 +1,84 @@
+{
+ "desk": "github",
+ "date": "2026-12-20",
+ "band": {
+  "new_trending": [
+   "google/GNM",
+   "sickn33/agentic-awesome-skills",
+   "HiveForensics-AI/knolo-core",
+   "antirez/ds4",
+   "0x4m4/hexstrike-ai",
+   "seemoo-lab/openhaystack",
+   "immich-app/immich",
+   "HKUDS/Vibe-Trading"
+  ],
+  "new_releases": [
+   {
+    "repo": "NousResearch/hermes-agent",
+    "tag": "rc.1-v1.0.8",
+    "url": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v1.0.8"
+   },
+   {
+    "repo": "firecrawl/firecrawl",
+    "tag": "v2.11.981",
+    "url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.981"
+   },
+   {
+    "repo": "pytorch/pytorch",
+    "tag": "viable/strict/1797753027",
+    "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797753027"
+   },
+   {
+    "repo": "ollama/ollama",
+    "tag": "v0.40.25",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25"
+   },
+   {
+    "repo": "stablyai/orca",
+    "tag": "v1.4.315",
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.315"
+   },
+   {
+    "repo": "coollabsio/coolify",
+    "tag": "v4.7.13",
+    "url": "https://github.com/coollabsio/coolify/releases/tag/v4.7.13"
+   },
+   {
+    "repo": "farion1231/cc-switch",
+    "tag": "v4.0.59",
+    "url": "https://github.com/farion1231/cc-switch/releases/tag/v4.0.59"
+   },
+   {
+    "repo": "sickn33/agentic-awesome-skills",
+    "tag": "v22.8.0",
+    "url": "https://github.com/sickn33/agentic-awesome-skills/releases/tag/v22.8.0"
+   },
+   {
+    "repo": "fastrepl/anarlog",
+    "tag": "web_v0.0.482",
+    "url": "https://github.com/fastrepl/anarlog/releases/tag/web_v0.0.482"
+   },
+   {
+    "repo": "immich-app/immich",
+    "tag": "v4.0.0",
+    "url": "https://github.com/immich-app/immich/releases/tag/v4.0.0"
+   },
+   {
+    "repo": "HKUDS/Vibe-Trading",
+    "tag": "v0.1.21",
+    "url": "https://github.com/HKUDS/Vibe-Trading/releases/tag/v0.1.21"
+   },
+   {
+    "repo": "LewisOrton/tailremote",
+    "tag": "v2.3.2",
+    "url": "https://github.com/LewisOrton/tailremote/releases/tag/v2.3.2"
+   },
+   {
+    "repo": "google/GNM",
+    "tag": "website-assets",
+    "url": "https://github.com/google/GNM/releases/tag/website-assets"
+   }
+  ],
+  "is_first_run": false
+ }
+}

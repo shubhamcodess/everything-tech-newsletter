@@ -1,0 +1,69 @@
+{
+ "desk": "models",
+ "date": "2026-12-20",
+ "band": {
+  "new_releases": [
+   {
+    "key": "museglimmer1p5",
+    "name": "Muse Glimmer 1.5",
+    "lab": "Meta",
+    "released": "2026-12-18"
+   }
+  ],
+  "moves": [
+   {
+    "model": "Claude Opus 4.7",
+    "board": "Vision",
+    "rank": 4,
+    "delta": 5,
+    "kind": "up"
+   },
+   {
+    "model": "Claude Opus 4.6 (High)",
+    "board": "Vision",
+    "rank": 7,
+    "delta": 3,
+    "kind": "up"
+   }
+  ],
+  "price_changes": [
+   {
+    "key": "deepseekv4p1flash1214",
+    "name": "DeepSeek V4.1 Flash 1214",
+    "was_in": 0.034,
+    "now_in": 0.034
+   },
+   {
+    "key": "deepseekv4p1flash1017",
+    "name": "DeepSeek V4.1 Flash 1017",
+    "was_in": 0.1,
+    "now_in": 0.098
+   },
+   {
+    "key": "deepseekflash",
+    "name": "DeepSeek V4.1 Flash 1214",
+    "was_in": 0.034,
+    "now_in": 0.034
+   },
+   {
+    "key": "qwen3p535ba3b",
+    "name": "Qwen3.5-35B-A3B",
+    "was_in": 0.065,
+    "now_in": 0.15
+   },
+   {
+    "key": "kimik2p5",
+    "name": "Kimi K2.5",
+    "was_in": 0.5,
+    "now_in": 0.6
+   },
+   {
+    "key": "gemma327bit",
+    "name": "Gemma 3 27B",
+    "was_in": 0.08,
+    "now_in": 0.08
+   }
+  ],
+  "is_first_run": false
+ }
+}
