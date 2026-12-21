@@ -403,7 +403,11 @@
   "gemini4helium": "2026-12-19",
   "gnmv4": "2026-12-19",
   "nemotronlabscascade330ba3b": "2026-12-19",
-  "museglimmer1p5": "2026-12-20"
+  "museglimmer1p5": "2026-12-20",
+  "hy4flashfp8": "2026-12-21",
+  "qwen435ba3bfp8": "2026-12-21",
+  "moge3vitg": "2026-12-21",
+  "qwen435ba3bdspine2b8": "2026-12-21"
  },
  "board_ranks": {
   "arena-text": {
@@ -659,8 +663,8 @@
    "name": "GLM 5.4"
   },
   "ergo1p0": {
-   "in": 0.78,
-   "out": 2.34,
+   "in": 1.0,
+   "out": 3.0,
    "id": "amazon/ergo-1.0",
    "name": "Amazon Ergo"
   },
@@ -677,8 +681,8 @@
    "name": "Gemini Neon Latest"
   },
   "kimipro": {
-   "in": 0.207,
-   "out": 8.1,
+   "in": 0.23,
+   "out": 8.991,
    "id": "~moonshotai/kimi-pro-latest",
    "name": "Kimi Pro Latest"
   },
@@ -917,8 +921,8 @@
    "name": "GPT-6.1 Terra"
   },
   "kimik3p1pro": {
-   "in": 0.207,
-   "out": 8.1,
+   "in": 0.23,
+   "out": 8.991,
    "id": "moonshotai/kimi-k3.1-pro",
    "name": "Kimi K3.1 Pro"
   },
@@ -1157,8 +1161,8 @@
    "name": "GLM 5.3 FlashX"
   },
   "deepseekpro": {
-   "in": 0.66,
-   "out": 1.98,
+   "in": 1.32,
+   "out": 3.96,
    "id": "~deepseek/deepseek-pro-latest",
    "name": "DeepSeek Pro Latest"
   },
@@ -1217,8 +1221,8 @@
    "name": "Fugu Max"
   },
   "deepseekv4p1flash": {
-   "in": 0.05,
-   "out": 0.48,
+   "in": 0.13,
+   "out": 0.59,
    "id": "deepseek/deepseek-v4.1-flash",
    "name": "DeepSeek V4.1 Flash"
   },
@@ -1313,8 +1317,8 @@
    "name": "Hy-MT2-7B"
   },
   "glm5p3": {
-   "in": 0.07,
-   "out": 1.4,
+   "in": 0.077,
+   "out": 1.554,
    "id": "z-ai/glm-5.3",
    "name": "GLM 5.3"
   },
@@ -1343,8 +1347,8 @@
    "name": "Qwen3.8 2.4T A95B"
   },
   "deepseekv4pro0813": {
-   "in": 0.66,
-   "out": 1.98,
+   "in": 1.32,
+   "out": 3.96,
    "id": "deepseek/deepseek-v4-pro-0813",
    "name": "DeepSeek V4 Pro 0813"
   },
@@ -1355,8 +1359,8 @@
    "name": "Grok 4.6"
   },
   "nemotron3p5lightning": {
-   "in": 0.02,
-   "out": 0.096,
+   "in": 0.025,
+   "out": 0.1,
    "id": "nvidia/nemotron-3.5-lightning",
    "name": "Nemotron 3.5 Lightning"
   },
@@ -1709,7 +1713,7 @@
    "name": "GPT-5.5"
   },
   "deepseekv4pro": {
-   "in": 0.881,
+   "in": 0.888,
    "out": 1.508,
    "id": "deepseek/deepseek-v4-pro",
    "name": "DeepSeek V4 Pro 0423"
@@ -1739,14 +1743,14 @@
    "name": "Claude Opus 4.7"
   },
   "glm5p1": {
-   "in": 0.94,
-   "out": 2.95,
+   "in": 0.966,
+   "out": 3.036,
    "id": "z-ai/glm-5.1",
    "name": "GLM 5.1"
   },
   "gemma426ba4bit": {
-   "in": 0.056,
-   "out": 0.169,
+   "in": 0.075,
+   "out": 0.225,
    "id": "google/gemma-4-26b-a4b-it",
    "name": "Gemma 4 26B A4B "
   },
@@ -1823,8 +1827,8 @@
    "name": "Seed-2.0-Lite"
   },
   "qwen3p59b": {
-   "in": 0.085,
-   "out": 0.125,
+   "in": 0.075,
+   "out": 0.11,
    "id": "qwen/qwen3.5-9b",
    "name": "Qwen3.5-9B"
   },
@@ -1847,8 +1851,8 @@
    "name": "Seed-2.0-Mini"
   },
   "qwen3p535ba3b": {
-   "in": 0.15,
-   "out": 1.0,
+   "in": 0.065,
+   "out": 0.75,
    "id": "qwen/qwen3.5-35b-a3b",
    "name": "Qwen3.5-35B-A3B"
   },
@@ -2255,8 +2259,8 @@
    "name": "Gemini 2.5 Flash Lite"
   },
   "qwen3235ba22b2507": {
-   "in": 0.09,
-   "out": 0.55,
+   "in": 0.14,
+   "out": 0.8,
    "id": "qwen/qwen3-235b-a22b-2507",
    "name": "Qwen3 235B A22B Instruct 2507"
   },
@@ -2394,7 +2398,7 @@
   },
   "gemma327bit": {
    "in": 0.08,
-   "out": 0.45,
+   "out": 0.16,
    "id": "google/gemma-3-27b-it",
    "name": "Gemma 3 27B"
   },
@@ -2591,5 +2595,5 @@
    "name": "Switchyard"
   }
  },
- "updated": "2026-12-20"
+ "updated": "2026-12-21"
 }
