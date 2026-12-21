@@ -1,0 +1,107 @@
+{
+ "desk": "github",
+ "date": "2026-12-21",
+ "band": {
+  "new_trending": [
+   "ag-ui-protocol/ag-ui",
+   "1jehuang/jcode",
+   "google-research/harness2",
+   "SnailSploit/Claude-Red",
+   "openhackai/OpenHack",
+   "debpalash/VoiceStudio"
+  ],
+  "new_releases": [
+   {
+    "repo": "pytorch/pytorch",
+    "tag": "viable/strict/1797837799",
+    "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1797837799"
+   },
+   {
+    "repo": "vitejs/vite",
+    "tag": "v8.4.5",
+    "url": "https://github.com/vitejs/vite/releases/tag/v8.4.5"
+   },
+   {
+    "repo": "conductor-oss/conductor",
+    "tag": "ui-v3.35.0-rc7",
+    "url": "https://github.com/conductor-oss/conductor/releases/tag/ui-v3.35.0-rc7"
+   },
+   {
+    "repo": "elunez/eladmin",
+    "tag": "v3.2.1",
+    "url": "https://github.com/elunez/eladmin/releases/tag/v3.2.1"
+   },
+   {
+    "repo": "fastrepl/anarlog",
+    "tag": "web_v0.0.484",
+    "url": "https://github.com/fastrepl/anarlog/releases/tag/web_v0.0.484"
+   },
+   {
+    "repo": "skuza-oss/vodka",
+    "tag": "v0.9.0-rc.3",
+    "url": "https://github.com/skuza-oss/vodka/releases/tag/v0.9.0-rc.3"
+   },
+   {
+    "repo": "NousResearch/hermes-agent",
+    "tag": "v1.0.8",
+    "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8"
+   },
+   {
+    "repo": "firecrawl/firecrawl",
+    "tag": "v2.11.984",
+    "url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.984"
+   },
+   {
+    "repo": "stablyai/orca",
+    "tag": "v1.4.316",
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.316"
+   },
+   {
+    "repo": "Graphify-Labs/graphify",
+    "tag": "v0.9.132",
+    "url": "https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.132"
+   },
+   {
+    "repo": "dani-garcia/vaultwarden",
+    "tag": "1.38.0",
+    "url": "https://github.com/dani-garcia/vaultwarden/releases/tag/1.38.0"
+   },
+   {
+    "repo": "ag-ui-protocol/ag-ui",
+    "tag": "release/2026-12-20",
+    "url": "https://github.com/ag-ui-protocol/ag-ui/releases/tag/release%2F2026-12-20"
+   },
+   {
+    "repo": "sickn33/agentic-awesome-skills",
+    "tag": "v22.9.0",
+    "url": "https://github.com/sickn33/agentic-awesome-skills/releases/tag/v22.9.0"
+   },
+   {
+    "repo": "rokartur/rscode",
+    "tag": "v1.151.0.5",
+    "url": "https://github.com/rokartur/rscode/releases/tag/v1.151.0.5"
+   },
+   {
+    "repo": "1jehuang/jcode",
+    "tag": "v1.11.8",
+    "url": "https://github.com/1jehuang/jcode/releases/tag/v1.11.8"
+   },
+   {
+    "repo": "debpalash/VoiceStudio",
+    "tag": "v0.6.2-beta.1",
+    "url": "https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.2-beta.1"
+   },
+   {
+    "repo": "openhackai/OpenHack",
+    "tag": "v2.1.1",
+    "url": "https://github.com/openhackai/OpenHack/releases/tag/v2.1.1"
+   },
+   {
+    "repo": "rtk-ai/rtk",
+    "tag": "dev-1.4.1-rc.736",
+    "url": "https://github.com/rtk-ai/rtk/releases/tag/dev-1.4.1-rc.736"
+   }
+  ],
+  "is_first_run": false
+ }
+}

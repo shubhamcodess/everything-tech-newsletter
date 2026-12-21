@@ -1,0 +1,141 @@
+{
+ "desk": "models",
+ "date": "2026-12-21",
+ "band": {
+  "new_releases": [
+   {
+    "key": "hy4flashfp8",
+    "name": "Hy4 flash",
+    "lab": "Tencent",
+    "released": "2026-11-16"
+   },
+   {
+    "key": "qwen435ba3bfp8",
+    "name": "Qwen4 35B-A3B",
+    "lab": "Alibaba (Qwen)",
+    "released": "2026-12-04"
+   },
+   {
+    "key": "moge3vitg",
+    "name": "moge-3-vitg",
+    "lab": "Microsoft",
+    "released": "2026-12-11"
+   },
+   {
+    "key": "qwen435ba3bdspine2b8",
+    "name": "Qwen4-35B-A3B-DSpine2-b8",
+    "lab": "Tencent",
+    "released": "2026-12-17"
+   }
+  ],
+  "moves": [
+   {
+    "model": "Claude Opus 4.7",
+    "board": "Vision",
+    "rank": 4,
+    "delta": 5,
+    "kind": "up"
+   },
+   {
+    "model": "Claude Opus 4.6 (High)",
+    "board": "Vision",
+    "rank": 7,
+    "delta": 3,
+    "kind": "up"
+   }
+  ],
+  "price_changes": [
+   {
+    "key": "ergo1p0",
+    "name": "Amazon Ergo 1.0",
+    "was_in": 0.78,
+    "now_in": 1.0
+   },
+   {
+    "key": "kimipro",
+    "name": "MoonshotAI: Kimi Pro Latest",
+    "was_in": 0.207,
+    "now_in": 0.23
+   },
+   {
+    "key": "kimik3p1pro",
+    "name": "Kimi K3.1 Pro",
+    "was_in": 0.207,
+    "now_in": 0.23
+   },
+   {
+    "key": "deepseekpro",
+    "name": "DeepSeek: DeepSeek Pro Latest",
+    "was_in": 0.66,
+    "now_in": 1.32
+   },
+   {
+    "key": "deepseekv4p1flash",
+    "name": "DeepSeek V4.1 Flash",
+    "was_in": 0.05,
+    "now_in": 0.13
+   },
+   {
+    "key": "glm5p3",
+    "name": "GLM 5.3",
+    "was_in": 0.07,
+    "now_in": 0.077
+   },
+   {
+    "key": "deepseekv4pro0813",
+    "name": "DeepSeek V4 Pro 0813",
+    "was_in": 0.66,
+    "now_in": 1.32
+   },
+   {
+    "key": "nemotron3p5lightning",
+    "name": "Nemotron 3.5 Lightning",
+    "was_in": 0.02,
+    "now_in": 0.025
+   },
+   {
+    "key": "deepseekv4pro",
+    "name": "DeepSeek V4 Pro 0423",
+    "was_in": 0.881,
+    "now_in": 0.888
+   },
+   {
+    "key": "glm5p1",
+    "name": "GLM 5.1",
+    "was_in": 0.94,
+    "now_in": 0.966
+   },
+   {
+    "key": "gemma426ba4bit",
+    "name": "Gemma 4 26B A4B ",
+    "was_in": 0.056,
+    "now_in": 0.075
+   },
+   {
+    "key": "qwen3p59b",
+    "name": "Qwen3.5-9B",
+    "was_in": 0.085,
+    "now_in": 0.075
+   },
+   {
+    "key": "qwen3p535ba3b",
+    "name": "Qwen3.5-35B-A3B",
+    "was_in": 0.15,
+    "now_in": 0.065
+   },
+   {
+    "key": "qwen3235ba22b2507",
+    "name": "Qwen3 235B A22B Instruct 2507",
+    "was_in": 0.09,
+    "now_in": 0.14
+   },
+   {
+    "key": "gemma327bit",
+    "name": "Gemma 3 27B",
+    "was_in": 0.08,
+    "now_in": 0.08
+   }
+  ],
+  "is_first_run": false
+ }
+}
