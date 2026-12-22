@@ -407,102 +407,24 @@
   "hy4flashfp8": "2026-12-21",
   "qwen435ba3bfp8": "2026-12-21",
   "moge3vitg": "2026-12-21",
-  "qwen435ba3bdspine2b8": "2026-12-21"
+  "qwen435ba3bdspine2b8": "2026-12-21",
+  "claudesonnet5p6": "2026-12-22",
+  "claudeopus5p6": "2026-12-22",
+  "claudesonnet56": "2026-12-22",
+  "claudeopus56": "2026-12-22"
  },
  "board_ranks": {
-  "arena-text": {
-   "gpt6p3astra": 1,
-   "gemini4carbon": 2,
-   "gemini4argon": 3,
-   "gemini4neon": 4,
-   "claudeopus5p5": 5,
-   "claudefable5p1": 6,
-   "claudeopus5": 7,
-   "gemini4hydrogen": 8,
-   "musewonder": 9,
-   "geminihelium": 10
-  },
-  "arena-webdev": {
-   "gpt6p3astra": 1,
-   "claudeopus5p5": 2,
-   "claudefable5p2": 3,
-   "gpt6p2astra": 4,
-   "claudesonnet5p5": 5,
-   "gpt6astra": 6,
-   "gemini4neon": 7,
-   "gemini4carbon": 8,
-   "geminihelium": 9,
-   "gpt6p2sol": 10
-  },
-  "arena-vision": {
-   "claudefable5": 1,
-   "claudefable5p1": 2,
-   "claudeopus5p5": 3,
-   "claudeopus4p7": 9,
-   "claudeopus5": 5,
-   "gemini3p8flash": 6,
-   "claudeopus4p6": 10,
-   "gemini3p7flash": 8
-  },
-  "arena-search": {
-   "amazonwebsearchagent": 1,
-   "qwen3p8": 2,
-   "gpt5p6sol": 3,
-   "claudeopus4p6": 4,
-   "gpt5p5": 5,
-   "claudeopus5": 6,
-   "claudefable5p1": 7,
-   "gpt6astra": 8,
-   "claudeopus4p7": 9,
-   "gpt6p1sol": 10
-  },
-  "arena-text_to_image": {
-   "gptimage2p5sunburst": 1,
-   "gptimage2p6sunburst": 2,
-   "gptimage2p5flare": 3,
-   "gptimage2": 4,
-   "maiimage2p7": 5,
-   "gptimage2p6flare": 6,
-   "museimage2": 7,
-   "gemininanobanana3": 8,
-   "maiimage2p6": 9,
-   "grokimagineimage2p0": 10
-  },
-  "arena-image_edit": {
-   "gptimage2p5sunburst": 1,
-   "gptimage2p5flare": 2,
-   "gptimage2p6sunburst": 3,
-   "maiimage2p7": 4,
-   "gemininanobanana3": 5,
-   "gptimage2": 6,
-   "museimage2": 7,
-   "gptimage2p6flare": 8,
-   "grokimagineimage2p0": 9,
-   "maiimage2p6": 10
-  },
-  "arena-text_to_video": {
-   "musevideo2": 1,
-   "geminiomni1p2flash": 2,
-   "geminiomni1p1flash": 3,
-   "geminiomniflash": 4,
-   "kling4p0": 5,
-   "grokimaginevideo1p5": 6,
-   "dreaminaseedance2p5": 7,
-   "dreaminaseedance2p0": 8,
-   "wan3p0": 9,
-   "skyreelsv4": 10
-  },
   "epoch-gpqa_diamond": {
    "gpt6p2astra": 1,
    "gemini4hydrogen": 2,
    "gpt6p3astra": 3,
    "gemini4carbon": 4,
-   "gemini4argon": 5,
-   "gemini4neon": 6,
-   "gpt6p2sol": 7,
-   "claudefable52fallback": 8,
-   "gpt6astra": 9,
-   "claudesonnet55": 10
+   "gptada": 5,
+   "gemini4argon": 6,
+   "gemini4neon": 7,
+   "gpt6p2sol": 8,
+   "claudefable52fallback": 9,
+   "gpt6astra": 10
   },
   "epoch-frontiermath": {
    "gpt5p5proprerelease": 1,
@@ -578,6 +500,30 @@
   }
  },
  "prices": {
+  "gpt6p2cyber": {
+   "in": 40.0,
+   "out": 200.0,
+   "id": "openai/gpt-6.2-cyber",
+   "name": "GPT-6.2 Cyber"
+  },
+  "claudeopus5p6": {
+   "in": 4.0,
+   "out": 20.0,
+   "id": "anthropic/claude-opus-5.6",
+   "name": "Claude Opus 5.6"
+  },
+  "claudesonnet5p6": {
+   "in": 2.0,
+   "out": 10.0,
+   "id": "anthropic/claude-sonnet-5.6",
+   "name": "Claude Sonnet 5.6"
+  },
+  "subqsavant1p5": {
+   "in": 0.05,
+   "out": 0.25,
+   "id": "subquadratic/subq-savant-1.5",
+   "name": "SubQ Savant 1.5"
+  },
   "intellect4": {
    "in": 0.1,
    "out": 0.4,
@@ -622,7 +568,7 @@
   },
   "deepseekv4p1flash1214": {
    "in": 0.034,
-   "out": 0.6,
+   "out": 0.46,
    "id": "deepseek/deepseek-v4.1-flash-1214",
    "name": "DeepSeek V4.1 Flash 1214"
   },
@@ -1168,7 +1114,7 @@
   },
   "deepseekflash": {
    "in": 0.034,
-   "out": 0.6,
+   "out": 0.46,
    "id": "~deepseek/deepseek-flash-latest",
    "name": "DeepSeek Flash Latest"
   },
@@ -1269,8 +1215,8 @@
    "name": "Granite 4.2 8B"
   },
   "glmflash": {
-   "in": 0.042,
-   "out": 0.184,
+   "in": 0.11,
+   "out": 0.6,
    "id": "~z-ai/glm-flash-latest",
    "name": "GLM Flash Latest"
   },
@@ -1281,8 +1227,8 @@
    "name": "Qwen3.8 Flash"
   },
   "glm5p3flash": {
-   "in": 0.042,
-   "out": 0.184,
+   "in": 0.11,
+   "out": 0.6,
    "id": "z-ai/glm-5.3-flash",
    "name": "GLM 5.3 Flash"
   },
@@ -1827,8 +1773,8 @@
    "name": "Seed-2.0-Lite"
   },
   "qwen3p59b": {
-   "in": 0.075,
-   "out": 0.11,
+   "in": 0.085,
+   "out": 0.125,
    "id": "qwen/qwen3.5-9b",
    "name": "Qwen3.5-9B"
   },
@@ -2199,8 +2145,8 @@
    "name": "GPT-5 Nano"
   },
   "gptoss120b": {
-   "in": 0.037,
-   "out": 0.17,
+   "in": 0.09,
+   "out": 0.36,
    "id": "openai/gpt-oss-120b",
    "name": "gpt-oss-120b"
   },
@@ -2265,8 +2211,8 @@
    "name": "Qwen3 235B A22B Instruct 2507"
   },
   "dolphinmistral24bveniceedition": {
-   "in": 0.2,
-   "out": 0.9,
+   "in": 0.1,
+   "out": 0.45,
    "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
    "name": "Uncensored"
   },
@@ -2373,8 +2319,8 @@
    "name": "Mistral Small 3.1 24B"
   },
   "gemma34bit": {
-   "in": 0.05,
-   "out": 0.1,
+   "in": 0.04,
+   "out": 0.05,
    "id": "google/gemma-3-4b-it",
    "name": "Gemma 3 4B"
   },
@@ -2595,5 +2541,5 @@
    "name": "Switchyard"
   }
  },
- "updated": "2026-12-21"
+ "updated": "2026-12-22"
 }

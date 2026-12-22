@@ -1,0 +1,91 @@
+{
+ "desk": "models",
+ "date": "2026-12-22",
+ "band": {
+  "new_releases": [
+   {
+    "key": "claudesonnet5p6",
+    "name": "Claude Sonnet 5.6",
+    "lab": "Anthropic",
+    "released": "2026-12-21"
+   },
+   {
+    "key": "claudeopus5p6",
+    "name": "Claude Opus 5.6",
+    "lab": "Anthropic",
+    "released": "2026-12-21"
+   },
+   {
+    "key": "claudesonnet56",
+    "name": "Claude Sonnet 5.6",
+    "lab": "Anthropic",
+    "released": "2026-12-21"
+   },
+   {
+    "key": "claudeopus56",
+    "name": "Claude Opus 5.6",
+    "lab": "Anthropic",
+    "released": "2026-12-21"
+   }
+  ],
+  "moves": [
+   {
+    "model": "gpt-ada_max",
+    "board": "GPQA Diamond",
+    "rank": 5,
+    "kind": "entered"
+   }
+  ],
+  "price_changes": [
+   {
+    "key": "deepseekv4p1flash1214",
+    "name": "DeepSeek V4.1 Flash 1214",
+    "was_in": 0.034,
+    "now_in": 0.034
+   },
+   {
+    "key": "deepseekflash",
+    "name": "DeepSeek V4.1 Flash 1214",
+    "was_in": 0.034,
+    "now_in": 0.034
+   },
+   {
+    "key": "glmflash",
+    "name": "GLM Flash Latest",
+    "was_in": 0.042,
+    "now_in": 0.11
+   },
+   {
+    "key": "glm5p3flash",
+    "name": "GLM 5.3 Flash",
+    "was_in": 0.042,
+    "now_in": 0.11
+   },
+   {
+    "key": "qwen3p59b",
+    "name": "Qwen3.5-9B",
+    "was_in": 0.075,
+    "now_in": 0.085
+   },
+   {
+    "key": "gptoss120b",
+    "name": "gpt-oss-120b",
+    "was_in": 0.037,
+    "now_in": 0.09
+   },
+   {
+    "key": "dolphinmistral24bveniceedition",
+    "name": "Uncensored",
+    "was_in": 0.2,
+    "now_in": 0.1
+   },
+   {
+    "key": "gemma34bit",
+    "name": "Gemma 3 4B",
+    "was_in": 0.05,
+    "now_in": 0.04
+   }
+  ],
+  "is_first_run": false
+ }
+}
