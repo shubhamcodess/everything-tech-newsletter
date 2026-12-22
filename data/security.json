@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T08:51:04+00:00",
+ "fetched_at": "2026-12-22T08:50:54+00:00",
  "sources": [
   {
    "name": "CISA KEV",
@@ -511,31 +511,850 @@
  ],
  "cves": [
   {
-   "id": "CVE-2026-108370",
-   "published": "2026-12-20",
+   "id": "CVE-2026-156581",
+   "published": "2026-12-22",
    "severity": "critical",
-   "score": 9.8,
-   "desc": "IBM TRIRIGA Application Platform 5.0.0 through 5.0.10 could allow a remote unauthenticated attacker to execute arbitrary code on the system due to the deserialization of untrusted data.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108370",
-   "epss": 0.8
+   "score": 9.9,
+   "desc": "A vulnerability was detected in TOTOLINK A3700R 9.1.2u.6322_20220609. This issue affects the function main of the file infostat.cgi. Performing a manipulation results in stack-based buffer overflow. The attack may be initiated remotely. The exploit is now public and may be used.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156581",
+   "epss": null
   },
   {
-   "id": "CVE-2026-127465",
-   "published": "2026-12-20",
-   "severity": "critical",
-   "score": 9.8,
-   "desc": "Vulnerability in the OpenGrok product of Oracle Open Source Projects.   The supported version that is affected is 1.15.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise OpenGrok.  Successful attacks of this vulnerabilit",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127465",
-   "epss": 0.5
-  },
-  {
-   "id": "CVE-2026-155966",
-   "published": "2026-12-20",
+   "id": "CVE-2026-156583",
+   "published": "2026-12-22",
    "severity": "critical",
    "score": 9.1,
-   "desc": "A security vulnerability has been detected in DrayTek Vigor2960 up to 1.5.1.6. The impacted element is the function set_ap_map_config of the file mainfunction.cgi. The manipulation of the argument map_number/previous_number leads to os command injection. The attack may be initiat",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155966",
-   "epss": 3.4
+   "desc": "A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. Impacted is the function setStaticDhcpRules of the file /www/cgi-bin/cstecgi.cgi. Executing a manipulation of the argument mac can lead to os command injection. The attack may be launched remotely. The exploit has bee",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156583",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156584",
+   "published": "2026-12-22",
+   "severity": "critical",
+   "score": 9.9,
+   "desc": "A vulnerability has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. The affected element is the function mac_del_split of the file /www/cgi-bin/cstecgi.cgi. The manipulation leads to out-of-bounds write. Remote exploitation of the attack is possible. The exploit has been disc",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156584",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156586",
+   "published": "2026-12-22",
+   "severity": "critical",
+   "score": 9.9,
+   "desc": "A vulnerability was determined in TOTOLINK A3700R 9.1.2u.6322_20220609. This affects the function setWiFiScheduleCfg of the file /www/cgi-bin/cstecgi.cgi. This manipulation causes stack-based buffer overflow. The attack is possible to be carried out remotely. The exploit has been",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156586",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156587",
+   "published": "2026-12-22",
+   "severity": "critical",
+   "score": 10.0,
+   "desc": "A vulnerability was identified in TRENDnet TV-IP121W 1.1.1 Build 36. This impacts an unknown function. Such manipulation leads to hard-coded credentials. The attack may be performed from remote. The exploit is publicly available and might be used.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156587",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156588",
+   "published": "2026-12-22",
+   "severity": "critical",
+   "score": 10.0,
+   "desc": "A security flaw has been discovered in TRENDnet TEW-751DR 1.03B03. Affected is the function genacgi_main of the file /htdocs/cgibin of the component UPnP Event Handler. Performing a manipulation of the argument service results in os command injection. It is possible to initiate t",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156588",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156589",
+   "published": "2026-12-22",
+   "severity": "critical",
+   "score": 10.0,
+   "desc": "A weakness has been identified in TRENDnet TV-IP751WIC 1.03.03. Affected by this vulnerability is the function landap_authentication of the file /bin/lanconfig. Executing a manipulation can lead to stack-based buffer overflow. It is possible to launch the attack remotely. The exp",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156589",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156590",
+   "published": "2026-12-22",
+   "severity": "critical",
+   "score": 10.0,
+   "desc": "A security vulnerability has been detected in D-Link DIR-868L 2.03B01/2.05B02. Affected by this issue is some unknown functionality of the file IPV4.DSLITE.php of the component DS-Lite DHCPv6 AFTR Configuration Scripts. The manipulation leads to os command injection. The attack c",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156590",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156591",
+   "published": "2026-12-22",
+   "severity": "critical",
+   "score": 9.9,
+   "desc": "A vulnerability was detected in D-Link DCS-1100 and DCS-1130L 1.08.8707. This affects the function doIt of the file /var/www/infMain.sh of the component Web Interface. The manipulation of the argument QUERY_STRING results in os command injection. The attack can be launched remote",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156591",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-157031",
+   "published": "2026-12-22",
+   "severity": "critical",
+   "score": 9.8,
+   "desc": "Redis-commander 0.7.0 before 1.0.2 contains a missing authentication vulnerability in createApp() that disables authentication when only SSO JWT sign-in is configured without static HTTP Basic credentials. Unauthenticated attackers can call API v3 and legacy routes directly or ob",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157031",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-157032",
+   "published": "2026-12-22",
+   "severity": "critical",
+   "score": 9.1,
+   "desc": "OpenSign before 3.3.1 contains an improper restriction of excessive authentication attempts vulnerability in the AuthLoginAsMail cloud function that allows unauthenticated attackers to obtain session tokens. Attackers who know a victim's email can request an OTP via SendOTPMailV1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157032",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-157037",
+   "published": "2026-12-22",
+   "severity": "critical",
+   "score": 9.8,
+   "desc": "The Zone Wallet App developed by ZONE Wallet has a Missing Authorization vulnerability. Unauthenticated remote attackers can forge identity credentials and invoke functions not intended for them to change account binding information and take over accounts.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157037",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-157039",
+   "published": "2026-12-22",
+   "severity": "critical",
+   "score": 9.8,
+   "desc": "The Zone Wallet App developed by ZONE Wallet has a Use of Weak Credentials vulnerability. Unauthenticated remote attackers can forge user identity credentials to replace a target user's biometric verification data, obtain a valid access token for that user and take over the accou",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157039",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156603",
+   "published": "2026-12-22",
+   "severity": "critical",
+   "score": 10.0,
+   "desc": "A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1360_B20241207. Affected is an unknown function of the file /usr/sbin/cloudupdate_check. Such manipulation leads to os command injection. It is possible to launch the attack remotely. The exploit has been discl",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156603",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156605",
+   "published": "2026-12-22",
+   "severity": "critical",
+   "score": 10.0,
+   "desc": "A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. Affected by this issue is some unknown functionality of the file /cgi-bin/cstecgi.cgi of the component Web Management Interface. Executing a manipulation can lead to backdoor. The attack can be launched remotely. The ",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156605",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-147724",
+   "published": "2026-12-22",
+   "severity": "critical",
+   "score": 9.8,
+   "desc": "The Bricksforge plugin for WordPress is vulnerable to Unauthenticated Arbitrary File Upload leading to Remote Code Execution in all versions up to, and including, 4.1.0. Bricksforge's 3D Model element registers an 'add_attachment' hook that, for any newly created attachment endin",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147724",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156585",
+   "published": "2026-12-22",
+   "severity": "high",
+   "score": 7.3,
+   "desc": "A vulnerability was found in TOTOLINK A3700R 9.1.2u.6322_20220609. The impacted element is the function getCrpcConfig of the file /www/cgi-bin/cstecgi.cgi. The manipulation results in missing authentication. The attack can be executed remotely. The exploit has been made public an",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156585",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156598",
+   "published": "2026-12-22",
+   "severity": "high",
+   "score": 7.3,
+   "desc": "A security flaw has been discovered in Elias-Black Landing-CMS up to f036d8bfa3795e797ca4201f8ef7178fe9084568. This affects an unknown function of the component Bundled Responsive File Manager. The manipulation results in missing authentication. The attack may be performed from r",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156598",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-157026",
+   "published": "2026-12-22",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "ReportLab before 5.1.0 contains a sandbox bypass vulnerability in rl_safe_eval that allows attackers to access restricted attributes by calling str.format_map or format on the str type. Attackers controlling expressions evaluated by rl_safe_eval, rl_safe_exec, or colors.toColor c",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157026",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-157027",
+   "published": "2026-12-22",
+   "severity": "high",
+   "score": 8.8,
+   "desc": "ViniPlay before 0.12.0 contains an OS command injection vulnerability in the GET /api/vod/duration route that allows authenticated non-admin users to execute commands by injecting shell syntax into the url parameter. Attackers can supply $(...) or backtick command substitution th",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157027",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-157029",
+   "published": "2026-12-22",
+   "severity": "high",
+   "score": 7.1,
+   "desc": "Part-DB before 2.22.2 contains an incorrect authorization vulnerability in UserSettingsController that lets READ_ONLY API token holders access 2FA and user settings actions. Attackers with a victim's READ_ONLY token can read backup codes, disable Google Authenticator, and enroll ",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157029",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-157030",
+   "published": "2026-12-22",
+   "severity": "high",
+   "score": 8.1,
+   "desc": "OrchardCore through 3.0.1 contains a path traversal vulnerability in ManageMediaFolderAuthorizationHandler that allows users with ManageOwnMedia to escape their own media folder by using unresolved dot segments. Attackers can send DeleteMedia, DeleteFolder, or Upload requests wit",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157030",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-157033",
+   "published": "2026-12-22",
+   "severity": "high",
+   "score": 8.2,
+   "desc": "OpenSign before 3.3.0 contains a missing authentication vulnerability in the addadmin cloud function that allows unauthenticated attackers to obtain session tokens and create administrator accounts. Attackers can supply an existing user's email to receive a master-key loginAs ses",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157033",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-157034",
+   "published": "2026-12-22",
+   "severity": "high",
+   "score": 8.8,
+   "desc": "MailEnable Standard, Professional, Enterprise and Enterprise Premium before 10.63 contain a path traversal vulnerability in the Mondo WebMail interface allowing arbitrary file writes. Authenticated mailbox users can write files outside the intended directory on the server, which ",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157034",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-157036",
+   "published": "2026-12-22",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "The Zone Wallet App developed by ZONE Wallet has an Allocation of Resources Without Limits or Throttling vulnerability. Unauthenticated remote attackers can send a large number of requests to a service endpoint that has no request limits, causing delayed responses or resource exh",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157036",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-157038",
+   "published": "2026-12-22",
+   "severity": "high",
+   "score": 7.3,
+   "desc": "The Zone Wallet App developed by ZONE Wallet has a Use of Weak Credentials vulnerability. Unauthenticated remote attackers can forge user identity credentials to impersonate other users, access some protected functions and change their security settings.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157038",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156604",
+   "published": "2026-12-22",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "A vulnerability was detected in TOTOLINK X6000R 9.4.0cu.1360_B20241207. Affected by this vulnerability is the function delVpnAccountCfg of the file /usr/sbin/shttpd. Performing a manipulation of the argument delRuleN results in stack-based buffer overflow. The attack can be initi",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156604",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156615",
+   "published": "2026-12-22",
+   "severity": "high",
+   "score": 7.3,
+   "desc": "A vulnerability has been found in HRTL 6-SoftCRM 2.6.23.272. Affected by this vulnerability is the function App_QR_Scan of the file src/www.Controllers/WeiXin.cs of the component WeiXin QR-code Login. Such manipulation of the argument Content leads to improper authentication. The",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156615",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-135115",
+   "published": "2026-12-22",
+   "severity": "high",
+   "score": 8.8,
+   "desc": "An **authentication bypass** issue has been found in the gensec_ncalrpc_update_internal function in auth/gensec/ncalrpc.c of the local RPC authentication in the **Samba** package. Samba grants NT AUTHORITY\\SYSTEM when the caller’s Unix socket path is /root/ncalrpc_as_system. It r",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135115",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156494",
+   "published": "2026-12-22",
+   "severity": "high",
+   "score": 8.1,
+   "desc": "A flaw was found in bluez. An attacker within Bluetooth range can trigger a heap-based buffer overflow during Audio/Video Remote Control Profile (AVRCP) browsing response processing due to missing buffer size validation. Successful exploitation can crash the Bluetooth service, le",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156494",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156196",
+   "published": "2026-12-21",
+   "severity": "critical",
+   "score": 10.0,
+   "desc": "A security vulnerability has been detected in TOTOLINK A720R 4.1.5cu.532_B20210610. The affected element is the function UploadCustomModule of the file /cgi-bin/cstecgi.cgi. Such manipulation of the argument File leads to missing authentication. The attack can be executed remotel",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156196",
+   "epss": 1.0
+  },
+  {
+   "id": "CVE-2026-156197",
+   "published": "2026-12-21",
+   "severity": "critical",
+   "score": 9.9,
+   "desc": "A vulnerability was detected in TOTOLINK N600R 4.3.0cu.7866_B20220506. The impacted element is the function setDiagnosisCfg of the component Validity_check. Performing a manipulation of the argument ipDoamin results in os command injection. The attack is possible to be carried ou",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156197",
+   "epss": 2.2
+  },
+  {
+   "id": "CVE-2026-156211",
+   "published": "2026-12-21",
+   "severity": "critical",
+   "score": 10.0,
+   "desc": "A vulnerability has been found in TOTOLINK X5000R 9.1.0cu.2350_B20230313/9.1.0cu.2415_B20250515. Affected by this vulnerability is an unknown functionality of the file /cgi-bin/cstecgi.cgi. Such manipulation of the argument p leads to improper authentication. The attack may be pe",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156211",
+   "epss": 1.3
+  },
+  {
+   "id": "CVE-2026-156212",
+   "published": "2026-12-21",
+   "severity": "critical",
+   "score": 10.0,
+   "desc": "A vulnerability was found in TOTOLINK A7100RU up to 7.4cu.2313_B20191024. Affected by this issue is the function setDiagnosisCfg of the file /cgi-bin/cstecgi.cgi. Performing a manipulation of the argument ip results in stack-based buffer overflow. It is possible to initiate the a",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156212",
+   "epss": 1.0
+  },
+  {
+   "id": "CVE-2026-156215",
+   "published": "2026-12-21",
+   "severity": "critical",
+   "score": 9.9,
+   "desc": "A security flaw has been discovered in D-Link DIR-1260 up to 4.5.2. This issue affects the function action_ping/action_traceroute of the component anweb. The manipulation of the argument I/s results in os command injection. The attack can be launched remotely. The exploit has bee",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156215",
+   "epss": 1.8
+  },
+  {
+   "id": "CVE-2026-156218",
+   "published": "2026-12-21",
+   "severity": "critical",
+   "score": 9.9,
+   "desc": "A vulnerability was detected in Linksys WRT320N 1.0.05.002. The impacted element is the function get_merge_ipaddr of the component httpd. Performing a manipulation results in stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit is now public and",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156218",
+   "epss": 1.0
+  },
+  {
+   "id": "CVE-2026-156226",
+   "published": "2026-12-21",
+   "severity": "critical",
+   "score": 10.0,
+   "desc": "A flaw has been found in Netis NC63 3.0.0.3327. The affected element is the function FUN_00402f84 of the file netis.cgi. This manipulation causes stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been published and may be used.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156226",
+   "epss": 0.9
+  },
+  {
+   "id": "CVE-2026-156232",
+   "published": "2026-12-21",
+   "severity": "critical",
+   "score": 9.8,
+   "desc": "A weakness has been identified in TOTOLINK A3700R 6322. Affected by this issue is the function UploadCustomModule of the file /www/cgi-bin/cstecgi.cgi of the component Custom Module Upload. This manipulation of the argument File causes unrestricted upload. The attack can be initi",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156232",
+   "epss": 0.7
+  },
+  {
+   "id": "CVE-2026-156239",
+   "published": "2026-12-21",
+   "severity": "critical",
+   "score": 9.1,
+   "desc": "A vulnerability was determined in Linksys Velop LN1100 1.0.9.216616. The impacted element is the function BTRequestGetSmartConnectStatus of the file /etc/init.d/run_central.sh of the component JNAP Action Handler. This manipulation of the argument pin causes os command injection.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156239",
+   "epss": 3.7
+  },
+  {
+   "id": "CVE-2026-156240",
+   "published": "2026-12-21",
+   "severity": "critical",
+   "score": 9.1,
+   "desc": "A vulnerability was identified in Linksys Velop LN1100 1.0.9.216616. This affects the function BTRequestStartSmartConnectClient of the file /etc/init.d/run_central.sh of the component JNAP Action Handler. Such manipulation of the argument setupAP leads to os command injection. Th",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156240",
+   "epss": 3.8
+  },
+  {
+   "id": "CVE-2026-156245",
+   "published": "2026-12-21",
+   "severity": "critical",
+   "score": 10.0,
+   "desc": "A flaw has been found in TRENDnet TEW-921DAP 2.13B02/2.18B03. This affects an unknown part of the file /www/cgi/ssi of the component Action Dispatcher. This manipulation causes missing authentication. The attack may be initiated remotely. The exploit has been published and may be",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156245",
+   "epss": 1.3
+  },
+  {
+   "id": "CVE-2026-156256",
+   "published": "2026-12-21",
+   "severity": "critical",
+   "score": 10.0,
+   "desc": "A vulnerability was detected in Linksys Velop LN1100 1.0.9.216616/1.0.1.213146/1.0.8.216033. Affected is the function sub_13778 of the file /usr/bin/btsetup of the component BLE btsetup Provisioning GATT Service. Performing a manipulation of the argument X-JNAP-Authorization resu",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156256",
+   "epss": 4.2
+  },
+  {
+   "id": "CVE-2026-156281",
+   "published": "2026-12-21",
+   "severity": "critical",
+   "score": 10.0,
+   "desc": "A weakness has been identified in TOTOLINK CA3000X-PoE 9.4.0cu.905. This affects an unknown function of the file /usr/sbin/shttpd of the component shttpd Request Dispatcher. Executing a manipulation of the argument t/p can lead to improper authentication. The attack may be perfor",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156281",
+   "epss": 1.5
+  },
+  {
+   "id": "CVE-2026-156338",
+   "published": "2026-12-21",
+   "severity": "critical",
+   "score": 9.1,
+   "desc": "A vulnerability has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. This affects the function setPortForwardRules in the library /lib/cste_modules/firewall.so of the component Firewall. Such manipulation of the argument Comment leads to stack-based buffer overflow. It is po",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156338",
+   "epss": 1.2
+  },
+  {
+   "id": "CVE-2026-156347",
+   "published": "2026-12-21",
+   "severity": "critical",
+   "score": 9.6,
+   "desc": "A vulnerability has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. The affected element is the function parse_upgserver_info of the file /bin/cloudupdate_check of the component cloudupdate_check. The manipulation of the argument magicid/url leads to os command injection. I",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156347",
+   "epss": 1.9
+  },
+  {
+   "id": "CVE-2026-156530",
+   "published": "2026-12-21",
+   "severity": "critical",
+   "score": 9.9,
+   "desc": "OpenPanel before 3.38.0 contains a sandbox escape vulnerability in the webhook JavaScript template validator that allows project members with write access to execute host-realm code. Attackers can shadow globalThis and Reflect via callback parameters and rebind built-ins under al",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156530",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-155815",
+   "published": "2026-12-21",
+   "severity": "critical",
+   "score": 9.8,
+   "desc": "mcp-python-interpreter versions 1.2.4 through 1.2.5 contain a missing authentication vulnerability in the streamable-http and sse transports, which bind to 0.0.0.0:8000 by default and expose the run_python_code tool without any authentication. The run_python_code tool passes call",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155815",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156925",
+   "published": "2026-12-21",
+   "severity": "critical",
+   "score": 9.8,
+   "desc": "Ikaros 0.11.0 before 1.2.7 contains a missing authentication vulnerability that allows unauthenticated attackers to access Spring Boot Actuator endpoints because /actuator/** requests match no security filter chain. Attackers can read management data, change logger levels, and re",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156925",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156935",
+   "published": "2026-12-21",
+   "severity": "critical",
+   "score": 9.8,
+   "desc": "SModelS before 3.3.0 contains an eval injection vulnerability in DatabaseServer.lookUpResult() that allows unauthenticated attackers to execute code by sending crafted query packets. Attackers who can connect to the unauthenticated database server socket can place Python code in ",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156935",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156964",
+   "published": "2026-12-21",
+   "severity": "critical",
+   "score": 9.8,
+   "desc": "Khoj 1.42.0 before 2.0.0 contains an insecure default configuration that exposes the computer service's VNC port 5900 on all interfaces with a hard-coded password. Unauthenticated remote attackers can log in to the VNC desktop and use passwordless sudo to gain root code execution",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156964",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156221",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 7.3,
+   "desc": "A vulnerability was found in code-projects Shoes Store In PHP 1.0. Affected is the function getInfoById of the file storeClass.php. The manipulation of the argument storeId results in sql injection. The attack may be performed from remote. The exploit has been made public and cou",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156221",
+   "epss": 0.3
+  },
+  {
+   "id": "CVE-2026-156223",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 7.3,
+   "desc": "A weakness has been identified in rishirajsinghjhelumi Restaurant-Management-Ordering-System up to 807a43068225b963758c5dcf2b2515f57d03be62. This vulnerability affects the function add_menu_items of the file add_menu.php of the component Management Handler. Executing a manipulati",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156223",
+   "epss": 0.3
+  },
+  {
+   "id": "CVE-2026-156235",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 7.3,
+   "desc": "A flaw has been found in Seiko Epson L6490 up to 20261121. This issue affects some unknown processing of the component Web Config. Executing a manipulation can lead to use of default credentials. The attack may be launched remotely. The exploit has been published and may be used.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156235",
+   "epss": 0.6
+  },
+  {
+   "id": "CVE-2026-156242",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 7.3,
+   "desc": "A weakness has been identified in GPAC up to 26.07.0. Affected is the function gf_m2ts_decode_ait of the file media_tools/ait.c of the component AIT Parser. Executing a manipulation can lead to out-of-bounds write. It is possible to launch the attack remotely. The exploit has bee",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156242",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156250",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 7.3,
+   "desc": "A vulnerability was found in LobeHub LobeChat up to 1.143.3. This issue affects the function checkAuth of the file src/app/api/openai/createBizOpenAI/auth.ts of the component API Route Handler. Performing a manipulation results in missing authentication. Remote exploitation of th",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156250",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156341",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 7.3,
+   "desc": "A vulnerability was identified in woider ArticleCMS up to 2b548eecb82e7e902aea445e377c204a9a36dba2. Affected by this vulnerability is the function ajaxUploadImage of the file application/admin/controller/Ajax.php of the component Admin Ajax Controller. The manipulation leads to u",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156341",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156350",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 7.3,
+   "desc": "A vulnerability was identified in TOTOLINK X6000R 9.4.0cu.1360_B20241207. The impacted element is the function getCrpcConfig of the file /cgi-bin/cstecgi.cgi of the component shttpd. The manipulation leads to missing authentication. The attack can be initiated remotely. The explo",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156350",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156535",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "OpenPanel before 3.0.0 contains an authentication bypass in password-protected public share links because the tRPC share router and share service treat the mere presence of an unsigned shared-{type}-{shareId} cookie as proof of password verification. Unauthenticated attackers who",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156535",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-19236",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 8.8,
+   "desc": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Mysoft Dijital Dönüşüm A.Ş. Kargo CRM allows Command Line Execution through SQL Injection.\n\nThis issue affects Kargo CRM: from 03.045 before 04.0266.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19236",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-2353",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 7.2,
+   "desc": "A flaw was found in the Red Hat Openshift AI (RHOAI). Operators are deployed with overly permissive cluster-wide Role-Based Access Control (RBAC) permissions. A local user with an edit role in the redhat-ods-applications namespace can exploit this to create pods using the feast-o",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-2353",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156252",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 7.3,
+   "desc": "A vulnerability was identified in EMQ Neuron up to 2.15.0. The affected element is the function recv_data_callback of the file plugins/ekuiper/read_write.c of the component eKuiper plugin. The manipulation leads to out-of-bounds read. The attack is possible to be carried out remo",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156252",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156644",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 7.7,
+   "desc": "A flaw was found in Infinispan Operator. An authenticated user with namespace edit privileges can supply custom hostname values within custom resource configuration fields. Because the operator reconciles these parameters using elevated cluster capabilities without sufficient aut",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156644",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156764",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 7.8,
+   "desc": "nomacs 3.22.0-rc.2 before 3.22.6 and 3.23.1 through 3.23.5 contains a heap-based buffer overflow in DkBasicLoader::loadROH() that allocates a single byte instead of a full pixel array. Attackers can supply a crafted ROH file of at least 21,376,000 bytes that, when opened, writes ",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156764",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156766",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 8.8,
+   "desc": "atari800 7.0.0 before 7.3.0, when built with libcurl download support, contains a heap buffer overflow in Download_And_Extract() in src/download.c via mismatched zip size fields. Attackers serving a crafted stored zip entry whose compressed size exceeds its uncompressed size can ",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156766",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156768",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 7.8,
+   "desc": "Calligra before 26.12.0 contains a heap buffer overflow vulnerability in the Word 97 import filter's copySprm() function that allows attackers to write past heap buffers by supplying unchecked sprm parameter lengths. Attackers can craft a Word 97 document that, when opened in Cal",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156768",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156770",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 7.1,
+   "desc": "hostapd 2.12 through 2.12.2 contains a missing authorization vulnerability in hostapd_handle_link_reconf_req() that allows unauthenticated associated stations to request AP MLD link additions. Attackers in radio range can send Link Reconfiguration Request frames to crash hostapd ",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156770",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156780",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 7.1,
+   "desc": "bitmagnet 0.1.0 through 0.10.0 contains a cross-site request forgery vulnerability caused by a permissive default CORS policy and missing CSRF or Origin checks. Attackers can lure users of localhost or LAN instances to malicious pages that read the torrent index, run destructive ",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156780",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156784",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 8.0,
+   "desc": "FIT 1.5.0 through 1.6.0-beta.2 contains a path traversal vulnerability because decryptPath in encrypted sync does not reject '..' segments or absolute paths. Attackers with repository push access and the shared encryption password can push tree entries decrypting to traversal seq",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156784",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156788",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 7.3,
+   "desc": "Bifrost transports (bifrost-http) before 2.2.6 contains a missing authentication vulnerability because DefaultClientConfig sets EnforceAuthOnInference to false and AllowedOrigins to wildcard. Unauthenticated attackers or any web page via wildcard CORS can send inference requests ",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156788",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-155421",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 7.8,
+   "desc": "The AXWIO64.sys developed by Axiomtek has an Exposed IOCTL with Insufficient Access Control vulnerability. Authenticated local attackers can read and write arbitrary physical memory and I/O ports through the driver to read or modify kernel memory, escalate privileges, or cause a ",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155421",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156846",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "Zeek before 8.0.11 and 8.1.0 before 9.0.1 contains a memory exhaustion vulnerability in File::DeliverChunk() that limits file reassembly only by buffered bytes, not block count. Remote attackers on a monitored network can send files as hundreds of thousands of tiny non-contiguous",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156846",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156850",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "Knot DNS before 3.5.10 and 3.6.0 before 3.6.2 contains an algorithmic complexity vulnerability in knot_dname_wire_check() that allows unauthenticated remote attackers to exhaust CPU by sending unlimited chained compression pointers. Attackers can send single UDP datagrams with th",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156850",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156852",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "Knot DNS 3.4.0 before 3.5.10 and 3.6.0 before 3.6.2 contains a denial of service vulnerability in knot_tls_send() that busy-spins on non-fatal GNUTLS_E_AGAIN errors. Unauthenticated attackers can complete a DNS-over-TLS handshake, pipeline queries with large responses, and stop r",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156852",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156854",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 7.2,
+   "desc": "fumadocs-openapi before 11.2.2 contains a server-side request forgery vulnerability in createProxy() that allows unauthenticated attackers to fetch any URL via the url query parameter. Attackers can abuse default proxy routes lacking allowedOrigins as an open forward proxy to rea",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156854",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-146849",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 8.8,
+   "desc": "Anchore Enterprise before 6.4.0 contains an OS command injection vulnerability in the catalog service that fails to validate container registry response values. Authenticated users who can add images or create repository subscriptions can point to a malicious registry returning c",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146849",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-70625",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 8.1,
+   "desc": "Teable self-hosted 1.7.0 through 1.10.0, including release build release.2026-12-19T13-35-10Z.4428, contains an insecure default initialization vulnerability in the backend authentication configuration that allows unauthenticated remote attackers to forge valid authentication tok",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-70625",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156521",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 7.3,
+   "desc": "A vulnerability was detected in NASA Core Flight System up to 7.0.2-rc1. This issue affects the function CFE_TIME_TaskPipe of the file cfe/modules/time/fsw/src/cfe_time_dispatch.c of the component DATA_CMD Branch. The manipulation results in out-of-bounds read. The attack may be ",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156521",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156922",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 7.8,
+   "desc": "Continue CLI through 1.5.47 contains an OS command injection vulnerability in the Search tool that allows attackers to execute commands by injecting shell syntax into .gitignore lines or search arguments. Attackers can plant $() command substitution in a repository .gitignore or ",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156922",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156926",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 8.8,
+   "desc": "Ikaros 0.13.0 before 1.2.7 contains an incorrect authorization vulnerability in RequestAuthorizationManager.authTarget() that allows authenticated users to escalate privileges by exploiting substring-based path matching. Attackers with narrow grants like /api/v1/user/** can enume",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156926",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156927",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "Xastir through 2.2.6 contains a stack-based buffer overflow in doHash() in src/util.c that allows unauthenticated remote attackers to crash the server by sending an overlong callsign. Attackers can send a callsign longer than 9 characters to the TCP or UDP Server Port 2023 before",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156927",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156928",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "Xastir through 2.2.6 contains a NULL pointer dereference vulnerability in UDP_Server() in src/x_spider.c that allows remote attackers to crash the UDP server by sending a newline-less datagram. Attackers reaching an enabled UDP Server Port on port 2023 can send a callsign and com",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156928",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156932",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 7.8,
+   "desc": "pywatershed through 3.0.0 contains an unsafe deserialization vulnerability in Control.from_yaml() and Model.model_dict_from_yaml() that parse YAML with PyYAML's full yaml.Loader. Attackers can supply a crafted control or model YAML file containing a !!python/object/apply tag to e",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156932",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156933",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 7.8,
+   "desc": "cif2ice before 0.4.2 contains an eval injection vulnerability in read_and_process() in cif2ice/read_cif.py that passes CIF symmetry operation entries to eval() with full builtins. Attackers can supply a crafted CIF file with malicious _symmetry_equiv_pos_as_xyz or _space_group_sy",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156933",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156934",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 7.8,
+   "desc": "Crystals through 1.7.0 contains an eval injection vulnerability in CIFParser.sym_ops_from_equiv() in crystals/parsers.py that passes symmetry operation tokens to eval(). Attackers can supply a crafted CIF file that, when loaded with Crystal.from_cif(), executes arbitrary Python c",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156934",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156936",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 8.8,
+   "desc": "liquidpy 0.10.0 before 0.10.4 contains a sandbox escape vulnerability in _get_prop() that allows template authors to bypass sandboxed attribute restrictions by using plain getattr() in filters. Attackers can craft templates using attr, map, where, sort or reject filters to reach ",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156936",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156937",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 7.8,
+   "desc": "cmaqsatproc before 0.5.3 contains an eval injection vulnerability in griddesc() in cmaq.py that allows attackers to execute Python code by supplying crafted GRIDDESC files. Attackers can embed Python expressions in grid name or projection name lines, which open_griddesc() passes ",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156937",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156938",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 7.8,
+   "desc": "FinalCif through 182 contains an eval injection vulnerability in SymmetryElement._float() in finalcif/report/symm.py that passes symmetry operation translations containing '/' to eval() with full builtins. Attackers can supply a crafted CIF file whose bond, angle, torsion or hydr",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156938",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156939",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 7.8,
+   "desc": "Cogent3 through 2026.12.11 contains an unsafe deserialization vulnerability in FeatureMap.from_rich_dict() and deserialise_map_spans() that resolves span type strings to any importable dotted name. Attackers can supply a crafted JSON result file naming a callable like subprocess.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156939",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156952",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "Semantic MediaWiki 2.5.0 before 7.5.0 contains an inefficient algorithmic complexity vulnerability in the legacy #ask query parser that allows unauthenticated attackers to exhaust CPU via quadratic tokenization. Attackers can submit flat queries with thousands of conditions to ap",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156952",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156956",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 7.5,
+   "desc": "Bowser 2.8.0 before 2.15.0 contains an inefficient regular expression complexity vulnerability in the Firefox on iPad rules of src/parser-os.js and src/parser-platforms.js. Unauthenticated attackers can send a User-Agent with Macintosh followed by many FxiOS tokens to Bowser.getP",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156956",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156960",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 7.1,
+   "desc": "Sharp before 9.24.4 contains a path traversal vulnerability in ApiFormUploadThumbnailController::show() that lets authenticated users read files by supplying the path and disk request parameters. Attackers with view permission on any entity can copy SVG files and resized images f",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156960",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156962",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 7.1,
+   "desc": "Code16 Sharp before 10.0.0 contains a path traversal vulnerability in UploadFormatter::fromFront() that allows authenticated attackers to persist client-supplied upload paths and disks without server validation. Attackers with update permission on an entity with an upload field c",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156962",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156963",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 8.2,
+   "desc": "WebToApp before 2.8.2 contains an incorrect authorization vulnerability in the WtaExtBridge JavaScript interface that allows any loaded page to invoke extension-privileged methods without caller verification. Attackers can lure users to an attacker-controlled page or iframe and c",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156963",
+   "epss": null
+  },
+  {
+   "id": "CVE-2026-156965",
+   "published": "2026-12-21",
+   "severity": "high",
+   "score": 7.1,
+   "desc": "Wallabag before 2.6.18 and 2.7.0-alpha.2 contains an externally controlled reference vulnerability in EntriesExport::produceEpub() that allows authenticated users to read local files and perform server-side request forgery. Attackers can embed link href or img src references in e",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156965",
+   "epss": null
   },
   {
    "id": "CVE-2026-155967",
@@ -553,15 +1372,6 @@
    "score": 9.1,
    "desc": "A flaw has been found in DrayTek Vigor2960 1.5.1.6. This impacts the function delete_wlan_profile of the file mainfunction.cgi. This manipulation of the argument profile_number/previous_number causes os command injection. Remote exploitation of the attack is possible. The exploit",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155968",
-   "epss": 3.4
-  },
-  {
-   "id": "CVE-2026-155969",
-   "published": "2026-12-20",
-   "severity": "critical",
-   "score": 9.9,
-   "desc": "A vulnerability has been found in DrayTek Vigor2960 1.5.1.6. Affected is the function setSWMOption of the file /cgi-bin/mainfunction.cgi of the component Switch Management. Such manipulation of the argument mac_addr leads to command injection. The attack can be executed remotely.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155969",
    "epss": 3.1
   },
   {
@@ -571,43 +1381,7 @@
    "score": 9.9,
    "desc": "A vulnerability was found in MitraStar GPT-2741GNAC ES_g8.10_110WVI0b47. Affected by this vulnerability is an unknown functionality of the file mhs_diagnose.cgi of the component minihttpd_root. Performing a manipulation of the argument diagAddr results in os command injection. Th",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155970",
-   "epss": 3.1
-  },
-  {
-   "id": "CVE-2026-155980",
-   "published": "2026-12-20",
-   "severity": "critical",
-   "score": 10.0,
-   "desc": "A vulnerability was determined in TRENDnet TEW-921DAP 2.13B02/2.18B03. Affected is the function handle_request of the file /www/json/ezmesh_connect.lua. This manipulation of the argument dpp_info causes os command injection. The attack is possible to be carried out remotely. The ",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155980",
-   "epss": 2.6
-  },
-  {
-   "id": "CVE-2026-155981",
-   "published": "2026-12-20",
-   "severity": "critical",
-   "score": 10.0,
-   "desc": "A vulnerability was identified in TRENDnet TEW-921DAP up to 2.13B02. Affected by this vulnerability is the function download_pic of the file /www/json/get_func.lua. Such manipulation of the argument url leads to os command injection. The attack may be performed from remote. The e",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155981",
-   "epss": 2.8
-  },
-  {
-   "id": "CVE-2026-155983",
-   "published": "2026-12-20",
-   "severity": "critical",
-   "score": 10.0,
-   "desc": "A weakness has been identified in TRENDnet TEW-921DAP up to 2.18B03. This affects the function cloud_user_list_add of the file /www/json/get_func.lua of the component JSON Dispatcher. Executing a manipulation of the argument captive_portal.config.cloud_user_list_add can lead to m",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155983",
-   "epss": 1.3
-  },
-  {
-   "id": "CVE-2026-155984",
-   "published": "2026-12-20",
-   "severity": "critical",
-   "score": 10.0,
-   "desc": "A security vulnerability has been detected in TRENDnet TEW-921DAP 2.18B03. This vulnerability affects unknown code of the file /www/cgi/ssi. The manipulation leads to missing authentication. The attack can be initiated remotely. The exploit has been disclosed publicly and may be ",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155984",
-   "epss": 1.2
+   "epss": 3.3
   },
   {
    "id": "CVE-2026-155988",
@@ -616,7 +1390,7 @@
    "score": 9.9,
    "desc": "A vulnerability was determined in Linksys MR6350 1.1.3.216612/1.1.3.216943. This affects an unknown function of the file /usr/sbin/offline-notifier.cron. Executing a manipulation can lead to os command injection. The attack can be executed remotely. The exploit has been publicly ",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155988",
-   "epss": 3.7
+   "epss": 2.2
   },
   {
    "id": "CVE-2026-155989",
@@ -625,16 +1399,7 @@
    "score": 10.0,
    "desc": "A vulnerability was identified in Linksys MR6350 1.1.3.216612/1.1.3.216943. This impacts an unknown function of the file /usr/sbin/sct_server. The manipulation leads to os command injection. The attack is possible to be carried out remotely. The exploit is publicly available and ",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155989",
-   "epss": 3.0
-  },
-  {
-   "id": "CVE-2026-155990",
-   "published": "2026-12-20",
-   "severity": "critical",
-   "score": 9.1,
-   "desc": "A security flaw has been discovered in Linksys MR6350 1.1.3.216943. Affected is the function BTRequestGetSmartConnectStatus of the component JNAP btsmartconnect. The manipulation of the argument pin results in os command injection. The attack may be performed from remote. The exp",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155990",
-   "epss": 3.7
+   "epss": 2.9
   },
   {
    "id": "CVE-2026-155991",
@@ -643,34 +1408,7 @@
    "score": 10.0,
    "desc": "A weakness has been identified in Linksys MR6350 up to 1.1.3.216943. Affected by this vulnerability is the function verify_linksys_header of the file /usr/sbin/fwcc of the component Firmware Update. This manipulation causes improper verification of cryptographic signature. It is ",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155991",
-   "epss": 0.5
-  },
-  {
-   "id": "CVE-2026-156015",
-   "published": "2026-12-20",
-   "severity": "critical",
-   "score": 9.1,
-   "desc": "Wallos before 5.11.3 contains an information disclosure vulnerability that allows unauthenticated attackers to download the SQLite database stored at db/wallos.db inside the web root on Apache deployments. Attackers can request /db/wallos.db to obtain password hashes, plaintext A",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156015",
-   "epss": 0.6
-  },
-  {
-   "id": "CVE-2026-156043",
-   "published": "2026-12-20",
-   "severity": "critical",
-   "score": 9.3,
-   "desc": "AVideo before 29.11.0 contains a cross-site scripting vulnerability where socket-callback escaping sanitizers fail to handle arrays and double quotes. Unauthenticated attackers obtain anonymous socket tokens and send forged socketUserNotificationCallback or aiSocketMessage messag",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156043",
    "epss": 0.4
-  },
-  {
-   "id": "CVE-2026-156044",
-   "published": "2026-12-20",
-   "severity": "critical",
-   "score": 9.3,
-   "desc": "AVideo before 29.11.0 contains a cross-site scripting vulnerability where anonymous socket clients relay forged socketLiveONCallback messages whose html reaches jQuery's element constructor. Attackers can obtain an anonymous WebSocket token and broadcast crafted markup to run Jav",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156044",
-   "epss": 0.8
   },
   {
    "id": "CVE-2026-156112",
@@ -679,7 +1417,7 @@
    "score": 9.3,
    "desc": "ToolJet before 4.0.6-LTS contains a server-side request forgery denylist bypass in validateUrlForSSRF that allows attackers to reach internal addresses using bracketed IPv6 literals. Data-source authors, or anonymous visitors via public apps with client-resolved URLs, can request",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156112",
-   "epss": 0.4
+   "epss": 0.5
   },
   {
    "id": "CVE-2026-156125",
@@ -688,16 +1426,7 @@
    "score": 9.8,
    "desc": "Grokability Snipe-IT before 8.8.1 contains an authentication bypass vulnerability in LoginController::loginViaRemoteUser that allows unauthenticated attackers to log in as any user by spoofing HTTP headers. When login_remote_user_header_name is set to an HTTP_-prefixed value, att",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156125",
-   "epss": 1.0
-  },
-  {
-   "id": "CVE-2026-156190",
-   "published": "2026-12-20",
-   "severity": "critical",
-   "score": 10.0,
-   "desc": "A vulnerability was determined in Symetrix Edge Audio DSP 1.26. This affects an unknown part of the component arc_mix_cgi. Executing a manipulation can lead to os command injection. The attack can be launched remotely. The vendor was contacted early about this disclosure but did ",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156190",
-   "epss": null
+   "epss": 1.7
   },
   {
    "id": "CVE-2026-156191",
@@ -706,43 +1435,7 @@
    "score": 10.0,
    "desc": "A vulnerability was identified in Symetrix Edge Audio DSP 1.26. This vulnerability affects the function IsUserAuthenticated of the component arc_mix_cgi. The manipulation of the argument Instance leads to stack-based buffer overflow. The attack may be initiated remotely. The expl",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156191",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-156192",
-   "published": "2026-12-20",
-   "severity": "critical",
-   "score": 10.0,
-   "desc": "A security flaw has been discovered in Symetrix Edge Audio DSP 1.26. This issue affects the function IsUserAuthenticated of the component arc_mix_cgi/arc_web_cgi/dialer_cgi. The manipulation results in improper authentication. The attack may be launched remotely. The vendor was c",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156192",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-18088",
-   "published": "2026-12-20",
-   "severity": "critical",
-   "score": 9.3,
-   "desc": "IBM Financial Transaction Manager (FTM) 4.0.6.0 - 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 - 4.0.11.2 could allow a remote attacker to obtain sensitive information and perform unauthorized actions due to cross-site scripting.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18088",
-   "epss": 0.5
-  },
-  {
-   "id": "CVE-2026-91974",
-   "published": "2026-12-20",
-   "severity": "critical",
-   "score": 9.8,
-   "desc": "xoa-updater before 0.53.0, the Xen Orchestra Appliance update service, lacks authentication on the /api/updater WebSocket endpoint because xo-server's setUpProxies() forwards WebSocket upgrades without checking the user's session. Unauthenticated attackers can call update() with ",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91974",
-   "epss": 0.8
-  },
-  {
-   "id": "CVE-2026-102575",
-   "published": "2026-12-20",
-   "severity": "high",
-   "score": 8.7,
-   "desc": "IBM Sterling B2B Integrator 6.2.1.0 through 6.2.1.3 and 6.2.2.0 through 6.2.2.2, and IBM Sterling File Gateway 6.2.1.0 through 6.2.1.3 and 6.2.2.0 through 6.2.2.2 could allow a remote authenticated attacker to execute arbitrary SQL commands due to improper neutralization of speci",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102575",
-   "epss": 0.4
+   "epss": 0.7
   },
   {
    "id": "CVE-2026-105462",
@@ -752,15 +1445,6 @@
    "desc": "IBM Sterling File Gateway 6.2.1.0 through 6.2.1.2_1 and 6.2.2.0 through 6.2.2.2, and IBM Sterling B2B Integrator 6.2.1.0 through 6.2.1.2_1 and 6.2.2.0 through 6.2.2.2 are vulnerable to persistent cross-site scripting.",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105462",
    "epss": 0.3
-  },
-  {
-   "id": "CVE-2026-107374",
-   "published": "2026-12-20",
-   "severity": "high",
-   "score": 8.8,
-   "desc": "IBM TRIRIGA Application Platform 5.0.0 through 5.0.10 could allow a remote authenticated attacker to read and write arbitrary files due to improper limitation of a pathname to a restricted directory.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107374",
-   "epss": 0.7
   },
   {
    "id": "CVE-2026-108369",
@@ -778,7 +1462,7 @@
    "score": 8.1,
    "desc": "The Gravity Forms plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 3.2.2 via the upload_tmp_file function. This is due to insufficient file extension validation caused by multiple defects: empty allow-list segments are not filtered",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118130",
-   "epss": 1.2
+   "epss": 1.1
   },
   {
    "id": "CVE-2026-125928",
@@ -787,24 +1471,6 @@
    "score": 7.1,
    "desc": "A flaw was found in the legacy v1 API of Red Hat Quay. Image identifiers supplied in a request body are resolved to a manifest without checking that the manifest belongs to the repository named in the request. A user with write access to any repository can create or move tags in ",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125928",
-   "epss": 0.6
-  },
-  {
-   "id": "CVE-2026-125929",
-   "published": "2026-12-20",
-   "severity": "high",
-   "score": 7.3,
-   "desc": "A flaw was found in the upstream proxy of Red Hat Quay. When proxy cache is enabled, the proxy forwards the browsing user's cookies, including the session cookie, to the upstream configured by an organization administrator, and returns the upstream's response headers and body on ",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125929",
-   "epss": 0.5
-  },
-  {
-   "id": "CVE-2026-125930",
-   "published": "2026-12-20",
-   "severity": "high",
-   "score": 8.1,
-   "desc": "A flaw was found in the legacy v1 API of Red Hat Quay. A signed grant issued by the v1 API carries the full rights of the account named in it, regardless of the scope of the credential used to obtain it. A credential of any scope, such as an OAuth token with read only access, can",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125930",
    "epss": 0.5
   },
   {
@@ -814,42 +1480,6 @@
    "score": 8.1,
    "desc": "A flaw was found in Red Hat Quay. The OAuth application authorization endpoint does not compare the scope requested for a new token with the scopes of the credential used to authorize the application. An attacker holding a token of limited scope can obtain a token with any scope ",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125931",
-   "epss": 0.5
-  },
-  {
-   "id": "CVE-2026-125962",
-   "published": "2026-12-20",
-   "severity": "high",
-   "score": 7.3,
-   "desc": "A flaw was found in the OAuth consent page of Red Hat Quay. Application names are rendered into a page that bootstraps AngularJS without being marked non-bindable, so a crafted application name is evaluated as an AngularJS expression. An organization administrator can store a nam",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125962",
-   "epss": 0.5
-  },
-  {
-   "id": "CVE-2026-127503",
-   "published": "2026-12-20",
-   "severity": "high",
-   "score": 7.5,
-   "desc": "Vulnerability in the OpenGrok product of Oracle Open Source Projects.  Supported versions that are affected are 1.3.9 - 1.14.19. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise OpenGrok.  Successful attacks of this vulne",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127503",
-   "epss": 0.4
-  },
-  {
-   "id": "CVE-2026-127586",
-   "published": "2026-12-20",
-   "severity": "high",
-   "score": 8.8,
-   "desc": "Vulnerability in the Oracle OCI CLI product of Oracle Open Source Projects.   The supported version that is affected is 3.94.1. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise Oracle OCI CLI.  Successful attacks require ",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127586",
-   "epss": 0.4
-  },
-  {
-   "id": "CVE-2026-155963",
-   "published": "2026-12-20",
-   "severity": "high",
-   "score": 7.3,
-   "desc": "A vulnerability was identified in DataLinkDC dinky up to 1.2.5. This issue affects the function onOpen of the file SqlGateway.java of the component WebSocket Endpoint. Such manipulation of the argument initSql leads to code injection. It is possible to launch the attack remotely.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155963",
    "epss": 0.4
   },
   {
@@ -868,7 +1498,7 @@
    "score": 7.3,
    "desc": "A vulnerability was found in open-hand hzero up to 1.5.6. This impacts the function renderView of the file hzero-service/hzero-oauth/src/main/java/org/hzero/oauth/domain/service/impl/OauthPageServiceImpl.java of the component hzero-oauth. The manipulation of the argument template",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155979",
-   "epss": 0.4
+   "epss": 0.3
   },
   {
    "id": "CVE-2026-155982",
@@ -877,7 +1507,7 @@
    "score": 7.3,
    "desc": "A security flaw has been discovered in TRENDnet TEW-921DAP 2.13B02/2.18B03. Affected by this issue is the function do_putquerystring_env of the file /www/cgi/ssi of the component ICP. Performing a manipulation of the argument file_path results in unrestricted upload. It is possib",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155982",
-   "epss": 0.4
+   "epss": 0.3
   },
   {
    "id": "CVE-2026-155985",
@@ -886,7 +1516,7 @@
    "score": 7.3,
    "desc": "A vulnerability was detected in Siping Jiuzhou Yitong Technology CmsEasy 7.7.7/7.7.8.0. This issue affects the function listscreening_action of the file lib/default/archive_act.php of the component Archive List Screening Handler. The manipulation of the argument Category results ",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155985",
-   "epss": 0.4
+   "epss": 0.3
   },
   {
    "id": "CVE-2026-155992",
@@ -895,25 +1525,7 @@
    "score": 7.3,
    "desc": "A security vulnerability has been detected in Linksys MR6350 1.1.3.216943. Affected by this issue is some unknown functionality of the file usr/sbin/smcdb_auth of the component Credential Registration. Such manipulation of the argument ARG_LOGIN leads to sql injection. It is poss",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155992",
-   "epss": 0.5
-  },
-  {
-   "id": "CVE-2026-155993",
-   "published": "2026-12-20",
-   "severity": "high",
-   "score": 7.3,
-   "desc": "A vulnerability was detected in ExpressLRS ExpressLRS-Configurator up to 1.8.3. This affects the function build of the file src/api/src/library/Platformio/index.ts of the component API Server. Performing a manipulation of the argument Target results in os command injection. The a",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155993",
-   "epss": 1.9
-  },
-  {
-   "id": "CVE-2026-155996",
-   "published": "2026-12-20",
-   "severity": "high",
-   "score": 7.3,
-   "desc": "A vulnerability was found in ExpressLRS ExpressLRS-Configurator 1.8.3. Impacted is the function connectToSerialDevice of the file src/api/src/graphql/resolvers/SerialMonitor.resolver.ts of the component Serial Monitor API. The manipulation of the argument port results in missing ",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155996",
-   "epss": null
+   "epss": 0.4
   },
   {
    "id": "CVE-2026-156004",
@@ -922,7 +1534,7 @@
    "score": 8.8,
    "desc": "PinePods before 0.9.3 contains an improper authentication vulnerability in the OIDC login callback in rust-api/src/handlers/auth.rs that matches accounts by unverified email without checking email_verified or the OIDC subject. Attackers with an identity provider account can set t",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156004",
-   "epss": null
+   "epss": 0.8
   },
   {
    "id": "CVE-2026-156006",
@@ -931,7 +1543,7 @@
    "score": 7.5,
    "desc": "openGraphScraper through 6.14.1 contains an allocation of resources without limits vulnerability in requestAndResultsFormatter() in lib/request.ts that buffers entire fetched response bodies without size checks. Attackers controlling a URL passed to ogs() can serve a response of ",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156006",
-   "epss": null
+   "epss": 0.6
   },
   {
    "id": "CVE-2026-156008",
@@ -940,16 +1552,7 @@
    "score": 8.8,
    "desc": "Dolibarr ERP CRM through 24.0.4 contains a code injection vulnerability in the updatesource and updatecontent actions of htdocs/website/index.php that allows authenticated users to bypass PHP code checks. Users with only website write permission can submit PAGE_CONTENT where head",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156008",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-156009",
-   "published": "2026-12-20",
-   "severity": "high",
-   "score": 8.1,
-   "desc": "Dolibarr ERP CRM through 24.0.4 contains a missing authorization vulnerability in htdocs/dav/fileserver.php that lets internal users access ECM documents without ECM permissions. Authenticated users lacking ECM rights can send WebDAV requests to list, read, upload, overwrite and ",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156009",
-   "epss": null
+   "epss": 0.7
   },
   {
    "id": "CVE-2026-156010",
@@ -958,7 +1561,7 @@
    "score": 7.2,
    "desc": "Daptin before 0.13.76 contains an SQL injection vulnerability in the world remove_column action that allows administrative attackers to execute arbitrary SQL by supplying unvalidated identifiers. Attackers can inject crafted column_name values or stored world_schema_json table na",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156010",
-   "epss": null
+   "epss": 0.5
   },
   {
    "id": "CVE-2026-156016",
@@ -967,16 +1570,7 @@
    "score": 8.8,
    "desc": "rConfig Core 8.0.0 before 8.3.6 contains a missing authorization vulnerability in the PATCH /api/settings/email/{id} endpoint that allows any authenticated user to change the SMTP server. Attackers can redirect outgoing mail to a controlled SMTP server, then request an administra",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156016",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-156017",
-   "published": "2026-12-20",
-   "severity": "high",
-   "score": 8.8,
-   "desc": "rConfig Core 8.2.4 before 8.3.6 contains a CRLF injection vulnerability in the PUT /api/settings/timezone/{id} endpoint that lets any authenticated user write unvalidated values into the .env file. Attackers can inject line breaks to set variables like APP_PREVIOUS_KEYS and SESSI",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156017",
-   "epss": null
+   "epss": 0.8
   },
   {
    "id": "CVE-2026-156018",
@@ -985,7 +1579,7 @@
    "score": 8.8,
    "desc": "rConfig Core 8.0.0 before 8.3.6 and Pro 8.0.0 before 8.5.1 contain a password reset poisoning vulnerability because ForgotPasswordController builds reset links from the Host header with TrustHosts disabled. Unauthenticated attackers can request resets with an attacker-controlled ",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156018",
-   "epss": null
+   "epss": 0.6
   },
   {
    "id": "CVE-2026-156020",
@@ -994,7 +1588,7 @@
    "score": 8.3,
    "desc": "Birkly CMS before 0.0.3 contains an incorrect authorization vulnerability in the MCP cms_admin_action tool that lets read-only connections perform write and administrative actions. Attackers holding a read-only viewer MCP API key can edit content, install or delete plugins, chang",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156020",
-   "epss": null
+   "epss": 0.4
   },
   {
    "id": "CVE-2026-156022",
@@ -1003,7 +1597,7 @@
    "score": 7.6,
    "desc": "Mission Control before 2.4.1 contains an authorization bypass vulnerability that allows operator-scoped agent API keys to read and modify other agents by omitting self-access checks. Attackers can overwrite another agent's role and gateway_config, inject session messages, obtain ",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156022",
-   "epss": null
+   "epss": 0.7
   },
   {
    "id": "CVE-2026-156024",
@@ -1012,16 +1606,7 @@
    "score": 7.5,
    "desc": "svgpath before 2.7.3 contains a regular expression denial of service vulnerability in the CMD_SPLIT_RE pattern of lib/transform_parse.js, reached through SvgPath.prototype.transform(). Attackers can supply a transform string with a command name and long whitespace run lacking a c",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156024",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-156025",
-   "published": "2026-12-20",
-   "severity": "high",
-   "score": 7.2,
-   "desc": "Portabase 1.33.0 before 1.38.0 contains a privilege escalation vulnerability in the enforceRoleHierarchy() guard that checks only the top-level role while persisting data.role. Authenticated administrators can send POST /api/auth/admin/update-user with a non-superadmin top-level ",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156025",
-   "epss": null
+   "epss": 0.6
   },
   {
    "id": "CVE-2026-156026",
@@ -1030,34 +1615,7 @@
    "score": 7.7,
    "desc": "Portabase before 1.38.0 contains an information disclosure vulnerability in createAgentAction that allows authenticated organization managers to obtain the instance-wide master encryption key embedded in returned edge keys. Attackers can create an agent, base64-decode the edge ke",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156026",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-156038",
-   "published": "2026-12-20",
-   "severity": "high",
-   "score": 8.2,
-   "desc": "The TSMF dynamic virtual channel in the FreeRDP client before 3.34.0 has a use-after-free because tsmf_on_close stops only the stream matching callback->stream_id, then frees the channel callback while another stream's ack thread still references it. A malicious RDP server can se",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156038",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-156054",
-   "published": "2026-12-20",
-   "severity": "high",
-   "score": 8.7,
-   "desc": "WWBN AVideo before 29.11.0 contains a stored cross-site scripting vulnerability in the Live plugin restream-logs admin view that allows authenticated streamers to inject scripts via the unescaped logFile value. Attackers owning a restream destination can submit a crafted logFile ",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156054",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-156059",
-   "published": "2026-12-20",
-   "severity": "high",
-   "score": 7.5,
-   "desc": "Parse Server from 9.12.0-alpha.9 before 9.12.0-alpha.10 contains an inefficient algorithmic complexity flaw in query condition processing, which records every searched object and array and becomes very slow when conditions contain a very large number of nested objects or arrays. ",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156059",
-   "epss": null
+   "epss": 0.4
   },
   {
    "id": "CVE-2026-156062",
@@ -1066,7 +1624,7 @@
    "score": 7.5,
    "desc": "Craft CMS from 5.0.0 before 5.12.0 contains an improper authorization vulnerability that allows unauthenticated attackers to modify inactive user accounts by submitting public registration requests with their email address. Attackers can send a users/save-user request to read ina",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156062",
-   "epss": null
+   "epss": 0.6
   },
   {
    "id": "CVE-2026-156078",
@@ -1075,34 +1633,7 @@
    "score": 7.1,
    "desc": "SiYuan before 3.9.0 contains a stored cross-site scripting vulnerability that allows attackers to inject HTML by embedding malicious date display values in database rollups. Attackers can distribute crafted notebooks that, when imported and opened, execute code with the permissio",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156078",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-156079",
-   "published": "2026-12-20",
-   "severity": "high",
-   "score": 8.8,
-   "desc": "SiYuan before 3.9.0 contains a stored cross-site scripting vulnerability that allows attackers to inject HTML by embedding malicious stored calculation output in database footers. Attackers can distribute a crafted notebook that, when imported and its database opened, executes co",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156079",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-156080",
-   "published": "2026-12-20",
-   "severity": "high",
-   "score": 8.6,
-   "desc": "SiYuan before 3.9.0 contains a stored cross-site scripting vulnerability that allows attackers to inject HTML through number formatting text in database fields. Attackers can distribute crafted notebooks that, when imported and opened in database views or the block attribute pane",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156080",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-156091",
-   "published": "2026-12-20",
-   "severity": "high",
-   "score": 7.5,
-   "desc": "Grav API plugin before 1.1.31 contains a privilege escalation vulnerability that allows non-super-admin user managers to read pending invitation acceptance tokens via GET /api/v1/invitations. Attackers holding api.users.write can accept a super admin's pending invitation through ",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156091",
-   "epss": null
+   "epss": 0.3
   },
   {
    "id": "CVE-2026-156092",
@@ -1111,7 +1642,7 @@
    "score": 8.0,
    "desc": "OpenRemote or-dashboard-builder before 1.35.1, as used in OpenRemote Manager, renders the dashboard screenPresets displayName through Lit's unsafeHTML without encoding, causing stored cross-site scripting. A tenant user with write:insights can plant a shared dashboard whose scrip",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156092",
-   "epss": null
+   "epss": 0.8
   },
   {
    "id": "CVE-2026-156094",
@@ -1120,7 +1651,7 @@
    "score": 8.1,
    "desc": "JupyterLab 3.0.0 before 4.6.7 and 4.7.0 pre-releases before 4.7.0rc0, and Jupyter Notebook 7.0.0 before 7.6.6, contain a cross-site scripting vulnerability because the placeholder text of the Contextual Help panel and the JSON Settings Editor error pane is built as HTML from unes",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156094",
-   "epss": null
+   "epss": 0.6
   },
   {
    "id": "CVE-2026-156098",
@@ -1129,7 +1660,7 @@
    "score": 8.1,
    "desc": "JupyterLab 4.0.0a25 before 4.6.7 and 4.7.0a0 before 4.7.0b3, and Jupyter Notebook 7.0.0 before 7.6.6 and 7.7.0a0 before 7.7.0b3, contain a cross-site scripting vulnerability because table of contents heading numbers, seeded from the notebook's toc.base_numbering metadata, are ins",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156098",
-   "epss": null
+   "epss": 0.6
   },
   {
    "id": "CVE-2026-156100",
@@ -1138,16 +1669,7 @@
    "score": 8.1,
    "desc": "The Settings Editor import in JupyterLab 4.4.0 before 4.6.7 and 4.7.0 pre-releases before 4.7.0rc0, and in Notebook 7.4.0 before 7.6.6, lists only section names, pre-ticks every section, and imports unticked sections anyway. A crafted settings file that a user imports can bind or",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156100",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-156101",
-   "published": "2026-12-20",
-   "severity": "high",
-   "score": 8.1,
-   "desc": "JupyterLab 4.5.7 before 4.6.7 and 4.7.0a0 before 4.7.0rc0, as bundled in Notebook 7, skips the \"Run Command?\" prompt for Markdown-cell command links once all code cells are trusted, which saving, clearing outputs, or adding a cell achieves without user trust. Attackers can share ",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156101",
-   "epss": null
+   "epss": 0.6
   },
   {
    "id": "CVE-2026-156102",
@@ -1156,34 +1678,7 @@
    "score": 8.1,
    "desc": "JupyterLab 0.25.0 before 4.6.7 and 4.7.0a0 before 4.7.0rc0, and Jupyter Notebook 7.0.0 before 7.6.6 and 7.7.0a0 before 7.7.0rc0, contain a cross-site scripting vulnerability because the Vega renderer is registered as safe for untrusted content and never checks whether outputs are",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156102",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-156103",
-   "published": "2026-12-20",
-   "severity": "high",
-   "score": 8.1,
-   "desc": "JupyterLab 0.24.0 before 4.6.7 and 4.7.0a0 before 4.7.0rc0, and Jupyter Notebook 7.0.0 before 7.6.6 and 7.7.0a0 before 7.7.0rc0, render saved update_display_data outputs as trusted although Jupyter Server's notebook signer does not check them, causing cross-site scripting. An att",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156103",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-156109",
-   "published": "2026-12-20",
-   "severity": "high",
-   "score": 8.3,
-   "desc": "OpenTofu before 1.12.13 and 1.13.0 before 1.13.11 does not enforce the configured bastion_host_key in its SSH communicator, because the bastion SSH client configuration is built with the target's host_key instead. Attackers able to impersonate or redirect the bastion endpoint can",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156109",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-156111",
-   "published": "2026-12-20",
-   "severity": "high",
-   "score": 8.1,
-   "desc": "http4k-format-fory from 6.58.0.0 before 6.65.0.0-ee contains an insecure deserialization vulnerability because its standardConfig() disables Fory class registration, allowing unauthenticated attackers to instantiate arbitrary classes. Attackers can embed server-classpath class na",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156111",
-   "epss": null
+   "epss": 0.6
   },
   {
    "id": "CVE-2026-156127",
@@ -1192,16 +1687,7 @@
    "score": 7.6,
    "desc": "Snipe-IT before 8.8.1 contains an unrestricted file upload vulnerability that allows authenticated users with asset-audit permission to bypass extension validation by submitting files through the legacy image field. Attackers can upload files with disallowed extensions such as .p",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156127",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-156138",
-   "published": "2026-12-20",
-   "severity": "high",
-   "score": 7.6,
-   "desc": "Snipe-IT before 8.8.1 contains a race condition vulnerability in POST /api/v1/imports that allows authenticated users with import permission to overwrite other users' uploaded CSV files via colliding storage keys. Attackers can upload a same-named CSV within the same second, caus",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156138",
-   "epss": null
+   "epss": 0.6
   },
   {
    "id": "CVE-2026-156144",
@@ -1210,43 +1696,7 @@
    "score": 8.7,
    "desc": "Snipe-IT before 8.8.1 contains a CSS sanitizer bypass vulnerability in show_custom_css() that allows authenticated superusers to load external resources via unsanitized image-set() and image() functions. Attackers can combine attribute selectors with background-image rules to exf",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156144",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-156161",
-   "published": "2026-12-20",
-   "severity": "high",
-   "score": 8.1,
-   "desc": "Coder before 2.29.30, 2.30.0 before 2.34.22, 2.35.0 before 2.37.15, 2.38.0 before 2.38.11, and 2.39.0 before 2.39.5 contains a race condition in first-user setup, which checks the user count without a lock before creating the site owner. Unauthenticated attackers can send concurr",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156161",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-156171",
-   "published": "2026-12-20",
-   "severity": "high",
-   "score": 7.5,
-   "desc": "Wasmtime before 36.0.24, 37.0.0 before 48.0.11, 49.0.0 before 50.0.4, and 51.0.0 before 51.0.1 has a fuel accounting flaw where Cranelift's loop-invariant code motion hoists expensive computation out of loops while its fuel instrumentation remains in the loop. Attackers can suppl",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156171",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-156175",
-   "published": "2026-12-20",
-   "severity": "high",
-   "score": 7.5,
-   "desc": "Wasmtime before 36.0.24, 37.0.0 before 48.0.11, 49.0.0 before 50.0.4, and 51.0.0 before 51.0.1 lacks Spectre bounds-check guards for the bulk memory operations memory.copy and memory.fill when explicit bounds-checking is enabled. A malicious Wasm guest with high-precision timing ",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156175",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-156181",
-   "published": "2026-12-20",
-   "severity": "high",
-   "score": 8.8,
-   "desc": "BerriAI LiteLLM 1.87.0 before 1.108.25, 1.109.0 before 1.112.2, and 1.113.0.dev1 before 1.113.0rc2 contains a server-side request forgery vulnerability because the Gemini managed agents /v1beta/agents routes do not restrict caller-supplied request fields such as the provider endp",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156181",
-   "epss": null
+   "epss": 0.8
   },
   {
    "id": "CVE-2026-85461",
@@ -1255,25 +1705,7 @@
    "score": 7.5,
    "desc": "A flaw was found in quay-builder where a registration JSON Web Token (JWT), used for authenticating the builder, is logged at an informational level during startup. This sensitive token is printed verbatim in container logs, which can be accessed by users with namespace view perm",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85461",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-85462",
-   "published": "2026-12-20",
-   "severity": "high",
-   "score": 8.7,
-   "desc": "A flaw was found in quay-operator. When the operator is installed in AllNamespaces mode, its permissions are elevated to a ClusterRole, granting excessive cluster-wide wildcard verbs on various resources such as secrets and pods. An attacker who has compromised the operator pod c",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85462",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-85463",
-   "published": "2026-12-20",
-   "severity": "high",
-   "score": 7.6,
-   "desc": "A flaw was found in the quay-operator. A low-privileged user, by creating a QuayRegistry, can manipulate the operator to claim or contest a network route's hostname. This bypasses security mechanisms intended to prevent unauthorized hostname assignments. This vulnerability could ",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85463",
-   "epss": null
+   "epss": 0.9
   },
   {
    "id": "CVE-2026-85470",
@@ -1282,7 +1714,7 @@
    "score": 7.1,
    "desc": "A flaw was found in quay/quay-builder-qemu. The entrypoint script incorrectly enables shell xtrace (`set -x`), which causes sensitive user data, including SSH keys and registry pull secrets, to be written to container logs. A local attacker with `pods/log` or node filesystem acce",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85470",
-   "epss": null
+   "epss": 0.3
   },
   {
    "id": "CVE-2026-85472",
@@ -1291,1183 +1723,808 @@
    "score": 8.6,
    "desc": "A flaw was found in Quay. The proxy-cache client and repository mirror worker do not properly validate the WWW-Authenticate realm Uniform Resource Locator (URL) provided by an upstream registry. A remote attacker, by controlling or compromising an upstream registry, could redirec",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85472",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-91975",
-   "published": "2026-12-20",
-   "severity": "high",
-   "score": 8.8,
-   "desc": "xoa-updater before 0.53.0 in Xen Orchestra Appliance uses the vm-data/system-account-xoa-password XenStore entry to set the xoa SSH password, leaving it in cleartext in XenStore, which is accessible outside the guest and logged unmasked. Low-privileged users can retrieve it via t",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91975",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-91976",
-   "published": "2026-12-20",
-   "severity": "high",
-   "score": 8.1,
-   "desc": "Xen Orchestra xo-server-auth-ldap before 0.10.14 contains an authentication bypass vulnerability that allows remote attackers to sign in as any LDAP user by passing a null password to session.signIn. The null value skips empty-password checks and becomes an LDAP unauthenticated s",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91976",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-95681",
-   "published": "2026-12-20",
-   "severity": "high",
-   "score": 7.7,
-   "desc": "IBM Sterling B2B Integrator 6.2.1.0 through 6.2.1.3 and 6.2.2.0 through 6.2.2.2, and IBM Sterling File Gateway 6.2.1.0 through 6.2.1.3 and 6.2.2.0 through 6.2.2.2 are vulnerable to server-side request forgery (SSRF), caused by improper validation of user inputs.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95681",
-   "epss": null
-  },
-  {
-   "id": "CVE-2026-155295",
-   "published": "2026-12-18",
-   "severity": "critical",
-   "score": 10.0,
-   "desc": "A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1640_B20260528. Impacted is the function getVpnAccountCfg/setVpnAccountCfg/delVpnAccountCfg of the component shttpd. The manipulation leads to missing authentication. It is possible to initiate the attack remot",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155295",
-   "epss": 1.0
-  },
-  {
-   "id": "CVE-2026-155597",
-   "published": "2026-12-18",
-   "severity": "critical",
-   "score": 9.6,
-   "desc": "ZITADEL from 4.15.2 before 4.20.8 contains a privilege escalation vulnerability that allows organization administrators to impersonate users in other organizations by creating service users with a chosen existing user ID. Attackers can supply a victim's userId via the Management ",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155597",
-   "epss": 0.5
-  },
-  {
-   "id": "CVE-2026-155680",
-   "published": "2026-12-18",
-   "severity": "critical",
-   "score": 9.1,
-   "desc": "GuruxDLMS.c before 9.0.2608.1701 contains an out-of-bounds write vulnerability in apdu_parsePDU() that allows remote unauthenticated attackers to overflow the 8-byte sourceSystemTitle field via unciphered AARQ requests. Attackers can send a crafted AARQ with an oversized calling-",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155680",
-   "epss": 1.1
-  },
-  {
-   "id": "CVE-2026-128891",
-   "published": "2026-12-18",
-   "severity": "critical",
-   "score": 9.8,
-   "desc": "IBM Netezza Appliance CallHome 1.0.0.0 - 1.0.2.7, NPS 11.3.0.2-IF2 - 11.3.1.5, Cyclops 11.3.0.2-IF2 - 11.3.1.5, and Platform 1.0.0.0 - 1.0.2.0 SP04 could allow a remote attacker to execute arbitrary code due to use of a format string with an unbounded '%s' placeholder.",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128891",
-   "epss": 0.8
-  },
-  {
-   "id": "CVE-2026-155908",
-   "published": "2026-12-18",
-   "severity": "critical",
-   "score": 9.8,
-   "desc": "Agenta before 0.133.2 contains a use of default credentials vulnerability that allows unauthenticated remote attackers to gain administrator access when AGENTA_AUTH_KEY is unset or left as 'replace-me'. Attackers can send 'Authorization: Access replace-me' to /api/admin/ routes t",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155908",
-   "epss": 1.2
-  },
-  {
-   "id": "CVE-2026-155911",
-   "published": "2026-12-18",
-   "severity": "critical",
-   "score": 9.8,
-   "desc": "LinkPi ENC1 builds 20231130 through 20260930 contain a missing authentication vulnerability in /link/relay.php that allows unauthenticated attackers to invoke arbitrary Link\\Ctx class methods via the JSON url parameter. Attackers can call Root::delResFile with a crafted data para",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155911",
    "epss": 0.7
-  },
-  {
-   "id": "CVE-2026-155912",
-   "published": "2026-12-18",
-   "severity": "critical",
-   "score": 9.8,
-   "desc": "LinkPi ENC1 firmware builds 20260731 through 20260930 contain an unauthenticated OS command injection vulnerability in the /link/upgrade.php endpoint, which lacks the session.php login check. Attackers can inject shell metacharacters into the name JSON parameter of the update act",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155912",
-   "epss": 2.3
-  },
-  {
-   "id": "CVE-2026-155920",
-   "published": "2026-12-18",
-   "severity": "critical",
-   "score": 9.8,
-   "desc": "llama.cpp b12658 through b13467 contains an out-of-bounds read and write vulnerability in deserialize_tensor() that allows unauthenticated remote attackers to bypass bounds checks using zero-stride quantized tensors. Attackers can send a GRAPH_COMPUTE request to ggml-rpc-server w",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155920",
-   "epss": 0.8
-  },
-  {
-   "id": "CVE-2026-155593",
-   "published": "2026-12-18",
-   "severity": "high",
-   "score": 7.5,
-   "desc": "ZITADEL from 4.0.0 before 4.20.8 contains an unauthenticated information disclosure vulnerability in the /saml/v2/attribute endpoint that answers SAML attribute queries without checking the requester. Attackers knowing a login name and any SAML application identifier can read use",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155593",
-   "epss": 0.5
-  },
-  {
-   "id": "CVE-2026-155595",
-   "published": "2026-12-18",
-   "severity": "high",
-   "score": 7.3,
-   "desc": "ZITADEL 4.0.0 before 4.20.8 contains an authorization bypass vulnerability in the User Service v2 password_reset endpoint that returns reset codes without the user.write permission. Malicious application operators holding a victim token with the ZITADEL API audience can request t",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155595",
-   "epss": 0.5
-  },
-  {
-   "id": "CVE-2026-155599",
-   "published": "2026-12-18",
-   "severity": "high",
-   "score": 7.4,
-   "desc": "VoidAuth through 1.19.4 contains an authentication bypass vulnerability that allows attackers to skip TOTP multi-factor authentication by enrolling passkeys through password-reset endpoints. Attackers holding a victim's password-reset link can call /api/public/reset_password/pass",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155599",
-   "epss": 0.7
-  },
-  {
-   "id": "CVE-2026-155626",
-   "published": "2026-12-18",
-   "severity": "high",
-   "score": 8.1,
-   "desc": "GoTrue through 1.0.1 contains an account pre-hijacking vulnerability in internalExternalProviderCallback that confirms unconfirmed accounts on external provider login without clearing the existing encrypted_password. Unauthenticated attackers can register a victim's email via POS",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155626",
-   "epss": 0.4
-  },
-  {
-   "id": "CVE-2026-155651",
-   "published": "2026-12-18",
-   "severity": "high",
-   "score": 7.5,
-   "desc": "pdf-reader through 2.16.0 contains an infinite loop vulnerability in PDF::Reader::Filter::Depredict#tiff_depredict that allows attackers to hang parsing by supplying non-positive /Columns or /Colors values. Attackers can craft a small PDF whose xref stream uses /Predictor 2 with ",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155651",
-   "epss": 0.8
-  },
-  {
-   "id": "CVE-2026-155655",
-   "published": "2026-12-18",
-   "severity": "high",
-   "score": 7.2,
-   "desc": "RaspAP raspap-webgui through 3.6.0 contains an OS command injection vulnerability in saveDHCPConfig that allows authenticated administrators to execute commands via the interface POST parameter. Attackers can save a DHCP configuration for an interface name containing shell metach",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155655",
-   "epss": 2.7
-  },
-  {
-   "id": "CVE-2026-155631",
-   "published": "2026-12-18",
-   "severity": "high",
-   "score": 7.1,
-   "desc": "olsrd 0.5.6 through 0.9.8 contains an out-of-bounds write vulnerability in olsr_calculate_tc_border() that uses unchecked TC message border flags as byte indexes. Unauthenticated adjacent attackers acting as symmetric neighbours can send crafted TC messages with invalid border fl",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155631",
-   "epss": 0.5
-  },
-  {
-   "id": "CVE-2026-155645",
-   "published": "2026-12-18",
-   "severity": "high",
-   "score": 8.1,
-   "desc": "phpxmlrpc before 4.11.7 contains a PHP code injection vulnerability in Wrapper::buildWrapMethodSource that allows malicious XML-RPC servers to execute code by supplying unescaped method names. Attackers controlling or intercepting a server can return a system.listMethods name con",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155645",
-   "epss": 0.8
-  },
-  {
-   "id": "CVE-2026-155682",
-   "published": "2026-12-18",
-   "severity": "high",
-   "score": 8.1,
-   "desc": "Nextcloud Server before 33.0.11, 34.0.6 and 35.0.3 contains a two-factor authentication bypass vulnerability that allows attackers with a known password to skip the second factor by appending a NUL byte to the login name. On databases comparing NUL bytes literally such as SQLite,",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155682",
-   "epss": 0.7
-  },
-  {
-   "id": "CVE-2026-155794",
-   "published": "2026-12-18",
-   "severity": "high",
-   "score": 7.5,
-   "desc": "svglib before 2.6.0 contains an uncontrolled resource consumption vulnerability in svg2rlg() because the use clone budget in _UseExpansionCounter.allow_clone ignores element size. Attackers can supply a small SVG where many use elements reference one element with a huge d or poin",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155794",
-   "epss": 0.7
-  },
-  {
-   "id": "CVE-2026-155809",
-   "published": "2026-12-18",
-   "severity": "high",
-   "score": 8.8,
-   "desc": "qcadoo MES before 3.2.3 contains a missing authorization vulnerability in the plugin installer of the qcadoo framework, where the performDownload.html action of PluginManagmentUrlController has no role check and the security configuration requires only an authenticated session. A",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155809",
-   "epss": 0.7
-  },
-  {
-   "id": "CVE-2026-32855",
-   "published": "2026-12-18",
-   "severity": "high",
-   "score": 8.6,
-   "desc": "IFM (Improved File Manager) before 4.2.0 contains a server-side request forgery vulnerability in the remoteUpload function in src/main.php, where checkUrlSsrf() validates the host returned by parse_url() on the raw URL but the cURL request is made to urldecode() of that URL. An a",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32855",
-   "epss": 0.8
-  },
-  {
-   "id": "CVE-2026-32858",
-   "published": "2026-12-18",
-   "severity": "high",
-   "score": 7.1,
-   "desc": "ServerKit before 1.7.114 contains a missing authorization vulnerability in the workspace creation endpoint, where create_workspace() in backend/app/api/workspaces.py is protected only by @jwt_required() and performs no role check. An authenticated user with the read-only viewer r",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32858",
-   "epss": 0.4
-  },
-  {
-   "id": "CVE-2026-13085",
-   "published": "2026-12-18",
-   "severity": "high",
-   "score": 7.8,
-   "desc": "A flaw was found in PackageKit when used with the classic DNF backend. UpgradeSystem does not validate the caller-supplied distro_id before using it as release_ver in root-owned cache paths under /var/cache/PackageKit. A local unprivileged user can supply path-traversal sequences",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13085",
-   "epss": 0.3
-  },
-  {
-   "id": "CVE-2026-154625",
-   "published": "2026-12-18",
-   "severity": "high",
-   "score": 7.1,
-   "desc": "A vulnerability was identified in JetKVM up to 0.5.11. This vulnerability affects the function handleLocalWebRTCSignal of the file web.go of the component Local WebRTC Signaling Endpoint. Such manipulation leads to missing origin validation in websockets. The attack can be execut",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154625",
-   "epss": 0.2
-  },
-  {
-   "id": "CVE-2026-155490",
-   "published": "2026-12-18",
-   "severity": "high",
-   "score": 8.5,
-   "desc": "A privilege escalation flaw was found in Migration Toolkit for Virtualization (MTV). Via OLMv0 role aggregation, a namespace-scoped user with edit permissions can access MTV custom resources that the forklift controller and operator process with cluster-wide privileges. A user-co",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155490",
-   "epss": 0.7
-  },
-  {
-   "id": "CVE-2026-155810",
-   "published": "2026-12-18",
-   "severity": "high",
-   "score": 7.1,
-   "desc": "Ghost Commander File Manager before 1.64.2b5 contains a path traversal vulnerability in FileCommander.getFileUriFromContentUri(), where the filename returned in the OpenableColumns.DISPLAY_NAME column by an external content provider is used to build a temporary file path without ",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155810",
-   "epss": 0.3
-  },
-  {
-   "id": "CVE-2026-155890",
-   "published": "2026-12-18",
-   "severity": "high",
-   "score": 7.5,
-   "desc": "venomous-maker Grav before 1.21.0 contains an inefficient algorithmic complexity vulnerability in grav_str_hash() that hashes HashMap string keys with an unseeded 31-bit FNV-1a function. Attackers can send JSON objects, query strings, form fields, cookies, or headers with precomp",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155890",
-   "epss": 0.7
-  },
-  {
-   "id": "CVE-2026-155891",
-   "published": "2026-12-18",
-   "severity": "high",
-   "score": 7.5,
-   "desc": "venomous-maker Grav 1.13.0 before 1.21.0 contains an uncontrolled resource allocation vulnerability in HTTP/2 header block assembly in lib/net/grpc.grav and lib/net/http2.grav. Unauthenticated remote attackers can open an h2c connection to a GrpcServer and send CONTINUATION frame",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155891",
-   "epss": 0.8
-  },
-  {
-   "id": "CVE-2026-155892",
-   "published": "2026-12-18",
-   "severity": "high",
-   "score": 7.5,
-   "desc": "venomous-maker Grav 1.13.0 before 1.21.0 contains a denial of service vulnerability in grav_hp_decode() in lib/net/http2.grav that lacks any decoded header list size limit. Unauthenticated attackers can insert a large HPACK dynamic table entry and reference it repeatedly with one",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155892",
-   "epss": 0.7
-  },
-  {
-   "id": "CVE-2026-155893",
-   "published": "2026-12-18",
-   "severity": "high",
-   "score": 7.5,
-   "desc": "venomous-maker Grav 1.17.0 before 1.21.0 contains an allocation of resources without limits vulnerability in GrpcConn.onHeaders() in lib/net/grpc.grav that allows unauthenticated remote attackers to exhaust memory. Attackers can open one h2c connection and send HEADERS frames on ",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155893",
-   "epss": 0.8
-  },
-  {
-   "id": "CVE-2026-155895",
-   "published": "2026-12-18",
-   "severity": "high",
-   "score": 7.5,
-   "desc": "venomous-maker Grav 1.13.0 before 1.21.0 contains an improper restriction of recursive references vulnerability in YamlParser.nodeAt() and the flow collection parser in lib/data/yaml.grav. Attackers can submit a small YAML document with nested anchors and aliases to Yaml.parse() ",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155895",
-   "epss": 0.7
-  },
-  {
-   "id": "CVE-2026-155903",
-   "published": "2026-12-18",
-   "severity": "high",
-   "score": 7.5,
-   "desc": "venomous-maker Grav before 1.21.0 contains an algorithmic complexity vulnerability in FormData.parse in lib/net/http.grav that accepts client-chosen multipart boundaries up to 16384 bytes. Unauthenticated attackers can send multipart/form-data requests with long boundaries and ne",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155903",
-   "epss": 0.7
-  },
-  {
-   "id": "CVE-2026-155909",
-   "published": "2026-12-18",
-   "severity": "high",
-   "score": 7.6,
-   "desc": "TastyIgniter ti-ext-api before 4.6.1 contains an authorization bypass vulnerability in the Orders API accept() and reject() actions that lack staff-only checks and customer ownership scoping. Authenticated customers can send POST requests to the order accept or reject endpoints w",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155909",
-   "epss": 0.7
-  },
-  {
-   "id": "CVE-2026-155914",
-   "published": "2026-12-18",
-   "severity": "high",
-   "score": 7.8,
-   "desc": "GPy 1.8.1 before 1.16.1 contains an eval injection vulnerability in Model.from_dict() that passes the deserialized model \"class\" string to eval(). Attackers can supply a crafted saved model JSON or gzip-compressed .zip file to execute Python code when a user loads it with load_mo",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155914",
-   "epss": 0.3
-  },
-  {
-   "id": "CVE-2026-155915",
-   "published": "2026-12-18",
-   "severity": "high",
-   "score": 7.8,
-   "desc": "yq 4.35.1 through 4.55.1 contains a code injection vulnerability in the Lua output encoder that writes !!int, !!bool or !!float tagged scalar values unquoted into generated Lua source. Attackers controlling input documents converted with yq -o=lua can supply tagged scalars contai",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155915",
-   "epss": 0.3
-  },
-  {
-   "id": "CVE-2026-155917",
-   "published": "2026-12-18",
-   "severity": "high",
-   "score": 7.8,
-   "desc": "ComfyUI-Easy-Use 1.3.6 through 1.4.2 contains an eval injection vulnerability in evaluate_formula() that allows attackers to execute Python code via formula widget values. Attackers can craft a workflow with easy simpleMath or easy simpleMathDual nodes that traverses object subcl",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155917",
-   "epss": 0.3
-  },
-  {
-   "id": "CVE-2026-155918",
-   "published": "2026-12-18",
-   "severity": "high",
-   "score": 7.0,
-   "desc": "Sudo 1.8.6 through 1.9.17p2 contains a privilege escalation vulnerability that allows local users to bypass site Defaults settings because sudo_sss_getdefs() treats failed SSSD cn=defaults queries as non-fatal. Users with an SSSD sudo rule can freeze their sudo process via the cg",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155918",
-   "epss": 0.2
   }
  ],
  "advisories": [
   {
-   "id": "GHSA-r86g-382c-jjp2",
-   "cve": "CVE-2026-34583",
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
    "severity": "high",
-   "summary": "TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering",
-   "published": "2026-12-18",
-   "url": "https://github.com/advisories/GHSA-r86g-382c-jjp2",
-   "ecosystem": "npm",
-   "package": "terriajs-server",
-   "vulnerable_range": "< 5.0.0-alpha.2",
-   "patched": "5.0.0-alpha.2",
-   "epss": null
-  },
-  {
-   "id": "GHSA-m257-f4fp-gr9f",
-   "cve": "CVE-2026-61657",
-   "severity": "high",
-   "summary": "zserio-runtime: Denial of service via unchecked variable-size array preallocation",
-   "published": "2026-12-18",
-   "url": "https://github.com/advisories/GHSA-m257-f4fp-gr9f",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
    "ecosystem": "maven",
-   "package": "io.github.ndsev:zserio-runtime",
-   "vulnerable_range": "< 2.18.2",
-   "patched": "2.18.2",
+   "package": "com.vaadin:vaadin",
+   "vulnerable_range": ">= 10.0.22, <= 10.0.26",
+   "patched": "14.14.12",
    "epss": null
   },
   {
-   "id": "GHSA-w2xj-4v44-6rqr",
-   "cve": "",
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
    "severity": "high",
-   "summary": "plumber: Remote Code Execution and Arbitrary File Read from Untrusted Repositories",
-   "published": "2026-12-18",
-   "url": "https://github.com/advisories/GHSA-w2xj-4v44-6rqr",
-   "ecosystem": "actions",
-   "package": "getplumber/plumber",
-   "vulnerable_range": "<= 0.3.86",
-   "patched": "0.3.87",
-   "epss": null
-  },
-  {
-   "id": "GHSA-w2xj-4v44-6rqr",
-   "cve": "",
-   "severity": "high",
-   "summary": "plumber: Remote Code Execution and Arbitrary File Read from Untrusted Repositories",
-   "published": "2026-12-18",
-   "url": "https://github.com/advisories/GHSA-w2xj-4v44-6rqr",
-   "ecosystem": "go",
-   "package": "github.com/getplumber/plumber",
-   "vulnerable_range": "<= 0.3.86",
-   "patched": "0.3.87",
-   "epss": null
-  },
-  {
-   "id": "GHSA-5948-5q78-cvg6",
-   "cve": "",
-   "severity": "high",
-   "summary": "pretalx: Stored Cross-Site Scripting in Organiser Backend",
-   "published": "2026-12-18",
-   "url": "https://github.com/advisories/GHSA-5948-5q78-cvg6",
-   "ecosystem": "pip",
-   "package": "pretalx",
-   "vulnerable_range": "< 2026.2.0",
-   "patched": "2026.2.0",
-   "epss": null
-  },
-  {
-   "id": "GHSA-x786-6gw9-p85p",
-   "cve": "CVE-2026-143945",
-   "severity": "critical",
-   "summary": "Node.js: V8's JSON parser has a use-after-free",
-   "published": "2026-12-17",
-   "url": "https://github.com/advisories/GHSA-x786-6gw9-p85p",
-   "ecosystem": "npm",
-   "package": "node",
-   "vulnerable_range": ">= 26.0.0, < 26.15.1",
-   "patched": "26.15.1",
-   "epss": null
-  },
-  {
-   "id": "GHSA-w8m6-r35w-9xrq",
-   "cve": "CVE-2026-59872",
-   "severity": "high",
-   "summary": "baserCMS Admin API SQL injection via unvalidated query conditions",
-   "published": "2026-12-17",
-   "url": "https://github.com/advisories/GHSA-w8m6-r35w-9xrq",
-   "ecosystem": "composer",
-   "package": "baserproject/basercms",
-   "vulnerable_range": ">= 5.0.0, <= 5.2.9",
-   "patched": "5.2.10",
-   "epss": null
-  },
-  {
-   "id": "GHSA-v8x5-rchq-jr47",
-   "cve": "CVE-2026-68540",
-   "severity": "high",
-   "summary": "fulgur denial of service via quadratic style processing",
-   "published": "2026-12-17",
-   "url": "https://github.com/advisories/GHSA-v8x5-rchq-jr47",
-   "ecosystem": "rust",
-   "package": "fulgur",
-   "vulnerable_range": ">= 0.6.0, < 0.33.0",
-   "patched": "0.33.0",
-   "epss": null
-  },
-  {
-   "id": "GHSA-qc22-rmgc-vg94",
-   "cve": "CVE-2026-133968",
-   "severity": "critical",
-   "summary": "MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
-   "published": "2026-12-16",
-   "url": "https://github.com/advisories/GHSA-qc22-rmgc-vg94",
-   "ecosystem": "pip",
-   "package": "monailabel",
-   "vulnerable_range": "< 0.8.6",
-   "patched": "0.8.6",
-   "epss": null
-  },
-  {
-   "id": "GHSA-p4f5-76q4-ffq7",
-   "cve": "CVE-2026-140097",
-   "severity": "critical",
-   "summary": "Vite: Network-exposed development server permits remote code execution",
-   "published": "2026-12-16",
-   "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
-   "ecosystem": "npm",
-   "package": "vite",
-   "vulnerable_range": ">= 8.3.0, < 8.3.7",
-   "patched": "8.3.7",
-   "epss": null
-  },
-  {
-   "id": "GHSA-p4f5-76q4-ffq7",
-   "cve": "CVE-2026-140097",
-   "severity": "critical",
-   "summary": "Vite: Network-exposed development server permits remote code execution",
-   "published": "2026-12-16",
-   "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
-   "ecosystem": "npm",
-   "package": "vite",
-   "vulnerable_range": ">= 8.2.0, < 8.2.5",
-   "patched": "8.2.5",
-   "epss": null
-  },
-  {
-   "id": "GHSA-p4f5-76q4-ffq7",
-   "cve": "CVE-2026-140097",
-   "severity": "critical",
-   "summary": "Vite: Network-exposed development server permits remote code execution",
-   "published": "2026-12-16",
-   "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
-   "ecosystem": "npm",
-   "package": "vite",
-   "vulnerable_range": ">= 8.0.0, < 8.1.7",
-   "patched": "8.1.7",
-   "epss": null
-  },
-  {
-   "id": "GHSA-p4f5-76q4-ffq7",
-   "cve": "CVE-2026-140097",
-   "severity": "critical",
-   "summary": "Vite: Network-exposed development server permits remote code execution",
-   "published": "2026-12-16",
-   "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
-   "ecosystem": "npm",
-   "package": "vite",
-   "vulnerable_range": ">= 7.0.0, < 7.3.8",
-   "patched": "7.3.8",
-   "epss": null
-  },
-  {
-   "id": "GHSA-p4f5-76q4-ffq7",
-   "cve": "CVE-2026-140097",
-   "severity": "critical",
-   "summary": "Vite: Network-exposed development server permits remote code execution",
-   "published": "2026-12-16",
-   "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
-   "ecosystem": "npm",
-   "package": "vite",
-   "vulnerable_range": ">= 4.0.0, < 6.4.6",
-   "patched": "6.4.6",
-   "epss": null
-  },
-  {
-   "id": "GHSA-p4f5-76q4-ffq7",
-   "cve": "CVE-2026-140097",
-   "severity": "critical",
-   "summary": "Vite: Network-exposed development server permits remote code execution",
-   "published": "2026-12-16",
-   "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
-   "ecosystem": "npm",
-   "package": "vite-plus",
-   "vulnerable_range": "< 1.5.1",
-   "patched": "1.5.1",
-   "epss": null
-  },
-  {
-   "id": "GHSA-v267-gpq6-pvhv",
-   "cve": "CVE-2026-59719",
-   "severity": "high",
-   "summary": "vllm: Oversized images can exhaust server memory and disrupt service",
-   "published": "2026-12-16",
-   "url": "https://github.com/advisories/GHSA-v267-gpq6-pvhv",
-   "ecosystem": "pip",
-   "package": "vllm",
-   "vulnerable_range": "< 0.25.0",
-   "patched": "0.25.0",
-   "epss": null
-  },
-  {
-   "id": "GHSA-jrxx-w2m8-5hf5",
-   "cve": "CVE-2026-69209",
-   "severity": "high",
-   "summary": "http4s: Unbounded WebSocket message buffering enables denial of service",
-   "published": "2026-12-16",
-   "url": "https://github.com/advisories/GHSA-jrxx-w2m8-5hf5",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
    "ecosystem": "maven",
-   "package": "org.http4s:http4s-ember-core_2.12",
-   "vulnerable_range": "< 0.23.35",
-   "patched": "0.23.35",
+   "package": "com.vaadin:vaadin",
+   "vulnerable_range": ">= 14.9.7, <= 14.9.8",
+   "patched": "14.14.12",
    "epss": null
   },
   {
-   "id": "GHSA-jrxx-w2m8-5hf5",
-   "cve": "CVE-2026-69209",
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
    "severity": "high",
-   "summary": "http4s: Unbounded WebSocket message buffering enables denial of service",
-   "published": "2026-12-16",
-   "url": "https://github.com/advisories/GHSA-jrxx-w2m8-5hf5",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
    "ecosystem": "maven",
-   "package": "org.http4s:http4s-ember-core_2.13",
-   "vulnerable_range": "< 0.23.35",
-   "patched": "0.23.35",
+   "package": "com.vaadin:vaadin",
+   "vulnerable_range": ">= 14.10.0, <= 14.10.12",
+   "patched": "14.14.12",
    "epss": null
   },
   {
-   "id": "GHSA-jrxx-w2m8-5hf5",
-   "cve": "CVE-2026-69209",
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
    "severity": "high",
-   "summary": "http4s: Unbounded WebSocket message buffering enables denial of service",
-   "published": "2026-12-16",
-   "url": "https://github.com/advisories/GHSA-jrxx-w2m8-5hf5",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
    "ecosystem": "maven",
-   "package": "org.http4s:http4s-ember-core_3",
-   "vulnerable_range": "< 0.23.35",
-   "patched": "0.23.35",
+   "package": "com.vaadin:vaadin",
+   "vulnerable_range": ">= 14.11.0, <= 14.11.14",
+   "patched": "14.14.12",
    "epss": null
   },
   {
-   "id": "GHSA-jrxx-w2m8-5hf5",
-   "cve": "CVE-2026-69209",
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
    "severity": "high",
-   "summary": "http4s: Unbounded WebSocket message buffering enables denial of service",
-   "published": "2026-12-16",
-   "url": "https://github.com/advisories/GHSA-jrxx-w2m8-5hf5",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
    "ecosystem": "maven",
-   "package": "org.http4s:http4s-ember-core_2.13",
-   "vulnerable_range": ">= 1.0.0-M1, < 1.0.0-M47",
-   "patched": "1.0.0-M47",
+   "package": "com.vaadin:vaadin",
+   "vulnerable_range": ">= 14.12.0, <= 14.12.8",
+   "patched": "14.14.12",
    "epss": null
   },
   {
-   "id": "GHSA-jrxx-w2m8-5hf5",
-   "cve": "CVE-2026-69209",
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
    "severity": "high",
-   "summary": "http4s: Unbounded WebSocket message buffering enables denial of service",
-   "published": "2026-12-16",
-   "url": "https://github.com/advisories/GHSA-jrxx-w2m8-5hf5",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
    "ecosystem": "maven",
-   "package": "org.http4s:http4s-ember-core_3",
-   "vulnerable_range": ">= 1.0.0-M1, < 1.0.0-M47",
-   "patched": "1.0.0-M47",
+   "package": "com.vaadin:vaadin",
+   "vulnerable_range": ">= 14.13.0, <= 14.13.2",
+   "patched": "14.14.12",
    "epss": null
   },
   {
-   "id": "GHSA-9q2g-22gh-hmgg",
-   "cve": "CVE-2026-69154",
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
    "severity": "high",
-   "summary": "Coder VS Code extension allowed workspace settings to trigger command execution",
-   "published": "2026-12-15",
-   "url": "https://github.com/advisories/GHSA-9q2g-22gh-hmgg",
-   "ecosystem": "npm",
-   "package": "coder.coder-remote",
-   "vulnerable_range": ">= 0.1.20, < 1.14.6",
-   "patched": "1.14.6",
-   "epss": null
-  },
-  {
-   "id": "GHSA-c59h-fq4p-r36r",
-   "cve": "CVE-2026-56810",
-   "severity": "high",
-   "summary": "Mint HTTP/1 chunked response decoder allows unbounded memory consumption",
-   "published": "2026-12-15",
-   "url": "https://github.com/advisories/GHSA-c59h-fq4p-r36r",
-   "ecosystem": "erlang",
-   "package": "mint",
-   "vulnerable_range": ">= 0.5.0, < 1.9.1",
-   "patched": "1.9.1",
-   "epss": null
-  },
-  {
-   "id": "GHSA-vp5h-xh25-44wf",
-   "cve": "",
-   "severity": "high",
-   "summary": "MPP EVM payment proofs can be replayed across challenges",
-   "published": "2026-12-15",
-   "url": "https://github.com/advisories/GHSA-vp5h-xh25-44wf",
-   "ecosystem": "erlang",
-   "package": "mpp",
-   "vulnerable_range": ">= 0.3.0, < 0.6.3",
-   "patched": "0.6.3",
-   "epss": null
-  },
-  {
-   "id": "GHSA-3jf7-33vc-hgf4",
-   "cve": "",
-   "severity": "high",
-   "summary": "network-ai: APSAdapter fail-open signature verification enables privilege escalation",
-   "published": "2026-12-15",
-   "url": "https://github.com/advisories/GHSA-3jf7-33vc-hgf4",
-   "ecosystem": "npm",
-   "package": "network-ai",
-   "vulnerable_range": "<= 5.13.3",
-   "patched": "5.13.4",
-   "epss": null
-  },
-  {
-   "id": "GHSA-jj2p-32j7-whj2",
-   "cve": "CVE-2026-58226",
-   "severity": "high",
-   "summary": "hpax: Unbounded HPACK integer decoding can cause CPU denial of service",
-   "published": "2026-12-15",
-   "url": "https://github.com/advisories/GHSA-jj2p-32j7-whj2",
-   "ecosystem": "erlang",
-   "package": "hpax",
-   "vulnerable_range": ">= 0.1.1, < 1.0.4",
-   "patched": "1.0.4",
-   "epss": null
-  },
-  {
-   "id": "GHSA-v5f6-vr9p-5pr6",
-   "cve": "",
-   "severity": "critical",
-   "summary": "Convex Auth v1: Account takeover with phone sign-in",
-   "published": "2026-12-14",
-   "url": "https://github.com/advisories/GHSA-v5f6-vr9p-5pr6",
-   "ecosystem": "npm",
-   "package": "@convex-dev/auth",
-   "vulnerable_range": "< 0.0.99",
-   "patched": "0.0.99",
-   "epss": null
-  },
-  {
-   "id": "GHSA-8294-qrgq-r2pw",
-   "cve": "",
-   "severity": "critical",
-   "summary": "Convex Auth v1: Password brute force bypassing the sign-in rate limit",
-   "published": "2026-12-14",
-   "url": "https://github.com/advisories/GHSA-8294-qrgq-r2pw",
-   "ecosystem": "npm",
-   "package": "@convex-dev/auth",
-   "vulnerable_range": "< 0.0.99",
-   "patched": "0.0.99",
-   "epss": null
-  },
-  {
-   "id": "GHSA-2mw9-3rwf-qwcg",
-   "cve": "CVE-2026-150442",
-   "severity": "high",
-   "summary": "tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
-   "published": "2026-12-14",
-   "url": "https://github.com/advisories/GHSA-2mw9-3rwf-qwcg",
-   "ecosystem": "npm",
-   "package": "tedious",
-   "vulnerable_range": "<= 20.4.0",
-   "patched": "20.4.1",
-   "epss": null
-  },
-  {
-   "id": "GHSA-27g4-8gfp-mm2j",
-   "cve": "CVE-2026-150447",
-   "severity": "high",
-   "summary": "parse-nested-form-data vulnerable to denial of service via large array indices",
-   "published": "2026-12-14",
-   "url": "https://github.com/advisories/GHSA-27g4-8gfp-mm2j",
-   "ecosystem": "npm",
-   "package": "parse-nested-form-data",
-   "vulnerable_range": ">= 1.0.0, < 1.1.0",
-   "patched": "1.1.0",
-   "epss": null
-  },
-  {
-   "id": "GHSA-x7w9-v9f4-288p",
-   "cve": "",
-   "severity": "high",
-   "summary": "Convex CLI hardcoded local deployment secret enables code execution via malicious websites",
-   "published": "2026-12-14",
-   "url": "https://github.com/advisories/GHSA-x7w9-v9f4-288p",
-   "ecosystem": "npm",
-   "package": "convex",
-   "vulnerable_range": ">= 1.15.0, < 1.41.0",
-   "patched": "1.41.0",
-   "epss": null
-  },
-  {
-   "id": "GHSA-579h-4cfp-fh53",
-   "cve": "",
-   "severity": "high",
-   "summary": "convex-dev/auth: Unauthorized cross-table document modification via caller-controlled IDs",
-   "published": "2026-12-14",
-   "url": "https://github.com/advisories/GHSA-579h-4cfp-fh53",
-   "ecosystem": "npm",
-   "package": "@convex-dev/auth",
-   "vulnerable_range": "< 0.0.96",
-   "patched": "0.0.96",
-   "epss": null
-  },
-  {
-   "id": "GHSA-hmvv-g278-4x95",
-   "cve": "",
-   "severity": "critical",
-   "summary": "Convex-dev/auth: Account takeover via verification-code brute force",
-   "published": "2026-12-12",
-   "url": "https://github.com/advisories/GHSA-hmvv-g278-4x95",
-   "ecosystem": "npm",
-   "package": "@convex-dev/auth",
-   "vulnerable_range": ">= 0.0.25, < 0.0.98",
-   "patched": "0.0.98",
-   "epss": null
-  },
-  {
-   "id": "GHSA-qw8j-4xj7-6f28",
-   "cve": "",
-   "severity": "high",
-   "summary": "convex: DNS rebinding can execute code on a developer’s computer in anonymous mode",
-   "published": "2026-12-12",
-   "url": "https://github.com/advisories/GHSA-qw8j-4xj7-6f28",
-   "ecosystem": "npm",
-   "package": "convex",
-   "vulnerable_range": ">= 1.41.0, < 1.48.0",
-   "patched": "1.48.0",
-   "epss": null
-  },
-  {
-   "id": "GHSA-p8mc-r577-q897",
-   "cve": "",
-   "severity": "high",
-   "summary": "convex: Cross-origin exposure of anonymous deployment keys enables local code execution",
-   "published": "2026-12-12",
-   "url": "https://github.com/advisories/GHSA-p8mc-r577-q897",
-   "ecosystem": "npm",
-   "package": "convex",
-   "vulnerable_range": ">= 1.22.0, < 1.41.0",
-   "patched": "1.41.0",
-   "epss": null
-  },
-  {
-   "id": "GHSA-8hq6-r8cw-gqwh",
-   "cve": "CVE-2026-130175",
-   "severity": "high",
-   "summary": "Snipe-IT: FMCS tenant isolation bypass for company-less users — regression of GHSA-jqgw-vpjc-86fc via Company::isCurrentUserHasAccess()",
-   "published": "2026-12-12",
-   "url": "https://github.com/advisories/GHSA-8hq6-r8cw-gqwh",
-   "ecosystem": "composer",
-   "package": "snipe/snipe-it",
-   "vulnerable_range": ">= 8.7.0, < 8.8.0",
-   "patched": "8.8.0",
-   "epss": null
-  },
-  {
-   "id": "GHSA-xgmw-vgg5-rr4v",
-   "cve": "",
-   "severity": "critical",
-   "summary": "Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability",
-   "published": "2026-12-11",
-   "url": "https://github.com/advisories/GHSA-xgmw-vgg5-rr4v",
-   "ecosystem": "nuget",
-   "package": "Microsoft.NETCore.App.Runtime.win-arm64",
-   "vulnerable_range": ">= 10.0.0, <= 10.0.15",
-   "patched": "10.0.16",
-   "epss": null
-  },
-  {
-   "id": "GHSA-xgmw-vgg5-rr4v",
-   "cve": "",
-   "severity": "critical",
-   "summary": "Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability",
-   "published": "2026-12-11",
-   "url": "https://github.com/advisories/GHSA-xgmw-vgg5-rr4v",
-   "ecosystem": "nuget",
-   "package": "Microsoft.NETCore.App.Runtime.win-x64",
-   "vulnerable_range": ">= 10.0.0, <= 10.0.15",
-   "patched": "10.0.16",
-   "epss": null
-  },
-  {
-   "id": "GHSA-xgmw-vgg5-rr4v",
-   "cve": "",
-   "severity": "critical",
-   "summary": "Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability",
-   "published": "2026-12-11",
-   "url": "https://github.com/advisories/GHSA-xgmw-vgg5-rr4v",
-   "ecosystem": "nuget",
-   "package": "Microsoft.NETCore.App.Runtime.win-x86",
-   "vulnerable_range": ">= 10.0.0, <= 10.0.15",
-   "patched": "10.0.16",
-   "epss": null
-  },
-  {
-   "id": "GHSA-xgmw-vgg5-rr4v",
-   "cve": "",
-   "severity": "critical",
-   "summary": "Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability",
-   "published": "2026-12-11",
-   "url": "https://github.com/advisories/GHSA-xgmw-vgg5-rr4v",
-   "ecosystem": "nuget",
-   "package": "Microsoft.NETCore.App.Runtime.win-arm64",
-   "vulnerable_range": "= 11.0.0",
-   "patched": "11.0.1",
-   "epss": null
-  },
-  {
-   "id": "GHSA-xgmw-vgg5-rr4v",
-   "cve": "",
-   "severity": "critical",
-   "summary": "Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability",
-   "published": "2026-12-11",
-   "url": "https://github.com/advisories/GHSA-xgmw-vgg5-rr4v",
-   "ecosystem": "nuget",
-   "package": "Microsoft.NETCore.App.Runtime.win-x64",
-   "vulnerable_range": "= 11.0.0",
-   "patched": "11.0.1",
-   "epss": null
-  },
-  {
-   "id": "GHSA-xgmw-vgg5-rr4v",
-   "cve": "",
-   "severity": "critical",
-   "summary": "Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability",
-   "published": "2026-12-11",
-   "url": "https://github.com/advisories/GHSA-xgmw-vgg5-rr4v",
-   "ecosystem": "nuget",
-   "package": "Microsoft.NETCore.App.Runtime.win-x86",
-   "vulnerable_range": "= 11.0.0",
-   "patched": "11.0.1",
-   "epss": null
-  },
-  {
-   "id": "GHSA-4jrm-58g5-fxfv",
-   "cve": "CVE-2026-135352",
-   "severity": "critical",
-   "summary": "MsQuic use-after-free in NEWCONNECTIONID processing allows remote code execution",
-   "published": "2026-12-11",
-   "url": "https://github.com/advisories/GHSA-4jrm-58g5-fxfv",
-   "ecosystem": "nuget",
-   "package": "microsoft.native.quic.msquic.schannel",
-   "vulnerable_range": "< 2.5.14",
-   "patched": "2.5.14",
-   "epss": null
-  },
-  {
-   "id": "GHSA-4jrm-58g5-fxfv",
-   "cve": "CVE-2026-135352",
-   "severity": "critical",
-   "summary": "MsQuic use-after-free in NEWCONNECTIONID processing allows remote code execution",
-   "published": "2026-12-11",
-   "url": "https://github.com/advisories/GHSA-4jrm-58g5-fxfv",
-   "ecosystem": "nuget",
-   "package": "microsoft.native.quic.msquic.openssl",
-   "vulnerable_range": "< 2.5.14",
-   "patched": "2.5.14",
-   "epss": null
-  },
-  {
-   "id": "GHSA-4jrm-58g5-fxfv",
-   "cve": "CVE-2026-135352",
-   "severity": "critical",
-   "summary": "MsQuic use-after-free in NEWCONNECTIONID processing allows remote code execution",
-   "published": "2026-12-11",
-   "url": "https://github.com/advisories/GHSA-4jrm-58g5-fxfv",
-   "ecosystem": "nuget",
-   "package": "microsoft.native.quic.msquic.schannel",
-   "vulnerable_range": ">= 2.6.0-rc, < 2.6.5",
-   "patched": "2.6.5",
-   "epss": null
-  },
-  {
-   "id": "GHSA-4jrm-58g5-fxfv",
-   "cve": "CVE-2026-135352",
-   "severity": "critical",
-   "summary": "MsQuic use-after-free in NEWCONNECTIONID processing allows remote code execution",
-   "published": "2026-12-11",
-   "url": "https://github.com/advisories/GHSA-4jrm-58g5-fxfv",
-   "ecosystem": "nuget",
-   "package": "microsoft.native.quic.msquic.openssl",
-   "vulnerable_range": ">= 2.6.0-rc, < 2.6.5",
-   "patched": "2.6.5",
-   "epss": null
-  },
-  {
-   "id": "GHSA-xv5j-cwgj-22r4",
-   "cve": "CVE-2026-95858",
-   "severity": "critical",
-   "summary": "CircleCI MCP Server: Remote transport serves to unauthenticated non-browser clients when request auth is disabled (Host/Origin bypass)",
-   "published": "2026-12-11",
-   "url": "https://github.com/advisories/GHSA-xv5j-cwgj-22r4",
-   "ecosystem": "npm",
-   "package": "@circleci/mcp-server-circleci",
-   "vulnerable_range": ">= 0.16.1, <= 0.19.1",
-   "patched": "0.19.2",
-   "epss": null
-  },
-  {
-   "id": "GHSA-r7g8-78wq-m666",
-   "cve": "CVE-2026-63631",
-   "severity": "critical",
-   "summary": "Kubeflow Model Registry allows cross-tenant access through an overly broad Istio authorization policy",
-   "published": "2026-12-11",
-   "url": "https://github.com/advisories/GHSA-r7g8-78wq-m666",
-   "ecosystem": "go",
-   "package": "github.com/kubeflow/hub",
-   "vulnerable_range": "< 0.3.11",
-   "patched": "0.3.11",
-   "epss": null
-  },
-  {
-   "id": "GHSA-c84m-p8px-4wpx",
-   "cve": "CVE-2026-77402",
-   "severity": "critical",
-   "summary": "Spiral Framework: Session id path traversal in spiral/session leading to arbitrary file write",
-   "published": "2026-12-11",
-   "url": "https://github.com/advisories/GHSA-c84m-p8px-4wpx",
-   "ecosystem": "composer",
-   "package": "spiral/framework",
-   "vulnerable_range": "< 3.13.1",
-   "patched": "3.13.1",
-   "epss": null
-  },
-  {
-   "id": "GHSA-c84m-p8px-4wpx",
-   "cve": "CVE-2026-77402",
-   "severity": "critical",
-   "summary": "Spiral Framework: Session id path traversal in spiral/session leading to arbitrary file write",
-   "published": "2026-12-11",
-   "url": "https://github.com/advisories/GHSA-c84m-p8px-4wpx",
-   "ecosystem": "composer",
-   "package": "spiral/framework",
-   "vulnerable_range": ">= 3.14.0, < 3.17.1",
-   "patched": "3.17.1",
-   "epss": null
-  },
-  {
-   "id": "GHSA-c84m-p8px-4wpx",
-   "cve": "CVE-2026-77402",
-   "severity": "critical",
-   "summary": "Spiral Framework: Session id path traversal in spiral/session leading to arbitrary file write",
-   "published": "2026-12-11",
-   "url": "https://github.com/advisories/GHSA-c84m-p8px-4wpx",
-   "ecosystem": "composer",
-   "package": "spiral/session",
-   "vulnerable_range": "< 3.13.1",
-   "patched": "3.13.1",
-   "epss": null
-  },
-  {
-   "id": "GHSA-c84m-p8px-4wpx",
-   "cve": "CVE-2026-77402",
-   "severity": "critical",
-   "summary": "Spiral Framework: Session id path traversal in spiral/session leading to arbitrary file write",
-   "published": "2026-12-11",
-   "url": "https://github.com/advisories/GHSA-c84m-p8px-4wpx",
-   "ecosystem": "composer",
-   "package": "spiral/session",
-   "vulnerable_range": ">= 3.14.0, < 3.17.1",
-   "patched": "3.17.1",
-   "epss": null
-  },
-  {
-   "id": "GHSA-xx8h-gw9m-m95p",
-   "cve": "CVE-2026-77624",
-   "severity": "critical",
-   "summary": "Kargo: Privilege escalation via Generic Resource Creation API Endpoints",
-   "published": "2026-12-11",
-   "url": "https://github.com/advisories/GHSA-xx8h-gw9m-m95p",
-   "ecosystem": "go",
-   "package": "github.com/akuity/kargo",
-   "vulnerable_range": ">= 0.1.0, < 1.9.10",
-   "patched": "1.9.10",
-   "epss": null
-  },
-  {
-   "id": "GHSA-xx8h-gw9m-m95p",
-   "cve": "CVE-2026-77624",
-   "severity": "critical",
-   "summary": "Kargo: Privilege escalation via Generic Resource Creation API Endpoints",
-   "published": "2026-12-11",
-   "url": "https://github.com/advisories/GHSA-xx8h-gw9m-m95p",
-   "ecosystem": "go",
-   "package": "github.com/akuity/kargo",
-   "vulnerable_range": ">= 1.10.0, < 1.10.9",
-   "patched": "1.10.9",
-   "epss": null
-  },
-  {
-   "id": "GHSA-xx8h-gw9m-m95p",
-   "cve": "CVE-2026-77624",
-   "severity": "critical",
-   "summary": "Kargo: Privilege escalation via Generic Resource Creation API Endpoints",
-   "published": "2026-12-11",
-   "url": "https://github.com/advisories/GHSA-xx8h-gw9m-m95p",
-   "ecosystem": "go",
-   "package": "github.com/akuity/kargo",
-   "vulnerable_range": ">= 1.11.0, < 1.11.12",
-   "patched": "1.11.12",
-   "epss": null
-  },
-  {
-   "id": "GHSA-hgm3-wq4h-8vvq",
-   "cve": "CVE-2026-129245",
-   "severity": "critical",
-   "summary": "GeoServer: Unauthenticated remote command execution via WFS stored query chain",
-   "published": "2026-12-09",
-   "url": "https://github.com/advisories/GHSA-hgm3-wq4h-8vvq",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
    "ecosystem": "maven",
-   "package": "org.geoserver:gs-main",
-   "vulnerable_range": ">= 3.0.0, <= 3.0.1",
-   "patched": "3.0.2",
+   "package": "com.vaadin:vaadin",
+   "vulnerable_range": ">= 14.14.0, < 14.14.12",
+   "patched": "14.14.12",
    "epss": null
   },
   {
-   "id": "GHSA-hgm3-wq4h-8vvq",
-   "cve": "CVE-2026-129245",
-   "severity": "critical",
-   "summary": "GeoServer: Unauthenticated remote command execution via WFS stored query chain",
-   "published": "2026-12-09",
-   "url": "https://github.com/advisories/GHSA-hgm3-wq4h-8vvq",
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
    "ecosystem": "maven",
-   "package": "org.geoserver:gs-main",
-   "vulnerable_range": ">= 2.28.0, <= 2.28.5",
-   "patched": "2.28.6",
+   "package": "com.vaadin:vaadin",
+   "vulnerable_range": ">= 22.1.0, <= 22.1.6",
+   "patched": "14.14.12",
    "epss": null
   },
   {
-   "id": "GHSA-hgm3-wq4h-8vvq",
-   "cve": "CVE-2026-129245",
-   "severity": "critical",
-   "summary": "GeoServer: Unauthenticated remote command execution via WFS stored query chain",
-   "published": "2026-12-09",
-   "url": "https://github.com/advisories/GHSA-hgm3-wq4h-8vvq",
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
    "ecosystem": "maven",
-   "package": "org.geoserver:gs-main",
-   "vulnerable_range": "<= 2.27.6",
-   "patched": "2.27.7",
+   "package": "com.vaadin:vaadin",
+   "vulnerable_range": ">= 22.2.0, <= 22.2.2",
+   "patched": "14.14.12",
    "epss": null
   },
   {
-   "id": "GHSA-7h2h-f5h3-mjg5",
-   "cve": "CVE-2026-129311",
-   "severity": "critical",
-   "summary": "Enclave: Sandbox escape through host-realm functions behind the membrane in @enclave-vm/core",
-   "published": "2026-12-09",
-   "url": "https://github.com/advisories/GHSA-7h2h-f5h3-mjg5",
-   "ecosystem": "npm",
-   "package": "@enclave-vm/core",
-   "vulnerable_range": "<= 2.18.0",
-   "patched": "2.19.0",
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin",
+   "vulnerable_range": ">= 23.3.8, <= 23.3.35",
+   "patched": "14.14.12",
    "epss": null
   },
   {
-   "id": "GHSA-m9x7-h9px-p447",
-   "cve": "CVE-2026-95856",
-   "severity": "critical",
-   "summary": "CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests leads to RCE in the CircleCI runner",
-   "published": "2026-12-09",
-   "url": "https://github.com/advisories/GHSA-m9x7-h9px-p447",
-   "ecosystem": "npm",
-   "package": "@circleci/mcp-server-circleci",
-   "vulnerable_range": "< 0.16.1",
-   "patched": "0.16.1",
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin",
+   "vulnerable_range": ">= 23.4.0, <= 23.4.2",
+   "patched": "14.14.12",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin",
+   "vulnerable_range": ">= 23.5.0, <= 23.5.18",
+   "patched": "14.14.12",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin",
+   "vulnerable_range": ">= 23.6.0, < 23.6.22",
+   "patched": "23.6.22",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin",
+   "vulnerable_range": ">= 24.0.0, <= 24.0.15",
+   "patched": "14.14.12",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin",
+   "vulnerable_range": ">= 24.1.0, <= 24.1.18",
+   "patched": "",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin",
+   "vulnerable_range": ">= 24.2.0, <= 24.2.13",
+   "patched": "",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin",
+   "vulnerable_range": ">= 24.3.0, <= 24.3.21",
+   "patched": "",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin",
+   "vulnerable_range": ">= 24.4.0, < 24.4.31",
+   "patched": "24.4.31",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin",
+   "vulnerable_range": ">= 24.5.0, <= 24.5.15",
+   "patched": "",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin",
+   "vulnerable_range": ">= 24.6.0, <= 24.6.13",
+   "patched": "",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin",
+   "vulnerable_range": ">= 24.7.0, < 24.7.22",
+   "patched": "24.7.22",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin",
+   "vulnerable_range": ">= 24.8.0, <= 24.8.17",
+   "patched": "",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin",
+   "vulnerable_range": ">= 24.9.0, < 24.9.28",
+   "patched": "24.9.28",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin",
+   "vulnerable_range": ">= 24.10.0, < 24.10.16",
+   "patched": "24.10.16",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin",
+   "vulnerable_range": ">= 25.0.0, <= 25.0.13",
+   "patched": "",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin",
+   "vulnerable_range": ">= 25.1.0, <= 25.1.13",
+   "patched": "",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin",
+   "vulnerable_range": ">= 25.2.0, <= 25.2.14",
+   "patched": "",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin",
+   "vulnerable_range": ">= 25.3.0, < 25.3.10",
+   "patched": "25.3.10",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin",
+   "vulnerable_range": ">= 25.4.0-alpha1, < 25.4.0-rc5",
+   "patched": "25.4.0-rc5",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin-core",
+   "vulnerable_range": ">= 10.0.22, <= 10.0.26",
+   "patched": "",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin-core",
+   "vulnerable_range": ">= 14.9.7, <= 14.9.8",
+   "patched": "",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin-core",
+   "vulnerable_range": ">= 14.10.0, <= 14.10.12",
+   "patched": "",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin-core",
+   "vulnerable_range": ">= 14.11.0, <= 14.11.14",
+   "patched": "",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin-core",
+   "vulnerable_range": ">= 14.12.0, <= 14.12.8",
+   "patched": "",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin-core",
+   "vulnerable_range": ">= 14.13.0, <= 14.13.2",
+   "patched": "",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin-core",
+   "vulnerable_range": ">= 14.14.0, < 14.14.12",
+   "patched": "14.14.12",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin-core",
+   "vulnerable_range": ">= 22.1.0, <= 22.1.6",
+   "patched": "",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin-core",
+   "vulnerable_range": ">= 22.2.0, <= 22.2.2",
+   "patched": "",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin-core",
+   "vulnerable_range": ">= 23.3.8, <= 23.3.35",
+   "patched": "",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin-core",
+   "vulnerable_range": ">= 23.4.0, <= 23.4.2",
+   "patched": "",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin-core",
+   "vulnerable_range": ">= 23.5.0, <= 23.5.18",
+   "patched": "",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin-core",
+   "vulnerable_range": ">= 23.6.0, < 23.6.22",
+   "patched": "23.6.22",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin-core",
+   "vulnerable_range": ">= 24.0.0, <= 24.0.15",
+   "patched": "",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin-core",
+   "vulnerable_range": ">= 24.1.0, <= 24.1.18",
+   "patched": "",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin-core",
+   "vulnerable_range": ">= 24.2.0, <= 24.2.13",
+   "patched": "",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin-core",
+   "vulnerable_range": ">= 24.3.0, <= 24.3.21",
+   "patched": "",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin-core",
+   "vulnerable_range": ">= 24.4.0, < 24.4.31",
+   "patched": "24.4.31",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin-core",
+   "vulnerable_range": ">= 24.5.0, <= 24.5.15",
+   "patched": "",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin-core",
+   "vulnerable_range": ">= 24.6.0, <= 24.6.13",
+   "patched": "",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin-core",
+   "vulnerable_range": ">= 24.7.0, < 24.7.22",
+   "patched": "24.7.22",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin-core",
+   "vulnerable_range": ">= 24.8.0, <= 24.8.17",
+   "patched": "",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin-core",
+   "vulnerable_range": ">= 24.9.0, < 24.9.28",
+   "patched": "24.9.28",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin-core",
+   "vulnerable_range": ">= 24.10.0, < 24.10.16",
+   "patched": "24.10.16",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin-core",
+   "vulnerable_range": ">= 25.0.0, <= 25.0.13",
+   "patched": "",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin-core",
+   "vulnerable_range": ">= 25.1.0, <= 25.1.13",
+   "patched": "",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin-core",
+   "vulnerable_range": ">= 25.2.0, <= 25.2.14",
+   "patched": "",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin-core",
+   "vulnerable_range": ">= 25.3.0, < 25.3.10",
+   "patched": "25.3.10",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:vaadin-core",
+   "vulnerable_range": ">= 25.4.0-alpha1, < 25.4.0-rc5",
+   "patched": "25.4.0-rc5",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:flow-server",
+   "vulnerable_range": ">= 1.0.18, <= 1.0.23",
+   "patched": "",
+   "epss": null
+  },
+  {
+   "id": "GHSA-g2p2-75pc-2pm6",
+   "cve": "CVE-2026-149638",
+   "severity": "high",
+   "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ecosystem": "maven",
+   "package": "com.vaadin:flow-server",
+   "vulnerable_range": ">= 2.8.6, <= 2.8.11",
+   "patched": "",
    "epss": null
   }
  ],
  "counts_by_day": [
   {
-   "date": "2026-12-09",
-   "n": 5
-  },
-  {
-   "date": "2026-12-11",
-   "n": 19
-  },
-  {
-   "date": "2026-12-12",
-   "n": 4
-  },
-  {
-   "date": "2026-12-14",
-   "n": 6
-  },
-  {
-   "date": "2026-12-15",
-   "n": 5
-  },
-  {
-   "date": "2026-12-16",
-   "n": 13
-  },
-  {
-   "date": "2026-12-17",
-   "n": 3
-  },
-  {
-   "date": "2026-12-18",
+   "date": "2026-12-20",
    "n": 41
   },
   {
-   "date": "2026-12-20",
+   "date": "2026-12-21",
+   "n": 64
+  },
+  {
+   "date": "2026-12-22",
    "n": 90
   }
  ],
  "counts_by_severity": {
-  "critical": 68,
-  "high": 118
+  "critical": 45,
+  "high": 150
  },
  "today": {
   "new_kev": [],
