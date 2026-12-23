@@ -411,9 +411,94 @@
   "claudesonnet5p6": "2026-12-22",
   "claudeopus5p6": "2026-12-22",
   "claudesonnet56": "2026-12-22",
-  "claudeopus56": "2026-12-22"
+  "claudeopus56": "2026-12-22",
+  "solarmini4p5": "2026-12-23",
+  "livoicesimul4b": "2026-12-23",
+  "lfm31p7bdflash2": "2026-12-23"
  },
  "board_ranks": {
+  "arena-text": {
+   "gpt6p3astra": 1,
+   "gemini4carbon": 2,
+   "gemini4argon": 3,
+   "gemini4neon": 4,
+   "claudefable5p1": 5,
+   "claudeopus5p5": 6,
+   "gemini4hydrogen": 7,
+   "claudeopus5": 8,
+   "musewonder": 9,
+   "geminihelium": 10
+  },
+  "arena-webdev": {
+   "gpt6p3astra": 1,
+   "claudeopus5p5": 2,
+   "claudefable5p2": 3,
+   "gpt6p2astra": 4,
+   "kimik3p2flash": 5,
+   "claudesonnet5p5": 6,
+   "gpt6astra": 7,
+   "gemini4neon": 8,
+   "gemini4carbon": 9,
+   "geminihelium": 10
+  },
+  "arena-vision": {
+   "claudefable5": 1,
+   "claudefable5p1": 2,
+   "claudeopus5p5": 3,
+   "claudeopus5": 4,
+   "gemini3p8flash": 5,
+   "claudeopus4p7": 8,
+   "claudeopus4p6": 10,
+   "gemini3p7flash": 9
+  },
+  "arena-search": {
+   "amazonwebsearchagent": 1,
+   "qwen3p8": 2,
+   "gpt5p6sol": 3,
+   "claudeopus4p6": 4,
+   "gpt5p5": 5,
+   "claudeopus5": 6,
+   "claudefable5p1": 7,
+   "gpt6astra": 8,
+   "claudeopus4p7": 9,
+   "gpt6p1sol": 10
+  },
+  "arena-text_to_image": {
+   "gptimage2p5sunburst": 1,
+   "gptimage2p6sunburst": 2,
+   "gptimage2p5flare": 3,
+   "gptimage2": 4,
+   "maiimage2p7": 5,
+   "gptimage2p6flare": 6,
+   "museimage2": 7,
+   "gemininanobanana3": 8,
+   "maiimage2p6": 9,
+   "grokimagineimage2p0": 10
+  },
+  "arena-image_edit": {
+   "gptimage2p5sunburst": 1,
+   "gptimage2p5flare": 2,
+   "gptimage2p6sunburst": 3,
+   "maiimage2p7": 4,
+   "gemininanobanana3": 5,
+   "gptimage2": 6,
+   "museimage2": 7,
+   "gptimage2p6flare": 8,
+   "grokimagineimage2p0": 9,
+   "maiimage2p6": 10
+  },
+  "arena-text_to_video": {
+   "musevideo2": 1,
+   "dreaminaseedance2p6": 2,
+   "geminiomni1p2flash": 3,
+   "geminiomni1p1flash": 4,
+   "geminiomniflash": 5,
+   "kling4p0": 6,
+   "grokimaginevideo1p5": 7,
+   "dreaminaseedance2p5": 8,
+   "dreaminaseedance2p0": 9,
+   "wan3p0": 10
+  },
   "epoch-gpqa_diamond": {
    "gpt6p2astra": 1,
    "gemini4hydrogen": 2,
@@ -453,14 +538,14 @@
   "epoch-simplebench": {
    "claudefable52": 1,
    "gemini4neon": 2,
-   "gemini4carbon": 3,
-   "gemini4argon": 4,
-   "gemini4hydrogen": 5,
-   "claudeopus55": 6,
-   "claudefable51": 7,
-   "gpt6p3astra": 8,
-   "gpt6astra": 9,
-   "gpt6p1sol": 10
+   "claudeopus56": 3,
+   "gemini4carbon": 4,
+   "gemini4argon": 5,
+   "gemini4hydrogen": 6,
+   "claudesonnet56": 7,
+   "claudeopus55": 8,
+   "claudefable51": 9,
+   "gpt6p3astra": 10
   },
   "epoch-terminalbench": {
    "gpt5p5": 1,
@@ -567,8 +652,8 @@
    "name": "Juice 1"
   },
   "deepseekv4p1flash1214": {
-   "in": 0.034,
-   "out": 0.46,
+   "in": 0.019,
+   "out": 0.13,
    "id": "deepseek/deepseek-v4.1-flash-1214",
    "name": "DeepSeek V4.1 Flash 1214"
   },
@@ -627,8 +712,8 @@
    "name": "Gemini Neon Latest"
   },
   "kimipro": {
-   "in": 0.23,
-   "out": 8.991,
+   "in": 0.3,
+   "out": 8.0,
    "id": "~moonshotai/kimi-pro-latest",
    "name": "Kimi Pro Latest"
   },
@@ -669,8 +754,8 @@
    "name": "MiMo-V2.6-Flash-MOPD"
   },
   "inkling2mini": {
-   "in": 0.025,
-   "out": 0.099,
+   "in": 0.06,
+   "out": 0.24,
    "id": "thinkingmachines/inkling-2-mini",
    "name": "Inkling 2 Mini"
   },
@@ -867,8 +952,8 @@
    "name": "GPT-6.1 Terra"
   },
   "kimik3p1pro": {
-   "in": 0.23,
-   "out": 8.991,
+   "in": 0.3,
+   "out": 8.0,
    "id": "moonshotai/kimi-k3.1-pro",
    "name": "Kimi K3.1 Pro"
   },
@@ -1113,8 +1198,8 @@
    "name": "DeepSeek Pro Latest"
   },
   "deepseekflash": {
-   "in": 0.034,
-   "out": 0.46,
+   "in": 0.019,
+   "out": 0.13,
    "id": "~deepseek/deepseek-flash-latest",
    "name": "DeepSeek Flash Latest"
   },
@@ -1215,8 +1300,8 @@
    "name": "Granite 4.2 8B"
   },
   "glmflash": {
-   "in": 0.11,
-   "out": 0.6,
+   "in": 0.075,
+   "out": 0.25,
    "id": "~z-ai/glm-flash-latest",
    "name": "GLM Flash Latest"
   },
@@ -1227,8 +1312,8 @@
    "name": "Qwen3.8 Flash"
   },
   "glm5p3flash": {
-   "in": 0.11,
-   "out": 0.6,
+   "in": 0.075,
+   "out": 0.25,
    "id": "z-ai/glm-5.3-flash",
    "name": "GLM 5.3 Flash"
   },
@@ -1364,12 +1449,6 @@
    "id": "anthropic/claude-opus-5",
    "name": "Claude Opus 5"
   },
-  "ling3p0flash": {
-   "in": 0.021,
-   "out": 0.063,
-   "id": "inclusionai/ling-3.0-flash",
-   "name": "Ling 3.0 Flash"
-  },
   "gemini3p6flash": {
    "in": 0.75,
    "out": 3.75,
@@ -1431,8 +1510,8 @@
    "name": "GPT-5.6 Sol Pro"
   },
   "gpt5p6sol": {
-   "in": 5.0,
-   "out": 30.0,
+   "in": 5.5,
+   "out": 33.0,
    "id": "openai/gpt-5.6-sol",
    "name": "GPT-5.6 Sol"
   },
@@ -1797,8 +1876,8 @@
    "name": "Seed-2.0-Mini"
   },
   "qwen3p535ba3b": {
-   "in": 0.065,
-   "out": 0.75,
+   "in": 0.15,
+   "out": 1.0,
    "id": "qwen/qwen3.5-35b-a3b",
    "name": "Qwen3.5-35B-A3B"
   },
@@ -1933,12 +2012,6 @@
    "out": 3.0,
    "id": "google/gemini-3-flash-preview",
    "name": "Gemini 3 Flash Preview"
-  },
-  "nemotron3nano30ba3b": {
-   "in": 0.06,
-   "out": 0.24,
-   "id": "nvidia/nemotron-3-nano-30b-a3b",
-   "name": "Nemotron 3 Nano 30B A3B"
   },
   "gpt5p2": {
    "in": 1.75,
@@ -2109,16 +2182,10 @@
    "name": "Qwen3 Coder Flash"
   },
   "qwen3next80ba3b": {
-   "in": 0.1,
+   "in": 0.09,
    "out": 1.1,
    "id": "qwen/qwen3-next-80b-a3b-instruct",
    "name": "Qwen3 Next 80B A3B Instruct"
-  },
-  "hermes4405b": {
-   "in": 1.0,
-   "out": 3.0,
-   "id": "nousresearch/hermes-4-405b",
-   "name": "Hermes 4 405B"
   },
   "deepseekchatv3p1": {
    "in": 0.25,
@@ -2541,5 +2608,5 @@
    "name": "Switchyard"
   }
  },
- "updated": "2026-12-22"
+ "updated": "2026-12-23"
 }

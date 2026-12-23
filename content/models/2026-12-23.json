@@ -1,0 +1,211 @@
+{
+ "desk": "models",
+ "date": "2026-12-23",
+ "band": {
+  "new_releases": [
+   {
+    "key": "solarmini4p5",
+    "name": "Solar Mini 4.5",
+    "lab": "Upstage",
+    "released": "2026-12-03"
+   },
+   {
+    "key": "livoicesimul4b",
+    "name": "LIVoice-Simul-4B",
+    "lab": "Tencent",
+    "released": "2026-12-14"
+   },
+   {
+    "key": "lfm31p7bdflash2",
+    "name": "LFM3-1.7B-DFlash2",
+    "lab": "Liquid AI",
+    "released": "2026-12-04"
+   }
+  ],
+  "moves": [
+   {
+    "model": "GPT-6.3 Astra (Max)",
+    "board": "Text",
+    "rank": 1,
+    "kind": "entered"
+   },
+   {
+    "model": "Gemini 4 Carbon (High)",
+    "board": "Text",
+    "rank": 2,
+    "kind": "entered"
+   },
+   {
+    "model": "Gemini 4 Argon (High)",
+    "board": "Text",
+    "rank": 3,
+    "kind": "entered"
+   },
+   {
+    "model": "Gemini 4 Neon (xHigh)",
+    "board": "Text",
+    "rank": 4,
+    "kind": "entered"
+   },
+   {
+    "model": "Claude Fable 5.1 (Max)",
+    "board": "Text",
+    "rank": 5,
+    "kind": "entered"
+   },
+   {
+    "model": "Claude Opus 5.5 (High)",
+    "board": "Text",
+    "rank": 6,
+    "kind": "entered"
+   },
+   {
+    "model": "Gemini 4 Hydrogen (xHigh)",
+    "board": "Text",
+    "rank": 7,
+    "kind": "entered"
+   },
+   {
+    "model": "Claude Opus 5 (Max)",
+    "board": "Text",
+    "rank": 8,
+    "kind": "entered"
+   },
+   {
+    "model": "Muse Wonder (Max)",
+    "board": "Text",
+    "rank": 9,
+    "kind": "entered"
+   },
+   {
+    "model": "Gemini Helium (xHigh)",
+    "board": "Text",
+    "rank": 10,
+    "kind": "entered"
+   },
+   {
+    "model": "GPT-6.3 Astra (Max)",
+    "board": "WebDev",
+    "rank": 1,
+    "kind": "entered"
+   },
+   {
+    "model": "Claude Opus 5.5 (Max)",
+    "board": "WebDev",
+    "rank": 2,
+    "kind": "entered"
+   },
+   {
+    "model": "Claude Fable 5.2 (xHigh)",
+    "board": "WebDev",
+    "rank": 3,
+    "kind": "entered"
+   },
+   {
+    "model": "GPT-6.2 Astra (Max)",
+    "board": "WebDev",
+    "rank": 4,
+    "kind": "entered"
+   },
+   {
+    "model": "Kimi K3.2 Flash (Max)",
+    "board": "WebDev",
+    "rank": 5,
+    "kind": "entered"
+   },
+   {
+    "model": "Claude Sonnet 5.5 (xHigh)",
+    "board": "WebDev",
+    "rank": 6,
+    "kind": "entered"
+   },
+   {
+    "model": "GPT-6 Astra (Max)",
+    "board": "WebDev",
+    "rank": 7,
+    "kind": "entered"
+   },
+   {
+    "model": "Gemini 4 Neon (xHigh)",
+    "board": "WebDev",
+    "rank": 8,
+    "kind": "entered"
+   },
+   {
+    "model": "Gemini 4 Carbon (High)",
+    "board": "WebDev",
+    "rank": 9,
+    "kind": "entered"
+   },
+   {
+    "model": "Gemini Helium (xHigh)",
+    "board": "WebDev",
+    "rank": 10,
+    "kind": "entered"
+   }
+  ],
+  "price_changes": [
+   {
+    "key": "deepseekv4p1flash1214",
+    "name": "DeepSeek V4.1 Flash 1214",
+    "was_in": 0.034,
+    "now_in": 0.019
+   },
+   {
+    "key": "kimipro",
+    "name": "Kimi Pro Latest",
+    "was_in": 0.23,
+    "now_in": 0.3
+   },
+   {
+    "key": "inkling2mini",
+    "name": "Inkling 2 Mini",
+    "was_in": 0.025,
+    "now_in": 0.06
+   },
+   {
+    "key": "kimik3p1pro",
+    "name": "Kimi K3.1 Pro",
+    "was_in": 0.23,
+    "now_in": 0.3
+   },
+   {
+    "key": "deepseekflash",
+    "name": "DeepSeek V4.1 Flash 1214",
+    "was_in": 0.034,
+    "now_in": 0.019
+   },
+   {
+    "key": "glmflash",
+    "name": "GLM Flash Latest",
+    "was_in": 0.11,
+    "now_in": 0.075
+   },
+   {
+    "key": "glm5p3flash",
+    "name": "GLM-5.3-Flash",
+    "was_in": 0.11,
+    "now_in": 0.075
+   },
+   {
+    "key": "gpt5p6sol",
+    "name": "GPT-5.6 Sol",
+    "was_in": 5.0,
+    "now_in": 5.5
+   },
+   {
+    "key": "qwen3p535ba3b",
+    "name": "Qwen3.5-35B-A3B",
+    "was_in": 0.065,
+    "now_in": 0.15
+   },
+   {
+    "key": "qwen3next80ba3b",
+    "name": "Qwen3 Next 80B A3B Instruct",
+    "was_in": 0.1,
+    "now_in": 0.09
+   }
+  ],
+  "is_first_run": false
+ }
+}

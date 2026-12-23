@@ -1,0 +1,101 @@
+{
+ "desk": "github",
+ "date": "2026-12-23",
+ "band": {
+  "new_trending": [
+   "NVIDIA/NOCA",
+   "google/skills",
+   "google-research/harness2",
+   "alibaba/open-code-review",
+   "twbs/bootstrap",
+   "nextlevelbuilder/ui-ux-pro-max-skill",
+   "earendil-works/pi",
+   "Jakubantalik/transitions.dev",
+   "vitejs/vite",
+   "hacksider/Deep-Live-Cam"
+  ],
+  "new_releases": [
+   {
+    "repo": "deepseek-ai/deepseek-harness",
+    "tag": "dsh-v0.3.0-rc.5",
+    "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.5"
+   },
+   {
+    "repo": "stablyai/orca",
+    "tag": "v1.4.320",
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.320"
+   },
+   {
+    "repo": "pytorch/pytorch",
+    "tag": "viable/strict/1798014195",
+    "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798014195"
+   },
+   {
+    "repo": "vercel/next.js",
+    "tag": "v16.6.0-canary.32",
+    "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.32"
+   },
+   {
+    "repo": "ToolJet/ToolJet",
+    "tag": "v4.0.17-lts",
+    "url": "https://github.com/ToolJet/ToolJet/releases/tag/v4.0.17-lts"
+   },
+   {
+    "repo": "getsentry/sentry",
+    "tag": "api@4.9.0",
+    "url": "https://github.com/getsentry/sentry/releases/tag/api%404.9.0"
+   },
+   {
+    "repo": "NVIDIA/NOCA",
+    "tag": "v0.0.2",
+    "url": "https://github.com/NVIDIA/NOCA/releases/tag/v0.0.2"
+   },
+   {
+    "repo": "fastrepl/anarlog",
+    "tag": "web_v0.0.501",
+    "url": "https://github.com/fastrepl/anarlog/releases/tag/web_v0.0.501"
+   },
+   {
+    "repo": "NousResearch/hermes-agent",
+    "tag": "rc.1-v1.1.0",
+    "url": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v1.1.0"
+   },
+   {
+    "repo": "vitejs/vite",
+    "tag": "plugin-legacy@8.2.7",
+    "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.7"
+   },
+   {
+    "repo": "denoland/deno",
+    "tag": "v2.9.10",
+    "url": "https://github.com/denoland/deno/releases/tag/v2.9.10"
+   },
+   {
+    "repo": "sickn33/agentic-awesome-skills",
+    "tag": "v23.1.0",
+    "url": "https://github.com/sickn33/agentic-awesome-skills/releases/tag/v23.1.0"
+   },
+   {
+    "repo": "alibaba/open-code-review",
+    "tag": "v1.15.0",
+    "url": "https://github.com/alibaba/open-code-review/releases/tag/v1.15.0"
+   },
+   {
+    "repo": "ACE-Music/ACE-Music-V1-Flash",
+    "tag": "v0.3.4",
+    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/tag/v0.3.4"
+   },
+   {
+    "repo": "earendil-works/pi",
+    "tag": "v1.11.0",
+    "url": "https://github.com/earendil-works/pi/releases/tag/v1.11.0"
+   },
+   {
+    "repo": "mxhm11cr/WSM",
+    "tag": "v0.2.9",
+    "url": "https://github.com/mxhm11cr/WSM/releases/tag/v0.2.9"
+   }
+  ],
+  "is_first_run": false
+ }
+}
