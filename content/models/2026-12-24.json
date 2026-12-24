@@ -1,0 +1,122 @@
+{
+ "desk": "models",
+ "date": "2026-12-24",
+ "band": {
+  "new_releases": [
+   {
+    "key": "hy4p1flash",
+    "name": "Hy4.1 flash",
+    "lab": "Tencent",
+    "released": "2026-12-23"
+   },
+   {
+    "key": "nvidianemotronlabsdory2p04bnvfp4",
+    "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+    "lab": "NVIDIA",
+    "released": "2026-12-20"
+   },
+   {
+    "key": "qwen435ba3bfp4local",
+    "name": "Qwen4-35B-A3B-FP4-Local",
+    "lab": "NVIDIA",
+    "released": "2026-12-16"
+   },
+   {
+    "key": "agentvenus35ba3b",
+    "name": "Agent-Venus-35BA3B",
+    "lab": "Ant Group",
+    "released": "2026-12-22"
+   },
+   {
+    "key": "agentvenus125ba6b",
+    "name": "Agent-Venus-125BA6B",
+    "lab": "Ant Group",
+    "released": "2026-12-22"
+   }
+  ],
+  "moves": [
+   {
+    "model": "Claude Opus 5.6 (High)",
+    "board": "WebDev",
+    "rank": 2,
+    "kind": "entered"
+   },
+   {
+    "model": "GPT-6.3 Astra (Max)",
+    "board": "Vision",
+    "rank": 1,
+    "kind": "entered"
+   },
+   {
+    "model": "Muse Wonder (Max)",
+    "board": "Vision",
+    "rank": 5,
+    "kind": "entered"
+   },
+   {
+    "model": "Claude Opus 4.6 (High)",
+    "board": "Vision",
+    "rank": 8,
+    "delta": 2,
+    "kind": "up"
+   }
+  ],
+  "price_changes": [
+   {
+    "key": "juice1",
+    "name": "Juice 1",
+    "was_in": 3.2,
+    "now_in": 4.0
+   },
+   {
+    "key": "deepseekv4p1flash1214",
+    "name": "DeepSeek V4.1 Flash 1214",
+    "was_in": 0.019,
+    "now_in": 0.02
+   },
+   {
+    "key": "inkling2mini",
+    "name": "Inkling 2 Mini",
+    "was_in": 0.06,
+    "now_in": 0.025
+   },
+   {
+    "key": "hy4flash",
+    "name": "Hy4 flash",
+    "was_in": 0.07,
+    "now_in": 0.035
+   },
+   {
+    "key": "deepseekflash",
+    "name": "DeepSeek Flash Latest",
+    "was_in": 0.019,
+    "now_in": 0.02
+   },
+   {
+    "key": "deepseekv4pro",
+    "name": "DeepSeek V4 Pro 0423",
+    "was_in": 0.888,
+    "now_in": 0.89
+   },
+   {
+    "key": "qwen3p535ba3b",
+    "name": "Qwen3.5-35B-A3B",
+    "was_in": 0.15,
+    "now_in": 0.14
+   },
+   {
+    "key": "gemma34bit",
+    "name": "Gemma 3 4B",
+    "was_in": 0.04,
+    "now_in": 0.05
+   },
+   {
+    "key": "llama3p18b",
+    "name": "Llama 3.1 8B Instruct",
+    "was_in": 0.05,
+    "now_in": 0.02
+   }
+  ],
+  "is_first_run": false
+ }
+}

@@ -414,7 +414,12 @@
   "claudeopus56": "2026-12-22",
   "solarmini4p5": "2026-12-23",
   "livoicesimul4b": "2026-12-23",
-  "lfm31p7bdflash2": "2026-12-23"
+  "lfm31p7bdflash2": "2026-12-23",
+  "hy4p1flash": "2026-12-24",
+  "nvidianemotronlabsdory2p04bnvfp4": "2026-12-24",
+  "qwen435ba3bfp4local": "2026-12-24",
+  "agentvenus35ba3b": "2026-12-24",
+  "agentvenus125ba6b": "2026-12-24"
  },
  "board_ranks": {
   "arena-text": {
@@ -431,25 +436,26 @@
   },
   "arena-webdev": {
    "gpt6p3astra": 1,
-   "claudeopus5p5": 2,
-   "claudefable5p2": 3,
-   "gpt6p2astra": 4,
+   "claudeopus5p6": 2,
+   "claudeopus5p5": 3,
+   "claudefable5p2": 4,
    "kimik3p2flash": 5,
-   "claudesonnet5p5": 6,
-   "gpt6astra": 7,
-   "gemini4neon": 8,
-   "gemini4carbon": 9,
-   "geminihelium": 10
+   "gpt6p2astra": 6,
+   "claudesonnet5p5": 7,
+   "gpt6astra": 8,
+   "gemini4neon": 9,
+   "gemini4carbon": 10
   },
   "arena-vision": {
-   "claudefable5": 1,
-   "claudefable5p1": 2,
-   "claudeopus5p5": 3,
-   "claudeopus5": 4,
-   "gemini3p8flash": 5,
-   "claudeopus4p7": 8,
-   "claudeopus4p6": 10,
-   "gemini3p7flash": 9
+   "gpt6p3astra": 1,
+   "claudefable5": 2,
+   "claudefable5p1": 3,
+   "claudeopus5p5": 4,
+   "musewonder": 5,
+   "gemini3p8flash": 6,
+   "claudeopus5": 7,
+   "claudeopus4p6": 8,
+   "claudeopus4p7": 10
   },
   "arena-search": {
    "amazonwebsearchagent": 1,
@@ -585,6 +591,12 @@
   }
  },
  "prices": {
+  "hy4p1flash": {
+   "in": 0.035,
+   "out": 0.14,
+   "id": "tencent/hy4.1-flash",
+   "name": "Hy4.1 flash"
+  },
   "gpt6p2cyber": {
    "in": 40.0,
    "out": 200.0,
@@ -646,14 +658,20 @@
    "name": "Nex-IC"
   },
   "juice1": {
-   "in": 3.2,
-   "out": 17.6,
+   "in": 4.0,
+   "out": 22.0,
    "id": "juice/juice-1",
    "name": "Juice 1"
   },
+  "toolcallfast": {
+   "in": 0.04,
+   "out": 0.0,
+   "id": "scaledown/toolcall-fast",
+   "name": "Toolcall Fast"
+  },
   "deepseekv4p1flash1214": {
-   "in": 0.019,
-   "out": 0.13,
+   "in": 0.02,
+   "out": 0.1,
    "id": "deepseek/deepseek-v4.1-flash-1214",
    "name": "DeepSeek V4.1 Flash 1214"
   },
@@ -754,8 +772,8 @@
    "name": "MiMo-V2.6-Flash-MOPD"
   },
   "inkling2mini": {
-   "in": 0.06,
-   "out": 0.24,
+   "in": 0.025,
+   "out": 0.099,
    "id": "thinkingmachines/inkling-2-mini",
    "name": "Inkling 2 Mini"
   },
@@ -802,8 +820,8 @@
    "name": "GPT-6.2 Sol"
   },
   "hy4flash": {
-   "in": 0.07,
-   "out": 0.281,
+   "in": 0.035,
+   "out": 0.14,
    "id": "tencent/hy4-flash",
    "name": "Hy4 flash"
   },
@@ -1198,8 +1216,8 @@
    "name": "DeepSeek Pro Latest"
   },
   "deepseekflash": {
-   "in": 0.019,
-   "out": 0.13,
+   "in": 0.02,
+   "out": 0.1,
    "id": "~deepseek/deepseek-flash-latest",
    "name": "DeepSeek Flash Latest"
   },
@@ -1738,8 +1756,8 @@
    "name": "GPT-5.5"
   },
   "deepseekv4pro": {
-   "in": 0.888,
-   "out": 1.508,
+   "in": 0.89,
+   "out": 1.502,
    "id": "deepseek/deepseek-v4-pro",
    "name": "DeepSeek V4 Pro 0423"
   },
@@ -1876,7 +1894,7 @@
    "name": "Seed-2.0-Mini"
   },
   "qwen3p535ba3b": {
-   "in": 0.15,
+   "in": 0.14,
    "out": 1.0,
    "id": "qwen/qwen3.5-35b-a3b",
    "name": "Qwen3.5-35B-A3B"
@@ -2386,8 +2404,8 @@
    "name": "Mistral Small 3.1 24B"
   },
   "gemma34bit": {
-   "in": 0.04,
-   "out": 0.05,
+   "in": 0.05,
+   "out": 0.1,
    "id": "google/gemma-3-4b-it",
    "name": "Gemma 3 4B"
   },
@@ -2566,8 +2584,8 @@
    "name": "Llama 3.1 70B Instruct"
   },
   "llama3p18b": {
-   "in": 0.05,
-   "out": 0.08,
+   "in": 0.02,
+   "out": 0.04,
    "id": "meta-llama/llama-3.1-8b-instruct",
    "name": "Llama 3.1 8B Instruct"
   },
@@ -2608,5 +2626,5 @@
    "name": "Switchyard"
   }
  },
- "updated": "2026-12-23"
+ "updated": "2026-12-24"
 }
