@@ -1,0 +1,130 @@
+{
+ "desk": "github",
+ "date": "2026-12-24",
+ "band": {
+  "new_trending": [
+   "mlflow/mlflow",
+   "pydantic/pydantic",
+   "apache/kafka",
+   "solidjs/solid",
+   "sveltejs/svelte",
+   "golang/go",
+   "dmlc/xgboost",
+   "vllm-project/vllm",
+   "n8n-io/n8n",
+   "electron/electron",
+   "eslint/eslint",
+   "ruvnet/RuView",
+   "gohugoio/hugo",
+   "mongodb/mongo",
+   "keycloak/keycloak",
+   "kalil0321/reverse-api-engineer",
+   "appwrite/appwrite",
+   "mrdoob/three.js",
+   "evanw/esbuild"
+  ],
+  "new_releases": [
+   {
+    "repo": "ollama/ollama",
+    "tag": "v0.40.26-rc1",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1"
+   },
+   {
+    "repo": "Significant-Gravitas/AutoGPT",
+    "tag": "autogpt-platform-beta-v0.12.14",
+    "url": "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.14"
+   },
+   {
+    "repo": "pytorch/pytorch",
+    "tag": "trunk/84860e512ce541545e9ffd13d571a6f4c8c34672",
+    "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F84860e512ce541545e9ffd13d571a6f4c8c34672"
+   },
+   {
+    "repo": "vitejs/vite",
+    "tag": "v8.4.6",
+    "url": "https://github.com/vitejs/vite/releases/tag/v8.4.6"
+   },
+   {
+    "repo": "ToolJet/ToolJet",
+    "tag": "v4.0.18-lts",
+    "url": "https://github.com/ToolJet/ToolJet/releases/tag/v4.0.18-lts"
+   },
+   {
+    "repo": "mlflow/mlflow",
+    "tag": "model-catalog/latest",
+    "url": "https://github.com/mlflow/mlflow/releases/tag/model-catalog%2Flatest"
+   },
+   {
+    "repo": "apache/kafka",
+    "tag": "4.4.1-rc1",
+    "url": "https://github.com/apache/kafka/releases/tag/4.4.1-rc1"
+   },
+   {
+    "repo": "appwrite/appwrite",
+    "tag": "apps/console/1.2.521",
+    "url": "https://github.com/appwrite/appwrite/releases/tag/apps%2Fconsole%2F1.2.521"
+   },
+   {
+    "repo": "wrong-nebula/sculta",
+    "tag": "v0.5.0",
+    "url": "https://github.com/wrong-nebula/sculta/releases/tag/v0.5.0"
+   },
+   {
+    "repo": "anomalyco/blood",
+    "tag": "v0.0.22",
+    "url": "https://github.com/anomalyco/blood/releases/tag/v0.0.22"
+   },
+   {
+    "repo": "NousResearch/hermes-agent",
+    "tag": "v1.1.0",
+    "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0"
+   },
+   {
+    "repo": "deepseek-ai/deepseek-harness",
+    "tag": "dsh-v0.4.0-alpha.1",
+    "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.1"
+   },
+   {
+    "repo": "stablyai/orca",
+    "tag": "v1.4.321",
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.321"
+   },
+   {
+    "repo": "Graphify-Labs/graphify",
+    "tag": "v0.9.133",
+    "url": "https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.133"
+   },
+   {
+    "repo": "farion1231/cc-switch",
+    "tag": "v4.0.61",
+    "url": "https://github.com/farion1231/cc-switch/releases/tag/v4.0.61"
+   },
+   {
+    "repo": "vercel/next.js",
+    "tag": "v16.6.0-canary.34",
+    "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.34"
+   },
+   {
+    "repo": "ionic-team/ionic-framework",
+    "tag": "v9.1.2",
+    "url": "https://github.com/ionic-team/ionic-framework/releases/tag/v9.1.2"
+   },
+   {
+    "repo": "getsentry/sentry",
+    "tag": "26.12.2",
+    "url": "https://github.com/getsentry/sentry/releases/tag/26.12.2"
+   },
+   {
+    "repo": "sherlock-project/sherlock",
+    "tag": "v0.16.2",
+    "url": "https://github.com/sherlock-project/sherlock/releases/tag/v0.16.2"
+   },
+   {
+    "repo": "OpenHands/OpenHands",
+    "tag": "v1.59.0",
+    "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.59.0"
+   }
+  ],
+  "is_first_run": false
+ }
+}
