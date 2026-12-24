@@ -1,8 +1,15 @@
 {
- "count": 92,
- "latest": "2026-12-23",
+ "count": 93,
+ "latest": "2026-12-24",
  "archive_days": 120,
  "editions": [
+  {
+   "date": "2026-12-24",
+   "edition": 93,
+   "stories": 29,
+   "must_read": 4,
+   "lead": "HashiCorp's own bot accounts stole CI secrets, exposing Terraform and Vault release-signing keys"
+  },
   {
    "date": "2026-12-23",
    "edition": 92,
