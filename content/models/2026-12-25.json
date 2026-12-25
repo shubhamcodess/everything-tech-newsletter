@@ -1,0 +1,56 @@
+{
+ "desk": "models",
+ "date": "2026-12-25",
+ "band": {
+  "new_releases": [],
+  "moves": [
+   {
+    "model": "Muse Wonder (Max)",
+    "board": "Text",
+    "rank": 7,
+    "delta": 2,
+    "kind": "up"
+   },
+   {
+    "model": "Claude Opus 4.7",
+    "board": "Vision",
+    "rank": 9,
+    "delta": 1,
+    "kind": "up"
+   }
+  ],
+  "price_changes": [
+   {
+    "key": "deepseekv4p1flash1214",
+    "name": "DeepSeek V4.1 Flash 1214",
+    "was_in": 0.02,
+    "now_in": 0.013
+   },
+   {
+    "key": "deepseekflash",
+    "name": "DeepSeek V4.1 Flash 1214",
+    "was_in": 0.02,
+    "now_in": 0.013
+   },
+   {
+    "key": "glm5p3",
+    "name": "GLM 5.3",
+    "was_in": 0.077,
+    "now_in": 0.45
+   },
+   {
+    "key": "deepseekv4pro",
+    "name": "DeepSeek V4 Pro 0423",
+    "was_in": 0.89,
+    "now_in": 0.89
+   },
+   {
+    "key": "gemma431bit",
+    "name": "Gemma 4 31B",
+    "was_in": 0.2,
+    "now_in": 0.069
+   }
+  ],
+  "is_first_run": false
+ }
+}
