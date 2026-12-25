@@ -429,9 +429,9 @@
    "gemini4neon": 4,
    "claudefable5p1": 5,
    "claudeopus5p5": 6,
-   "gemini4hydrogen": 7,
-   "claudeopus5": 8,
-   "musewonder": 9,
+   "musewonder": 7,
+   "gemini4hydrogen": 8,
+   "claudeopus5": 9,
    "geminihelium": 10
   },
   "arena-webdev": {
@@ -670,8 +670,8 @@
    "name": "Toolcall Fast"
   },
   "deepseekv4p1flash1214": {
-   "in": 0.02,
-   "out": 0.1,
+   "in": 0.013,
+   "out": 0.21,
    "id": "deepseek/deepseek-v4.1-flash-1214",
    "name": "DeepSeek V4.1 Flash 1214"
   },
@@ -1216,8 +1216,8 @@
    "name": "DeepSeek Pro Latest"
   },
   "deepseekflash": {
-   "in": 0.02,
-   "out": 0.1,
+   "in": 0.013,
+   "out": 0.21,
    "id": "~deepseek/deepseek-flash-latest",
    "name": "DeepSeek Flash Latest"
   },
@@ -1366,8 +1366,8 @@
    "name": "Hy-MT2-7B"
   },
   "glm5p3": {
-   "in": 0.077,
-   "out": 1.554,
+   "in": 0.45,
+   "out": 2.0,
    "id": "z-ai/glm-5.3",
    "name": "GLM 5.3"
   },
@@ -1448,12 +1448,6 @@
    "out": 0.18,
    "id": "deepseek/deepseek-v4-flash-0731",
    "name": "DeepSeek V4 Flash 0731"
-  },
-  "inklingsmall": {
-   "in": 0.45,
-   "out": 1.2,
-   "id": "thinkingmachines/inkling-small",
-   "name": "Inkling Small"
   },
   "qwen3p7flash": {
    "in": 0.03,
@@ -1757,7 +1751,7 @@
   },
   "deepseekv4pro": {
    "in": 0.89,
-   "out": 1.502,
+   "out": 1.507,
    "id": "deepseek/deepseek-v4-pro",
    "name": "DeepSeek V4 Pro 0423"
   },
@@ -1798,8 +1792,8 @@
    "name": "Gemma 4 26B A4B "
   },
   "gemma431bit": {
-   "in": 0.2,
-   "out": 0.4,
+   "in": 0.069,
+   "out": 0.115,
    "id": "google/gemma-4-31b-it",
    "name": "Gemma 4 31B"
   },
@@ -2626,5 +2620,5 @@
    "name": "Switchyard"
   }
  },
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 }
