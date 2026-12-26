@@ -1,0 +1,86 @@
+{
+ "desk": "models",
+ "date": "2026-12-26",
+ "band": {
+  "new_releases": [
+   {
+    "key": "kimik3p2flash",
+    "name": "Kimi K3.2 Flash",
+    "lab": "Moonshot AI",
+    "released": "2026-12-22"
+   },
+   {
+    "key": "macaronv1p1ventiultra",
+    "name": "Macaron V1.1 Venti Ultra",
+    "lab": "Alibaba (Qwen)",
+    "released": "2026-09-22"
+   },
+   {
+    "key": "ling3p3flash",
+    "name": "Ling 3.3 Flash",
+    "lab": "Ant Group",
+    "released": "2026-12-25"
+   },
+   {
+    "key": "unimergeqwen3p50p8bdomainmix16in1",
+    "name": "Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
+    "lab": "Ant Group",
+    "released": "2026-12-24"
+   }
+  ],
+  "moves": [
+   {
+    "model": "Claude Opus 4.7",
+    "board": "Vision",
+    "rank": 9,
+    "delta": 1,
+    "kind": "up"
+   }
+  ],
+  "price_changes": [
+   {
+    "key": "deepseekv4p1flash1214",
+    "name": "DeepSeek V4.1 Flash 1214",
+    "was_in": 0.013,
+    "now_in": 0.02
+   },
+   {
+    "key": "deepseekv4p1flash1017",
+    "name": "DeepSeek V4.1 Flash 1017",
+    "was_in": 0.098,
+    "now_in": 0.045
+   },
+   {
+    "key": "deepseekflash",
+    "name": "DeepSeek V4.1 Flash 1214",
+    "was_in": 0.013,
+    "now_in": 0.02
+   },
+   {
+    "key": "deepseekv4p1flash",
+    "name": "DeepSeek V4.1 Flash",
+    "was_in": 0.13,
+    "now_in": 0.05
+   },
+   {
+    "key": "gemma426ba4bit",
+    "name": "Gemma 4 26B A4B ",
+    "was_in": 0.075,
+    "now_in": 0.056
+   },
+   {
+    "key": "gemma431bit",
+    "name": "Gemma 4 31B",
+    "was_in": 0.069,
+    "now_in": 0.069
+   },
+   {
+    "key": "qwen3p5397ba17b",
+    "name": "Qwen3.5 397B A17B",
+    "was_in": 0.45,
+    "now_in": 0.5
+   }
+  ],
+  "is_first_run": false
+ }
+}

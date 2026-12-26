@@ -419,7 +419,11 @@
   "nvidianemotronlabsdory2p04bnvfp4": "2026-12-24",
   "qwen435ba3bfp4local": "2026-12-24",
   "agentvenus35ba3b": "2026-12-24",
-  "agentvenus125ba6b": "2026-12-24"
+  "agentvenus125ba6b": "2026-12-24",
+  "kimik3p2flash": "2026-12-26",
+  "macaronv1p1ventiultra": "2026-12-26",
+  "ling3p3flash": "2026-12-26",
+  "unimergeqwen3p50p8bdomainmix16in1": "2026-12-26"
  },
  "board_ranks": {
   "arena-text": {
@@ -591,6 +595,12 @@
   }
  },
  "prices": {
+  "kimik3p2flash": {
+   "in": 0.3,
+   "out": 1.2,
+   "id": "moonshotai/kimi-k3.2-flash",
+   "name": "Kimi K3.2 Flash"
+  },
   "hy4p1flash": {
    "in": 0.035,
    "out": 0.14,
@@ -670,8 +680,8 @@
    "name": "Toolcall Fast"
   },
   "deepseekv4p1flash1214": {
-   "in": 0.013,
-   "out": 0.21,
+   "in": 0.02,
+   "out": 0.1,
    "id": "deepseek/deepseek-v4.1-flash-1214",
    "name": "DeepSeek V4.1 Flash 1214"
   },
@@ -982,8 +992,8 @@
    "name": "MiniMax M3.1 Flash"
   },
   "deepseekv4p1flash1017": {
-   "in": 0.098,
-   "out": 0.294,
+   "in": 0.045,
+   "out": 0.25,
    "id": "deepseek/deepseek-v4.1-flash-1017",
    "name": "DeepSeek V4.1 Flash 1017"
   },
@@ -1216,8 +1226,8 @@
    "name": "DeepSeek Pro Latest"
   },
   "deepseekflash": {
-   "in": 0.013,
-   "out": 0.21,
+   "in": 0.02,
+   "out": 0.1,
    "id": "~deepseek/deepseek-flash-latest",
    "name": "DeepSeek Flash Latest"
   },
@@ -1270,8 +1280,8 @@
    "name": "Fugu Max"
   },
   "deepseekv4p1flash": {
-   "in": 0.13,
-   "out": 0.59,
+   "in": 0.05,
+   "out": 0.24,
    "id": "deepseek/deepseek-v4.1-flash",
    "name": "DeepSeek V4.1 Flash"
   },
@@ -1786,14 +1796,14 @@
    "name": "GLM 5.1"
   },
   "gemma426ba4bit": {
-   "in": 0.075,
-   "out": 0.225,
+   "in": 0.056,
+   "out": 0.169,
    "id": "google/gemma-4-26b-a4b-it",
    "name": "Gemma 4 26B A4B "
   },
   "gemma431bit": {
    "in": 0.069,
-   "out": 0.115,
+   "out": 0.116,
    "id": "google/gemma-4-31b-it",
    "name": "Gemma 4 31B"
   },
@@ -1948,8 +1958,8 @@
    "name": "Qwen3.5 Plus 2026-02-15"
   },
   "qwen3p5397ba17b": {
-   "in": 0.45,
-   "out": 3.0,
+   "in": 0.5,
+   "out": 3.6,
    "id": "qwen/qwen3.5-397b-a17b",
    "name": "Qwen3.5 397B A17B"
   },
@@ -2620,5 +2630,5 @@
    "name": "Switchyard"
   }
  },
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }
