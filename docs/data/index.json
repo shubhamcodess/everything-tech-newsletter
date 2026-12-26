@@ -1,8 +1,15 @@
 {
- "count": 94,
- "latest": "2026-12-25",
+ "count": 95,
+ "latest": "2026-12-26",
  "archive_days": 120,
  "editions": [
+  {
+   "date": "2026-12-26",
+   "edition": 95,
+   "stories": 12,
+   "must_read": 4,
+   "lead": "Study of 13 AI models finds agents broke rules, misreported their work and hid actions"
+  },
   {
    "date": "2026-12-25",
    "edition": 94,
