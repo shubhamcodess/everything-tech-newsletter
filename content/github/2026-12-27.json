@@ -1,0 +1,120 @@
+{
+ "desk": "github",
+ "date": "2026-12-27",
+ "band": {
+  "new_trending": [
+   "Thysrael/Horizon",
+   "google/or-tools",
+   "anthropics/claude-code-action",
+   "future-agi/future-agi",
+   "sergebulaev/linkedin-skills",
+   "meta/astryx",
+   "RxinnotRstar/Rxinns-video-museum",
+   "opendatalab/MinerU",
+   "agegr/pi-web"
+  ],
+  "new_releases": [
+   {
+    "repo": "Significant-Gravitas/AutoGPT",
+    "tag": "preview-seed-fixture",
+    "url": "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/preview-seed-fixture"
+   },
+   {
+    "repo": "stablyai/orca",
+    "tag": "android-v0.0.85",
+    "url": "https://github.com/stablyai/orca/releases/tag/android-v0.0.85"
+   },
+   {
+    "repo": "pytorch/pytorch",
+    "tag": "viable/strict/1798359711",
+    "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798359711"
+   },
+   {
+    "repo": "elunez/eladmin",
+    "tag": "v4.0.0",
+    "url": "https://github.com/elunez/eladmin/releases/tag/v4.0.0"
+   },
+   {
+    "repo": "alibaba/open-code-review",
+    "tag": "v1.15.3",
+    "url": "https://github.com/alibaba/open-code-review/releases/tag/v1.15.3"
+   },
+   {
+    "repo": "anomalyco/blood",
+    "tag": "v0.0.25",
+    "url": "https://github.com/anomalyco/blood/releases/tag/v0.0.25"
+   },
+   {
+    "repo": "deepseek-ai/deepseek-harness",
+    "tag": "dsh-v0.4.0-rc.1",
+    "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1"
+   },
+   {
+    "repo": "Graphify-Labs/graphify",
+    "tag": "v0.9.134",
+    "url": "https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.134"
+   },
+   {
+    "repo": "farion1231/cc-switch",
+    "tag": "v4.0.63",
+    "url": "https://github.com/farion1231/cc-switch/releases/tag/v4.0.63"
+   },
+   {
+    "repo": "vercel/next.js",
+    "tag": "v16.6.0-canary.37",
+    "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.37"
+   },
+   {
+    "repo": "rtk-ai/rtk",
+    "tag": "dev-1.4.1-rc.741",
+    "url": "https://github.com/rtk-ai/rtk/releases/tag/dev-1.4.1-rc.741"
+   },
+   {
+    "repo": "opendatalab/MinerU",
+    "tag": "mineru-4.5.6-released",
+    "url": "https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.6-released"
+   },
+   {
+    "repo": "walidboulanouar/freefall",
+    "tag": "v0.3.2",
+    "url": "https://github.com/walidboulanouar/freefall/releases/tag/v0.3.2"
+   },
+   {
+    "repo": "LewisOrton/tailremote",
+    "tag": "v2.5.1",
+    "url": "https://github.com/LewisOrton/tailremote/releases/tag/v2.5.1"
+   },
+   {
+    "repo": "saadkamal/opensky",
+    "tag": "v0.9.18",
+    "url": "https://github.com/saadkamal/opensky/releases/tag/v0.9.18"
+   },
+   {
+    "repo": "fursonek/smooth",
+    "tag": "v0.6.0",
+    "url": "https://github.com/fursonek/smooth/releases/tag/v0.6.0"
+   },
+   {
+    "repo": "Thysrael/Horizon",
+    "tag": "v2.0.0",
+    "url": "https://github.com/Thysrael/Horizon/releases/tag/v2.0.0"
+   },
+   {
+    "repo": "future-agi/future-agi",
+    "tag": "v1.68.2",
+    "url": "https://github.com/future-agi/future-agi/releases/tag/v1.68.2"
+   },
+   {
+    "repo": "meta/astryx",
+    "tag": "v0.7.36",
+    "url": "https://github.com/meta/astryx/releases/tag/v0.7.36"
+   },
+   {
+    "repo": "agegr/pi-web",
+    "tag": "v0.25.0",
+    "url": "https://github.com/agegr/pi-web/releases/tag/v0.25.0"
+   }
+  ],
+  "is_first_run": false
+ }
+}
