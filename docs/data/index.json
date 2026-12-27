@@ -1,8 +1,15 @@
 {
- "count": 95,
- "latest": "2026-12-26",
+ "count": 96,
+ "latest": "2026-12-27",
  "archive_days": 120,
  "editions": [
+  {
+   "date": "2026-12-27",
+   "edition": 96,
+   "stories": 19,
+   "must_read": 5,
+   "lead": "North Korean crypto thieves used Gemini, Claude, ChatGPT and Grok alongside video-call tricks"
+  },
   {
    "date": "2026-12-26",
    "edition": 95,
