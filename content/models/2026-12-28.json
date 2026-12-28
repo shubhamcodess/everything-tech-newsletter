@@ -1,0 +1,55 @@
+{
+ "desk": "models",
+ "date": "2026-12-28",
+ "band": {
+  "new_releases": [],
+  "moves": [
+   {
+    "model": "Claude Opus 4.7",
+    "board": "Vision",
+    "rank": 9,
+    "delta": 1,
+    "kind": "up"
+   }
+  ],
+  "price_changes": [
+   {
+    "key": "ling3p1flash",
+    "name": "Ling 3.1 Flash 1019",
+    "was_in": 0.075,
+    "now_in": 0.4
+   },
+   {
+    "key": "qwen3p827b",
+    "name": "Qwen3.8 27B",
+    "was_in": 0.04,
+    "now_in": 0.06
+   },
+   {
+    "key": "nemotron3p5lightning",
+    "name": "Nemotron 3.5 Lightning",
+    "was_in": 0.025,
+    "now_in": 0.05
+   },
+   {
+    "key": "gemma426ba4bit",
+    "name": "Gemma 4 26B A4B ",
+    "was_in": 0.056,
+    "now_in": 0.075
+   },
+   {
+    "key": "gemma431bit",
+    "name": "Gemma 4 31B",
+    "was_in": 0.2,
+    "now_in": 0.069
+   },
+   {
+    "key": "dolphinmistral24bveniceedition",
+    "name": "Uncensored",
+    "was_in": 0.1,
+    "now_in": 0.2
+   }
+  ],
+  "is_first_run": false
+ }
+}
