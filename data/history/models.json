@@ -1083,8 +1083,8 @@
    "name": "Mistral Large 4"
   },
   "ling3p1flash": {
-   "in": 0.075,
-   "out": 0.225,
+   "in": 0.4,
+   "out": 1.2,
    "id": "inclusionai/ling-3.1-flash",
    "name": "Ling 3.1 Flash"
   },
@@ -1383,8 +1383,8 @@
    "name": "GLM 5.3"
   },
   "qwen3p827b": {
-   "in": 0.04,
-   "out": 2.3,
+   "in": 0.06,
+   "out": 1.96,
    "id": "qwen/qwen3.8-27b",
    "name": "Qwen3.8 27B"
   },
@@ -1419,8 +1419,8 @@
    "name": "Grok 4.6"
   },
   "nemotron3p5lightning": {
-   "in": 0.025,
-   "out": 0.1,
+   "in": 0.05,
+   "out": 0.16,
    "id": "nvidia/nemotron-3.5-lightning",
    "name": "Nemotron 3.5 Lightning"
   },
@@ -1797,14 +1797,14 @@
    "name": "GLM 5.1"
   },
   "gemma426ba4bit": {
-   "in": 0.056,
-   "out": 0.169,
+   "in": 0.075,
+   "out": 0.225,
    "id": "google/gemma-4-26b-a4b-it",
    "name": "Gemma 4 26B A4B "
   },
   "gemma431bit": {
-   "in": 0.2,
-   "out": 0.4,
+   "in": 0.069,
+   "out": 0.116,
    "id": "google/gemma-4-31b-it",
    "name": "Gemma 4 31B"
   },
@@ -2301,8 +2301,8 @@
    "name": "Qwen3 235B A22B Instruct 2507"
   },
   "dolphinmistral24bveniceedition": {
-   "in": 0.1,
-   "out": 0.45,
+   "in": 0.2,
+   "out": 0.9,
    "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
    "name": "Uncensored"
   },
@@ -2631,5 +2631,5 @@
    "name": "Switchyard"
   }
  },
- "updated": "2026-12-27"
+ "updated": "2026-12-28"
 }
