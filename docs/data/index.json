@@ -1,8 +1,15 @@
 {
- "count": 96,
- "latest": "2026-12-27",
+ "count": 97,
+ "latest": "2026-12-28",
  "archive_days": 120,
  "editions": [
+  {
+   "date": "2026-12-28",
+   "edition": 97,
+   "stories": 16,
+   "must_read": 5,
+   "lead": "Google blocks Gemini from helping break widely used cryptography"
+  },
   {
    "date": "2026-12-27",
    "edition": 96,
