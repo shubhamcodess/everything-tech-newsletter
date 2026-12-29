@@ -424,7 +424,8 @@
   "macaronv1p1ventiultra": "2026-12-26",
   "ling3p3flash": "2026-12-26",
   "unimergeqwen3p50p8bdomainmix16in1": "2026-12-26",
-  "lingsantepulserefineicl2": "2026-12-27"
+  "lingsantepulserefineicl2": "2026-12-27",
+  "unimergeqwen435ba3bgeneral10in1": "2026-12-29"
  },
  "board_ranks": {
   "arena-text": {
@@ -434,9 +435,9 @@
    "gemini4neon": 4,
    "claudefable5p1": 5,
    "claudeopus5p5": 6,
-   "musewonder": 7,
-   "gemini4hydrogen": 8,
-   "claudeopus5": 9,
+   "gemini4hydrogen": 7,
+   "claudeopus5": 8,
+   "musewonder": 9,
    "geminihelium": 10
   },
   "arena-webdev": {
@@ -444,8 +445,8 @@
    "claudeopus5p6": 2,
    "claudeopus5p5": 3,
    "claudefable5p2": 4,
-   "kimik3p2flash": 5,
-   "gpt6p2astra": 6,
+   "gpt6p2astra": 5,
+   "kimik3p2flash": 6,
    "claudesonnet5p5": 7,
    "gpt6astra": 8,
    "gemini4neon": 9,
@@ -639,7 +640,7 @@
    "name": "INTELLECT-4"
   },
   "museglimmer1p5": {
-   "in": 0.29,
+   "in": 0.3,
    "out": 1.2,
    "id": "meta/muse-glimmer-1.5",
    "name": "Muse Glimmer 1.5"
@@ -681,8 +682,8 @@
    "name": "Toolcall Fast"
   },
   "deepseekv4p1flash1214": {
-   "in": 0.02,
-   "out": 0.1,
+   "in": 0.015,
+   "out": 0.06,
    "id": "deepseek/deepseek-v4.1-flash-1214",
    "name": "DeepSeek V4.1 Flash 1214"
   },
@@ -873,8 +874,8 @@
    "name": "Gemini 4 Carbon"
   },
   "inkling2small": {
-   "in": 0.15,
-   "out": 0.5,
+   "in": 0.19,
+   "out": 1.5,
    "id": "thinkingmachines/inkling-2-small",
    "name": "Inkling 2 Small"
   },
@@ -1227,8 +1228,8 @@
    "name": "DeepSeek Pro Latest"
   },
   "deepseekflash": {
-   "in": 0.02,
-   "out": 0.1,
+   "in": 0.015,
+   "out": 0.06,
    "id": "~deepseek/deepseek-flash-latest",
    "name": "DeepSeek Flash Latest"
   },
@@ -1803,8 +1804,8 @@
    "name": "Gemma 4 26B A4B "
   },
   "gemma431bit": {
-   "in": 0.069,
-   "out": 0.116,
+   "in": 0.083,
+   "out": 0.139,
    "id": "google/gemma-4-31b-it",
    "name": "Gemma 4 31B"
   },
@@ -2259,8 +2260,8 @@
    "name": "Codestral 2508"
   },
   "qwen3coder30ba3b": {
-   "in": 0.15,
-   "out": 0.6,
+   "in": 0.07,
+   "out": 0.28,
    "id": "qwen/qwen3-coder-30b-a3b-instruct",
    "name": "Qwen3 Coder 30B A3B Instruct"
   },
@@ -2295,14 +2296,14 @@
    "name": "Gemini 2.5 Flash Lite"
   },
   "qwen3235ba22b2507": {
-   "in": 0.14,
-   "out": 0.8,
+   "in": 0.09,
+   "out": 0.55,
    "id": "qwen/qwen3-235b-a22b-2507",
    "name": "Qwen3 235B A22B Instruct 2507"
   },
   "dolphinmistral24bveniceedition": {
-   "in": 0.2,
-   "out": 0.9,
+   "in": 0.1,
+   "out": 0.45,
    "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
    "name": "Uncensored"
   },
@@ -2329,12 +2330,6 @@
    "out": 0.2,
    "id": "mistralai/mistral-small-3.2-24b-instruct",
    "name": "Mistral Small 3.2 24B"
-  },
-  "gemini2p5pro": {
-   "in": 1.25,
-   "out": 10.0,
-   "id": "google/gemini-2.5-pro-preview",
-   "name": "Gemini 2.5 Pro Preview 06-05"
   },
   "deepseekr10528": {
    "in": 0.5,
@@ -2631,5 +2626,5 @@
    "name": "Switchyard"
   }
  },
- "updated": "2026-12-28"
+ "updated": "2026-12-29"
 }
