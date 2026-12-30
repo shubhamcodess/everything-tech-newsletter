@@ -1,8 +1,15 @@
 {
- "count": 98,
- "latest": "2026-12-29",
+ "count": 99,
+ "latest": "2026-12-30",
  "archive_days": 120,
  "editions": [
+  {
+   "date": "2026-12-30",
+   "edition": 99,
+   "stories": 17,
+   "must_read": 4,
+   "lead": "Google says an attacker copied code from two Gemini 4 models through a test environment"
+  },
   {
    "date": "2026-12-29",
    "edition": 98,
