@@ -1,0 +1,161 @@
+{
+ "desk": "models",
+ "date": "2026-12-31",
+ "band": {
+  "new_releases": [
+   {
+    "key": "joic1avatar",
+    "name": "Joi-C1-Avatar",
+    "lab": "Tencent",
+    "released": "2026-12-22"
+   },
+   {
+    "key": "deepseekv4p1flash1214dspine2b8",
+    "name": "DeepSeek-V4.1-Flash-1214-DSpine2-b8",
+    "lab": "Tencent",
+    "released": "2026-12-18"
+   },
+   {
+    "key": "llada3p0air",
+    "name": "LLaDA3.0-Air-Preview",
+    "lab": "Ant Group",
+    "released": "2026-12-30"
+   },
+   {
+    "key": "llada3p0live",
+    "name": "LLaDA3.0-Live",
+    "lab": "Ant Group",
+    "released": "2026-12-28"
+   },
+   {
+    "key": "dtocr1p0",
+    "name": "DT-OCR-1.0",
+    "lab": "Ant Group",
+    "released": "2026-12-28"
+   },
+   {
+    "key": "lfm3vl2bdflash2",
+    "name": "LFM3-VL-2B-DFlash2",
+    "lab": "Liquid AI",
+    "released": "2026-12-04"
+   }
+  ],
+  "moves": [
+   {
+    "model": "Claude Opus 4.7",
+    "board": "Vision",
+    "rank": 9,
+    "delta": 1,
+    "kind": "up"
+   },
+   {
+    "model": "GPT-Image-2.6 Flare (Medium)",
+    "board": "Image generation",
+    "rank": 5,
+    "delta": 1,
+    "kind": "up"
+   },
+   {
+    "model": "Qwen-Image-3.5",
+    "board": "Image generation",
+    "rank": 8,
+    "kind": "entered"
+   },
+   {
+    "model": "Qwen-Image-3.5",
+    "board": "Image editing",
+    "rank": 4,
+    "kind": "entered"
+   },
+   {
+    "model": "MiniMax-M2.5",
+    "board": "SWE-bench Verified",
+    "rank": 1,
+    "delta": 6,
+    "kind": "up"
+   },
+   {
+    "model": "Claude 4.5 Sonnet",
+    "board": "SWE-bench Verified",
+    "rank": 2,
+    "delta": 8,
+    "kind": "up"
+   },
+   {
+    "model": "Claude Opus 4.5",
+    "board": "SWE-bench Verified",
+    "rank": 5,
+    "kind": "entered"
+   },
+   {
+    "model": "KAT-Coder",
+    "board": "SWE-bench Verified",
+    "rank": 9,
+    "kind": "entered"
+   }
+  ],
+  "price_changes": [
+   {
+    "key": "deepseekv4p1flash1214",
+    "name": "DeepSeek V4.1 Flash 1214",
+    "was_in": 0.015,
+    "now_in": 0.3
+   },
+   {
+    "key": "hy4flash",
+    "name": "Hy4 flash",
+    "was_in": 0.035,
+    "now_in": 0.05
+   },
+   {
+    "key": "deepseekflash",
+    "name": "DeepSeek V4.1 Flash 1214",
+    "was_in": 0.015,
+    "now_in": 0.3
+   },
+   {
+    "key": "glm5p3",
+    "name": "GLM 5.3",
+    "was_in": 0.45,
+    "now_in": 0.077
+   },
+   {
+    "key": "glm5p2",
+    "name": "GLM 5.2",
+    "was_in": 0.62,
+    "now_in": 0.065
+   },
+   {
+    "key": "deepseekv4pro",
+    "name": "DeepSeek V4 Pro 0423",
+    "was_in": 0.89,
+    "now_in": 1.3
+   },
+   {
+    "key": "gemma426ba4bit",
+    "name": "Gemma 4 26B A4B ",
+    "was_in": 0.075,
+    "now_in": 0.045
+   },
+   {
+    "key": "gemma431bit",
+    "name": "Gemma 4 31B",
+    "was_in": 0.083,
+    "now_in": 0.059
+   },
+   {
+    "key": "qwen330ba3binstruct2507",
+    "name": "Qwen3 30B A3B Instruct 2507",
+    "was_in": 0.09,
+    "now_in": 0.1
+   },
+   {
+    "key": "gemma34bit",
+    "name": "Gemma 3 4B",
+    "was_in": 0.05,
+    "now_in": 0.04
+   }
+  ],
+  "is_first_run": false
+ }
+}

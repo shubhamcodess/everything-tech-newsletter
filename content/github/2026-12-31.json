@@ -1,0 +1,122 @@
+{
+ "desk": "github",
+ "date": "2026-12-31",
+ "band": {
+  "new_trending": [
+   "cursor/plugins",
+   "mattpocock/skills",
+   "OpenBMB/VoxCPM",
+   "pbakaus/impeccable",
+   "infiniflow/ragflow",
+   "coreyhaines31/marketingskills",
+   "firecrawl/firecrawl",
+   "obra/superpowers",
+   "physicsdolphin/nv-uefi-unlocker",
+   "NousResearch/hermes-agent",
+   "togg53192-cmd/jailbreaks"
+  ],
+  "new_releases": [
+   {
+    "repo": "firecrawl/firecrawl",
+    "tag": "v2.11.999",
+    "url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.999"
+   },
+   {
+    "repo": "Significant-Gravitas/AutoGPT",
+    "tag": "autogpt-platform-beta-v0.12.30",
+    "url": "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.30"
+   },
+   {
+    "repo": "stablyai/orca",
+    "tag": "v1.4.329",
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.329"
+   },
+   {
+    "repo": "farion1231/cc-switch",
+    "tag": "v4.0.66",
+    "url": "https://github.com/farion1231/cc-switch/releases/tag/v4.0.66"
+   },
+   {
+    "repo": "pytorch/pytorch",
+    "tag": "trunk/217456c097b888f1cd37e69f112ecd57435eb0e2",
+    "url": "https://github.com/pytorch/pytorch/releases/tag/trunk%2F217456c097b888f1cd37e69f112ecd57435eb0e2"
+   },
+   {
+    "repo": "Dokploy/dokploy",
+    "tag": "v0.32.2",
+    "url": "https://github.com/Dokploy/dokploy/releases/tag/v0.32.2"
+   },
+   {
+    "repo": "soxoj/maigret",
+    "tag": "v0.6.8",
+    "url": "https://github.com/soxoj/maigret/releases/tag/v0.6.8"
+   },
+   {
+    "repo": "rtk-ai/rtk",
+    "tag": "dev-1.4.1-rc.750",
+    "url": "https://github.com/rtk-ai/rtk/releases/tag/dev-1.4.1-rc.750"
+   },
+   {
+    "repo": "pbakaus/impeccable",
+    "tag": "skill-v4.13.23",
+    "url": "https://github.com/pbakaus/impeccable/releases/tag/skill-v4.13.23"
+   },
+   {
+    "repo": "infiniflow/ragflow",
+    "tag": "dev-20261231",
+    "url": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261231"
+   },
+   {
+    "repo": "yushui2022/Moltskin-Browser",
+    "tag": "v1.0.22",
+    "url": "https://github.com/yushui2022/Moltskin-Browser/releases/tag/v1.0.22"
+   },
+   {
+    "repo": "ollama/ollama",
+    "tag": "v0.41.0-rc1",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc1"
+   },
+   {
+    "repo": "Graphify-Labs/graphify",
+    "tag": "v0.9.139",
+    "url": "https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.139"
+   },
+   {
+    "repo": "vercel/next.js",
+    "tag": "v16.6.0-canary.41",
+    "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.41"
+   },
+   {
+    "repo": "conductor-oss/conductor",
+    "tag": "ui-v3.35.0-execution-search.3",
+    "url": "https://github.com/conductor-oss/conductor/releases/tag/ui-v3.35.0-execution-search.3"
+   },
+   {
+    "repo": "langchain4j/langchain4j",
+    "tag": "1.26.0",
+    "url": "https://github.com/langchain4j/langchain4j/releases/tag/1.26.0"
+   },
+   {
+    "repo": "louislam/uptime-kuma",
+    "tag": "2.5.14",
+    "url": "https://github.com/louislam/uptime-kuma/releases/tag/2.5.14"
+   },
+   {
+    "repo": "BaaRai/ARTEX",
+    "tag": "v0.7.3",
+    "url": "https://github.com/BaaRai/ARTEX/releases/tag/v0.7.3"
+   },
+   {
+    "repo": "KeygraphHQ/shannon",
+    "tag": "v3.7.1",
+    "url": "https://github.com/KeygraphHQ/shannon/releases/tag/v3.7.1"
+   },
+   {
+    "repo": "opendatalab/MinerU",
+    "tag": "mineru-4.5.8-released",
+    "url": "https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.8-released"
+   }
+  ],
+  "is_first_run": false
+ }
+}
