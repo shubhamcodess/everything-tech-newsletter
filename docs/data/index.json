@@ -1,8 +1,15 @@
 {
- "count": 99,
- "latest": "2026-12-30",
+ "count": 100,
+ "latest": "2026-12-31",
  "archive_days": 120,
  "editions": [
+  {
+   "date": "2026-12-31",
+   "edition": 100,
+   "stories": 24,
+   "must_read": 4,
+   "lead": "Microsoft finds attackers running teams of AI agents, with one coordinator directing 14 others"
+  },
   {
    "date": "2026-12-30",
    "edition": 99,
