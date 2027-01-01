@@ -687,8 +687,8 @@
    "name": "Toolcall Fast"
   },
   "deepseekv4p1flash1214": {
-   "in": 0.3,
-   "out": 1.2,
+   "in": 0.15,
+   "out": 0.6,
    "id": "deepseek/deepseek-v4.1-flash-1214",
    "name": "DeepSeek V4.1 Flash 1214"
   },
@@ -1011,8 +1011,8 @@
    "name": "Glimpse"
   },
   "beam1p0501ba23b": {
-   "in": 0.125,
-   "out": 0.4,
+   "in": 0.26,
+   "out": 1.0,
    "id": "reflection/beam-1.0-501b-a23b",
    "name": "Beam 1.0 501B A23B"
   },
@@ -1233,8 +1233,8 @@
    "name": "DeepSeek Pro Latest"
   },
   "deepseekflash": {
-   "in": 0.3,
-   "out": 1.2,
+   "in": 0.15,
+   "out": 0.6,
    "id": "~deepseek/deepseek-flash-latest",
    "name": "DeepSeek Flash Latest"
   },
@@ -1287,8 +1287,8 @@
    "name": "Fugu Max"
   },
   "deepseekv4p1flash": {
-   "in": 0.05,
-   "out": 0.24,
+   "in": 0.13,
+   "out": 0.59,
    "id": "deepseek/deepseek-v4.1-flash",
    "name": "DeepSeek V4.1 Flash"
   },
@@ -1317,8 +1317,8 @@
    "name": "Muse Spark 1.3"
   },
   "gemini3p8flash": {
-   "in": 0.825,
-   "out": 4.125,
+   "in": 1.65,
+   "out": 8.25,
    "id": "google/gemini-3.8-flash",
    "name": "Gemini 3.8 Flash"
   },
@@ -1395,8 +1395,8 @@
    "name": "Qwen3.8 27B"
   },
   "gemini3p7flash": {
-   "in": 0.75,
-   "out": 3.75,
+   "in": 1.5,
+   "out": 7.5,
    "id": "google/gemini-3.7-flash",
    "name": "Gemini 3.7 Flash"
   },
@@ -1479,8 +1479,8 @@
    "name": "Claude Opus 5"
   },
   "gemini3p6flash": {
-   "in": 0.75,
-   "out": 3.75,
+   "in": 1.5,
+   "out": 7.5,
    "id": "google/gemini-3.6-flash",
    "name": "Gemini 3.6 Flash"
   },
@@ -1749,7 +1749,7 @@
    "name": "Qwen3.6 35B A3B"
   },
   "qwen3p627b": {
-   "in": 0.45,
+   "in": 0.32,
    "out": 3.2,
    "id": "qwen/qwen3.6-27b",
    "name": "Qwen3.6 27B"
@@ -1911,8 +1911,8 @@
    "name": "Qwen3.5-35B-A3B"
   },
   "qwen3p527b": {
-   "in": 0.26,
-   "out": 2.6,
+   "in": 0.195,
+   "out": 1.56,
    "id": "qwen/qwen3.5-27b",
    "name": "Qwen3.5-27B"
   },
@@ -2139,8 +2139,8 @@
    "name": "Voxtral Small 24B 2507"
   },
   "gptosssafeguard20b": {
-   "in": 0.17,
-   "out": 0.36,
+   "in": 0.07,
+   "out": 0.2,
    "id": "openai/gpt-oss-safeguard-20b",
    "name": "gpt-oss-safeguard-20b"
   },
@@ -2257,12 +2257,6 @@
    "out": 75.0,
    "id": "anthropic/claude-opus-4.1",
    "name": "Claude Opus 4.1"
-  },
-  "codestral2508": {
-   "in": 0.3,
-   "out": 0.9,
-   "id": "mistralai/codestral-2508",
-   "name": "Codestral 2508"
   },
   "qwen3coder30ba3b": {
    "in": 0.07,
@@ -2492,12 +2486,6 @@
    "id": "perplexity/sonar",
    "name": "Sonar"
   },
-  "phi4": {
-   "in": 0.07,
-   "out": 0.14,
-   "id": "microsoft/phi-4",
-   "name": "Phi 4"
-  },
   "deepseek": {
    "in": 0.257,
    "out": 1.029,
@@ -2631,5 +2619,5 @@
    "name": "Switchyard"
   }
  },
- "updated": "2026-12-31"
+ "updated": "2027-01-01"
 }
