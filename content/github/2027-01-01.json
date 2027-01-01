@@ -1,0 +1,92 @@
+{
+ "desk": "github",
+ "date": "2027-01-01",
+ "band": {
+  "new_trending": [
+   "KeygraphHQ/shannon",
+   "soxoj/maigret",
+   "shinyobjectz/raea",
+   "hatchet-dev/hatchet",
+   "bytedance/deer-flow",
+   "OpenBMB/MiniCPM-o"
+  ],
+  "new_releases": [
+   {
+    "repo": "pytorch/pytorch",
+    "tag": "viable/strict/1798795344",
+    "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798795344"
+   },
+   {
+    "repo": "Dokploy/dokploy",
+    "tag": "v0.32.3",
+    "url": "https://github.com/Dokploy/dokploy/releases/tag/v0.32.3"
+   },
+   {
+    "repo": "OpenHands/OpenHands",
+    "tag": "v1.60.1",
+    "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.60.1"
+   },
+   {
+    "repo": "anomalyco/blood",
+    "tag": "v0.0.30",
+    "url": "https://github.com/anomalyco/blood/releases/tag/v0.0.30"
+   },
+   {
+    "repo": "yetone/alma",
+    "tag": "v0.4.3254",
+    "url": "https://github.com/yetone/alma/releases/tag/v0.4.3254"
+   },
+   {
+    "repo": "future-agi/omega",
+    "tag": "v1.17.4",
+    "url": "https://github.com/future-agi/omega/releases/tag/v1.17.4"
+   },
+   {
+    "repo": "firecrawl/firecrawl",
+    "tag": "v2.11.1000",
+    "url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.1000"
+   },
+   {
+    "repo": "ollama/ollama",
+    "tag": "v0.41.0-rc2",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc2"
+   },
+   {
+    "repo": "Significant-Gravitas/AutoGPT",
+    "tag": "preview-seed-fixture",
+    "url": "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/preview-seed-fixture"
+   },
+   {
+    "repo": "farion1231/cc-switch",
+    "tag": "v4.0.67",
+    "url": "https://github.com/farion1231/cc-switch/releases/tag/v4.0.67"
+   },
+   {
+    "repo": "vercel/next.js",
+    "tag": "v16.6.0-canary.42",
+    "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.42"
+   },
+   {
+    "repo": "0x0funky/agent-sprite-forge",
+    "tag": "v1.2.2",
+    "url": "https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.2.2"
+   },
+   {
+    "repo": "hatchet-dev/hatchet",
+    "tag": "v0.127.3",
+    "url": "https://github.com/hatchet-dev/hatchet/releases/tag/v0.127.3"
+   },
+   {
+    "repo": "anomalyco/bloodshot",
+    "tag": "v0.1.2",
+    "url": "https://github.com/anomalyco/bloodshot/releases/tag/v0.1.2"
+   },
+   {
+    "repo": "shinyobjectz/raea",
+    "tag": "v0.3.1",
+    "url": "https://github.com/shinyobjectz/raea/releases/tag/v0.3.1"
+   }
+  ],
+  "is_first_run": false
+ }
+}

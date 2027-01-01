@@ -1,0 +1,10 @@
+{
+ "desk": "security",
+ "date": "2027-01-01",
+ "band": {
+  "new_kev": [
+   "CVE-2026-160777"
+  ],
+  "is_first_run": false
+ }
+}
