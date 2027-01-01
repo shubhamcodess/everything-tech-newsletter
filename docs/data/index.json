@@ -1,8 +1,15 @@
 {
- "count": 100,
- "latest": "2026-12-31",
+ "count": 101,
+ "latest": "2027-01-01",
  "archive_days": 120,
  "editions": [
+  {
+   "date": "2027-01-01",
+   "edition": 101,
+   "stories": 9,
+   "must_read": 4,
+   "lead": "Hackers copied code for Google's Gemini 4 Hydrogen and Carbon models, and the FBI is now involved"
+  },
   {
    "date": "2026-12-31",
    "edition": 100,
