@@ -1,8 +1,15 @@
 {
- "count": 101,
- "latest": "2027-01-01",
+ "count": 102,
+ "latest": "2027-01-02",
  "archive_days": 120,
  "editions": [
+  {
+   "date": "2027-01-02",
+   "edition": 102,
+   "stories": 24,
+   "must_read": 4,
+   "lead": "Anthropic says it sent Claude chat titles and some location data to fraud vendor Sift for over two years"
+  },
   {
    "date": "2027-01-01",
    "edition": 101,
