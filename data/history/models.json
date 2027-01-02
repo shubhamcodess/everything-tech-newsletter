@@ -431,7 +431,9 @@
   "llada3p0air": "2026-12-31",
   "llada3p0live": "2026-12-31",
   "dtocr1p0": "2026-12-31",
-  "lfm3vl2bdflash2": "2026-12-31"
+  "lfm3vl2bdflash2": "2026-12-31",
+  "granite4p0hmicro": "2027-01-02",
+  "ling3p3flashdspark": "2027-01-02"
  },
  "board_ranks": {
   "arena-text": {
@@ -602,6 +604,12 @@
   }
  },
  "prices": {
+  "river1base": {
+   "in": 0.5,
+   "out": 2.5,
+   "id": "river/river-1-base",
+   "name": "River-1 Base"
+  },
   "kimik3p2flash": {
    "in": 0.3,
    "out": 1.2,
@@ -657,14 +665,14 @@
    "name": "Gemini Helium Latest"
   },
   "mistral5flash": {
-   "in": 0.084,
-   "out": 0.24,
+   "in": 0.168,
+   "out": 0.48,
    "id": "mistralai/mistral-5-flash",
    "name": "Mistral 5 Flash"
   },
   "mistral5nano": {
-   "in": 0.042,
-   "out": 0.12,
+   "in": 0.084,
+   "out": 0.24,
    "id": "mistralai/mistral-5-nano",
    "name": "Mistral 5 Nano"
   },
@@ -1147,6 +1155,12 @@
    "out": 6.0,
    "id": "aion-labs/aion-3.5",
    "name": "Aion 3.5"
+  },
+  "solarmini4": {
+   "in": 0.05,
+   "out": 0.2,
+   "id": "upstage/solar-mini4",
+   "name": "Solar Mini 4"
   },
   "commandaplus": {
    "in": 0.3,
@@ -1797,14 +1811,14 @@
    "name": "Claude Opus 4.7"
   },
   "glm5p1": {
-   "in": 1.95,
-   "out": 6.2,
+   "in": 1.19,
+   "out": 3.74,
    "id": "z-ai/glm-5.1",
    "name": "GLM 5.1"
   },
   "gemma426ba4bit": {
-   "in": 0.045,
-   "out": 0.221,
+   "in": 0.033,
+   "out": 0.121,
    "id": "google/gemma-4-26b-a4b-it",
    "name": "Gemma 4 26B A4B "
   },
@@ -2259,8 +2273,8 @@
    "name": "Claude Opus 4.1"
   },
   "qwen3coder30ba3b": {
-   "in": 0.07,
-   "out": 0.28,
+   "in": 0.15,
+   "out": 0.6,
    "id": "qwen/qwen3-coder-30b-a3b-instruct",
    "name": "Qwen3 Coder 30B A3B Instruct"
   },
@@ -2577,8 +2591,8 @@
    "name": "Llama 3.1 70B Instruct"
   },
   "llama3p18b": {
-   "in": 0.02,
-   "out": 0.04,
+   "in": 0.05,
+   "out": 0.08,
    "id": "meta-llama/llama-3.1-8b-instruct",
    "name": "Llama 3.1 8B Instruct"
   },
@@ -2619,5 +2633,5 @@
    "name": "Switchyard"
   }
  },
- "updated": "2027-01-01"
+ "updated": "2027-01-02"
 }

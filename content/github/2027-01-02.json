@@ -1,0 +1,119 @@
+{
+ "desk": "github",
+ "date": "2027-01-02",
+ "band": {
+  "new_trending": [
+   "t8y2/motty",
+   "AlexsJones/llmfit",
+   "google/osv-scanner",
+   "LadybirdBrowser/ladybird",
+   "unslothai/unsloth",
+   "huggingface/speech-to-speech",
+   "NVIDIA/SkillEvaluator",
+   "DavidHDev/react-bits"
+  ],
+  "new_releases": [
+   {
+    "repo": "pytorch/pytorch",
+    "tag": "viable/strict/1798879800",
+    "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1798879800"
+   },
+   {
+    "repo": "physicsdolphin/nv-uefi-unlocker",
+    "tag": "v2.3.0-rc8",
+    "url": "https://github.com/physicsdolphin/nv-uefi-unlocker/releases/tag/v2.3.0-rc8"
+   },
+   {
+    "repo": "t8y2/motty",
+    "tag": "v0.5.25",
+    "url": "https://github.com/t8y2/motty/releases/tag/v0.5.25"
+   },
+   {
+    "repo": "LadybirdBrowser/ladybird",
+    "tag": "2026.53.2",
+    "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.53.2"
+   },
+   {
+    "repo": "saadkamal/opensky",
+    "tag": "v0.9.23",
+    "url": "https://github.com/saadkamal/opensky/releases/tag/v0.9.23"
+   },
+   {
+    "repo": "NousResearch/hermes-agent",
+    "tag": "v1.1.3",
+    "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.3"
+   },
+   {
+    "repo": "firecrawl/firecrawl",
+    "tag": "v2.11.1003",
+    "url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.1003"
+   },
+   {
+    "repo": "ollama/ollama",
+    "tag": "v0.41.0-rc3",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc3"
+   },
+   {
+    "repo": "deepseek-ai/deepseek-harness",
+    "tag": "dsh-v0.4.1-alpha.2",
+    "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.2"
+   },
+   {
+    "repo": "stablyai/orca",
+    "tag": "android-v0.0.90",
+    "url": "https://github.com/stablyai/orca/releases/tag/android-v0.0.90"
+   },
+   {
+    "repo": "Graphify-Labs/graphify",
+    "tag": "v0.9.140",
+    "url": "https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.140"
+   },
+   {
+    "repo": "vercel/next.js",
+    "tag": "v16.6.0-canary.43",
+    "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.43"
+   },
+   {
+    "repo": "shadcn-ui/ui",
+    "tag": "shadcn@4.24.2",
+    "url": "https://github.com/shadcn-ui/ui/releases/tag/shadcn%404.24.2"
+   },
+   {
+    "repo": "conductor-oss/conductor",
+    "tag": "v3.35.0",
+    "url": "https://github.com/conductor-oss/conductor/releases/tag/v3.35.0"
+   },
+   {
+    "repo": "BaaRai/ARTEX",
+    "tag": "v0.7.3.1",
+    "url": "https://github.com/BaaRai/ARTEX/releases/tag/v0.7.3.1"
+   },
+   {
+    "repo": "rtk-ai/rtk",
+    "tag": "dev-1.5.0-rc.752",
+    "url": "https://github.com/rtk-ai/rtk/releases/tag/dev-1.5.0-rc.752"
+   },
+   {
+    "repo": "hatchet-dev/hatchet",
+    "tag": "v0.127.6",
+    "url": "https://github.com/hatchet-dev/hatchet/releases/tag/v0.127.6"
+   },
+   {
+    "repo": "anomalyco/blood",
+    "tag": "bwc-v0.1.0",
+    "url": "https://github.com/anomalyco/blood/releases/tag/bwc-v0.1.0"
+   },
+   {
+    "repo": "fursonek/smooth",
+    "tag": "v0.7.2",
+    "url": "https://github.com/fursonek/smooth/releases/tag/v0.7.2"
+   },
+   {
+    "repo": "ACE-Music/ACE-Music-V1-Flash",
+    "tag": "v0.5.0",
+    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/tag/v0.5.0"
+   }
+  ],
+  "is_first_run": false
+ }
+}
